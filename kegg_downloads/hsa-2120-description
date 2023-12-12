@@ -1,0 +1,66 @@
+ENTRY       2120              CDS       T01001
+SYMBOL      ETV6, TEL, TEL/ABL, THC5
+NAME        (RefSeq) ETS variant transcription factor 6
+ORTHOLOGY   K03211  ETS translocation variant 6/7
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa05202  Transcriptional misregulation in cancer
+DISEASE     H00003  Acute myeloid leukemia
+            H00978  Thrombocytopenia (THC)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09161 Cancer: overview
+               05202 Transcriptional misregulation in cancer
+                2120 (ETV6)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                2120 (ETV6)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Helix-turn-helix
+               Tryptophan clusters Ets-type
+                2120 (ETV6)
+POSITION    12:11649674..11895377
+MOTIF       Pfam: Ets SAM_PNT SAM_3 HSF_DNA-bind
+DBLINKS     NCBI-GeneID: 2120
+            NCBI-ProteinID: NP_001978
+            OMIM: 600618
+            HGNC: 3495
+            Ensembl: ENSG00000139083
+            Pharos: P41212(Tbio)
+            UniProt: P41212 A0A0S2Z3C9
+STRUCTURE   PDB
+AASEQ       452
+            MSETPAQCSIKQERISYTPPESPVPSYASSTPLHVPVPRALRMEEDSIRLPAHLRLQPIY
+            WSRDDVAQWLKWAENEFSLRPIDSNTFEMNGKALLLLTKEDFRYRSPHSGDVLYELLQHI
+            LKQRKPRILFSPFFHPGNSIHTQPEVILHQNHEEDNCVQRTPRPSVDNVHHNPPTIELLH
+            RSRSPITTNHRPSPDPEQRPLRSPLDNMIRRLSPAERAQGPRPHQENNHQESYPLSVSPM
+            ENNHCPASSESHPKPSSPRQESTRVIQLMPSPIMHPLILNPRHSVDFKQSRLSEDGLHRE
+            GKPINLSHREDLAYMNHIMVSVSPPEEHAMPIGRIADCRLLWDYVYQLLSDSRYENFIRW
+            EDKESKIFRIVDPNGLARLWGNHKNRTNMTYEKMSRALRHYYKLNIIRKEPGQRLLFRFM
+            KTPDEIMSGRTDRLEHLESQELDEQIYQEDEC
+NTSEQ       1359
+            atgtctgagactcctgctcagtgtagcattaagcaggaacgaatttcatatacacctcca
+            gagagcccagtgccgagttacgcttcctcgacgccacttcatgttccagtgcctcgagcg
+            ctcaggatggaggaagactcgatccgcctgcctgcgcacctgcgcttgcagccaatttac
+            tggagcagggatgacgtagcccagtggctcaagtgggctgaaaatgagttttctttaagg
+            ccaattgacagcaacacgtttgaaatgaatggcaaagctctcctgctgctgaccaaagag
+            gactttcgctatcgatctcctcattcaggtgatgtgctctatgaactccttcagcatatt
+            ctgaagcagaggaaacctcggattcttttttcaccattcttccaccctggaaactctata
+            cacacacagccggaggtcatactgcatcagaaccatgaagaagataactgtgtccagagg
+            acccccaggccatccgtggataatgtgcaccataaccctcccaccattgaactgttgcac
+            cgctccaggtcacctatcacgacaaatcaccggccttctcctgaccccgagcagcggccc
+            ctccggtcccccctggacaacatgatccgccgcctctccccggctgagagagctcaggga
+            cccaggccgcaccaggagaacaaccaccaggagtcctaccctctgtcagtgtctcccatg
+            gagaataatcactgcccagcgtcctccgagtcccacccgaagccatccagcccccggcag
+            gagagcacacgcgtgatccagctgatgcccagccccatcatgcaccctctgatcctgaac
+            ccccggcactccgtggatttcaaacagtccaggctctccgaggacgggctgcatagggaa
+            gggaagcccatcaacctctctcatcgggaagacctggcttacatgaaccacatcatggtc
+            tctgtctccccgcctgaagagcacgccatgcccattgggagaatagcagactgtagactg
+            ctttgggattacgtctatcagttgctttctgacagccggtacgaaaacttcatccgatgg
+            gaggacaaagaatccaaaatattccggatagtggatcccaacggactggctcgactgtgg
+            ggaaaccataagaacagaacaaacatgacctatgagaaaatgtccagagccctgcgccac
+            tactacaaactaaacattatcaggaaggagccaggacaaaggcttttgttcaggtttatg
+            aaaaccccagatgaaatcatgagtggccgaacagaccgtctggagcacctagagtcccag
+            gagctggatgaacaaatataccaagaagatgaatgctga
+///

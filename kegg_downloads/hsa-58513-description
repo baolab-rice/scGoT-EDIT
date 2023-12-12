@@ -1,0 +1,91 @@
+ENTRY       58513             CDS       T01001
+SYMBOL      EPS15L1, EPS15R
+NAME        (RefSeq) epidermal growth factor receptor pathway substrate 15 like 1
+ORTHOLOGY   K12472  epidermal growth factor receptor substrate 15
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04144  Endocytosis
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09140 Cellular Processes
+              09141 Transport and catabolism
+               04144 Endocytosis
+                58513 (EPS15L1)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                58513 (EPS15L1)
+            Membrane trafficking [BR:hsa04131]
+             Endocytosis
+              Clathrin-mediated endocytosis
+               Other core components
+                58513 (EPS15L1)
+POSITION    19:complement(16355247..16472012)
+MOTIF       Pfam: EF-hand_4 EF-hand_1 EF-hand_6 EF-hand_7 Crescentin EF-hand_8 CALCOCO1 ATG16 EF-hand_9 EzrA IFT57 DUF745 EF-hand_5 LMBR1 Tropomyosin MscS_porin Fez1 DUF16 MPS2 WEMBL DUF4763 MAD Prominin BicD DUF4201 TPR_MLP1_2 HMMR_N
+DBLINKS     NCBI-GeneID: 58513
+            NCBI-ProteinID: NP_067058
+            OMIM: 616826
+            HGNC: 24634
+            Ensembl: ENSG00000127527
+            Pharos: Q9UBC2(Tbio)
+            UniProt: Q9UBC2
+AASEQ       864
+            MAAPLIPLSQQIPTGNSLYESYYKQVDPAYTGRVGASEAALFLKKSGLSDIILGKIWDLA
+            DPEGKGFLDKQGFYVALRLVACAQSGHEVTLSNLNLSMPPPKFHDTSSPLMVTPPSAEAH
+            WAVRVEEKAKFDGIFESLLPINGLLSGDKVKPVLMNSKLPLDVLGRVWDLSDIDKDGHLD
+            RDEFAVAMHLVYRALEKEPVPSALPPSLIPPSKRKKTVFPGAVPVLPASPPPKDSLRSTP
+            SHGSVSSLNSTGSLSPKHSLKQTQPTVNWVVPVADKMRFDEIFLKTDLDLDGYVSGQEVK
+            EIFMHSGLTQNLLAHIWALADTRQTGKLSKDQFALAMYFIQQKVSKGIDPPQVLSPDMVP
+            PSERGTPGPDSSGSLGSGEFTGVKELDDISQEIAQLQREKYSLEQDIREKEEAIRQKTSE
+            VQELQNDLDRETSSLQELEAQKQDAQDRLDEMDQQKAKLRDMLSDVRQKCQDETQMISSL
+            KTQIQSQESDLKSQEDDLNRAKSELNRLQQEETQLEQSIQAGRVQLETIIKSLKSTQDEI
+            NQARSKLSQLHESRQEAHRSLEQYDQVLDGAHGASLTDLANLSEGVSLAERGSFGAMDDP
+            FKNKALLFSNNTQELHPDPFQTEDPFKSDPFKGADPFKGDPFQNDPFAEQQTTSTDPFGG
+            DPFKESDPFRGSATDDFFKKQTKNDPFTSDPFTKNPSLPSKLDPFESSDPFSSSSVSSKG
+            SDPFGTLDPFGSGSFNSAEGFADFSQMSKPPPSGPFTSSLGGAGFSDDPFKSKQDTPALP
+            PKKPAPPRPKPPSGKSTPVSQLGSADFPEAPDPFQPLGADSGDPFQSKKGFGDPFSGKDP
+            FVPSSAAKPSKASASGFADFTSVS
+NTSEQ       2595
+            atggcggcgccgctcatccccctctcccagcagattcccactggaaattcgttgtatgaa
+            tcttattacaagcaggtcgatccggcatacacagggagggtgggggcgagtgaagctgcg
+            ctttttctaaagaagtctggcctctcggacattatccttgggaagatatgggacttggcc
+            gatccagaaggtaaagggttcttggacaaacagggtttctatgttgcactgagactggtg
+            gcctgtgcacagagtggccatgaagttaccttgagcaatctgaatttgagcatgccaccg
+            cctaaatttcacgacaccagcagccctctgatggtcacaccgccctctgcagaggcccac
+            tgggctgtgagggtggaagaaaaggccaaatttgatgggatttttgaaagcctcttgccc
+            atcaatggtttgctctctggagacaaagtcaagccagtcctcatgaactcaaagctgcct
+            cttgatgtcctgggcagggtctgggacctcagtgacattgacaaggatgggcacttggat
+            cgagatgagttcgctgtggccatgcacttggtgtaccgagccctggagaaggagcccgtg
+            ccctccgccctgcccccgtccctcatcccaccctccaagagaaagaagactgtgttccct
+            ggcgccgtccccgtcctgcctgccagccccccaccaaaagacagcctccgctccacgccg
+            tcccacggcagcgtcagcagcctcaacagcacagggagcctgtcccccaagcacagcctc
+            aagcaaacacagccaacagtgaactgggtggtgcccgtggcagacaagatgcgatttgat
+            gagatattcctgaagaccgacctggacctggatggctacgtgagtggccaggaggtgaag
+            gagatcttcatgcactcgggcctcacccagaaccttctagcacacatatgggccctggcc
+            gatacgaggcaaacggggaagttaagcaaagaccaattcgcgttagctatgtatttcatt
+            cagcagaaggtcagtaaaggcatcgaccctcctcaagtcctctcgccggacatggtcccg
+            ccttcggagagaggcacgcccggcccggacagttcaggctctctcggctccggggagttt
+            actggcgtgaaggagcttgatgacatcagtcaagagattgcccagttacaaagagagaaa
+            tattcactggaacaagacattcgagaaaaggaagaggcaatcagacagaaaaccagcgag
+            gtgcaggaattacaaaatgacctagaccgggaaacaagcagtttgcaggagctcgaggct
+            cagaaacaggatgctcaagaccgcctggacgagatggaccagcagaaggccaagctccga
+            gacatgctgagcgacgtccggcagaagtgccaggatgagactcagatgatctcatcactg
+            aaaacgcaaatccaatctcaggaatctgacttaaagtcccaggaagacgatctgaaccga
+            gccaagtcggagctgaaccgattgcagcaggaggaaacccagctggagcagagcattcag
+            gctgggcgagtccagctggaaaccatcatcaagtccctgaagtcaacgcaagacgaaatc
+            aaccaggcaaggagcaaactttcccagctgcatgaaagccgccaggaggcccacaggagc
+            ctggagcagtatgaccaggtgctcgatggagcccatggtgccagcctgaccgacctggcc
+            aacctgagcgaaggcgtctccctggcagagaggggcagttttggagccatggatgatcct
+            ttcaaaaataaagccttgttatttagcaacaacacgcaagagttgcatccggatcctttc
+            cagacagaagaccccttcaaatctgacccatttaaaggagctgaccccttcaaaggcgac
+            ccgttccagaatgacccctttgcagaacagcagacaacttcaacagatccatttggaggg
+            gaccctttcaaagaaagtgacccattccgtggctctgccactgacgacttcttcaagaaa
+            cagacaaagaatgacccatttacctcggatccattcacgaaaaacccttccttaccttcg
+            aagctcgacccctttgaatccagtgatcccttttcatcctccagtgtctcctcaaaagga
+            tcagatccctttggaaccttagatcccttcggaagtgggtccttcaatagtgctgaaggc
+            tttgccgacttcagccagatgtccaagcccccaccttctggccctttcacctcctccttg
+            ggaggggcaggattctcagatgacccctttaaaagtaaacaggacactcctgctctgcct
+            ccgaagaaacctgctcctccacggcctaaaccgcccagcggtaaaagtacacctgtaagc
+            cagcttggttccgcagactttcccgaggcccccgatccattccagccactcggggctgac
+            agcggcgacccgttccaaagtaaaaaggggtttggggacccgtttagtggaaaagaccca
+            tttgtcccctcctctgcagctaaaccttctaaggcctctgcctcgggctttgcagacttc
+            acctctgtaagttga
+///

@@ -1,0 +1,71 @@
+ENTRY       92104             CDS       T01001
+SYMBOL      IFT70A, CFAP259, FAP259, TTC30A, TTC30B
+NAME        (RefSeq) intraflagellar transport 70A
+ORTHOLOGY   K19683  tetratricopeptide repeat protein 30
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               03037 Cilium and associated proteins [BR:hsa03037]
+                92104 (IFT70A)
+            Cilium and associated proteins [BR:hsa03037]
+             Primary cilia and associated proteins
+              Intraflagellar transport (IFT) complex B1
+               92104 (IFT70A)
+POSITION    2:complement(177612999..177618742)
+MOTIF       Pfam: TPR_2 TPR_19 TPR_1 TPR_7 TPR_16 TPR_6 ANAPC3 YfiO TPR_20 DASH_Dad2 CC2-LZ
+DBLINKS     NCBI-GeneID: 92104
+            NCBI-ProteinID: NP_689488
+            HGNC: 25853
+            Ensembl: ENSG00000197557
+            Pharos: Q86WT1(Tdark)
+            UniProt: Q86WT1
+AASEQ       665
+            MAGLSGAQIPDGEFTALVYRLIRDARYAEAVQLLGRELQRSPRSRAGLSLLGYCYYRLQE
+            FALAAECYEQLGQLHPELEQYRLYQAQALYKACLYPEATRVAFLLLDNPAYHSRVLRLQA
+            AIKYSEGDLPGSRSLVEQLLSGEGGEESGGDNETDGQVNLGCLLYKEGQYEAACSKFSAT
+            LQASGYQPDLSYNLALAYYSSRQYASALKHIAEIIERGIRQHPELGVGMTTEGFDVRSVG
+            NTLVLHQTALVEAFNLKAAIEYQLRNYEVAQETLTDMPPRAEEELDPVTLHNQALMNMDA
+            RPTEGFEKLQFLLQQNPFPPETFGNLLLLYCKYEYFDLAADVLAENAHLTYKFLTPYLYD
+            FLDALITCQTAPEEAFIKLDGLAGMLTEQLRRLTKQVQEARHNRDDEAIKKAVNEYDETM
+            EKYIPVLMAQAKIYWNLENYPMVEKVFRKSVEFCNDHDVWKLNVAHVLFMQENKYKEAIG
+            FYEPIVKKHYDNILNVSAIVLANLCVSYIMTSQNEEAEELMRKIEKEEEQLSYDDPNRKM
+            YHLCIVNLVIGTLYCAKGNYEFGISRVIKSLEPYNKKLGTDTWYYAKRCFLSLLENMSKH
+            MIVIHDSVIQECVQFLGHCELYGTNIPAVIEQPLEEERMHVGKNTVTDESRQLKALIYEI
+            IGWNK
+NTSEQ       1998
+            atggctggtctgagcggcgcgcagatccccgacggggagtttaccgcgctagtgtaccgg
+            ctcatccgcgatgcccgctacgccgaggcggtgcagctgctgggccgagaactgcagcgg
+            agccccaggagccgtgccggcctgtcgctgctaggctactgctactaccgcctgcaggag
+            ttcgcgctggcggccgagtgctatgagcagctgggccagctgcacccggaactggagcag
+            taccgcctgtaccaggcccaggccctgtacaaggcctgcctttatccggaggccactcgg
+            gtcgccttccttctcctggataaccccgcctaccacagccgggtcctccgcctgcaagct
+            gccatcaagtatagcgagggcgatctgccagggtccaggagcctggtggagcagctgctg
+            agtggggaagggggagaagaaagtggaggcgacaatgagaccgatggccaggtcaacctg
+            ggttgtttgctctacaaggagggacagtatgaagctgcatgctccaagttttctgccaca
+            ctgcaggcctcgggctaccagcctgacctttcctacaacctggctttggcctattacagc
+            agccgacagtatgcctcagcactgaagcatatcgctgagattattgagcgtggcatccgc
+            cagcatcctgagctaggtgtgggcatgaccaccgagggctttgatgttcgcagtgttggc
+            aacaccttagttctccatcagactgctctggtggaagccttcaaccttaaggcagccata
+            gaataccaactgagaaactatgaggtagctcaagaaaccctcaccgacatgccacccagg
+            gcagaggaagagttggaccctgtgaccctgcacaaccaggcactaatgaacatggatgcc
+            aggcctacagaagggtttgaaaagctacagtttttgctccaacagaatccctttcctcca
+            gagacttttggcaacctgttgctgctctactgtaaatatgagtattttgacctggcagca
+            gatgtcctggcagaaaatgcccatttgacgtataagttcctcacaccctatctctatgac
+            ttcttagatgccctgatcacttgccagacagctcctgaagaggctttcattaagcttgat
+            gggctagcagggatgctgactgagcagcttcggagactcaccaagcaagtacaggaagca
+            agacacaacagagatgatgaagctatcaaaaaggcagtgaatgaatatgatgaaaccatg
+            gagaaatacattcctgtgttgatggctcaggcaaaaatctactggaatcttgaaaattat
+            ccaatggtggaaaaggtcttccgcaaatctgtggaattctgtaacgaccatgatgtgtgg
+            aagttgaatgtggctcatgttctgttcatgcaggaaaacaaatacaaagaagccattggt
+            ttctatgaacccatagtcaagaagcattatgataacatcctgaatgtcagtgctattgta
+            ctggctaatctctgtgtttcctatattatgacaagtcaaaatgaagaagcagaggagttg
+            atgaggaagattgaaaaggaggaagagcagctctcttatgatgacccaaatcggaaaatg
+            taccatctctgcattgtgaatttggtgataggaactctttattgtgccaaaggaaactat
+            gagtttggtatttctcgagttatcaaaagcttggagccttataataaaaagctgggaaca
+            gatacctggtattatgccaaaagatgcttcctgtccttgttagaaaacatgtcaaaacac
+            atgatagtcattcatgacagtgttattcaagaatgtgtccagtttttaggacactgtgaa
+            ctttatggcacaaacatacctgctgttattgaacaacccctcgaagaagaaagaatgcat
+            gttgggaagaatacagtcacagatgagtccagacaattgaaagctttgatttatgagatt
+            ataggatggaataagtag
+///

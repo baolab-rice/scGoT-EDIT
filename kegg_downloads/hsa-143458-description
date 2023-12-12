@@ -1,0 +1,41 @@
+ENTRY       143458            CDS       T01001
+SYMBOL      LDLRAD3, LRAD3
+NAME        (RefSeq) low density lipoprotein receptor class A domain containing 3
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    11:35944062..36232136
+MOTIF       Pfam: Ldl_recept_a DUF1668 PspB
+DBLINKS     NCBI-GeneID: 143458
+            NCBI-ProteinID: NP_777562
+            OMIM: 617986
+            HGNC: 27046
+            Ensembl: ENSG00000179241
+            Pharos: Q86YD5(Tdark)
+            UniProt: Q86YD5
+STRUCTURE   PDB
+AASEQ       345
+            MWLLGPLCLLLSSAAESQLLPGNNFTNECNIPGNFMCSNGRCIPGAWQCDGLPDCFDKSD
+            EKECPKAKSKCGPTFFPCASGIHCIIGRFRCNGFEDCPDGSDEENCTANPLLCSTARYHC
+            KNGLCIDKSFICDGQNNCQDNSDEESCESSQEPGSGQVFVTSENQLVYYPSITYAIIGSS
+            VIFVLVVALLALVLHHQRKRNNLMTLPVHRLQHPVLLSRLVVLDHPHHCNVTYNVNNGIQ
+            YVASQAEQNASEVGSPPSYSEALLDQRPAWYDLPPPPYSSDTESLNQADLPPYRSRSGSA
+            NSASSQAASSLLSVEDTSHSPGQPGPQEGTAEPRDSEPSQGTEEV
+NTSEQ       1038
+            atgtggctgctggggccgctgtgcctgctgctgagcagcgccgcggagagccagctgctc
+            cccgggaacaacttcaccaatgagtgcaacataccaggcaacttcatgtgcagcaatgga
+            cggtgcatcccgggcgcctggcagtgtgacgggctgcctgactgcttcgacaagagtgat
+            gagaaggagtgccccaaggctaagtcgaaatgtggcccaaccttcttcccctgtgccagc
+            ggcatccattgcatcattggtcgcttccggtgcaatgggtttgaggactgtcccgatggc
+            agcgatgaagagaactgcacagcaaaccctctgctttgctccaccgcccgctaccactgc
+            aagaacggcctctgtattgacaagagcttcatctgcgatggacagaataactgtcaagac
+            aacagtgatgaggaaagctgtgaaagttctcaagaacccggcagtgggcaggtgtttgtg
+            acttcagagaaccaacttgtgtattaccccagcatcacctatgccatcatcggcagctcc
+            gtcatttttgtgctggtggtggccctgctggcactggtcttgcaccaccagcggaagcgg
+            aacaacctcatgacgctgcccgtgcaccggctgcagcaccctgtgctgctgtcccgcctg
+            gtggtcctggaccacccccaccactgcaacgtcacctacaacgtcaataatggcatccag
+            tatgtggccagccaggcggagcagaatgcgtcggaagtaggctccccaccctcctactcc
+            gaggccttgctggaccagaggcctgcgtggtatgaccttcctccaccgccctactcttct
+            gacacggaatctctgaaccaagccgacctgcccccctaccgctcccggtccgggagtgcc
+            aacagtgccagctcccaggcagccagcagcctcctgagcgtggaagacaccagccacagc
+            ccggggcagcctggcccccaggagggcactgctgagcccagggactctgagcccagccag
+            ggcactgaagaagtataa
+///

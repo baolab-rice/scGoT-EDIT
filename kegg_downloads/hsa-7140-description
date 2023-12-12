@@ -1,0 +1,53 @@
+ENTRY       7140              CDS       T01001
+SYMBOL      TNNT3, DA2B2, TNTF, beta-TnTF
+NAME        (RefSeq) troponin T3, fast skeletal type
+ORTHOLOGY   K12046  troponin T, fast skeletal muscle
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04814  Motor proteins
+DISEASE     H00811  Distal arthrogryposis
+DRUG_TARGET Reldesemtiv: D11363
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09140 Cellular Processes
+              09142 Cell motility
+               04814 Motor proteins
+                7140 (TNNT3)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04812 Cytoskeleton proteins [BR:hsa04812]
+                7140 (TNNT3)
+            Cytoskeleton proteins [BR:hsa04812]
+             Eukaryotic cytoskeleton proteins
+              Actin filaments / Microfilaments
+               Actin-binding proteins
+                Troponins
+                 7140 (TNNT3)
+POSITION    11:1919552..1938702
+MOTIF       Pfam: Troponin DUF4250
+DBLINKS     NCBI-GeneID: 7140
+            NCBI-ProteinID: NP_006748
+            OMIM: 600692
+            HGNC: 11950
+            Ensembl: ENSG00000130595
+            Pharos: P45378(Tbio)
+            UniProt: P45378
+AASEQ       258
+            MSDEEVEQVEEQYEEEEEAQEEEEVQEDTAEEDAEEEKPRPKLTAPKIPEGEKVDFDDIQ
+            KKRQNKDLMELQALIDSHFEARKKEEEELVALKERIEKRRAERAEQQRIRAEKERERQNR
+            LAEEKARREEEDAKRRAEDDLKKKKALSSMGANYSSYLAKADQKRGKKQTAREMKKKILA
+            ERRKPLNIDHLGEDKLRDKAKELWETLHQLEIDKFEFGEKLKRQKYDITTLRSRIDQAQK
+            HSKKAGTPAKGKVGGRWK
+NTSEQ       777
+            atgtctgacgaggaagttgaacaggtggaggagcagtacgaagaagaagaggaagcccag
+            gaggaagaggaagttcaagaagacaccgcagaggaggacgcggaagaggagaaaccgaga
+            cccaaactcactgctcctaagatcccagaaggggagaaagtggacttcgatgacatccag
+            aagaagcgtcagaacaaagacctaatggagctccaggccctcatcgacagccactttgaa
+            gcccggaagaaggaggaggaggagctggtcgctctcaaagagagaatcgagaagcgccgt
+            gcagagagagcggagcagcagaggattcgtgcagagaaggagagggagcgccagaacaga
+            ctggcggaggaaaaggccagaagggaggaggaggatgccaagaggagggcagaggacgac
+            ctgaagaagaagaaagctctgtcttccatgggagccaactacagcagctacctggccaag
+            gctgaccagaagagaggcaagaagcagacagcccgggaaatgaagaagaagattctggct
+            gagagacgcaagccgctcaacatcgatcaccttggtgaagacaaactgagggacaaggcc
+            aaggagctctgggagaccctgcaccagctggagattgacaagttcgagtttggggagaag
+            ctgaaacgccagaaatatgacatcaccacgctcaggagccgcattgaccaggcccagaag
+            cacagcaagaaggctgggaccccagccaagggcaaagtcggcgggcgctggaagtag
+///

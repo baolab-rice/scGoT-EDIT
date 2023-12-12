@@ -1,0 +1,63 @@
+ENTRY       123016            CDS       T01001
+SYMBOL      TTC8, BBS8, RP51
+NAME        (RefSeq) tetratricopeptide repeat domain 8
+ORTHOLOGY   K16781  tetratricopeptide repeat protein 8
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00418  Bardet-Biedl syndrome
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               03037 Cilium and associated proteins [BR:hsa03037]
+                123016 (TTC8)
+            Cilium and associated proteins [BR:hsa03037]
+             Primary cilia and associated proteins
+              BBSome
+               123016 (TTC8)
+POSITION    14:88824153..88881079
+MOTIF       Pfam: TPR_2 TPR_1 TPR_12 TPR_14 TPR_8 TPR_7 TPR_19 TPR_17 TPR_16 TPR_9 ANAPC3 TPR_MalT TPR_15 Coatomer_E NatA_aux_su PknG_TPR TPR_10 DUF5112
+DBLINKS     NCBI-GeneID: 123016
+            NCBI-ProteinID: NP_001275710
+            OMIM: 608132
+            HGNC: 20087
+            Ensembl: ENSG00000165533
+            Pharos: Q8TAM2(Tbio)
+            UniProt: Q8TAM2 Q86U25 A0A0C4DGX9
+AASEQ       531
+            MSSEMEPLLLAWSYFRRRKFQLCADLCTQMLEKSPYDQAAWILKARALTEMVYIDEIDVD
+            QEGIAEMMLDENAIAQVPRPGTSLKLPGTNQTGGPSQAVRPITQAGRPITGFLRPSTQSG
+            RPGTMEQAIRTPRTAYTARPITSSSGRFVRLGTASMLTSPDGPFINLSRLNLTKYSQKPK
+            LAKALFEYIFHHENDVKTIHLEDVVLHLGIYPFLLRNKNHIEKNALDLAALSTEHSQYKD
+            WWWKVQIGKCYYRLGMYREAEKQFKSALKQQEMVDTFLYLAKVYVSLDQPVTALNLFKQG
+            LDKFPGEVTLLCGIARIYEEMNNMSSAAEYYKEVLKQDNTHVEAIACIGSNHFYSDQPEI
+            ALRFYRRLLQMGIYNGQLFNNLGLCCFYAQQYDMTLTSFERALSLAENEEEAADVWYNLG
+            HVAVGIGDTNLAHQCFRLALVNNNNHAEAYNNLAVLEMRKGHVEQARALLQTASSLAPHM
+            YEPHFNFATISDKIGDLQRSYVAAQKSEAAFPDHVDTQHLIKQLRQHFAML
+NTSEQ       1596
+            atgagctcggagatggagccgctgctcctggcctggagctattttaggcgcaggaagttc
+            cagctctgcgccgatctatgcacgcagatgctggagaagtccccttatgaccaggcagct
+            tggatcttaaaagcaagagcgctaacagaaatggtatacatagatgaaattgatgtagat
+            caggaaggaattgcagaaatgatgctggatgaaaatgctatagctcaagttccacgccct
+            ggaacgtctttgaaactccctggaactaatcagacaggagggcctagccaggccgttagg
+            ccaatcacacaagctggaagacccattacaggtttcctcaggcccagcacgcagagtgga
+            aggccaggcactatggaacaggctatcagaacacccagaaccgcctacacagcccgccct
+            atcaccagctcctccggaagatttgtcaggctgggaacggcttccatgcttacaagtcct
+            gatggaccatttataaatttatctaggctgaatttaacaaagtattcccagaaacctaag
+            ttggcaaaggctttgtttgagtatatctttcatcatgaaaatgatgttaagactattcat
+            cttgaagatgtagttctacatcttggaatttacccattcttattgaggaataaaaatcac
+            attgaaaaaaatgctttggatctggctgccctctccacagaacattctcagtacaaggac
+            tggtggtggaaagtacagattggaaaatgttactacaggttgggaatgtatcgtgaagca
+            gaaaaacagtttaaatcagccctgaagcagcaggaaatggtagatacatttctgtacttg
+            gcaaaagtttatgtctcattggatcaacctgtgactgctttaaatcttttcaaacaaggc
+            ttagataagtttccaggagaagtaaccctgctctgtggaattgcaagaatctatgaggaa
+            atgaacaatatgtcatcagcagcagaatattacaaagaagttttgaaacaagacaatact
+            catgtggaagccatcgcatgcattggaagcaaccacttctattctgatcagccagaaata
+            gctctccggttttacaggcggctgctgcagatgggcatttataacggccagctttttaac
+            aatctggggctgtgttgcttctatgcccagcagtatgatatgactctgacctcatttgaa
+            cgtgccctttctttggctgaaaatgaagaagaggcagctgatgtctggtacaacttggga
+            catgtagctgtgggaataggagatacaaatttggcccatcagtgcttcaggctggctctg
+            gtcaacaacaacaaccacgccgaggcctacaacaacctggctgtgctggagatgcggaag
+            ggccacgttgaacaggcaagggcactattacaaactgcatcatcattagcaccccatatg
+            tatgaaccgcattttaattttgcaacaatctctgataagattggagatctgcagagaagc
+            tatgttgctgcgcagaagtctgaagcagcatttccagaccatgtggacacacaacattta
+            attaaacaattaaggcagcattttgctatgctctga
+///

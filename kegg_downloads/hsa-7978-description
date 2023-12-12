@@ -1,0 +1,61 @@
+ENTRY       7978              CDS       T01001
+SYMBOL      MTERF1, MTERF
+NAME        (RefSeq) mitochondrial transcription termination factor 1
+ORTHOLOGY   K15031  transcription termination factor, mitochondrial
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03012 Translation factors [BR:hsa03012]
+                7978 (MTERF1)
+               03029 Mitochondrial biogenesis [BR:hsa03029]
+                7978 (MTERF1)
+            Translation factors [BR:hsa03012]
+             Eukaryotic type
+              Release factors
+               7978 (MTERF1)
+            Mitochondrial biogenesis [BR:hsa03029]
+             Mitochondrial DNA transcription, translation, and replication factors
+              Mitochondrial transcription and translation factors
+               Mitochondrial translation factors
+                7978 (MTERF1)
+POSITION    7:complement(91870929..91880702)
+MOTIF       Pfam: mTERF FokI_D3 DUF2399
+DBLINKS     NCBI-GeneID: 7978
+            NCBI-ProteinID: NP_008911
+            OMIM: 602318
+            HGNC: 21463
+            Ensembl: ENSG00000127989
+            Pharos: Q99551(Tbio)
+            UniProt: Q99551
+STRUCTURE   PDB
+AASEQ       399
+            MQSLSLGQTSISKGLNYLTIMAPGNLWHMRNNFLFGSRCWMTRFSAENIFKSVSFRLFGV
+            KCHNTDSEPLKNEDLLKNLLTMGVDIDMARKRQPGVFHRMITNEQDLKMFLLSKGASKEV
+            IASIISRYPRAITRTPENLSKRWDLWRKIVTSDLEIVNILERSPESFFRSNNNLNLENNI
+            KFLYSVGLTRKCLCRLLTNAPRTFSNSLDLNKQMVEFLQAAGLSLGHNDPADFVRKIIFK
+            NPFILIQSTKRVKANIEFLRSTFNLNSEELLVLICGPGAEILDLSNDYARRSYANIKEKL
+            FSLGCTEEEVQKFVLSYPDVIFLAEKKFNDKIDCLMEENISISQIIENPRVLDSSISTLK
+            SRIKELVNAGCNLSTLNITLLSWSKKRYEAKLKKLSRFA
+NTSEQ       1200
+            atgcagagcctttccttaggacaaacaagcatttcaaaaggtttgaactacctaaccatt
+            atggcaccaggaaacctctggcatatgagaaataactttctctttggttcaagatgttgg
+            atgactcgattttcagcagaaaacatcttcaaatcagtttcatttaggctttttggtgtg
+            aagtgtcataatacagacagtgagcctttgaaaaatgaggacctactgaaaaacttactt
+            actatgggagtagatattgacatggcaaggaaacgacagcctggagtttttcataggatg
+            attaccaatgagcaggacctgaagatgttccttctttccaaaggagctagcaaagaagtg
+            atcgctagcatcatatcaagatatccacgagcaataacacgtactcccgagaatctttca
+            aaacggtgggatctgtggagaaagattgtgacatcagaccttgaaattgtaaatattttg
+            gaacgttctcctgaatccttttttcggtccaataacaacctaaacttagagaataatata
+            aagttcctctactcagttggattgacccgtaaatgcctttgtcgattgttgaccaatgcc
+            cctcgtaccttctccaatagtcttgatctgaataaacagatggttgaatttttgcaggca
+            gccggtttgtcattgggtcacaatgatcccgcagattttgtcagaaagataatttttaaa
+            aacccttttatcttaattcagagcaccaagcgggtgaaagctaacattgaattcttacgg
+            tcaactttcaatttgaacagtgaggaactgctggttctgatatgtggtccaggagctgaa
+            atcctagacctttccaatgactatgccagaagaagctacgcaaacatcaaagagaagctg
+            ttttctcttggatgtactgaagaagaggtacagaagtttgtcttaagctatccagatgtg
+            atcttcttggcagagaaaaagtttaatgataaaatagactgcctcatggaagaaaacatt
+            agcatttcacaaataatcgaaaatcctcgggttctggattcaagcataagtactttaaaa
+            agtcgaatcaaagaattggtaaatgctggctgtaacttgagtactttaaacatcactctt
+            ctatcttggagtaaaaaaagatatgaagctaaattgaaaaagttaagcagatttgcctaa
+///

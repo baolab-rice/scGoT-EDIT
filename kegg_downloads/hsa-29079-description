@@ -1,0 +1,53 @@
+ENTRY       29079             CDS       T01001
+SYMBOL      MED4, ARC36, DRIP36, HSPC126, TRAP36, VDRIP
+NAME        (RefSeq) mediator complex subunit 4
+ORTHOLOGY   K15146  mediator of RNA polymerase II transcription subunit 4
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04919  Thyroid hormone signaling pathway
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09150 Organismal Systems
+              09152 Endocrine system
+               04919 Thyroid hormone signaling pathway
+                29079 (MED4)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                29079 (MED4)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Mediator complex
+                Middle
+                 29079 (MED4)
+POSITION    13:complement(48075724..48095104)
+MOTIF       Pfam: Med4 Mu-like_Pro HMMR_N ALIX_LYPXL_bnd Csm1_N AUDH_Cupin DUF4094 DUF724 Phage_GPO PKcGMP_CC
+DBLINKS     NCBI-GeneID: 29079
+            NCBI-ProteinID: NP_054885
+            OMIM: 605718
+            HGNC: 17903
+            Ensembl: ENSG00000136146
+            Pharos: Q9NPJ6(Tbio)
+            UniProt: Q9NPJ6 A0A024RDY7
+STRUCTURE   PDB
+AASEQ       270
+            MAASSSGEKEKERLGGGLGVAGGNSTRERLLSALEDLEVLSRELIEMLAISRNQKLLQAG
+            EENQVLELLIHRDGEFQELMKLALNQGKIHHEMQVLEKEVEKRDSDIQQLQKQLKEAEQI
+            LATAVYQAKEKLKSIEKARKGAISSEEIIKYAHRISASNAVCAPLTWVPGDPRRPYPTDL
+            EMRSGLLGQMNNPSTNGVNGHLPGDALAAGRLPDVLAPQYPWQSNDMSMNMLPPNHSSDF
+            LLEPPGHNKENEDDVEIMSTDSSSSSSESD
+NTSEQ       813
+            atggctgcgtcttcgagtggtgagaaggagaaggagcggctgggaggcggtttgggagtg
+            gcgggtggtaacagcacacgagagcggctgctgtctgcgcttgaggacttggaggtcctg
+            tctagggaacttatagaaatgctggcaatttcaagaaaccaaaagttgttacaggctgga
+            gaggaaaaccaggtcctggagttgttaattcaccgagatggggaatttcaagaactaatg
+            aaattggcacttaatcagggaaaaattcatcatgaaatgcaagttttagaaaaagaagta
+            gagaagagagacagtgatattcagcagctacaaaaacagctaaaggaagcagaacaaata
+            ctggcaacagctgtttaccaagcgaaggagaaactcaagtcaatagaaaaagcaagaaaa
+            ggtgctatctcctctgaagaaataattaagtatgcacataggatcagtgcaagtaatgct
+            gtatgtgctccactgacctgggttccaggggacccccggagaccctacccaactgattta
+            gagatgagaagtgggttactgggtcagatgaacaatccttccactaatggcgtgaatggc
+            catttaccaggagatgcacttgcagcaggaagattgccagatgtccttgctccacagtat
+            ccatggcagtcaaatgacatgtcgatgaatatgttaccaccaaatcatagtagtgacttt
+            ttgttggaacctcctgggcataataaagaaaatgaagatgatgtagagattatgtcaacg
+            gactcctcaagcagtagtagtgagtctgattga
+///

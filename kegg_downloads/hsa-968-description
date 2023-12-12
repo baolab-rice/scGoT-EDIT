@@ -1,0 +1,54 @@
+ENTRY       968               CDS       T01001
+SYMBOL      CD68, GP110, LAMP4, SCARD1
+NAME        (RefSeq) CD68 molecule
+ORTHOLOGY   K06501  CD68 antigen
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04142  Lysosome
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09140 Cellular Processes
+              09141 Transport and catabolism
+               04142 Lysosome
+                968 (CD68)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04090 CD molecules [BR:hsa04090]
+                968 (CD68)
+            CD molecules [BR:hsa04090]
+             Proteins
+              968 (CD68)
+POSITION    17:7579638..7582111
+MOTIF       Pfam: Lamp
+DBLINKS     NCBI-GeneID: 968
+            NCBI-ProteinID: NP_001242
+            OMIM: 153634
+            HGNC: 1693
+            Ensembl: ENSG00000129226
+            Pharos: P34810(Tbio)
+            UniProt: P34810
+AASEQ       354
+            MRLAVLFSGALLGLLAAQGTGNDCPHKKSATLLPSFTVTPTVTESTGTTSHRTTKSHKTT
+            THRTTTTGTTSHGPTTATHNPTTTSHGNVTVHPTSNSTATSQGPSTATHSPATTSHGNAT
+            VHPTSNSTATSPGFTSSAHPEPPPPSPSPSPTSKETIGDYTWTNGSQPCVHLQAQIQIRV
+            MYTTQGGGEAWGISVLNPNKTKVQGSCEGAHPHLLLSFPYGHLSFGFMQDLQQKVVYLSY
+            MAVEYNVSFPHAAQWTFSAQNASLRDLQAPLGQSFSCSNSSIILSPAVHLDLLSLRLQAA
+            QLPHTGVFGQSFSCPSDRSILLPLIIGLILLGLLALVLIAFCIIRRRPSAYQAL
+NTSEQ       1065
+            atgaggctggctgtgcttttctcgggggccctgctggggctactggcagcccaggggaca
+            gggaatgactgtcctcacaaaaaatcagctactttgctgccatccttcacggtgacaccc
+            acggttacagagagcactggaacaaccagccacaggactaccaagagccacaaaaccacc
+            actcacaggacaaccaccacaggcaccaccagccacggacccacgactgccactcacaac
+            cccaccaccaccagccatggaaacgtcacagttcatccaacaagcaatagcactgccacc
+            agccagggaccctcaactgccactcacagtcctgccaccactagtcatggaaatgccacg
+            gttcatccaacaagcaacagcactgccaccagcccaggattcaccagttctgcccaccca
+            gaaccacctccaccctctccgagtcctagcccaacctccaaggagaccattggagactac
+            acgtggaccaatggttcccagccctgtgtccacctccaagcccagattcagattcgagtc
+            atgtacacaacccagggtggaggagaggcctggggcatctctgtactgaaccccaacaaa
+            accaaggtccagggaagctgtgagggtgcccatccccacctgcttctctcattcccctat
+            ggacacctcagctttggattcatgcaggacctccagcagaaggttgtctacctgagctac
+            atggcggtggagtacaatgtgtccttcccccacgcagcacagtggacattctcggctcag
+            aatgcatcccttcgagatctccaagcacccctggggcagagcttcagttgcagcaactcg
+            agcatcattctttcaccagctgtccacctcgacctgctctccctgaggctccaggctgct
+            cagctgccccacacaggggtctttgggcaaagtttctcctgccccagtgaccggtccatc
+            ttgctgcctctcatcatcggcctgatccttcttggcctcctcgccctggtgcttattgct
+            ttctgcatcatccggagacgcccatccgcctaccaggccctctga
+///

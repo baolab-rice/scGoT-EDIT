@@ -1,0 +1,171 @@
+ENTRY       5534              CDS       T01001
+SYMBOL      PPP3R1, CALNB1, CNB, CNB1
+NAME        (RefSeq) protein phosphatase 3 regulatory subunit B, alpha
+ORTHOLOGY   K06268  serine/threonine-protein phosphatase 2B regulatory subunit
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04010  MAPK signaling pathway
+            hsa04020  Calcium signaling pathway
+            hsa04022  cGMP-PKG signaling pathway
+            hsa04114  Oocyte meiosis
+            hsa04218  Cellular senescence
+            hsa04310  Wnt signaling pathway
+            hsa04360  Axon guidance
+            hsa04370  VEGF signaling pathway
+            hsa04380  Osteoclast differentiation
+            hsa04625  C-type lectin receptor signaling pathway
+            hsa04650  Natural killer cell mediated cytotoxicity
+            hsa04658  Th1 and Th2 cell differentiation
+            hsa04659  Th17 cell differentiation
+            hsa04660  T cell receptor signaling pathway
+            hsa04662  B cell receptor signaling pathway
+            hsa04720  Long-term potentiation
+            hsa04724  Glutamatergic synapse
+            hsa04921  Oxytocin signaling pathway
+            hsa04922  Glucagon signaling pathway
+            hsa04924  Renin secretion
+            hsa05010  Alzheimer disease
+            hsa05014  Amyotrophic lateral sclerosis
+            hsa05020  Prion disease
+            hsa05022  Pathways of neurodegeneration - multiple diseases
+            hsa05031  Amphetamine addiction
+            hsa05152  Tuberculosis
+            hsa05163  Human cytomegalovirus infection
+            hsa05166  Human T-cell leukemia virus 1 infection
+            hsa05167  Kaposi sarcoma-associated herpesvirus infection
+            hsa05170  Human immunodeficiency virus 1 infection
+            hsa05235  PD-L1 expression and PD-1 checkpoint pathway in cancer
+            hsa05417  Lipid and atherosclerosis
+NETWORK     nt06120  Calcium signaling (viruses and bacteria)
+            nt06124  Chemokine signaling (viruses)
+            nt06160  Human T-cell leukemia virus 1 (HTLV-1)
+            nt06161  Human immunodeficiency virus type 1 (HIV-1)
+            nt06164  Kaposi sarcoma-associated herpesvirus (KSHV)
+            nt06165  Epstein-Barr virus (EBV)
+            nt06167  Human cytomegalovirus (HCMV)
+            nt06220  Calcium signaling
+  ELEMENT   N00147  EGF-EGFR-PLCG-calcineurin signaling pathway
+            N00401  CXCR4-GNAQ-PLCB/G-calcineurin signaling pathway
+            N00402  HCMV US28 to GNAQ-PLCB/G-calcineurin signaling pathway
+            N00432  HIV gp120 to CXCR4-GNAQ-PLCB/G-calcineurin
+            N00487  BCR-PLCG-Calcineurin signaling pathway
+DRUG_TARGET Ciclosporin: D00184<JP/US>
+            Pimecrolimus: D05480<US>
+            Ruclosporin: D10983
+            Tacrolimus (DG00439): D00107<JP/US> D08556
+            Voclosporin: D09033<US>
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04010 MAPK signaling pathway
+                5534 (PPP3R1)
+               04310 Wnt signaling pathway
+                5534 (PPP3R1)
+               04370 VEGF signaling pathway
+                5534 (PPP3R1)
+               04020 Calcium signaling pathway
+                5534 (PPP3R1)
+               04022 cGMP-PKG signaling pathway
+                5534 (PPP3R1)
+             09140 Cellular Processes
+              09143 Cell growth and death
+               04114 Oocyte meiosis
+                5534 (PPP3R1)
+               04218 Cellular senescence
+                5534 (PPP3R1)
+             09150 Organismal Systems
+              09151 Immune system
+               04625 C-type lectin receptor signaling pathway
+                5534 (PPP3R1)
+               04650 Natural killer cell mediated cytotoxicity
+                5534 (PPP3R1)
+               04660 T cell receptor signaling pathway
+                5534 (PPP3R1)
+               04658 Th1 and Th2 cell differentiation
+                5534 (PPP3R1)
+               04659 Th17 cell differentiation
+                5534 (PPP3R1)
+               04662 B cell receptor signaling pathway
+                5534 (PPP3R1)
+              09152 Endocrine system
+               04922 Glucagon signaling pathway
+                5534 (PPP3R1)
+               04921 Oxytocin signaling pathway
+                5534 (PPP3R1)
+               04924 Renin secretion
+                5534 (PPP3R1)
+              09156 Nervous system
+               04724 Glutamatergic synapse
+                5534 (PPP3R1)
+               04720 Long-term potentiation
+                5534 (PPP3R1)
+              09158 Development and regeneration
+               04360 Axon guidance
+                5534 (PPP3R1)
+               04380 Osteoclast differentiation
+                5534 (PPP3R1)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05235 PD-L1 expression and PD-1 checkpoint pathway in cancer
+                5534 (PPP3R1)
+              09172 Infectious disease: viral
+               05166 Human T-cell leukemia virus 1 infection
+                5534 (PPP3R1)
+               05170 Human immunodeficiency virus 1 infection
+                5534 (PPP3R1)
+               05163 Human cytomegalovirus infection
+                5534 (PPP3R1)
+               05167 Kaposi sarcoma-associated herpesvirus infection
+                5534 (PPP3R1)
+              09171 Infectious disease: bacterial
+               05152 Tuberculosis
+                5534 (PPP3R1)
+              09164 Neurodegenerative disease
+               05010 Alzheimer disease
+                5534 (PPP3R1)
+               05014 Amyotrophic lateral sclerosis
+                5534 (PPP3R1)
+               05020 Prion disease
+                5534 (PPP3R1)
+               05022 Pathways of neurodegeneration - multiple diseases
+                5534 (PPP3R1)
+              09165 Substance dependence
+               05031 Amphetamine addiction
+                5534 (PPP3R1)
+              09166 Cardiovascular disease
+               05417 Lipid and atherosclerosis
+                5534 (PPP3R1)
+             09180 Brite Hierarchies
+              09181 Protein families: metabolism
+               01009 Protein phosphatases and associated proteins [BR:hsa01009]
+                5534 (PPP3R1)
+            Protein phosphatases and associated proteins [BR:hsa01009]
+             Protein serine/threonine phosphatases
+              Phosphoprotein phosphatases (PPPs)
+               Calcineurin (PPP3/ PP2B)
+                Regulatory subunits
+                 5534 (PPP3R1)
+POSITION    2:complement(68178857..68252532)
+MOTIF       Pfam: EF-hand_1 EF-hand_7 EF-hand_6 EF-hand_5 EF-hand_8 SPARC_Ca_bdg EF-hand_4 EF-hand_9
+DBLINKS     NCBI-GeneID: 5534
+            NCBI-ProteinID: NP_000936
+            OMIM: 601302
+            HGNC: 9317
+            Ensembl: ENSG00000221823
+            Pharos: P63098(Tbio)
+            UniProt: P63098
+STRUCTURE   PDB
+AASEQ       170
+            MGNEASYPLEMCSHFDADEIKRLGKRFKKLDLDNSGSLSVEEFMSLPELQQNPLVQRVID
+            IFDTDGNGEVDFKEFIEGVSQFSVKGDKEQKLRFAFRIYDMDKDGYISNGELFQVLKMMV
+            GNNLKDTQLQQIVDKTIINADKDGDGRISFEEFCAVVGGLDIHKKMVVDV
+NTSEQ       513
+            atgggaaatgaggcaagttatcctttggaaatgtgctcacactttgatgcggatgaaatt
+            aaaaggctaggaaagagatttaagaagcttgatttggacaattctggttctttgagtgtg
+            gaagagttcatgtctctgcctgagttacaacagaatcctttagtacagcgagtaatagat
+            atattcgacacagatgggaatggagaagtagactttaaagaattcattgagggcgtctct
+            cagttcagtgtcaaaggagataaggagcagaaattgaggtttgctttccgtatctatgac
+            atggataaagatggctatatttccaatggggaactcttccaggtattgaagatgatggtg
+            gggaacaatctgaaagatacacagttacagcaaattgtagacaaaaccataataaatgca
+            gataaggatggagatggaagaatatcctttgaagaattctgtgctgttgtaggtggccta
+            gatatccacaaaaagatggtggtagatgtgtga
+///

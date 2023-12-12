@@ -1,0 +1,70 @@
+ENTRY       954               CDS       T01001
+SYMBOL      ENTPD2, CD39L1, NTPDase-2
+NAME        (RefSeq) ectonucleoside triphosphate diphosphohydrolase 2
+ORTHOLOGY   K01509  adenosinetriphosphatase [EC:3.6.1.-]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00230  Purine metabolism
+            hsa01100  Metabolic pathways
+            hsa01232  Nucleotide metabolism
+            hsa04742  Taste transduction
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09104 Nucleotide metabolism
+               00230 Purine metabolism
+                954 (ENTPD2)
+             09150 Organismal Systems
+              09157 Sensory system
+               04742 Taste transduction
+                954 (ENTPD2)
+            Enzymes [BR:hsa01000]
+             3. Hydrolases
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.-
+                 954 (ENTPD2)
+POSITION    9:complement(137048107..137054061)
+MOTIF       Pfam: GDA1_CD39
+DBLINKS     NCBI-GeneID: 954
+            NCBI-ProteinID: NP_982293
+            OMIM: 602012
+            HGNC: 3364
+            Ensembl: ENSG00000054179
+            Pharos: Q9Y5L3(Tbio)
+            UniProt: Q9Y5L3
+AASEQ       495
+            MAGKVRSLLPPLLLAAAGLAGLLLLCVPTRDVREPPALKYGIVLDAGSSHTSMFIYKWPA
+            DKENDTGIVGQHSSCDVPGGGISSYADNPSGASQSLVGCLEQALQDVPKERHAGTPLYLG
+            ATAGMRLLNLTNPEASTSVLMAVTHTLTQYPFDFRGARILSGQEEGVFGWVTANYLLENF
+            IKYGWVGRWFRPRKGTLGAMDLGGASTQITFETTSPAEDRASEVQLHLYGQHYRVYTHSF
+            LCYGRDQVLQRLLASALQTHGFHPCWPRGFSTQVLLGDVYQSPCTMAQRPQNFNSSARVS
+            LSGSSDPHLCRDLVSGLFSFSSCPFSRCSFNGVFQPPVAGNFVAFSAFFYTVDFLRTSMG
+            LPVATLQQLEAAAVNVCNQTWAQLQARVPGQRARLADYCAGAMFVQQLLSRGYGFDERAF
+            GGVIFQKKAADTAVGWALGYMLNLTNLIPADPPGLRKGTDFSSWVVLLLLFASALLAALV
+            LLLRQVHSAKLPSTI
+NTSEQ       1488
+            atggccgggaaggtgcggtcactgctgccgccgctgctgctggccgccgcgggcctcgcc
+            ggcctcctactgctgtgcgtccccacccgcgacgtccgggagccgcccgccctcaagtat
+            ggcatcgtcctggacgctggttcttcacacacgtccatgtttatctacaagtggccggca
+            gacaaggagaacgacacaggcattgtgggccagcacagctcctgtgatgttccaggtggg
+            ggcatctccagctatgcagacaacccttctggggccagccagagtcttgttggatgcctc
+            gaacaggcgcttcaggatgtgcccaaagagagacacgcgggcacacccctctacctggga
+            gccacagcgggtatgcgcctgctcaacctgaccaatccagaggcctcgaccagtgtgctc
+            atggcagtgactcacacactgacccagtacccctttgacttccggggtgcacgcatcctc
+            tcgggccaggaagagggggtgtttggctgggtgactgccaactacctgctggagaacttc
+            atcaagtacggctgggtgggccggtggttccggccacggaaggggacactgggggccatg
+            gacctggggggtgcctctacccagatcacttttgagacaaccagtccagctgaggacaga
+            gccagcgaggtccagctgcatctctacggccagcactaccgagtctacacccacagcttc
+            ctctgctatggccgtgaccaggtcctccagaggctgctggccagcgccctccagacccac
+            ggcttccacccctgctggccgaggggcttttccacccaagtgctgctcggggatgtgtac
+            cagtcaccatgcaccatggcccagcggccccagaacttcaacagcagtgccagggtcagc
+            ctgtcagggagcagtgacccccacctctgccgagatctggtttctgggctcttcagcttc
+            tcctcctgccccttctcccgatgctctttcaatggggtcttccagcccccagtggctggg
+            aactttgtggccttctctgccttcttctacactgtggactttttgcggacttcgatgggg
+            ctgcccgtggccaccctgcagcagctggaggcagccgcagtgaatgtctgcaaccagacc
+            tgggctcagctgcaagctcgggtgccagggcaacgggcccgcctggccgactactgcgcc
+            ggggccatgttcgtgcagcagctgctgagtcgcggctacggcttcgacgagcgcgccttc
+            ggcggcgtgatcttccagaagaaggccgcggacactgcagtgggctgggcgctcggctac
+            atgctgaacctgaccaacctgatccccgccgacccgccggggctgcgcaagggcacagac
+            ttcagctcctgggtcgtcctcctgctgctcttcgcctccgcgctcctggctgcgcttgtc
+            ctgctgctgcgtcaggtgcactccgccaagctgccaagcaccatttag
+///

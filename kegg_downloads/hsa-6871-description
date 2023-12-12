@@ -1,0 +1,78 @@
+ENTRY       6871              CDS       T01001
+SYMBOL      TADA2A, ADA2, ADA2A, KL04P, TADA2L, hADA2
+NAME        (RefSeq) transcriptional adaptor 2A
+ORTHOLOGY   K11314  transcriptional adapter 2-alpha
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                6871 (TADA2A)
+               03036 Chromosome and associated proteins [BR:hsa03036]
+                6871 (TADA2A)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Coactivators
+                SAGA/TFTC/STAGA complex
+                 6871 (TADA2A)
+            Chromosome and associated proteins [BR:hsa03036]
+             Eukaryotic type
+              Histone modification proteins
+               HAT complexes
+                PCAF complex
+                 6871 (TADA2A)
+                SAGA complex
+                 6871 (TADA2A)
+                SLIK complex
+                 6871 (TADA2A)
+                ADA-HAT complex
+                 6871 (TADA2A)
+                HAT-A2 complex
+                 6871 (TADA2A)
+                ATAC complex
+                 6871 (TADA2A)
+POSITION    17:37406886..37479725
+MOTIF       Pfam: Myb_DNA-binding SWIRM Myb_DNA-bind_6 RPA_C
+DBLINKS     NCBI-GeneID: 6871
+            NCBI-ProteinID: NP_001159577
+            OMIM: 602276
+            HGNC: 11531
+            Ensembl: ENSG00000276234
+            Pharos: O75478(Tbio)
+            UniProt: O75478 A0A024R0Y4
+STRUCTURE   PDB
+AASEQ       443
+            MDRLGSFSNDPSDKPPCRGCSSYLMEPYIKCAECGPPPFFLCLQCFTRGFEYKKHQSDHT
+            YEIMTSDFPVLDPSWTAQEEMALLEAVMDCGFGNWQDVANQMCTKTKEECEKHYMKHFIN
+            NPLFASTLLNLKQAEEAKTADTAIPFHSTDDPPRPTFDSLLSRDMAGYMPARADFIEEFD
+            NYAEWDLRDIDFVEDDSDILHALKMAVVDIYHSRLKERQRRKKIIRDHGLINLRKFQLME
+            RRYPKEVQDLYETMRRFARIVGPVEHDKFIESHALEFELRREIKRLQEYRTAGITNFCSA
+            RTYDHLKKTREEERLKRTMLSEVLQYIQDSSACQQWLRRQADIDSGLSPSIPMASNSGRR
+            SAPPLNLTGLPGTEKLNEKEKELCQMVRLVPGAYLEYKSALLNECNKQGGLRLAQARALI
+            KIDVNKTRKIYDFLIREGYITKG
+NTSEQ       1332
+            atggaccgtttgggttcctttagcaatgatccctctgataagccaccttgccgaggctgc
+            tcctcctacctcatggagccttatatcaagtgtgctgaatgtgggccacctccttttttc
+            ctctgcttgcagtgtttcactcgaggctttgagtacaagaaacatcaaagcgatcatact
+            tatgaaataatgacttcagattttcctgtccttgatcccagctggactgctcaagaagaa
+            atggcccttttagaagctgtgatggactgtggctttggaaattggcaggatgtagccaat
+            caaatgtgcaccaagaccaaggaggagtgtgagaagcactatatgaagcatttcatcaat
+            aaccctctgtttgcatctaccctgctgaacctgaaacaagcagaggaagcaaaaactgct
+            gacacagccattccatttcactctacagatgaccctccccgacctacctttgactccttg
+            ctttctcgggacatggccgggtacatgccagctcgagcagatttcattgaggaatttgac
+            aattatgcagaatgggacttgagagacattgattttgttgaagatgactcggacatttta
+            catgctctgaagatggctgtggtagatatctatcattccaggttaaaggagagacaaaga
+            cgaaaaaaaattataagagaccatggattaatcaaccttagaaagtttcaattaatggaa
+            cggcggtatcccaaggaggtccaggacctgtatgaaacaatgaggcgatttgcaagaatt
+            gtggggccagtggaacatgacaaattcattgaaagccatgcattggaatttgaactccga
+            agggaaatcaagaggctccaagaatacaggacagcaggcattaccaatttttgtagtgcc
+            agaacctacgatcacctcaagaagacacgggaggaagagcgccttaaacgcactatgctc
+            tcagaagttctccagtatatccaggacagtagtgcttgccagcagtggctccgccggcaa
+            gctgacattgattccggcctgagtccttccattccaatggcttcgaattcaggtagacgg
+            agtgcaccacccttgaacctcactggcctccctggcacagagaagctgaatgaaaaagaa
+            aaggagctctgtcagatggtgaggttggtccctggagcctatttagaatacaaatctgct
+            ctattgaacgaatgtaacaagcaaggaggcttaagactggcgcaggcaagagcactcatc
+            aagatagatgtgaacaaaacccggaaaatctatgatttcctcatcagagaaggatacatc
+            actaaaggctaa
+///

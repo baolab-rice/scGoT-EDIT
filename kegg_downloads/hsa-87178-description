@@ -1,0 +1,102 @@
+ENTRY       87178             CDS       T01001
+SYMBOL      PNPT1, COXPD13, DFNB70, OLD35, PNPASE, SCA25, old-35
+NAME        (RefSeq) polyribonucleotide nucleotidyltransferase 1
+ORTHOLOGY   K00962  polyribonucleotide nucleotidyltransferase [EC:2.7.7.8]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa03018  RNA degradation
+DISEASE     H00605  Deafness, autosomal recessive
+            H00891  Combined oxidative phosphorylation deficiency
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09123 Folding, sorting and degradation
+               03018 RNA degradation
+                87178 (PNPT1)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03019 Messenger RNA biogenesis [BR:hsa03019]
+                87178 (PNPT1)
+               03016 Transfer RNA biogenesis [BR:hsa03016]
+                87178 (PNPT1)
+            Enzymes [BR:hsa01000]
+             2. Transferases
+              2.7  Transferring phosphorus-containing groups
+               2.7.7  Nucleotidyltransferases
+                2.7.7.8  polyribonucleotide nucleotidyltransferase
+                 87178 (PNPT1)
+            Messenger RNA biogenesis [BR:hsa03019]
+             Prokaryotic type
+              Bacterial mRNA degradation factors
+               RNA degradosome components
+                Other RNA degradosome components
+                 87178 (PNPT1)
+            Transfer RNA biogenesis [BR:hsa03016]
+             Prokaryotic type
+              tRNA degradation factors
+               87178 (PNPT1)
+POSITION    2:complement(55634061..55693844)
+MOTIF       Pfam: RNase_PH RNase_PH_C KH_1 PNPase S1
+DBLINKS     NCBI-GeneID: 87178
+            NCBI-ProteinID: NP_149100
+            OMIM: 610316
+            HGNC: 23166
+            Ensembl: ENSG00000138035
+            Pharos: Q8TCS8(Tbio)
+            UniProt: Q8TCS8
+STRUCTURE   PDB
+AASEQ       783
+            MAACRYCCSCLRLRPLSDGPFLLPRRDRALTQLQVRALWSSAGSRAVAVDLGNRKLEISS
+            GKLARFADGSAVVQSGDTAVMVTAVSKTKPSPSQFMPLVVDYRQKAAAAGRIPTNYLRRE
+            IGTSDKEILTSRIIDRSIRPLFPAGYFYDTQVLCNLLAVDGVNEPDVLAINGASVALSLS
+            DIPWNGPVGAVRIGIIDGEYVVNPTRKEMSSSTLNLVVAGAPKSQIVMLEASAENILQQD
+            FCHAIKVGVKYTQQIIQGIQQLVKETGVTKRTPQKLFTPSPEIVKYTHKLAMERLYAVFT
+            DYEHDKVSRDEAVNKIRLDTEEQLKEKFPEADPYEIIESFNVVAKEVFRSIVLNEYKRCD
+            GRDLTSLRNVSCEVDMFKTLHGSALFQRGQTQVLCTVTFDSLESGIKSDQVITAINGIKD
+            KNFMLHYEFPPYATNEIGKVTGLNRRELGHGALAEKALYPVIPRDFPFTIRVTSEVLESN
+            GSSSMASACGGSLALMDSGVPISSAVAGVAIGLVTKTDPEKGEIEDYRLLTDILGIEDYN
+            GDMDFKIAGTNKGITALQADIKLPGIPIKIVMEAIQQASVAKKEILQIMNKTISKPRASR
+            KENGPVVETVQVPLSKRAKFVGPGGYNLKKLQAETGVTISQVDEETFSVFAPTPSAMHEA
+            RDFITEICKDDQEQQLEFGAVYTATITEIRDTGVMVKLYPNMTAVLLHNTQLDQRKIKHP
+            TALGLEVGQEIQVKYFGRDPADGRMRLSRKVLQSPATTVVRTLNDRSSIVMGEPISQSSS
+            NSQ
+NTSEQ       2352
+            atggcggcctgcaggtactgctgctcgtgcctccggctccggcccctgagcgatggtcct
+            ttccttctgccacggcgggatcgggcactcacccagttgcaagtgcgagcactatggagt
+            agcgcagggtctcgagctgtggccgtggacttaggcaacaggaaattagaaatatcttct
+            ggaaagctggccagatttgcagatggctctgctgtagtacagtcaggtgacactgcagta
+            atggtcacagcggtcagtaaaacaaaaccttccccttcccagtttatgcctttggtggtt
+            gactacagacaaaaagctgctgcagcaggtagaattcccacaaactatctgagaagagag
+            attggtacttctgataaagaaattctaacaagtcgaataatagatcgttcaattagaccg
+            ctctttccagctggctacttctatgatacacaggttctgtgtaatctgttagcagtagat
+            ggtgtaaatgagcctgatgtcctagcaattaatggcgcttccgtagccctctcattatca
+            gatattccttggaatggacctgttggggcagtacgaataggaataattgatggagaatat
+            gttgttaacccaacaagaaaagaaatgtcttctagtactttaaatttagtggttgctgga
+            gcacctaaaagtcagattgtcatgttggaagcctctgcagagaacattttacagcaggac
+            ttttgccatgctatcaaagtgggagtgaaatatacccaacaaataattcagggcattcag
+            cagttggtaaaagaaactggtgttaccaagaggacacctcagaagttatttaccccttcg
+            ccagagattgtgaaatatactcataaacttgctatggagagactctatgcagtttttaca
+            gattacgagcatgacaaagtttccagagatgaagctgttaacaaaataagattagatacg
+            gaggaacaactaaaagaaaaatttccagaagccgatccatatgaaataatagaatccttc
+            aatgttgttgcaaaggaagtttttagaagtattgttttgaatgaatacaaaaggtgcgat
+            ggtcgggatttgacttcacttaggaatgtaagttgtgaggtagatatgtttaaaaccctt
+            catggatcagcattatttcaaagaggacaaacacaggtgctttgtaccgttacatttgat
+            tcattagaatctggtattaagtcagatcaagttataacagctataaatgggataaaagat
+            aaaaatttcatgctgcactacgagtttcctccttatgcaactaatgaaattggcaaagtc
+            actggtttaaatagaagagaacttgggcatggtgctcttgctgagaaagctttgtatcct
+            gttattccccgagattttcctttcaccataagagttacatctgaagtcctagagtcaaat
+            gggtcatcttctatggcatctgcatgtggcggaagtttagcattaatggattcaggggtt
+            ccaatttcatctgctgttgcaggcgtagcaataggattggtcaccaaaaccgatcctgag
+            aagggtgaaatagaagattatcgtttgctgacagatattttgggaattgaagattacaat
+            ggtgacatggacttcaaaatagctggcactaataaaggaataactgcattacaggctgat
+            attaaattacctggaataccaataaaaattgtgatggaggctattcaacaagcttcagtg
+            gcaaaaaaggagatattacagatcatgaacaaaactatttcaaaacctcgagcatctaga
+            aaagaaaatggacctgttgtagaaactgttcaggttccattatcaaaacgagcaaaattt
+            gttggacctggtggctataacttaaaaaaacttcaggctgaaacaggtgtaactattagt
+            caggtggatgaagaaacgttttctgtatttgcaccaacacccagtgctatgcatgaggca
+            agagacttcattactgaaatctgcaaggatgatcaggagcagcaattagaatttggagca
+            gtatataccgccacaataactgaaatcagagatactggtgtaatggtaaaattatatcca
+            aatatgactgcggtactgcttcataacacacaacttgatcaacgaaagattaaacatcct
+            actgccctaggattagaagttggccaagaaattcaggtgaaatactttggacgtgaccca
+            gccgatggaagaatgaggctttctcgaaaagtgcttcagtcgccagctacaaccgtggtc
+            agaactttgaatgacagaagtagtattgtaatgggagaacctatttcacagtcatcatct
+            aattctcagtga
+///

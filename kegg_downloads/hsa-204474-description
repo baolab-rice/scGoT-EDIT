@@ -1,0 +1,68 @@
+ENTRY       204474            CDS       T01001
+SYMBOL      PDILT, PDIA7
+NAME        (RefSeq) protein disulfide isomerase like, testis expressed
+ORTHOLOGY   K20354  protein disulfide-isomerase-like protein of the testis
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                204474 (PDILT)
+            Membrane trafficking [BR:hsa04131]
+             Endoplasmic reticulum (ER) - Golgi transport
+              Forward pathways
+               PDI family proteins
+                204474 (PDILT)
+POSITION    16:complement(20359175..20404737)
+MOTIF       Pfam: Thioredoxin_6 Thioredoxin Thioredoxin_8
+DBLINKS     NCBI-GeneID: 204474
+            NCBI-ProteinID: NP_777584
+            OMIM: 618588
+            HGNC: 27338
+            Ensembl: ENSG00000169340
+            Pharos: Q8N807(Tdark)
+            UniProt: Q8N807
+STRUCTURE   PDB
+AASEQ       584
+            MDLLWMPLLLVAACVSAVHSSPEVNAGVSSIHITKPVHILEERSLLVLTPAGLTQMLNQT
+            RFLMVLFHNPSSKQSRNLAEELGKAVEIMGKGKNGIGFGKVDITIEKELQQEFGITKAPE
+            LKLFFEGNRSEPISCKGVVESAALVVWLRRQISQKAFLFNSSEQVAEFVISRPLVIVGFF
+            QDLEEEVAELFYDVIKDFPELTFGVITIGNVIGRFHVTLDSVLVFKKGKIVNRQKLINDS
+            TNKQELNRVIKQHLTDFVIEYNTENKDLISELHIMSHMLLFVSKSSESYGIIIQHYKLAS
+            KEFQNKILFILVDADEPRNGRVFKYFRVTEVDIPSVQILNLSSDARYKMPSDDITYESLK
+            KFGRSFLSKNATKHQSSEEIPKYWDQGLVKQLVGKNFNVVVFDKEKDVFVMFYAPWSKKC
+            KMLFPLLEELGRKYQNHSTIIIAKIDVTANDIQLMYLDRYPFFRLFPSGSQQAVLYKGEH
+            TLKGFSDFLESHIKTKIEDEDELLSVEQNEVIEEEVLAEEKEVPMMRKGLPEQQSPELEN
+            MTKYVSKLEEPAGKKKTSEEVVVVVAKPKGPPVQKKKPKVKEEL
+NTSEQ       1755
+            atggacctactctggatgcccctgctgctggtggccgcttgtgtctctgctgtccacagc
+            tcaccagaggttaacgccggtgtttccagcatccacataaccaagcctgtgcacatcctg
+            gaggaacgcagtctcctagtgctaacgcccgctggcctgacccagatgctgaaccagacc
+            cgcttcctcatggtgcttttccacaacccatcctcaaagcaatccaggaacttggcggaa
+            gagctgggcaaagctgtggagatcatgggcaaaggcaagaatgggatcggctttggcaaa
+            gtggacattaccatagagaaggagcttcagcaggagtttgggattaccaaggccccggag
+            ttgaagctgttttttgagggcaacaggtcagagcccatcagctgcaaaggagtggttgaa
+            tctgctgccttagtcgtttggttgagacgacaaattagccagaaagcatttttgttcaac
+            agcagcgagcaggtggcagagtttgtgatatccaggcccttggtcatcgttggcttcttc
+            caggatttagaggaagaagtagcagagttgttctatgatgtgatcaaagactttccagag
+            ctaacgtttggagtcataacgattggcaatgtcattgggcgtttccacgtcacccttgac
+            agcgtcctggtgttcaaaaagggaaaaattgtgaaccgccaaaagcttattaatgacagt
+            accaacaaacaggaactcaatcgtgtcataaaacagcaccttacagattttgtgatcgaa
+            tacaacactgagaataaggatctgatttccgagttgcacatcatgagtcacatgctgctg
+            tttgtctccaaaagctccgagtcatatggtatcataattcagcattataagctggcatca
+            aaggaattccaaaacaagatccttttcatccttgtggatgcagacgaacccagaaatgga
+            cgtgtcttcaagtacttccgggtcacagaggtcgatatcccatccgtccaaatcctaaac
+            ttgagctctgacgccaggtacaaaatgccttcagatgacataacctacgaaagcctcaag
+            aaatttggccgcagcttcctgagtaaaaatgccacaaaacatcaatccagtgaagagatt
+            ccaaaatactgggaccagggactggttaagcagctcgtggggaagaacttcaacgtagtc
+            gtctttgacaaagaaaaggacgtatttgtgatgttctatgcaccctggtctaaaaagtgc
+            aagatgctgttcccactgttggaggaattgggcagaaaatatcaaaaccactccacaatt
+            atcattgccaagatcgatgtcacagcaaatgacattcagctgatgtacctggaccggtac
+            ccattcttcaggctgttccccagcggctctcaacaagctgtcctgtataagggagaacac
+            accctgaagggcttctctgacttcctggaaagccacatcaaaactaagattgaggatgag
+            gatgagctgttgtctgttgagcaaaatgaagtgatagaagaggaagtgctagctgaggaa
+            aaggaggtgcctatgatgaggaaagggttacctgaacagcagtcgcctgagctggagaac
+            atgaccaagtacgtatccaagctggaagagcccgctgggaagaagaaaacatctgaggag
+            gtggtggtggtggtggctaagccaaagggacctccagtgcaaaagaagaaaccaaaagtc
+            aaggaagaactttag
+///

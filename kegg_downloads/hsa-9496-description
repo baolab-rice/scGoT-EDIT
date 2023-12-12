@@ -1,0 +1,66 @@
+ENTRY       9496              CDS       T01001
+SYMBOL      TBX4, ICPPS, PAPPAS, SPS
+NAME        (RefSeq) T-box transcription factor 4
+ORTHOLOGY   K10178  T-box protein 4
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00461  Ischiocoxopodopatellar syndrome
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                9496 (TBX4)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Other transcription factors
+               T-box
+                9496 (TBX4)
+POSITION    17:61452422..61485110
+MOTIF       Pfam: T-box
+DBLINKS     NCBI-GeneID: 9496
+            NCBI-ProteinID: NP_060958
+            OMIM: 601719
+            HGNC: 11603
+            Ensembl: ENSG00000121075
+            Pharos: P57082(Tbio)
+            UniProt: P57082
+AASEQ       545
+            MLQDKGLSESEEAFRAPGPALGEASAANAPEPALAAPGLSGAALGSPPGPGADVVAAAAA
+            EQTIENIKVGLHEKELWKKFHEAGTEMIITKAGRRMFPSYKVKVTGMNPKTKYILLIDIV
+            PADDHRYKFCDNKWMVAGKAEPAMPGRLYVHPDSPATGAHWMRQLVSFQKLKLTNNHLDP
+            FGHIILNSMHKYQPRLHIVKADENNAFGSKNTAFCTHVFPETSFISVTSYQNHKITQLKI
+            ENNPFAKGFRGSDDSDLRVARLQSKEYPVISKSIMRQRLISPQLSATPDVGPLLGTHQAL
+            QHYQHENGAHSQLAEPQDLPLSTFPTQRDSSLFYHCLKRRDGTRHLDLPCKRSYLEAPSS
+            VGEDHYFRSPPPYDQQMLSPSYCSEVTPREACMYSGSGPEIAGVSGVDDLPPPPLSCNMW
+            TSVSPYTSYSVQTMETVPYQPFPTHFTATTMMPRLPTLSAQSSQPPGNAHFSVYNQLSQS
+            QVRERGPSASFPRERGLPQGCERKPPSPHLNAANEFLYSQTFSLSRESSLQYHSGMGTVE
+            NWTDG
+NTSEQ       1638
+            atgctgcaggataagggcctgtccgagagcgaggaggccttccgggccccgggcccagcg
+            ctcggagaggccagcgcagccaacgcccccgagcccgcgctggcagcgccgggcctcagc
+            ggagccgcgctaggcagccccccgggacccggggccgacgtcgtcgccgccgccgccgcg
+            gagcagaccatcgagaacatcaaggtggggctgcatgagaaggagctctggaagaagttc
+            cacgaggcgggcaccgagatgatcatcactaaggctggcaggaggatgttccccagctac
+            aaggtaaaagtcacaggcatgaaccccaagaccaagtatatcctgctgattgacattgtc
+            cctgccgatgaccatcgctacaagttctgtgacaacaaatggatggtggcagggaaggct
+            gagccagccatgccaggaaggctgtatgtccacccggattctcctgccacaggagcccac
+            tggatgcggcagctggtctccttccagaagctgaagctgacaaacaaccacctggacccc
+            tttggccatatcatcctcaactctatgcacaagtaccagccgcggctccacatcgttaag
+            gctgatgagaacaatgctttcggctccaaaaacactgctttctgcacccacgtgttccca
+            gagacctccttcatctctgtgacctcctaccagaatcacaagatcacccagctgaaaatt
+            gagaacaacccttttgccaagggattccggggcagtgatgacagtgacctgcgtgtggcc
+            cgactgcagagcaaagaataccccgtgatttccaaaagcatcatgaggcagaggctcatc
+            tccccccagctctcagccacaccggacgtgggccccctgctcggcacccaccaggcactc
+            cagcactaccagcacgagaacggggcacactcacagctcgcggagccgcaggacctgccc
+            ctcagcacctttcccacccagagggactcaagcctcttctatcactgcctgaaaagacga
+            gacggtacccgccacctggacttaccttgcaagcgatcctatctggaagccccctcttcg
+            gtgggggaggatcactatttccgttccccccctccctacgaccagcaaatgctgagcccc
+            tcctactgcagtgaggtgacccccagagaagcatgtatgtactcaggttcagggcccgag
+            attgccggggtgtctggggtggacgacctgcccccacctccgctgagctgtaacatgtgg
+            acttcagtgtcgccgtacaccagctatagcgtgcagacgatggagactgtgccgtaccag
+            cccttccccacgcacttcaccgccaccaccatgatgccgcggctgcccaccctctccgct
+            cagagctcccagccaccaggaaatgcccactttagtgtctacaatcagctctcccagtct
+            caggtccgagagcgggggcccagcgcctcattcccaagagagcgcggcctcccccaaggg
+            tgtgagaggaagccaccctcgccacatctaaatgctgccaatgagtttctctactctcaa
+            accttctccttgtcccgagaatcttccttacagtaccattcaggaatggggactgtggag
+            aactggactgacggatga
+///

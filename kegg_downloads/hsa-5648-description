@@ -1,0 +1,102 @@
+ENTRY       5648              CDS       T01001
+SYMBOL      MASP1, 3MC1, CRARF, CRARF1, MAP-1, MAP1, MASP, MASP-3, MASP3, MAp44, PRSS5, RaRF
+NAME        (RefSeq) MBL associated serine protease 1
+ORTHOLOGY   K03992  mannan-binding lectin serine protease 1 [EC:3.4.21.-]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04610  Complement and coagulation cascades
+            hsa05150  Staphylococcus aureus infection
+            hsa05171  Coronavirus disease - COVID-19
+NETWORK     nt06171  Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)
+            nt06513  Complement cascade
+            nt06514  Coagulation cascade
+  ELEMENT   N01312  SARS-CoV-2 S to lectin pathway of complement cascade
+            N01491  Lectin pathway of complement cascade, C4/C2 to C3 convertase formation
+            N01502  Lectin pathway of coagulation cascade, fibrinogen to fibrin
+            N01520  Regulation of fibrinolytic system, C1INH
+DISEASE     H01887  3MC syndrome
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09150 Organismal Systems
+              09151 Immune system
+               04610 Complement and coagulation cascades
+                5648 (MASP1)
+             09160 Human Diseases
+              09172 Infectious disease: viral
+               05171 Coronavirus disease - COVID-19
+                5648 (MASP1)
+              09171 Infectious disease: bacterial
+               05150 Staphylococcus aureus infection
+                5648 (MASP1)
+             09180 Brite Hierarchies
+              09181 Protein families: metabolism
+               01002 Peptidases and inhibitors [BR:hsa01002]
+                5648 (MASP1)
+            Enzymes [BR:hsa01000]
+             3. Hydrolases
+              3.4  Acting on peptide bonds (peptidases)
+               3.4.21  Serine endopeptidases
+                3.4.21.-
+                 5648 (MASP1)
+            Peptidases and inhibitors [BR:hsa01002]
+             Serine peptidases
+              Family S1: chymotrypsin family
+               5648 (MASP1)
+POSITION    3:complement(187217282..187291737)
+MOTIF       Pfam: Trypsin CUB Sushi FXa_inhibition EGF_CA cEGF Trypsin_2 Peptidase_S6 DUF1986
+DBLINKS     NCBI-GeneID: 5648
+            NCBI-ProteinID: NP_001870
+            OMIM: 600521
+            HGNC: 6901
+            Ensembl: ENSG00000127241
+            Pharos: P48740(Tbio)
+            UniProt: P48740
+STRUCTURE   PDB
+AASEQ       699
+            MRWLLLYYALCFSLSKASAHTVELNNMFGQIQSPGYPDSYPSDSEVTWNITVPDGFRIKL
+            YFMHFNLESSYLCEYDYVKVETEDQVLATFCGRETTDTEQTPGQEVVLSPGSFMSITFRS
+            DFSNEERFTGFDAHYMAVDVDECKEREDEELSCDHYCHNYIGGYYCSCRFGYILHTDNRT
+            CRVECSDNLFTQRTGVITSPDFPNPYPKSSECLYTIELEEGFMVNLQFEDIFDIEDHPEV
+            PCPYDYIKIKVGPKVLGPFCGEKAPEPISTQSHSVLILFHSDNSGENRGWRLSYRAAGNE
+            CPELQPPVHGKIEPSQAKYFFKDQVLVSCDTGYKVLKDNVEMDTFQIECLKDGTWSNKIP
+            TCKIVDCRAPGELEHGLITFSTRNNLTTYKSEIKYSCQEPYYKMLNNNTGIYTCSAQGVW
+            MNKVLGRSLPTCLPVCGLPKFSRKLMARIFNGRPAQKGTTPWIAMLSHLNGQPFCGGSLL
+            GSSWIVTAAHCLHQSLDPEDPTLRDSDLLSPSDFKIILGKHWRLRSDENEQHLGVKHTTL
+            HPQYDPNTFENDVALVELLESPVLNAFVMPICLPEGPQQEGAMVIVSGWGKQFLQRFPET
+            LMEIEIPIVDHSTCQKAYAPLKKKVTRDMICAGEKEGGKDACAGDSGGPMVTLNRERGQW
+            YLVGTVSWGDDCGKKDRYGVYSYIHHNKDWIQRVTGVRN
+NTSEQ       2100
+            atgaggtggctgcttctctattatgctctgtgcttctccctgtcaaaggcttcagcccac
+            accgtggagctaaacaatatgtttggccagatccagtcgcctggttatccagactcctat
+            cccagtgattcagaggtgacttggaatatcactgtcccagatgggtttcggatcaagctt
+            tacttcatgcacttcaacttggaatcctcctacctttgtgaatatgactatgtgaaggta
+            gaaactgaggaccaggtgctggcaaccttctgtggcagggagaccacagacacagagcag
+            actcccggccaggaggtggtcctctcccctggctccttcatgtccatcactttccggtca
+            gatttctccaatgaggagcgtttcacaggctttgatgcccactacatggctgtggatgtg
+            gacgagtgcaaggagagggaggacgaggagctgtcctgtgaccactactgccacaactac
+            attggcggctactactgctcctgccgcttcggctacatcctccacacagacaacaggacc
+            tgccgagtggagtgcagtgacaacctcttcactcaaaggactggggtgatcaccagccct
+            gacttcccaaacccttaccccaagagctctgaatgcctgtataccatcgagctggaggag
+            ggtttcatggtcaacctgcagtttgaggacatatttgacattgaggaccatcctgaggtg
+            ccctgcccctatgactacatcaagatcaaagttggtccaaaagttttggggcctttctgt
+            ggagagaaagccccagaacccatcagcacccagagccacagtgtcctgatcctgttccat
+            agtgacaactcgggagagaaccggggctggaggctctcatacagggctgcaggaaatgag
+            tgcccagagctacagcctcctgtccatgggaaaatcgagccctcccaagccaagtatttc
+            ttcaaagaccaagtgctcgtcagctgtgacacaggctacaaagtgctgaaggataatgtg
+            gagatggacacattccagattgagtgtctgaaggatgggacgtggagtaacaagattccc
+            acctgtaaaattgtagactgtagagccccaggagagctggaacacgggctgatcaccttc
+            tctacaaggaacaacctcaccacatacaagtctgagatcaaatactcctgtcaggagccc
+            tattacaagatgctcaacaataacacaggtatatatacctgttctgcccaaggagtctgg
+            atgaataaagtattggggagaagcctacccacctgccttccagtgtgtgggctccccaag
+            ttctcccggaagctgatggccaggatcttcaatggacgcccagcccagaaaggcaccact
+            ccctggattgccatgctgtcacacctgaatgggcagcccttctgcggaggctcccttcta
+            ggctccagctggatcgtgaccgccgcacactgcctccaccagtcactcgatccggaagat
+            ccgaccctacgtgattcagacttgctcagcccttctgacttcaaaatcatcctgggcaag
+            cattggaggctccggtcagatgaaaatgaacagcatctcggcgtcaaacacaccactctc
+            cacccccagtatgatcccaacacattcgagaatgacgtggctctggtggagctgttggag
+            agcccagtgctgaatgccttcgtgatgcccatctgtctgcctgagggaccccagcaggaa
+            ggagccatggtcatcgtcagcggctgggggaagcagttcttgcaaaggttcccagagacc
+            ctgatggagattgaaatcccgattgttgaccacagcacctgccagaaggcttatgccccg
+            ctgaagaagaaagtgaccagggacatgatctgtgctggggagaaggaagggggaaaggac
+            gcctgtgcgggtgactctggaggccccatggtgaccctgaatagagaaagaggccagtgg
+            tacctggtgggcactgtgtcctggggtgatgactgtgggaagaaggaccgctacggagta
+            tactcttacatccaccacaacaaggactggatccagagggtcaccggagtgaggaactga
+///

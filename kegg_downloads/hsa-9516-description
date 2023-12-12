@@ -1,0 +1,36 @@
+ENTRY       9516              CDS       T01001
+SYMBOL      LITAF, PIG7, SIMPLE, TP53I7
+NAME        (RefSeq) lipopolysaccharide induced TNF factor
+ORTHOLOGY   K19363  lipopolysaccharide-induced tumor necrosis factor-alpha factor
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04142  Lysosome
+DISEASE     H00264  Charcot-Marie-Tooth disease
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09140 Cellular Processes
+              09141 Transport and catabolism
+               04142 Lysosome
+                9516 (LITAF)
+POSITION    16:complement(11547722..11640317)
+MOTIF       Pfam: zf-LITAF-like DUF6487
+DBLINKS     NCBI-GeneID: 9516
+            NCBI-ProteinID: NP_001129944
+            OMIM: 603795
+            HGNC: 16841
+            Ensembl: ENSG00000189067
+            Pharos: Q99732(Tbio)
+            UniProt: Q99732
+AASEQ       161
+            MSVPGPYQAATGPSSAPSAPPSYEETVAVNSYYPTPPAPMPGPTTGLVTGPDGKGMNPPS
+            YYTQPAPIPNNNPITVQTVYVQHPITFLDRPIQMCCPSCNKMIVSQLSYNAGALTWLSCG
+            SLCLLGCIAGCCFIPFCVDALQDVDHYCPNCRALLGTYKRL
+NTSEQ       486
+            atgtcggttccaggaccttaccaggcggccactgggccttcctcagcaccatccgcacct
+            ccatcctatgaagagacagtggctgttaacagttattaccccacacctccagctcccatg
+            cctgggccaactacggggcttgtgacggggcctgatgggaagggcatgaatcctccttcg
+            tattatacccagccagcgcccatccccaataacaatccaattaccgtgcagacggtctac
+            gtgcagcaccccatcacctttttggaccgccctatccaaatgtgttgtccttcctgcaac
+            aagatgatcgtgagtcagctgtcctataacgccggtgctctgacctggctgtcctgcggg
+            agcctgtgcctgctggggtgcatagcgggctgctgcttcatccccttctgcgtggatgcc
+            ctgcaggacgtggaccattactgtcccaactgcagagctctcctgggcacctacaagcgt
+            ttgtag
+///

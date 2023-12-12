@@ -1,0 +1,51 @@
+ENTRY       11279             CDS       T01001
+SYMBOL      KLF8, BKLF3, ZNF741
+NAME        (RefSeq) KLF transcription factor 8
+ORTHOLOGY   K09205  krueppel-like factor 8/12
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                11279 (KLF8)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Zinc finger
+               Cys2His2 SP/KLF family and related proteins
+                11279 (KLF8)
+POSITION    X:55908123..56291531
+MOTIF       Pfam: zf-C2H2 zf-H2C2_2 zf-C2H2_4 FOXP-CC
+DBLINKS     NCBI-GeneID: 11279
+            NCBI-ProteinID: NP_001311031
+            OMIM: 300286
+            HGNC: 6351
+            Ensembl: ENSG00000102349
+            Pharos: O95600(Tbio)
+            UniProt: O95600 A0A024R9X4
+AASEQ       359
+            MVDMDKLINNLEVQLNSEGGSMQVFKQVTASVRNRDPPEIEYRSNMTSPTLLDANPMENP
+            ALFNDIKIEPPEELLASDFSLPQVEPVDLSFHKPKAPLQPASMLQAPIRPPKPQSSPQTL
+            VVSTSTSDMSTSANIPTVLTPGSVLTSSQSTGSQQILHVIHTIPSVSLPNKMGGLKTIPV
+            VVQSLPMVYTTLPADGGPAAITVPLIGGDGKNAGSVKVDPTSMSPLEIPSDSEESTIESG
+            SSALQSLQGLQQEPAAMAQMQGEESLDLKRRRIHQCDFAGCSKVYTKSSHLKAHRRIHTG
+            EKPYKCTWDGCSWKFARSDELTRHFRKHTGIKPFRCTDCNRSFSRSDHLSLHRRRHDTM
+NTSEQ       1080
+            atggtcgatatggataaactcataaacaacttggaggtccaacttaattcagaaggtggc
+            tcaatgcaggtattcaagcaggtcactgcttctgttcggaacagagatccccctgagata
+            gaatacagaagtaatatgacttctccaacactcctggatgccaaccccatggagaaccca
+            gcactgtttaatgacatcaagattgagcccccagaagaacttttggctagtgatttcagc
+            ctgccccaagtggaaccagttgacctctcctttcacaagcccaaggctcctctccagcct
+            gctagcatgctacaagctccaatacgtccccccaagccacagtcttctccccagaccctt
+            gtggtgtccacgtcaacatctgacatgagcacttcagcaaacattcctactgttctgacc
+            ccaggctctgtcctgacctcctctcagagcactggtagccagcagatcttacatgtcatt
+            cacactatcccctcagtcagtctgccaaataagatgggtggcctgaagaccatcccagtg
+            gtagtgcagtctctgcccatggtgtatactactttgcctgcagatgggggccctgcagcc
+            attacagtcccactcattggaggagatggtaaaaatgctggatcagtgaaagttgacccc
+            acctccatgtctccactggaaattccaagtgacagtgaggagagtacaattgagagtgga
+            tcctcagccttgcagagtctgcagggactacagcaagaaccagcagcaatggcccaaatg
+            cagggagaagagtcgcttgacttgaagagaagacggattcaccaatgtgactttgcagga
+            tgcagcaaagtgtacaccaaaagctctcacctgaaagctcaccgcagaatccatacagga
+            gagaagccttataaatgcacctgggatggctgctcctggaaatttgctcgctcagatgag
+            ctcactcgccatttccgcaagcacacaggcatcaagccttttcggtgcacagactgcaac
+            cgcagcttttctcgttctgaccacctgtccctgcatcgccgtcgccatgacaccatgtga
+///

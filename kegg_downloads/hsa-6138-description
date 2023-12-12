@@ -1,0 +1,59 @@
+ENTRY       6138              CDS       T01001
+SYMBOL      RPL15, DBA12, EC45, L15, RPL10, RPLY10, RPYL10, eL15
+NAME        (RefSeq) ribosomal protein L15
+ORTHOLOGY   K02877  large subunit ribosomal protein L15e
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa03010  Ribosome
+            hsa05171  Coronavirus disease - COVID-19
+NETWORK     nt06141  Translation (viruses)
+            nt06171  Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)
+  ELEMENT   N01317  Translation initiation
+DISEASE     H00237  Diamond-Blackfan anemia
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09122 Translation
+               03010 Ribosome
+                6138 (RPL15)
+             09160 Human Diseases
+              09172 Infectious disease: viral
+               05171 Coronavirus disease - COVID-19
+                6138 (RPL15)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03011 Ribosome [BR:hsa03011]
+                6138 (RPL15)
+            Ribosome [BR:hsa03011]
+             Ribosomal proteins
+              Eukaryotes
+               Large subunit
+                6138 (RPL15)
+              Archaea
+                6138 (RPL15)
+POSITION    3:23916545..23924631
+MOTIF       Pfam: Ribosomal_L15e
+DBLINKS     NCBI-GeneID: 6138
+            NCBI-ProteinID: NP_001240308
+            OMIM: 604174
+            HGNC: 10306
+            Ensembl: ENSG00000174748
+            Pharos: P61313(Tbio)
+            UniProt: P61313 A0A024R2Q4
+STRUCTURE   PDB
+AASEQ       204
+            MGAYKYIQELWRKKQSDVMRFLLRVRCWQYRQLSALHRAPRPTRPDKARRLGYKAKQGYV
+            IYRIRVRRGGRKRPVPKGATYGKPVHHGVNQLKFARSLQSVAEERAGRHCGALRVLNSYW
+            VGEDSTYKFFEVILIDPFHKAIRRNPDTQWITKPVHKHREMRGLTSAGRKSRGLGKGHKF
+            HHTIGGSRRAAWRRRNTLQLHRYR
+NTSEQ       615
+            atgggtgcatacaagtacatccaggagctatggagaaagaagcagtctgatgtcatgcgc
+            tttcttctgagggtccgctgctggcagtaccgccagctctctgctctccacagggctccc
+            cgccccacccggcctgataaagcgcgccgactgggctacaaggccaagcaaggttacgtt
+            atatataggattcgtgttcgccgtggtggccgaaaacgcccagttcctaagggtgcaact
+            tacggcaagcctgtccatcatggtgttaaccagctaaagtttgctcgaagccttcagtcc
+            gttgcagaggagcgagctggacgccactgtggggctctgagagtcctgaattcttactgg
+            gttggtgaagattccacatacaaattttttgaggttatcctcattgatccattccataaa
+            gctatcagaagaaatcctgacacccagtggatcaccaaaccagtccacaagcacagggag
+            atgcgtgggctgacatctgcaggccgaaagagccgtggccttggaaagggccacaagttc
+            caccacactattggtggctctcgccgggcagcttggagaaggcgcaatactctccagctc
+            caccgttaccgctaa
+///

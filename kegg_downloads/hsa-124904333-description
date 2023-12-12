@@ -1,0 +1,32 @@
+ENTRY       124904333         CDS       T01001
+NAME        (RefSeq) octapeptide-repeat protein T2-like
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    18:79419249..79422903
+MOTIF       Pfam: Hormone_5
+DBLINKS     NCBI-GeneID: 124904333
+            NCBI-ProteinID: XP_047293945
+AASEQ       301
+            MCFQARLLQRGRGGRVSRRRRCREEEGDAFPGDVAAERKRGTRFQATSLQRGRGGRVSRR
+            RRCREEEGDTFPGDVAAERKEGRVSRRGRCRGEEGDAFPGDFAAERKRGTPFQVTSLQRG
+            RGRRISRRGHCKEEEGDAFPGDIATDRKRGMRFRETSLQRGRGGCVSRQGRCREEEGVAF
+            PGSMAAERKRRTCFQATLLQRGRGGRVSRRCRCRGQEGNAFPGDVAAEGKRRMRFQVTLL
+            QRGRGRCFSRRRCCREEEGGTHFQETSLKRGRGRPLQQGHLDVCFAPRGVIFQEPPNPPA
+            A
+NTSEQ       906
+            atgtgtttccaggcgaggttgctgcagaggggaagagggggacgtgtttccaggcgacgt
+            cgctgcagagaggaagagggggacgcgtttccaggtgacgtcgctgcagagaggaagagg
+            gggacacgtttccaggcgacgtcgctgcagagaggaagagggggacgcgtttccaggcga
+            cgtcgctgcagagaggaagagggggacacgtttccaggtgacgtcgctgcagagaggaag
+            gagggtcgcgtttccaggcgaggtcgctgcagaggggaagagggggacgcctttccaggt
+            gacttcgctgcagagaggaagagggggacgcctttccaggtgacttcgctgcagagagga
+            agaggcagacgcatttccaggcgaggtcactgcaaagaggaagagggggatgcgtttcca
+            ggtgacatcgctacagacaggaagagggggatgcgtttccgggagacgtcgctgcagagg
+            ggaagaggtggatgcgtttccaggcaaggtcgctgcagagaggaagagggggtcgcattt
+            ccaggcagcatggctgcagagaggaagaggaggacgtgtttccaggcgacgttgctgcag
+            agaggaagaggaggacgcgtttccaggcgatgtcgttgcagagggcaagaggggaacgcg
+            tttccaggtgacgtcgctgcagaggggaagaggcggatgcgtttccaggtgacattgctg
+            cagagaggaagaggaagatgcttttccaggcgacgttgctgcagagaggaagagggtggg
+            acgcatttccaggagacgtcgctgaagaggggaagagggaggcccctccagcagggccac
+            ctagatgtttgctttgccccgcgtggagtcatattccaggaacccccgaacccacctgca
+            gcttga
+///

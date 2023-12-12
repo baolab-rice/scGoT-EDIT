@@ -1,0 +1,64 @@
+ENTRY       JMJ58_16020       CDS       T07070
+NAME        (GenBank) RtcB family protein
+ORTHOLOGY   K14415  tRNA-splicing ligase RtcB (3'-phosphate/5'-hydroxy nucleic acid ligase) [EC:6.5.1.8]
+ORGANISM    hsal  Haloterrigena salifodinae
+BRITE       KEGG Orthology (KO) [BR:hsal00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03016 Transfer RNA biogenesis [BR:hsal03016]
+                JMJ58_16020
+            Enzymes [BR:hsal01000]
+             6. Ligases
+              6.5  Forming phosphoric-ester bonds
+               6.5.1  Ligases that form phosphoric-ester bonds (only sub-subclass identified to date)
+                6.5.1.8  3'-phosphate/5'-hydroxy nucleic acid ligase
+                 JMJ58_16020
+            Transfer RNA biogenesis [BR:hsal03016]
+             Eukaryotic type
+              tRNA spricing factors
+               tRNA splicing ligase complex
+                JMJ58_16020
+             Prokaryotic type
+               tRNA splicing ligases
+                JMJ58_16020
+POSITION    3240685..3242145
+MOTIF       Pfam: RtcB
+DBLINKS     NCBI-ProteinID: QRV14431
+            UniProt: A0A8T8DZ06
+AASEQ       486
+            MTTFDANGITLEKVREYVWEIPQEGDMRAPARVLASEALLEEIKEDKTLEQITNTTHLPG
+            ITNYAICMPDGHQGYGFPVGGVGALDAETGCISPGAVGYDINCGVRMMRTNLTYDELQGR
+            EEELVDSLFTNVPSGLGGGGIVEAGVDTVEEILERGVDWALEHGHAVEEDLLHCEDEGMR
+            EGADADKVSQKAKDRGKNQIGSLGSGNHFLEVQRVTDVFDDEVGAAYGLEEDQIVVLIHC
+            GSRGLGHQTCNDYLRKIEKQHQGLLNQLPDKELAAAPAGSQLAEDYYAAMNAAINFAWVN
+            RQLIMHRTRQVFERVFGRSWEEMDMHLLYDVAHNIAKKESHEVDGEQRDLYVHRKGATRA
+            FPAGHPEVPTAYRDVGQPVIIPGSMGAGSYVLRGGENSMDLTFGSTAHGAGRLMSRTQAK
+            SEYWGGDVQQELEEQDQIYVKAQSGATVAEEAPGVYKDVDEVVRVSDELGIGDKVARTFP
+            VCNIKG
+NTSEQ       1461
+            atgaccacgttcgacgccaacggcatcacgctcgagaaagtgcgtgagtacgtctgggag
+            atcccgcaggagggcgacatgcgcgcgccagcgcgggtactcgccagcgaagcgctgctc
+            gaggagatcaaggaggacaaaaccctcgaacagatcacgaacacgacccacctccccggc
+            atcacgaactacgcgatctgtatgcccgacggccaccagggctacggctttccggtcggc
+            ggagtgggtgcactcgacgctgaaaccggctgtatctcgccgggggcagtcggatacgac
+            atcaactgcggcgtccggatgatgcggacgaacctgacctacgacgagctacagggccgc
+            gaggaggaactcgtcgactcgctgtttaccaacgttccgtcggggctgggcggcggcggc
+            atcgtcgaggccggcgtcgacaccgtcgaggagatcctcgagcgcggcgtcgactgggcg
+            ctcgagcacggccacgccgtcgaggaggacctgctgcactgcgaggacgaggggatgcgc
+            gagggtgccgacgccgacaaggtcagccagaaagcgaaagaccgcgggaagaaccagatc
+            ggctcgctgggctcgggcaaccacttcctcgaggtccagcgcgtcacggacgtcttcgac
+            gacgaggtgggcgcggcctacggcctcgaagaggaccagatcgtcgtcctgatccactgc
+            ggctcccgcgggctgggccaccagacgtgtaacgactacctgcgcaagatcgagaagcaa
+            caccaggggctgttgaaccagctgccggacaaggagctggccgcggcacctgcgggctcg
+            caactcgccgaggactactacgcggcgatgaacgcggcgatcaacttcgcgtgggtcaac
+            cgtcagctgatcatgcaccgcacgcggcaggtcttcgagcgcgtcttcgggcgctcgtgg
+            gaggagatggacatgcacctgctgtacgacgtggcgcacaacatcgcgaagaaggagtct
+            cacgaagttgacggcgaacagcgcgacctctacgtccaccgcaagggcgccacgcgggcg
+            ttccccgcgggccaccccgaagtcccgacggcctaccgcgacgtcggccagccggtcatc
+            atccccggcagcatgggcgcggggagctacgtccttcgcggcggcgagaactccatggac
+            ctcaccttcggctcgacggcccacggcgcgggccggctgatgagccgtacccaggccaaa
+            agcgagtactggggcggcgacgtccagcaggaactcgaggaacaggaccagatctacgtc
+            aaggcccagtcgggcgcgacggtcgccgaggaggccccgggcgtctacaaggacgtcgac
+            gaggtcgtccgcgtctcagacgaactcggcatcggcgacaaggttgcgcggacgttcccc
+            gtgtgtaacatcaaggggtga
+///

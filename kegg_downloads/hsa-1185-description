@@ -1,0 +1,85 @@
+ENTRY       1185              CDS       T01001
+SYMBOL      CLCN6, CLC-6, CONRIBA
+NAME        (RefSeq) chloride voltage-gated channel 6
+ORTHOLOGY   K05015  chloride channel 6
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04040 Ion channels [BR:hsa04040]
+                1185 (CLCN6)
+            Ion channels [BR:hsa04040]
+             Chloride channels
+              Chloride channel (CLC)
+               1185 (CLCN6)
+POSITION    1:11806191..11843130
+MOTIF       Pfam: Voltage_CLC CBS
+DBLINKS     NCBI-GeneID: 1185
+            NCBI-ProteinID: NP_001277
+            OMIM: 602726
+            HGNC: 2024
+            Ensembl: ENSG00000011021
+            Pharos: P51797(Tbio)
+            UniProt: P51797
+AASEQ       869
+            MAGCRGSLCCCCRWCCCCGERETRTPEELTILGETQEEEDEILPRKDYESLDYDRCINDP
+            YLEVLETMDNKKGRRYEAVKWMVVFAIGVCTGLVGLFVDFFVRLFTQLKFGVVQTSVEEC
+            SQKGCLALSLLELLGFNLTFVFLASLLVLIEPVAAGSGIPEVKCYLNGVKVPGIVRLRTL
+            LCKVLGVLFSVAGGLFVEKEGPMIHSGSVVGAGLPQFQSISLRKIQFNFPYFRSDRDKRD
+            FVSAGAAAGVAAAFGAPIGGTLFSLEEGSSFWNQGLTWKVLFCSMSATFTLNFFRSGIQF
+            GSWGSFQLPGLLNFGEFKCSDSDKKCHLWTAMDLGFFVVMGVIGGLLGATFNCLNKRLAK
+            YRMRNVHPKPKLVRVLESLLVSLVTTVVVFVASMVLGECRQMSSSSQIGNDSFQLQVTED
+            VNSSIKTFFCPNDTYNDMATLFFNPQESAILQLFHQDGTFSPVTLALFFVLYFLLACWTY
+            GISVPSGLFVPSLLCGAAFGRLVANVLKSYIGLGHIYSGTFALIGAAAFLGGVVRMTISL
+            TVILIESTNEITYGLPIMVTLMVAKWTGDFFNKGIYDIHVGLRGVPLLEWETEVEMDKLR
+            ASDIMEPNLTYVYPHTRIQSLVSILRTTVHHAFPVVTENRGNEKEFMKGNQLISNNIKFK
+            KSSILTRAGEQRKRSQSMKSYPSSELRNMCDEHIASEEPAEKEDLLQQMLERRYTPYPNL
+            YPDQSPSEDWTMEERFRPLTFHGLILRSQLVTLLVRGVCYSESQSSASQPRLSYAEMAED
+            YPRYPDIHDLDLTLLNPRMIVDVTPYMNPSPFTVSPNTHVSQVFNLFRTMGLRHLPVVNA
+            VGEIVGIITRHNLTYEFLQARLRQHYQTI
+NTSEQ       2610
+            atggcggggtgcagggggtctctgtgctgctgctgcaggtggtgctgctgctgcggtgag
+            cgtgagacccgcacccccgaggagctgaccatccttggagaaacacaggaggaggaggat
+            gagattcttccaaggaaagactatgagagtttggattatgatcgctgtatcaatgaccct
+            tacctggaagttttggagaccatggataataagaaaggtcgaagatatgaggcggtgaag
+            tggatggtggtgtttgccattggagtctgcactggcctggtgggtctctttgtggacttt
+            tttgtgcgactcttcacccaactcaagttcggagtggtacagacatcggtggaggagtgc
+            agccagaaaggctgcctcgctctgtctctccttgaactcctgggttttaacctcaccttt
+            gtcttcctggcaagcctccttgttctcattgagccggtggcagcaggttccgggataccc
+            gaggtcaaatgctatctgaatggcgtaaaggtgccaggaatcgtccgtctccggaccctg
+            ctctgcaaggtccttggagtgctgttcagtgtggctggagggctcttcgtggagaaggaa
+            ggccccatgatccacagtggttcggtggtgggagctggcctccctcagtttcagagcatc
+            tccttacggaagatccagtttaacttcccctatttccgaagcgacagagacaagagagac
+            tttgtatcagcaggagcggctgctggagttgctgcagctttcggggcgccaatcgggggt
+            accttgttcagtctagaggagggttcgtccttctggaaccaagggctcacgtggaaagtg
+            ctcttttgttccatgtctgccaccttcaccctcaacttcttccgttctgggattcagttt
+            ggaagctggggttccttccagctccctggattgctgaactttggcgagtttaagtgctct
+            gactctgataaaaaatgtcatctctggacagctatggatttgggtttcttcgtcgtgatg
+            ggggtcattgggggcctcctgggagccacattcaactgtctgaacaagaggcttgcaaag
+            taccgtatgcgaaacgtgcacccgaaacctaagctcgtcagagtcttagagagcctcctt
+            gtgtctctggtaaccaccgtggtggtgtttgtggcctcgatggtgttaggagaatgccga
+            cagatgtcctcttcgagtcaaatcggtaatgactcattccagctccaggtcacagaagat
+            gtgaattcaagtatcaagacatttttttgtcccaatgatacctacaatgacatggccaca
+            ctcttcttcaacccgcaggagtctgccatcctccagctcttccaccaggatggtactttc
+            agccccgtcactctggccttgttcttcgttctctatttcttgcttgcatgttggacttac
+            ggcatttctgttccaagtggcctttttgtgccttctctgctgtgtggagctgcttttgga
+            cgtttagttgccaatgtcctaaaaagctacattggattgggccacatctattcggggacc
+            tttgccctgattggtgcagcggctttcttgggcggggtggtccgcatgaccatcagcctc
+            acggtcatcctgatcgagtccaccaatgagatcacctacgggctccccatcatggtcaca
+            ctgatggtggccaaatggacaggggactttttcaataagggcatttatgatatccacgtg
+            ggcctgcgaggcgtgccgcttctggaatgggagacagaggtggaaatggacaagctgaga
+            gccagcgacatcatggagcccaacctgacctacgtctacccgcacacccgcatccagtct
+            ctggtgagcatcctgcgcaccacggtccaccatgccttcccggtggtcacagagaaccgc
+            ggtaacgagaaggagttcatgaagggcaaccagctcatcagcaacaacatcaagttcaag
+            aaatccagcatcctcacccgggctggcgagcagcgcaaacggagccagtccatgaagtcc
+            tacccatccagcgagctacggaacatgtgtgatgagcacatcgcctctgaggagccagcc
+            gagaaggaggacctcctgcagcagatgctggaaaggagatacactccctaccccaaccta
+            taccctgaccagtccccaagtgaagactggaccatggaggagcggttccgccctctgacc
+            ttccacggcctgatccttcggtcgcagcttgtcaccctgcttgtccgaggagtttgttac
+            tctgaaagccagtcgagcgccagccagccgcgcctctcctatgccgagatggccgaggac
+            tacccgcggtaccccgacatccacgacctggacctgacgctgctcaacccgcgcatgatc
+            gtggatgtcaccccatacatgaacccttcgcctttcaccgtctcgcccaacacccacgtc
+            tcccaagtcttcaacctgttcagaacgatgggcctgcgccacctgcccgtggtgaacgct
+            gtgggagagatcgtggggatcatcacacggcacaacctcacctatgaatttctgcaggcc
+            cggctgaggcagcactaccagaccatctga
+///

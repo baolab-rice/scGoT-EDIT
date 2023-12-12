@@ -1,0 +1,32 @@
+ENTRY       284415            CDS       T01001
+SYMBOL      VSTM1, SIRL-1, SIRL1, UNQ3033
+NAME        (RefSeq) V-set and transmembrane domain containing 1
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    19:complement(54040825..54063897)
+MOTIF       Pfam: Ig_2 Ig_3 ig DUF4962 V-set UstYa DUF6377 GlfT2_domain3 Orf78 I-set EphA2_TM DUF3611 SRTM1
+DBLINKS     NCBI-GeneID: 284415
+            NCBI-ProteinID: NP_940883
+            OMIM: 616804
+            HGNC: 29455
+            Ensembl: ENSG00000189068
+            Pharos: Q6UX27(Tbio)
+            UniProt: Q6UX27
+AASEQ       236
+            MTAEFLSLLCLGLCLGYEDEKKNEKPPKPSLHAWPSSVVEAESNVTLKCQAHSQNVTFVL
+            RKVNDSGYKQEQSSAENEAEFPFTDLKPKDAGRYFCAYKTTASHEWSESSEHLQLVVTDK
+            HDELEAPSMKTDTRTIFVAIFSCISILLLFLSVFIIYRCSQHSSSSEESTKRTSHSKLPE
+            QEAAEADLSNMERVSLSTADPQGVTYAELSTSALSEAASDTTQEPPGSHEYAALKV
+NTSEQ       711
+            atgaccgcagaattcctctccctgctttgcctcgggctgtgtctgggctacgaagatgag
+            aaaaagaatgagaaaccgcccaagccctccctccacgcctggcccagctcggtggttgaa
+            gccgagagcaatgtgaccctgaagtgtcaggctcattcccagaatgtgacatttgtgctg
+            cgcaaggtgaacgactctgggtacaagcaggaacagagctcggcagaaaacgaagctgaa
+            ttccccttcacggacctgaagcctaaggatgctgggaggtacttttgtgcctacaagaca
+            acagcctcccatgagtggtcagaaagcagtgaacacttgcagctggtggtcacagataaa
+            cacgatgaacttgaagctccctcaatgaaaacagacaccagaaccatctttgtcgccatc
+            ttcagctgcatctccatccttctcctcttcctctcagtcttcatcatctacagatgcagc
+            cagcacagttcatcatctgaggaatccaccaagagaaccagccattccaaacttccggag
+            caggaggctgccgaggcagatttatccaatatggaaagggtatctctctcgacggcagac
+            ccccaaggagtgacctatgctgagctaagcaccagcgccctgtctgaggcagcttcagac
+            accacccaggagcccccaggatctcatgaatatgcggcactgaaagtgtag
+///

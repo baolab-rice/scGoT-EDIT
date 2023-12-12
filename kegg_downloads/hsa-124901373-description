@@ -1,0 +1,31 @@
+ENTRY       124901373         CDS       T01001
+NAME        (RefSeq) guanine nucleotide exchange factor subunit RIC1-like
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    6:108876357..108879500
+DBLINKS     NCBI-GeneID: 124901373
+            NCBI-ProteinID: XP_047275587
+AASEQ       312
+            MEYLNMDGMEFNFMLVMVEKGFAKQSIIVNNALEDYLTLQKRTHCQALTELSSSNLVSVM
+            IVSICPFRDSFKVWQTCSSGILHHHLLCITIWIESNAAAINKMCVFSIHPSTHSPIYLSS
+            HRHIYPYIHPDTHSSTHPTVHSSIHPHTHPPVHLPIHPSTHPLICPSTHPSVYLPTHLSS
+            THPFIHPSIHPLIYISTHLSTHSPIHPPIHLSICLPIHPSIYLPIHPPIHPSIHLSTHPF
+            IHPSIHPSTHPPIHISTHLSTHAASTYPSTYPPIHSSIHIPIYPFIHPSTYPCTHSPIPH
+            PSTHLSIHPSIH
+NTSEQ       939
+            atggaatatctgaatatggatggaatggagttcaactttatgctggttatggtggaaaaa
+            ggatttgctaaacaaagtatcattgtaaacaatgctttagaggactatttaactttacaa
+            aagagaacacactgtcaagcacttacggaactgtcatcctcaaaccttgtgtcagttatg
+            atagtctccatatgcccatttagggattcatttaaggtctggcagacttgctcctcagga
+            atacttcaccatcacttgctttgtattactatatggattgaaagtaatgcagctgccatt
+            aacaaaatgtgtgtattctccatccatccatccacccattcacccatctacctatccagc
+            catcgacatatctacccatacatccacccagacacccattcatccacccatccaactgtc
+            cattcatccatccatccacatacccatccacctgtccatctacccattcacccatctact
+            catccactcatctgcccatccacccacccatccgtctacctacccacccatctgtcatcc
+            acccatccattcatccatccatccatccatccgctcatctatatatctacccatctatcc
+            acccattcacccatccacccacctatccacctatccatctgtctacccatccacccatcc
+            atatatctccccatccatccacccattcacccatccatccacctgtctacccatccattc
+            atccatccatctatccatccatctacccatccacccatccatatatctacccatctgtct
+            acccatgcagctagcacctacccatccacctatccacccatccattcatccatccatata
+            cccatctacccattcatccacccatccacctatccatgcacccattcacccatcccccat
+            ccatccacccatttatccattcatccatctattcattaa
+///

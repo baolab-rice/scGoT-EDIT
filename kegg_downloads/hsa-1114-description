@@ -1,0 +1,73 @@
+ENTRY       1114              CDS       T01001
+SYMBOL      CHGB, SCG1
+NAME        (RefSeq) chromogranin B
+ORTHOLOGY   K19991  chromogranin-B
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                1114 (CHGB)
+            Membrane trafficking [BR:hsa04131]
+             Exocytosis
+              Others
+               Others
+                1114 (CHGB)
+POSITION    20:5911510..5925353
+MOTIF       Pfam: Granin
+DBLINKS     NCBI-GeneID: 1114
+            NCBI-ProteinID: NP_001810
+            OMIM: 118920
+            HGNC: 1930
+            Ensembl: ENSG00000089199
+            Pharos: P05060(Tbio)
+            UniProt: P05060
+AASEQ       677
+            MQPTLLLSLLGAVGLAAVNSMPVDNRNHNEGMVTRCIIEVLSNALSKSSAPPITPECRQV
+            LKTSRKDVKDKETTENENTKFEVRLLRDPADASEAHESSSRGEAGAPGEEDIQGPTKADT
+            EKWAEGGGHSRERADEPQWSLYPSDSQVSEEVKTRHSEKSQREDEEEEEGENYQKGERGE
+            DSSEEKHLEEPGETQNAFLNERKQASAIKKEELVARSETHAAGHSQEKTHSREKSSQESG
+            EETGSQENHPQESKGQPRSQEESEEGEEDATSEVDKRRTRPRHHHGRSRPDRSSQGGSLP
+            SEEKGHPQEESEESNVSMASLGEKRDHHSTHYRASEEEPEYGEEIKGYPGVQAPEDLEWE
+            RYRGRGSEEYRAPRPQSEESWDEEDKRNYPSLELDKMAHGYGEESEEERGLEPGKGRHHR
+            GRGGEPRAYFMSDTREEKRFLGEGHHRVQENQMDKARRHPQGAWKELDRNYLNYGEEGAP
+            GKWQQQGDLQDTKENREEARFQDKQYSSHHTAEKRKRLGELFNPYYDPLQWKSSHFERRD
+            NMNDNFLEGEEENELTLNEKNFFPEYNYDWWEKKPFSEDVNWGYEKRNLARVPKLDLKRQ
+            YDRVAQLDQLLHYRKKSAEFPDFYDSEEPVSTHQEAENEKDRADQTVLTEDEKKELENLA
+            AMDLELQKIAEKFSQRG
+NTSEQ       2034
+            atgcagccaacgctgcttctcagcctcctgggagccgtggggctggcggctgtcaattcc
+            atgccagtggataacaggaaccacaatgaaggaatggtgactcgctgcatcattgaggtc
+            ctctcaaatgccttgtcgaagtccagcgctccacccatcacccctgagtgccgccaagtc
+            ctgaagacgagtagaaaagacgtcaaagacaaagagacaactgaaaatgaaaacacaaag
+            tttgaagtaagattgttaagagacccagctgatgcctcggaagcccacgagtcctccagc
+            aggggagaggcaggagccccaggggaggaggacatccaaggcccaacaaaggcagacaca
+            gagaaatgggcagagggaggcgggcacagccgagagcgagcggatgagccccagtggagc
+            ctctatccctccgacagccaagtctctgaagaagtgaagacacgccattctgagaagagc
+            cagagagaggatgaggaggaggaggagggagagaactatcaaaaaggggagcgaggggaa
+            gatagcagtgaagagaaacaccttgaagagccaggagagacacaaaacgcttttctcaat
+            gaaagaaagcaggcttcagctataaaaaaagaggagttagtggccagatcggaaacacat
+            gctgccgggcattctcaggagaagacacatagccgagagaagagtagccaggagagtgga
+            gaggagacagggagccaggagaatcacccccaggagtctaaaggccaaccccgaagccag
+            gaagaatctgaggaaggtgaggaagatgccacctctgaggtggacaaacgacgcacgagg
+            cccagacaccaccacgggaggagcaggcccgacaggtcctctcaaggagggagtcttccc
+            tctgaggaaaagggacacccccaggaggaatctgaggagtcaaacgtcagcatggccagt
+            ttaggggaaaagagggaccaccattcaacccactacagggcttcagaggaagaacctgaa
+            tatggagaagaaataaagggttatccaggcgtccaggcccctgaggacctggagtgggag
+            cgctataggggcagaggaagtgaagaatacagggctccaagacctcagagtgaggagagt
+            tgggatgaggaggacaagagaaactaccccagcttagagcttgataagatggcacatgga
+            tatggtgaagaaagtgaggaagagaggggccttgagccgggaaagggacgccatcacaga
+            ggcaggggaggggagccacgtgcctatttcatgtctgacaccagagaagagaaaaggttc
+            ttgggtgaaggacaccaccgtgtccaagaaaaccagatggacaaggcaaggaggcatcca
+            caaggtgcgtggaaagagctggacagaaattatctcaactacggtgaggaaggagcccca
+            gggaagtggcagcagcagggagacctgcaggacactaaagaaaacagggaggaagctagg
+            tttcaagataaacaatatagctcccatcacacagctgaaaagaggaagagattaggggaa
+            ctgttcaacccatactacgaccctctccagtggaagagcagccattttgaaagaagagac
+            aacatgaatgacaattttctcgagggtgaggaggaaaatgagctgaccttgaacgagaag
+            aatttcttcccagaatacaactatgactggtgggagaaaaagcccttctctgaggatgtg
+            aactgggggtatgagaagagaaacctcgccagggtccccaagctggacctgaaaaggcaa
+            tatgacagggtggcccaactggaccagctccttcactacaggaagaagtcagctgagttt
+            ccagacttctatgattctgaggagccggtgagcacccaccaggaggcagaaaatgaaaag
+            gacagggctgaccagacagtcctgacagaggacgagaaaaaagaactcgaaaacttggct
+            gcaatggatttggaactacagaagatagctgagaaattcagccaaaggggctga
+///

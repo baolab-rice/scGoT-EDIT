@@ -1,0 +1,47 @@
+ENTRY       3131              CDS       T01001
+SYMBOL      HLF
+NAME        (RefSeq) HLF transcription factor, PAR bZIP family member
+ORTHOLOGY   K09057  hepatic leukemia factor
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                3131 (HLF)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Basic leucine zipper (bZIP)
+               bZIP/PAR
+                3131 (HLF)
+POSITION    17:55264960..55325187
+MOTIF       Pfam: bZIP_2 bZIP_1 bZIP_Maf Cnn_1N
+DBLINKS     NCBI-GeneID: 3131
+            NCBI-ProteinID: NP_002117
+            OMIM: 142385
+            HGNC: 4977
+            Ensembl: ENSG00000108924
+            Pharos: Q16534(Tbio)
+            UniProt: Q16534
+AASEQ       295
+            MEKMSRPLPLNPTFIPPPYGVLRSLLENPLKLPLHHEDAFSKDKDKEKKLDDESNSPTVP
+            QSAFLGPTLWDKTLPYDGDTFQLEYMDLEEFLSENGIPPSPSQHDHSPHPPGLQPASSAA
+            PSVMDLSSRASAPLHPGIPSPNCMQSPIRPGQLLPANRNTPSPIDPDTIQVPVGYEPDPA
+            DLALSSIPGQEMFDPRKRKFSEEELKPQPMIKKARKVFIPDDLKDDKYWARRRKNNMAAK
+            RSRDARRLKENQIAIRASFLEKENSALRQEVADLRKELGKCKNILAKYEARHGPL
+NTSEQ       888
+            atggagaaaatgtcccgaccgctccccctgaatcccacctttatcccgcctccctacggc
+            gtgctcaggtccctgctggagaacccgctgaagctcccccttcaccacgaagacgcattt
+            agtaaagataaagacaaggaaaagaagctggatgatgagagtaacagcccgacggtcccc
+            cagtcggcattcctggggcctaccttatgggacaaaacccttccctatgacggagatact
+            ttccagttggaatacatggacctggaggagtttttgtcagaaaatggcattccccccagc
+            ccatctcagcatgaccacagccctcaccctcctgggctgcagccagcttcctcggctgcc
+            ccctcggtcatggacctcagcagccgggcctctgcaccccttcaccctggcatcccatct
+            ccgaactgtatgcagagccccatcagaccaggtcagctgttgccagcaaaccgcaataca
+            ccaagtcccattgatcctgacaccatccaggtcccagtgggttatgagccagacccagca
+            gatcttgccctttccagcatccctggccaggaaatgtttgaccctcgcaaacgcaagttc
+            tctgaggaagaactgaagccacagcccatgatcaagaaagctcgcaaagtcttcatccct
+            gatgacctgaaggatgacaagtactgggcaaggcgcagaaagaacaacatggcagccaag
+            cgctcccgcgacgcccggaggctgaaagagaaccagatcgccatccgggcctcgttcctg
+            gagaaggagaactcggccctccgccaggaggtggctgacttgaggaaggagctgggcaaa
+            tgcaagaacatacttgccaagtatgaggccaggcacgggcccctgtag
+///

@@ -1,0 +1,50 @@
+ENTRY       5307              CDS       T01001
+SYMBOL      PITX1, BFT, CCF, LBNBG, POTX, PTX1
+NAME        (RefSeq) paired like homeodomain 1
+ORTHOLOGY   K09356  paired-like homeodomain transcription factor 1
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00903  Congenital clubfoot
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                5307 (PITX1)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Helix-turn-helix
+               Homeo domain Paired-related
+                5307 (PITX1)
+POSITION    5:complement(135027734..135034789)
+MOTIF       Pfam: Homeodomain OAR Homeobox_KN
+DBLINKS     NCBI-GeneID: 5307
+            NCBI-ProteinID: NP_002644
+            OMIM: 602149
+            HGNC: 9004
+            Ensembl: ENSG00000069011
+            Pharos: P78337(Tbio)
+            UniProt: P78337 X5D9A5
+AASEQ       314
+            MDAFKGGMSLERLPEGLRPPPPPPHDMGPAFHLARPADPREPLENSASESSDTELPEKER
+            GGEPKGPEDSGAGGTGCGGADDPAKKKKQRRQRTHFTSQQLQELEATFQRNRYPDMSMRE
+            EIAVWTNLTEPRVRVWFKNRRAKWRKRERNQQLDLCKGGYVPQFSGLVQPYEDVYAAGYS
+            YNNWAAKSLAPAPLSTKSFTFFNSMSPLSSQSMFSAPSSISSMTMPSSMGPGAVPGMPNS
+            GLNNINNLTGSSLNSAMSPGACPYGTPASPYSVYRDTCNSSLASLRLKSKQHSSFGYGGL
+            QGPASGLNACQYNS
+NTSEQ       945
+            atggacgccttcaaggggggcatgagcctggagcggctgccggaggggctccggccgccg
+            ccgccgccaccccatgacatggggcccgccttccacctggcccggcccgccgacccccgc
+            gagccgctcgagaactccgccagcgagtcgtctgacacggagctgccagagaaggagcgc
+            ggcggggaacccaaggggcccgaggacagtggtgcgggaggcacgggctgcggcggcgca
+            gacgacccagccaagaagaagaagcagcggcggcaacgtacgcacttcacaagccagcag
+            ttgcaagagctagaggccacgttccagaggaaccgctaccccgacatgagcatgagggag
+            gagatcgccgtgtggaccaacctcaccgagccgcgcgtgcgggtctggttcaagaaccgg
+            cgagccaagtggcgtaagcgcgagcgtaaccagcagctggacctgtgcaagggtggctac
+            gtgccgcagttcagcggcctagtgcagccctacgaggacgtgtacgccgccggctactcc
+            tacaacaactgggccgccaagagcctggcgccagcgccgctctccaccaagagcttcacc
+            ttcttcaactccatgagcccgctgtcgtcgcagtccatgttctcagcacccagctccatc
+            tcctccatgaccatgccgtccagcatgggcccaggcgccgtgcctggcatgcccaactcg
+            ggcctcaacaacatcaacaacctcaccggctcctcgctcaactcggccatgtcgccgggc
+            gcttgcccgtacggcactcccgcctcgccctacagcgtctaccgggacacgtgcaactcg
+            agcctagccagcctgcggctcaagtccaaacagcactcgtcgtttggctacggcggcctg
+            cagggcccggcctcgggcctcaacgcgtgccagtacaacagctga
+///

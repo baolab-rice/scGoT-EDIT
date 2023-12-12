@@ -1,0 +1,118 @@
+ENTRY       10672             CDS       T01001
+SYMBOL      GNA13, G13, HG1N
+NAME        (RefSeq) G protein subunit alpha 13
+ORTHOLOGY   K04639  guanine nucleotide-binding protein subunit alpha-13
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04022  cGMP-PKG signaling pathway
+            hsa04071  Sphingolipid signaling pathway
+            hsa04072  Phospholipase D signaling pathway
+            hsa04270  Vascular smooth muscle contraction
+            hsa04371  Apelin signaling pathway
+            hsa04611  Platelet activation
+            hsa04730  Long-term depression
+            hsa04810  Regulation of actin cytoskeleton
+            hsa04928  Parathyroid hormone synthesis, secretion and action
+            hsa05130  Pathogenic Escherichia coli infection
+            hsa05163  Human cytomegalovirus infection
+            hsa05200  Pathways in cancer
+NETWORK     nt06124  Chemokine signaling (viruses)
+            nt06135  Cytoskeletal regulation (viruses and bacteria)
+            nt06167  Human cytomegalovirus (HCMV)
+  ELEMENT   N00405  CXCR4-GNA12/13-Rho signaling pathway
+            N00406  HCMV US28 to GNA12/13-Rho signaling pathway
+            N01097  LPA-GNA12/13-RhoA signaling pathway
+DISEASE     H02434  Diffuse large B-cell lymphoma, not otherwise specified
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04371 Apelin signaling pathway
+                10672 (GNA13)
+               04072 Phospholipase D signaling pathway
+                10672 (GNA13)
+               04071 Sphingolipid signaling pathway
+                10672 (GNA13)
+               04022 cGMP-PKG signaling pathway
+                10672 (GNA13)
+             09140 Cellular Processes
+              09142 Cell motility
+               04810 Regulation of actin cytoskeleton
+                10672 (GNA13)
+             09150 Organismal Systems
+              09151 Immune system
+               04611 Platelet activation
+                10672 (GNA13)
+              09152 Endocrine system
+               04928 Parathyroid hormone synthesis, secretion and action
+                10672 (GNA13)
+              09153 Circulatory system
+               04270 Vascular smooth muscle contraction
+                10672 (GNA13)
+              09156 Nervous system
+               04730 Long-term depression
+                10672 (GNA13)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05200 Pathways in cancer
+                10672 (GNA13)
+              09172 Infectious disease: viral
+               05163 Human cytomegalovirus infection
+                10672 (GNA13)
+              09171 Infectious disease: bacterial
+               05130 Pathogenic Escherichia coli infection
+                10672 (GNA13)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04147 Exosome [BR:hsa04147]
+                10672 (GNA13)
+               04031 GTP-binding proteins [BR:hsa04031]
+                10672 (GNA13)
+            Exosome [BR:hsa04147]
+             Exosomal proteins
+              Exosomal proteins of haemopoietic cells  (B-cell, T-cell, DC-cell, reticulocyte, and mast cell)
+               10672 (GNA13)
+              Exosomal proteins of colorectal cancer cells
+               10672 (GNA13)
+            GTP-binding proteins [BR:hsa04031]
+             Heterotrimeric G-proteins
+              Alpha Subunits
+               Alpha type 4 (G12/13)
+                10672 (GNA13)
+POSITION    17:complement(65009289..65056740)
+MOTIF       Pfam: G-alpha Arf Gtr1_RagA FtsK_SpoIIIE
+DBLINKS     NCBI-GeneID: 10672
+            NCBI-ProteinID: NP_006563
+            OMIM: 604406
+            HGNC: 4381
+            Ensembl: ENSG00000120063
+            Pharos: Q14344(Tbio)
+            UniProt: Q14344 A0A024R8M0
+STRUCTURE   PDB
+AASEQ       377
+            MADFLPSRSVLSVCFPGCLLTSGEAEQQRKSKEIDKCLSREKTYVKRLVKILLLGAGESG
+            KSTFLKQMRIIHGQDFDQRAREEFRPTIYSNVIKGMRVLVDAREKLHIPWGDNSNQQHGD
+            KMMSFDTRAPMAAQGMVETRVFLQYLPAIRALWADSGIQNAYDRRREFQLGESVKYFLDN
+            LDKLGEPDYIPSQQDILLARRPTKGIHEYDFEIKNVPFKMVDVGGQRSERKRWFECFDSV
+            TSILFLVSSSEFDQVLMEDRLTNRLTESLNIFETIVNNRVFSNVSIILFLNKTDLLEEKV
+            QIVSIKDYFLEFEGDPHCLRDVQKFLVECFRNKRRDQQQKPLYHHFTTAINTENIRLVFR
+            DVKDTILHDNLKQLMLQ
+NTSEQ       1134
+            atggcggacttcctgccgtcgcggtccgtgctgtccgtgtgcttccccggctgcctgctg
+            acgagtggcgaggccgagcagcaacgcaagtccaaggagatcgacaaatgcctgtctcgg
+            gaaaagacctatgtgaagcggctggtgaagatcctgctgctgggcgcgggcgagagcggc
+            aagtccaccttcctgaagcagatgcggatcatccacgggcaggacttcgaccagcgcgcg
+            cgcgaggagttccgccccaccatctacagcaacgtgatcaaaggtatgagggtgctggtt
+            gatgctcgagagaagcttcatattccctggggagacaactcaaaccaacaacatggagat
+            aagatgatgtcgtttgatacccgggcccccatggcagcccaaggaatggtggaaacaagg
+            gttttcttacaatatcttcctgctataagagcattatgggcagacagcggcatacagaat
+            gcctatgaccggcgtcgagaatttcaactgggtgaatctgtaaaatatttcctggataac
+            ttggataaacttggagaaccagattatattccatcacaacaagatattctgcttgccaga
+            agacccaccaaaggcatccatgaatacgactttgaaataaaaaatgttcctttcaaaatg
+            gttgatgtaggtggtcagagatcagaaaggaaacgttggtttgaatgtttcgacagtgtg
+            acatcaatacttttccttgtttcctcaagtgaatttgaccaggtgcttatggaagatcga
+            ctgaccaatcgccttacagagtctctgaacatttttgaaacaatcgtcaataaccgggtt
+            ttcagcaatgtctccataattctgttcttaaacaagacagacttgcttgaggagaaggtg
+            caaattgtgagcatcaaagactatttcctagaatttgaaggggatccccactgcttaaga
+            gacgtccaaaaattcctggtggaatgtttccggaacaaacgccgggaccagcaacagaag
+            cccttataccaccacttcaccactgctatcaacacggagaacatccgccttgttttccgt
+            gacgtgaaggatactattctgcatgacaacctcaagcagcttatgctacagtga
+///

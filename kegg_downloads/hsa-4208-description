@@ -1,0 +1,91 @@
+ENTRY       4208              CDS       T01001
+SYMBOL      MEF2C, C5DELq14.3, DEL5q14.3, NEDHSIL
+NAME        (RefSeq) myocyte enhancer factor 2C
+ORTHOLOGY   K04454  MADS-box transcription enhancer factor 2C
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04010  MAPK signaling pathway
+            hsa04022  cGMP-PKG signaling pathway
+            hsa04371  Apelin signaling pathway
+            hsa04921  Oxytocin signaling pathway
+            hsa04928  Parathyroid hormone synthesis, secretion and action
+            hsa05202  Transcriptional misregulation in cancer
+            hsa05418  Fluid shear stress and atherosclerosis
+NETWORK     nt06240  Transcription
+  ELEMENT   N00119  MLL-AF4 fusion to transcriptional activation
+DISEASE     H00773  Autosomal dominant intellectual developmental disorder
+            H01223  Mental retardation-stereotypic movements-epilepsy and/or cerebral malformations
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04010 MAPK signaling pathway
+                4208 (MEF2C)
+               04371 Apelin signaling pathway
+                4208 (MEF2C)
+               04022 cGMP-PKG signaling pathway
+                4208 (MEF2C)
+             09150 Organismal Systems
+              09152 Endocrine system
+               04921 Oxytocin signaling pathway
+                4208 (MEF2C)
+               04928 Parathyroid hormone synthesis, secretion and action
+                4208 (MEF2C)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05202 Transcriptional misregulation in cancer
+                4208 (MEF2C)
+              09166 Cardiovascular disease
+               05418 Fluid shear stress and atherosclerosis
+                4208 (MEF2C)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                4208 (MEF2C)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              beta-Scaffold factors with minor groove contacts
+               MADS-box regulators of differentiation, MEF-2
+                4208 (MEF2C)
+POSITION    5:complement(88717117..88904105)
+MOTIF       Pfam: SRF-TF HJURP_C CADH_Y-type_LIR
+DBLINKS     NCBI-GeneID: 4208
+            NCBI-ProteinID: NP_001180279
+            OMIM: 600662
+            HGNC: 6996
+            Ensembl: ENSG00000081189
+            Pharos: Q06413(Tbio)
+            UniProt: Q06413 A0A024RAL7
+AASEQ       473
+            MGRKKIQITRIMDERNRQVTFTKRKFGLMKKAYELSVLCDCEIALIIFNSTNKLFQYAST
+            DMDKVLLKYTEYNEPHESRTNSDIVETLRKKGLNGCDSPDPDADDSVGHSPESEDKYRKI
+            NEDIDLMISRQRLCAVPPPNFEMPVSIPVSSHNSLVYSNPVSSLGNPNLLPLAHPSLQRN
+            SMSPGVTHRPPSAGNTGGLMGGDLTSGAGTSAGNGYGNPRNSPGLLVSPGNLNKNMQAKS
+            PPPMNLGMNNRKPDLRVLIPPGSKNTMPSVSEDVDLLLNQRINNSQSAQSLATPVVSVAT
+            PTLPGQGMGGYPSAISTTYGTEYSLSSADLSSLSGFNTASALHLGSVTGWQQQHLHNMPP
+            SALSQLGACTSTHLSQSSNLSLPSTQSLNIKSEPVSPPRDRTTTPSRYPQHTRHEAGRSP
+            VDSLSSCSSSYDGSDREDHRNEFHSPIGLTRPSPDERESPSVKRMRLSEGWAT
+NTSEQ       1422
+            atggggagaaaaaagattcagattacgaggattatggatgaacgtaacagacaggtgaca
+            tttacaaagaggaaatttgggttgatgaagaaggcttatgagctgagcgtgctgtgtgac
+            tgtgagattgcgctgatcatcttcaacagcaccaacaagctgttccagtatgccagcacc
+            gacatggacaaagtgcttctcaagtacacggagtacaacgagccgcatgagagccggaca
+            aactcagacatcgtggagacgttgagaaagaagggccttaatggctgtgacagcccagac
+            cccgatgcggacgattccgtaggtcacagccctgagtctgaggacaagtacaggaaaatt
+            aacgaagatattgatctaatgatcagcaggcaaagattgtgtgctgttccacctcccaac
+            ttcgagatgccagtctccatcccagtgtccagccacaacagtttggtgtacagcaaccct
+            gtcagctcactgggaaaccccaacctattgccactggctcacccttctctgcagaggaat
+            agtatgtctcctggtgtaacacatcgacctccaagtgcaggtaacacaggtggtctgatg
+            ggtggagacctcacgtctggtgcaggcaccagtgcagggaacgggtatggcaatccccga
+            aactcaccaggtctgctggtctcacctggtaacttgaacaagaatatgcaagcaaaatct
+            cctcccccaatgaatttaggaatgaataaccgtaaaccagatctccgagttcttattcca
+            ccaggcagcaagaatacgatgccatcagtgtctgaggatgtcgacctgcttttgaatcaa
+            aggataaataactcccagtcggctcagtcattggctaccccagtggtttccgtagcaact
+            cctactttaccaggacaaggaatgggaggatatccatcagccatttcaacaacatatggt
+            accgagtactctctgagtagtgcagacctgtcatctctgtctgggtttaacaccgccagc
+            gctcttcaccttggttcagtaactggctggcaacagcaacacctacataacatgccacca
+            tctgccctcagtcagttgggagcttgcactagcactcatttatctcagagttcaaatctc
+            tccctgccttctactcaaagcctcaacatcaagtcagaacctgtttctcctcctagagac
+            cgtaccaccaccccttcgagatacccacaacacacgcgccacgaggcggggagatctcct
+            gttgacagcttgagcagctgtagcagttcgtacgacgggagcgaccgagaggatcaccgg
+            aacgaattccactcccccattggactcaccagaccttcgccggacgaaagggaaagtccc
+            tcagtcaagcgcatgcgactttctgaaggatgggcaacatga
+///

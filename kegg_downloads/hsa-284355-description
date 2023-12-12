@@ -1,0 +1,62 @@
+ENTRY       284355            CDS       T01001
+SYMBOL      TPRX1, TPRX
+NAME        (RefSeq) tetrapeptide repeat homeobox 1
+ORTHOLOGY   K24905  tetra-peptide repeat homeobox protein 1
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                284355 (TPRX1)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Helix-turn-helix
+               Homeo domain Paired-related
+                284355 (TPRX1)
+POSITION    19:complement(47801232..47819051)
+MOTIF       Pfam: Homeodomain Homeobox_KN
+DBLINKS     NCBI-GeneID: 284355
+            NCBI-ProteinID: NP_940881
+            OMIM: 611166
+            HGNC: 32174
+            Ensembl: ENSG00000178928
+            Pharos: Q8N7U7(Tdark)
+            UniProt: Q8N7U7 D2CFI5
+AASEQ       508
+            MDEAGNHHSEQTITRTENQTPHALAHRRMGPCLSCSQLYSQYLGLSQTHSSPPLALDPPR
+            RQRQERTVYTESQQKVLEFYFQKDQYPNYDQRLNLAEMLSLREQQLQVWFKNRRAKLARE
+            RRLQQQPQRVPGQRGRGARAAPLVPAASASAPQRGPSGILPAAEPTICSLHQAWGGPGCR
+            AQKGIPAALSPGPGPIPAPIPGPAQIPGPLPGSIPGPIPGPAQIPSPIPAPIPGPISGPV
+            QIPGPFRGPIPGPISGPAPIPGPISGPFSGPNPGPIPGPNPGPIPGPISGPIPGPISVPI
+            PGPIPGPISGPISGPNPGPIPGPIPGPISGPNPGPIPGPISGPNPGLIPGPIPGPISGPG
+            PIIGPIPSPAQIPGPGRLQGPGPILSPGRMRSPGSLPGLAPILGPGSGPGSGSVPAPIPG
+            PGSLPAPAPLWPQSPDASDFLPDTQLFPHFTELLLPLDPLEGSSVSTMTSQYQEGDDSMG
+            KKHSGSQPQEEGGSVNENHSGPRLLLDL
+NTSEQ       1527
+            atggatgaagctggaaaccatcattctgagcaaactatcacaaggacagaaaaccaaaca
+            ccgcatgctctcgctcataggaggatggggccctgtctgtcttgttctcagctgtattcc
+            cagtacctaggactgtcccagacacacagcagccctcccctggccctggaccctccaagg
+            agacagcggcaggagcgcacggtctacactgaaagccagcagaaagtgctagaattttac
+            tttcagaaggaccagtacccgaactacgaccagcgactgaatctggcggagatgctcagc
+            ctcagggagcaacagctgcaggtgtggttcaagaatcgccgcgccaaactagctcgggag
+            cggcggctccagcagcagccccagcgcgtccctgggcagagaggccgaggagcccgcgct
+            gcgcccctagtccctgcagcctctgcctccgcacctcagcggggcccctcgggaatcctt
+            ccagcggcggaacccacgatctgcagcctccaccaggcctggggtggccctgggtgcaga
+            gcccagaagggcatcccagctgccctgagtccaggccctggcccgatccctgccccaatc
+            ccaggcccagcccagatcccaggcccactccctggctcaattccaggcccaattccaggc
+            ccagctcagatcccaagcccgatcccagccccaatcccaggcccaatttcaggcccagtc
+            cagatcccaggcccattccgtggcccaatcccaggcccaatttcaggcccagccccgatc
+            ccaggcccaatctcaggcccattctcaggcccaaacccaggcccgatcccaggcccaaac
+            ccaggcccgatcccaggcccaatctcaggcccgatcccaggcccaatctcagtcccgatc
+            ccaggcccgatcccaggcccaatctcaggcccaatctcaggcccaaacccaggcccgatc
+            ccaggcccaatcccaggcccaatctcaggcccgaacccaggcccgatcccaggcccaatc
+            tcaggcccgaacccaggcctgatcccaggcccaatcccaggcccaatctcaggcccaggc
+            ccaattataggcccgattcccagcccagcccagatcccaggcccaggcagactccaaggc
+            ccaggtcccatcttaagtcctggccggatgcgaagccctggctcacttccaggcctagcc
+            ccgattttaggcccaggctcaggcccaggctcaggctcagtcccagctccaatcccaggc
+            ccaggatcactcccagccccagcccccttatggcctcagagccccgatgcctccgacttc
+            ttgccagacacccagttattccctcacttcacagagctgctcctacccctagaccccttg
+            gagggatcctcagtctccaccatgacctctcagtaccaagaaggggatgactctatgggc
+            aaaaaacactcagggtctcagccccaagaggagggtggctctgtgaatgaaaatcactca
+            ggccccaggttattactggatttatag
+///

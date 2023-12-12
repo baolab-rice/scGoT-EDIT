@@ -1,0 +1,36 @@
+ENTRY       130502            CDS       T01001
+SYMBOL      TTC32
+NAME        (RefSeq) tetratricopeptide repeat domain 32
+ORTHOLOGY   K24946  tetratricopeptide repeat protein 32
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04990 Domain-containing proteins not elsewhere classified [BR:hsa04990]
+                130502 (TTC32)
+            Domain-containing proteins not elsewhere classified [BR:hsa04990]
+             Other domain-containing proteins
+              Tetratricopeptide repeat-containing proteins
+               130502 (TTC32)
+POSITION    2:complement(19896631..19901983)
+MOTIF       Pfam: TPR_1 TPR_2 TPR_8 TPR_14 TPR_11 TPR_16 TPR_12 TPR_17 TPR_19 TPR_7 TPR_9 TPR_10 TPR_4 Fis1_TPR_C ANAPC3 DUF1936 Mg296
+DBLINKS     NCBI-GeneID: 130502
+            NCBI-ProteinID: NP_001008238
+            HGNC: 32954
+            Ensembl: ENSG00000183891
+            Pharos: Q5I0X7(Tdark)
+            UniProt: Q5I0X7
+AASEQ       151
+            MEGQRQESHATLTLAQAHFNNGEYAEAEALYSAYIRRCACAASSDESPGSKCSPEDLATA
+            YNNRGQIKYFRVDFYEAMDDYTSAIEVQPNFEVPYYNRGLILYRLGYFDDALEDFKKVLD
+            LNPGFQDATLSLKQTILDKEEKQRRNVAKNY
+NTSEQ       456
+            atggaaggacagcggcaagaaagccacgcaaccctaacactcgcccaggctcatttcaac
+            aatggagagtacgcggaggccgaggcactgtactccgcttacattcgccggtgcgcttgc
+            gcggcctccagcgacgagagtcccgggagcaaatgcagccctgaggatttggctactgca
+            tataacaacagggggcaaatcaagtacttcagggttgatttttatgaagccatggatgac
+            tacacatctgccatagaagtccaacccaattttgaagttccatattacaacagagggttg
+            atactgtataggctgggatattttgatgatgctttggaagatttcaagaaggtcttagac
+            ttaaatcctggatttcaagatgctactttgagcttaaaacagactattctagacaaagaa
+            gaaaaacaaagaagaaatgttgcaaaaaattattga
+///

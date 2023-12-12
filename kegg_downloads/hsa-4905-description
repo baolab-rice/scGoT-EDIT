@@ -1,0 +1,98 @@
+ENTRY       4905              CDS       T01001
+SYMBOL      NSF, DEE96, SEC18, SKD2
+NAME        (RefSeq) N-ethylmaleimide sensitive factor, vesicle fusing ATPase
+ORTHOLOGY   K06027  vesicle-fusing ATPase [EC:3.6.4.6]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04721  Synaptic vesicle cycle
+            hsa04727  GABAergic synapse
+            hsa04962  Vasopressin-regulated water reabsorption
+DISEASE     H00606  Early infantile epileptic encephalopathy
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09150 Organismal Systems
+              09155 Excretory system
+               04962 Vasopressin-regulated water reabsorption
+                4905 (NSF)
+              09156 Nervous system
+               04727 GABAergic synapse
+                4905 (NSF)
+               04721 Synaptic vesicle cycle
+                4905 (NSF)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                4905 (NSF)
+            Enzymes [BR:hsa01000]
+             3. Hydrolases
+              3.6  Acting on acid anhydrides
+               3.6.4  Acting on acid anhydrides to facilitate cellular and subcellular movement
+                3.6.4.6  vesicle-fusing ATPase
+                 4905 (NSF)
+            Membrane trafficking [BR:hsa04131]
+             SNARE
+              SNARE associated proteins
+               Others
+                4905 (NSF)
+POSITION    17:46590669..46757464
+MOTIF       Pfam: AAA CDC48_N CDC48_2 AAA_lid_3 AAA_22 AAA_16 RuvB_N RNA_helicase AAA_2 AAA_14 AAA_18 AAA_5 AAA_33 TIP49 Mg_chelatase TsaE ATPase_2 AAA_24 NACHT AAA_17 Zeta_toxin AAA_28 ABC_tran ATPase NB-ARC AAA_3 AAA_7 IstB_IS21 Rad17 bpMoxR
+DBLINKS     NCBI-GeneID: 4905
+            NCBI-ProteinID: NP_006169
+            OMIM: 601633
+            HGNC: 8016
+            Ensembl: ENSG00000073969
+            Pharos: P46459(Tbio)
+            UniProt: P46459 A0A384MTI6
+STRUCTURE   PDB
+AASEQ       744
+            MAGRSMQAARCPTDELSLTNCAVVNEKDFQSGQHVIVRTSPNHRYTFTLKTHPSVVPGSI
+            AFSLPQRKWAGLSIGQEIEVSLYTFDKAKQCIGTMTIEIDFLQKKSIDSNPYDTDKMAAE
+            FIQQFNNQAFSVGQQLVFSFNEKLFGLLVKDIEAMDPSILKGEPATGKRQKIEVGLVVGN
+            SQVAFEKAENSSLNLIGKAKTKENRQSIINPDWNFEKMGIGGLDKEFSDIFRRAFASRVF
+            PPEIVEQMGCKHVKGILLYGPPGCGKTLLARQIGKMLNAREPKVVNGPEILNKYVGESEA
+            NIRKLFADAEEEQRRLGANSGLHIIIFDEIDAICKQRGSMAGSTGVHDTVVNQLLSKIDG
+            VEQLNNILVIGMTNRPDLIDEALLRPGRLEVKMEIGLPDEKGRLQILHIHTARMRGHQLL
+            SADVDIKELAVETKNFSGAELEGLVRAAQSTAMNRHIKASTKVEVDMEKAESLQVTRGDF
+            LASLENDIKPAFGTNQEDYASYIMNGIIKWGDPVTRVLDDGELLVQQTKNSDRTPLVSVL
+            LEGPPHSGKTALAAKIAEESNFPFIKICSPDKMIGFSETAKCQAMKKIFDDAYKSQLSCV
+            VVDDIERLLDYVPIGPRFSNLVLQALLVLLKKAPPQGRKLLIIGTTSRKDVLQEMEMLNA
+            FSTTIHVPNIATGEQLLEALELLGNFKDKERTTIAQQVKGKKVWIGIKKLLMLIEMSLQM
+            DPEYRVRKFLALLREEGASPLDFD
+NTSEQ       2235
+            atggcgggccggagcatgcaagcggcaagatgtcctacagatgaattatctttaaccaat
+            tgtgcagttgtgaatgaaaaggatttccagtctggccagcatgtgattgtgaggacctct
+            cccaatcacaggtacacatttacactgaagacacatccatcggtggttccagggagcatt
+            gcattcagtttacctcagagaaaatgggctgggctttctattgggcaagaaatagaagtc
+            tccttatatacatttgacaaagccaaacagtgtattggcacaatgaccatcgagattgat
+            ttcctgcagaaaaaaagcattgactccaacccttatgacaccgacaagatggcagcagaa
+            tttattcagcaattcaacaaccaggccttctcagtgggacaacagcttgtctttagcttc
+            aatgaaaagctttttggcttactggtgaaggacattgaagccatggatcctagcatcctg
+            aagggagagcctgcgacagggaaaaggcagaagattgaagtaggactggttgttggaaac
+            agtcaagttgcatttgaaaaagcagaaaattcgtcacttaatcttattggcaaagctaaa
+            accaaggaaaatcgccaatcaattatcaatcctgactggaactttgaaaaaatgggaata
+            ggaggtctagacaaggaattttcagatattttccgacgagcatttgcttcccgagtattt
+            cctccagagattgtggagcagatgggttgtaaacatgttaaaggcatcctgttatatgga
+            cccccaggttgtggtaagactctcttggctcgacagattggcaagatgttgaatgcaaga
+            gagcccaaagtggtcaatgggccagaaatccttaacaaatatgtgggagaatcagaggct
+            aacattcgcaaactttttgctgatgctgaagaggagcaaaggaggcttggtgctaacagt
+            ggtttgcacatcatcatctttgatgaaattgatgccatctgcaagcagagagggagcatg
+            gctggtagcacgggagttcatgacactgttgtcaaccagttgctgtccaaaattgatggc
+            gtggagcagctaaacaacatcctagtcattggaatgaccaatagaccagatctgatagat
+            gaggctcttcttagacctggaagactggaagttaaaatggagataggcttgccagatgag
+            aaaggccgactacagattcttcacatccacacagcaagaatgagagggcatcagttactc
+            tctgctgatgtagacattaaagaactggccgtggagaccaagaatttcagtggtgctgaa
+            ttggagggtctggtgcgagcagcccagtccactgctatgaatagacacataaaggccagt
+            actaaagtggaagtggacatggagaaagcagaaagcctgcaagtgacgagaggagacttc
+            cttgcttctttggagaatgatatcaaaccagcctttggcacaaaccaagaagattatgca
+            agttacattatgaacggtatcatcaaatggggtgacccagttactcgagttctagatgat
+            ggggagctgctggtgcagcagactaagaacagtgaccgcacaccattggtcagcgtgctt
+            ctggaaggccctcctcacagtgggaagactgctttagctgcaaaaattgcagaggaatcc
+            aacttcccgttcatcaagatctgttctcctgataaaatgattggcttttctgaaacagcc
+            aaatgtcaggccatgaagaagatctttgatgatgcgtacaaatcccagctcagttgtgtg
+            gttgtggatgacattgagagattgcttgattacgtccctattggccctcgattttcaaat
+            cttgtattacaggctcttctcgttttactgaaaaaggcacctcctcagggccgcaagctt
+            cttatcattgggaccactagccgcaaagatgtccttcaggagatggaaatgcttaacgct
+            ttcagcaccaccatccacgtgcccaacattgccacaggagagcagctgttggaagctttg
+            gagcttttgggcaacttcaaggataaggaacgcaccacaattgcacagcaagtcaaaggg
+            aagaaggtctggataggaatcaagaagttactaatgctgatcgagatgtccctacagatg
+            gatcctgaataccgtgtgagaaaattcttggccctcttaagagaagaaggagctagcccc
+            cttgattttgattga
+///

@@ -1,0 +1,60 @@
+ENTRY       91875             CDS       T01001
+SYMBOL      TTC5, NEDCAFD, Strap
+NAME        (RefSeq) tetratricopeptide repeat domain 5
+ORTHOLOGY   K24928  tetratricopeptide repeat protein 5
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H02535  Neurodevelopmental disorder with dysmorphic facies
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                91875 (TTC5)
+            Membrane trafficking [BR:hsa04131]
+             Autophagy
+              Other autophagy associated proteins
+               Others
+                91875 (TTC5)
+POSITION    14:complement(20286227..20305951)
+MOTIF       Pfam: TTC5_OB TPR_11 TPR_2 TPR_1 TPR_16 TPR_19 TPR_17 TPR_14 TPR_8 TPR_9 Sec16_C TPR_12 RPN7 NatA_aux_su TPR-S DUF6584
+DBLINKS     NCBI-GeneID: 91875
+            NCBI-ProteinID: NP_612385
+            OMIM: 619014
+            HGNC: 19274
+            Ensembl: ENSG00000136319
+            Pharos: Q8N0Z6(Tbio)
+            UniProt: Q8N0Z6 Q86T04
+STRUCTURE   PDB
+AASEQ       440
+            MMADEEEEVKPILQKLQELVDQLYSFRDCYFETHSVEDAGRKQQDVQKEMEKTLQQMEEV
+            VGSVQGKAQVLMLTGKALNVTPDYSPKAEELLSKAVKLEPELVEAWNQLGEVYWKKGDVA
+            AAHTCFSGALTHCRNKVSLQNLSMVLRQLRTDTEDEHSHHVMDSVRQAKLAVQMDVHDGR
+            SWYILGNSYLSLYFSTGQNPKISQQALSAYAQAEKVDRKASSNPDLHLNRATLHKYEESY
+            GEALEGFSRAAALDPAWPEPRQREQQLLEFLDRLTSLLESKGKVKTKKLQSMLGSLRPAH
+            LGPCSDGHYQSASGQKVTLELKPLSTLQPGVNSGAVILGKVVFSLTTEEKVPFTFGLVDS
+            DGPCYAVMVYNIVQSWGVLIGDSVAIPEPNLRLHRIQHKGKDYSFSSVRVETPLLLVVNG
+            KPQGSSSQAVATVASRPQCE
+NTSEQ       1323
+            atgatggctgatgaagaggaagaagtcaagccgatcttgcagaaattgcaggaactcgtg
+            gatcagctctactcatttcgagactgctatttcgagacacatagtgttgaggatgctggg
+            aggaagcaacaggatgtgcagaaggagatggagaaaaccctacagcagatggaagaagta
+            gtgggttctgtccagggcaaggcacaagttctaatgctaactgggaaagcactaaatgtg
+            actcctgactatagccctaaggctgaggagcttctgtcaaaggctgtgaagctggagccc
+            gagctggtggaagcctggaaccagctgggtgaggtgtactggaaaaaaggggatgttgca
+            gctgcccacacctgcttctcaggagccctcacccattgcaggaacaaagtctccttgcaa
+            aacctgtcaatggtgcttcgtcagctgcggactgacactgaagatgaacattctcaccat
+            gtcatggacagtgtccgacaggctaagttggctgttcagatggatgtccatgatggccgc
+            tcctggtatattcttgggaattcatatctttccctttacttctctactggccagaaccct
+            aagatctcccagcaagccctcagtgcctatgcccaagcagagaaagttgacagaaaagct
+            tctagcaatcctgaccttcatctgaacagggcgacgttgcataaatatgaagagagttat
+            ggggaggccctggagggcttctctcgggctgcagccctggaccctgcctggccagagccc
+            cggcaacgagagcaacaacttctggaattcctggatagattaaccagcctccttgagagt
+            aagggaaaggtgaagaccaaaaagctgcagagcatgctgggaagcttgcgcccagcccat
+            ctaggcccttgcagtgatgggcactatcagtcagcctctgggcagaaagtgaccctggag
+            ctcaagccactgagtacgcttcagcctggggtgaacagcggtgccgtcatcctgggaaag
+            gtggtatttagcctcaccacagaggagaaagtcccctttacatttggcctggtagattca
+            gatggaccttgctatgcagtgatggtgtacaatatagtgcagagctggggagtgctcatt
+            ggagactctgtagccattcctgagcccaacctgcggcttcaccgaattcagcacaaagga
+            aaggactattccttttccagtgttcgagtggagacgcccctcctgctagtggtgaatggg
+            aagcctcagggatccagcagccaggctgttgccacagtggcatcgcgaccacagtgtgaa
+            tga
+///

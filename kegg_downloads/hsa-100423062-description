@@ -1,0 +1,30 @@
+ENTRY       100423062         CDS       T01001
+SYMBOL      IGLL5, IGL, IGLV, VL-MAR
+NAME        (RefSeq) immunoglobulin lambda like polypeptide 5
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    22:22887816..22896111
+MOTIF       Pfam: C1-set C2-set_2 Ig_3 ig Marek_A I-set PTCRA
+DBLINKS     NCBI-GeneID: 100423062
+            NCBI-ProteinID: NP_001171597
+            HGNC: 38476
+            Ensembl: ENSG00000254709
+            Pharos: B9A064(Tdark)
+            UniProt: B9A064
+AASEQ       214
+            MRPKTGQVGCETPEELGPGPRQRWPLLLLGLAMVAHGLLRPMVAPQSGDPDPGASVGSSR
+            SSLRSLWGRLLLQPSPQRADPRCWPRGFWSEPQSLCYVFGTGTKVTVLGQPKANPTVTLF
+            PPSSEELQANKATLVCLISDFYPGAVTVAWKADGSPVKAGVETTKPSKQSNNKYAASSYL
+            SLTPEQWKSHRSYSCQVTHEGSTVEKTVAPTECS
+NTSEQ       645
+            atgagacccaagacaggccaagtgggttgtgagacccctgaggagctgggccctggtccc
+            aggcagcgctggcccctgctgctgctgggtctggccatggtcgcccatggcctgctgcgc
+            ccaatggttgcaccgcaaagcggggacccagaccctggagcctcagttggaagcagccga
+            tccagcctgcggagcctgtggggcaggctcctgctccagcccagcccccagagagcagac
+            cccaggtgctggccccgggggttttggtctgagcctcagtcactgtgttatgtcttcgga
+            actgggaccaaggtcaccgtcctaggtcagcccaaggccaaccccactgtcactctgttc
+            ccgccctcctctgaggagctccaagccaacaaggccacactagtgtgtctgatcagtgac
+            ttctacccgggagctgtgacagtggcctggaaggcagatggcagccccgtcaaggcggga
+            gtggagaccaccaaaccctccaaacagagcaacaacaagtacgcggccagcagctacctg
+            agcctgacgcccgagcagtggaagtcccacagaagctacagctgccaggtcacgcatgaa
+            gggagcaccgtggagaagacagtggcccctacagaatgttcatag
+///

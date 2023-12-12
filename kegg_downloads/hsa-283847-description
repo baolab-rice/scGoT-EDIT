@@ -1,0 +1,80 @@
+ENTRY       283847            CDS       T01001
+SYMBOL      TERB1, CCDC79, SPGF60
+NAME        (RefSeq) telomere repeat binding bouquet formation protein 1
+ORTHOLOGY   K25749  telomere repeats-binding bouquet formation protein 1
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H01282  Spermatogenic failure
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03032 DNA replication proteins [BR:hsa03032]
+                283847 (TERB1)
+            DNA replication proteins [BR:hsa03032]
+             Eukaryotic type
+              DNA Replication Termination Factors
+               Telomere proteins
+                TERB1-TERB2-MAJIN complex
+                 283847 (TERB1)
+POSITION    16:complement(66754640..66802025)
+MOTIF       Pfam: Myb_DNA-binding Atx10homo_assoc HEAT Myb_DNA-bind_6 RICTOR_V
+DBLINKS     NCBI-GeneID: 283847
+            NCBI-ProteinID: NP_001129977
+            OMIM: 617332
+            HGNC: 26675
+            Ensembl: ENSG00000249961
+            Pharos: Q8NA31(Tdark)
+            UniProt: Q8NA31
+STRUCTURE   PDB
+AASEQ       727
+            MESEDTKKTQEMKTDLNLLLECLKYQMDNAFSQKEALVTIHSICQQNSNASVYFREIGGL
+            MFVKNLAKSSEHSMVKEAALYTLGAIAEKNVYCQQTLCTSELFEDLTWFLSNDSNINLKR
+            MSVYVILVLVSNNRTGQTLVRETGCITVLSRLFRTVISKHELDLSDKNVFQSYQLWSSVC
+            STLCVCVNNPQNDENQMFCCSLFPHANEWLKNCTTPEIIRPICSFIGLTLANNTYVQKYF
+            VSVGGLDVLSQVLMQLESDSHETLSSAKLAVVVTKTVDACIADNPTFGIVLSKYHIVSKL
+            LALLLHESLDSGEKFSIMLTLGHCTEDCEENQYDLFKNNGLPLMIQALTESQNEELNKAA
+            TFVLHNCKKITEKLSLSLGEYPFDENETQQLKDISVKENNLEEHWRKAKEILHRIEQLER
+            EGNEEEIQRENYQDNISSMNISIQNTWKHLHADRIGRGSKAEDEDKSHSRQLQSYKSHGV
+            MSKACTNDDQMKTPLKSANPVHACYRESEQNKTLYKAKSSCNQNLHEETTFEKNFVSQSS
+            DHVFKHPVHIAKNIKQQLPVTDPFTLCSDIINKEVVSFLATPSCSEMLTYRCSGCIAVEK
+            SLNSRNFSKLLHSCPYQCDRHKVIVEAEDRYKSELRKSLICNKKILLTPRRRQRLSNEST
+            TPGGIKKRRIRKNFTEEEVNYLFNGVKKMGNHWNSILWSFPFQQGRKAVDLAHKYHKLTK
+            HPTCAAS
+NTSEQ       2184
+            atggaaagtgaagacacaaagaaaacacaagaaatgaagactgacctgaacttattattg
+            gagtgtctaaagtatcaaatggacaatgctttttcacaaaaggaagctttggtcactatt
+            cattcaatttgtcaacaaaacagtaatgcaagtgtttattttcgggaaattggtggtttg
+            atgtttgtaaaaaatcttgcaaagtcaagtgaacatagcatggtaaaagaagcagcctta
+            tatacattaggagctattgcagagaaaaatgtttactgtcagcagactttgtgtacttca
+            gagttgtttgaagacttaacttggttcttatctaatgattcaaacataaatttgaaaaga
+            atgtctgtttatgttattttggttctggtttcaaataataggaccggacaaacacttgtg
+            agagaaacaggttgtattacagttctgtcacggttattcaggacagttatttcaaaacat
+            gagttggatttgtcagataaaaatgttttccagagttatcagttgtggtcttcagtgtgt
+            agtactctgtgtgtctgtgtcaacaatcctcaaaatgatgagaatcaaatgttttgctgt
+            tccctttttccacatgctaatgaatggctaaaaaattgcacgacacctgagataattcgc
+            cctatttgctcatttattggactcactcttgcaaataacacatatgttcagaaatacttc
+            gtatctgtgggcggactggatgtattgtctcaagttctcatgcagctggaatctgattca
+            catgagactctttccagtgctaaacttgcagtggttgtgacgaagactgtggatgcatgc
+            attgctgataatcctacttttgggatagtactctccaagtaccacattgtttctaaactt
+            ctggcattactgcttcatgaaagtctggattcaggagaaaaatttagcatcatgcttact
+            cttggtcattgcacagaggattgtgaggaaaatcagtatgacctttttaaaaacaatggg
+            cttccactcatgattcaagccttaactgaatcgcagaatgaggaactgaacaaagctgcc
+            acatttgtgcttcacaactgcaaaaaaattactgagaaattatctctaagtctaggagaa
+            tatccttttgatgaaaatgaaacacagcaattaaaggacataagtgtgaaggagaataat
+            cttgaagagcactggaggaaagcaaaggaaattctacacagaatagaacagcttgaaaga
+            gaaggaaatgaggaagaaatacaaagagaaaactatcaggataatatttcatctatgaac
+            ataagtattcagaatacatggaaacatctccatgcagatcggattggtcgaggtagcaaa
+            gcagaagatgaggataaaagccattctagacagttacagagttataagtcccatggagtc
+            atgtctaaagcatgtacaaatgatgaccaaatgaagacaccgttaaagagcgcaaatcca
+            gtccatgcttgttacagggagagtgagcaaaataagactttatataaagccaagtcaagc
+            tgcaatcaaaacttacatgaagaaactacttttgaaaagaattttgtttctcaatcaagt
+            gaccatgtttttaaacacccagttcacattgccaaaaatataaagcagcagttaccagta
+            acagatccatttacattatgttcagatataataaataaagaagtagtcagttttctagca
+            actcccagttgttccgaaatgttgacgtataggtgctcaggttgcatagcagtagaaaaa
+            tccctgaatagccgaaactttagcaagctcttgcactcttgcccataccaatgtgatcgt
+            cacaaagtcattgtggaagctgaagacagatataaaagtgaactaaggaaatcacttatc
+            tgtaacaaaaaaattctgctgaccccacgtagaagacaacgactcagtaatgaatctact
+            acccctggaggaataaaaaaaagaagaattcgcaaaaactttactgaagaagaagtaaat
+            taccttttcaatggagttaagaaaatgggaaatcactggaattcaattttgtggtctttc
+            ccctttcagcaaggacggaaggctgtggaccttgctcacaaataccacaagctgaccaaa
+            caccccacgtgtgcagcttcttga
+///

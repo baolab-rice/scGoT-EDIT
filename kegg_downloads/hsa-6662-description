@@ -1,0 +1,69 @@
+ENTRY       6662              CDS       T01001
+SYMBOL      SOX9, CMD1, CMPD1, SRA1, SRXX2, SRXY10
+NAME        (RefSeq) SRY-box transcription factor 9
+ORTHOLOGY   K18435  transcription factor SOX9 (SOX group E)
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04024  cAMP signaling pathway
+DISEASE     H00442  Campomelic dysplasia
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04024 cAMP signaling pathway
+                6662 (SOX9)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                6662 (SOX9)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              beta-Scaffold factors with minor groove contacts
+               HMG SOX
+                6662 (SOX9)
+POSITION    17:72121020..72126416
+MOTIF       Pfam: HMG_box Sox_N HMG_box_2
+DBLINKS     NCBI-GeneID: 6662
+            NCBI-ProteinID: NP_000337
+            OMIM: 608160
+            HGNC: 11204
+            Ensembl: ENSG00000125398
+            Pharos: P48436(Tbio)
+            UniProt: P48436
+STRUCTURE   PDB
+AASEQ       509
+            MNLLDPFMKMTDEQEKGLSGAPSPTMSEDSAGSPCPSGSGSDTENTRPQENTFPKGEPDL
+            KKESEEDKFPVCIREAVSQVLKGYDWTLVPMPVRVNGSSKNKPHVKRPMNAFMVWAQAAR
+            RKLADQYPHLHNAELSKTLGKLWRLLNESEKRPFVEEAERLRVQHKKDHPDYKYQPRRRK
+            SVKNGQAEAEEATEQTHISPNAIFKALQADSPHSSSGMSEVHSPGEHSGQSQGPPTPPTT
+            PKTDVQPGKADLKREGRPLPEGGRQPPIDFRDVDIGELSSDVISNIETFDVNEFDQYLPP
+            NGHPGVPATHGQVTYTGSYGISSTAATPASAGHVWMSKQQAPPPPPQQPPQAPPAPQAPP
+            QPQAAPPQQPAAPPQQPQAHTLTTLSSEPGQSQRTHIKTEQLSPSHYSEQQQHSPQQIAY
+            SPFNLPHYSPSYPPITRSQYDYTDHQNSSSYYSHAAGQGTGLYSTFTYMNPAQRPMYTPI
+            ADTSGVPSIPQTHSPQHWEQPVYTQLTRP
+NTSEQ       1530
+            atgaatctcctggaccccttcatgaagatgaccgacgagcaggagaagggcctgtccggc
+            gcccccagccccaccatgtccgaggactccgcgggctcgccctgcccgtcgggctccggc
+            tcggacaccgagaacacgcggccccaggagaacacgttccccaagggcgagcccgatctg
+            aagaaggagagcgaggaggacaagttccccgtgtgcatccgcgaggcggtcagccaggtg
+            ctcaaaggctacgactggacgctggtgcccatgccggtgcgcgtcaacggctccagcaag
+            aacaagccgcacgtcaagcggcccatgaacgccttcatggtgtgggcgcaggcggcgcgc
+            aggaagctcgcggaccagtacccgcacttgcacaacgccgagctcagcaagacgctgggc
+            aagctctggagacttctgaacgagagcgagaagcggcccttcgtggaggaggcggagcgg
+            ctgcgcgtgcagcacaagaaggaccacccggattacaagtaccagccgcggcggaggaag
+            tcggtgaagaacgggcaggcggaggcagaggaggccacggagcagacgcacatctccccc
+            aacgccatcttcaaggcgctgcaggccgactcgccacactcctcctccggcatgagcgag
+            gtgcactcccccggcgagcactcggggcaatcccagggcccaccgaccccacccaccacc
+            cccaaaaccgacgtgcagccgggcaaggctgacctgaagcgagaggggcgccccttgcca
+            gaggggggcagacagccccctatcgacttccgcgacgtggacatcggcgagctgagcagc
+            gacgtcatctccaacatcgagaccttcgatgtcaacgagtttgaccagtacctgccgccc
+            aacggccacccgggggtgccggccacgcacggccaggtcacctacacgggcagctacggc
+            atcagcagcaccgcggccaccccggcgagcgcgggccacgtgtggatgtccaagcagcag
+            gcgccgccgccacccccgcagcagcccccacaggccccgccggccccgcaggcgcccccg
+            cagccgcaggcggcgcccccacagcagccggcggcacccccgcagcagccacaggcgcac
+            acgctgaccacgctgagcagcgagccgggccagtcccagcgaacgcacatcaagacggag
+            cagctgagccccagccactacagcgagcagcagcagcactcgccccaacagatcgcctac
+            agccccttcaacctcccacactacagcccctcctacccgcccatcacccgctcacagtac
+            gactacaccgaccaccagaactccagctcctactacagccacgcggcaggccagggcacc
+            ggcctctactccaccttcacctacatgaaccccgctcagcgccccatgtacacccccatc
+            gccgacacctctggggtcccttccatcccgcagacccacagcccccagcactgggaacaa
+            cccgtctacacacagctcactcgaccttga
+///

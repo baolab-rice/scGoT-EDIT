@@ -1,0 +1,51 @@
+ENTRY       221391            CDS       T01001
+SYMBOL      OPN5, GPR136, GRP136, PGR12, TMEM13
+NAME        (RefSeq) opsin 5
+ORTHOLOGY   K08385  G0-opsin
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04030 G protein-coupled receptors [BR:hsa04030]
+                221391 (OPN5)
+            G protein-coupled receptors [BR:hsa04030]
+             Rhodopsin family
+              Vision
+               Opsin
+                221391 (OPN5)
+POSITION    6:47782032..47826381
+MOTIF       Pfam: 7tm_1
+DBLINKS     NCBI-GeneID: 221391
+            NCBI-ProteinID: NP_859528
+            OMIM: 609042
+            HGNC: 19992
+            Ensembl: ENSG00000124818
+            Pharos: Q6U736(Tbio)
+            UniProt: Q6U736
+AASEQ       354
+            MALNHTALPQDERLPHYLRDGDPFASKLSWEADLVAGFYLTIIGILSTFGNGYVLYMSSR
+            RKKKLRPAEIMTINLAVCDLGISVVGKPFTIISCFCHRWVFGWIGCRWYGWAGFFFGCGS
+            LITMTAVSLDRYLKICYLSYGVWLKRKHAYICLAAIWAYASFWTTMPLVGLGDYVPEPFG
+            TSCTLDWWLAQASVGGQVFILNILFFCLLLPTAVIVFSYVKIIAKVKSSSKEVAHFDSRI
+            HSSHVLEMKLTKVAMLICAGFLIAWIPYAVVSVWSAFGRPDSIPIQLSVVPTLLAKSAAM
+            YNPIIYQVIDYKFACCQTGGLKATKKKSLEGFRLHTVTTVRKSSAVLEIHEEWE
+NTSEQ       1065
+            atggcgttaaatcacactgccctgcctcaggacgagcgcctgccccattaccttcgagat
+            ggggatccttttgcttccaaactttcttgggaagcggatttagtggctggcttttaccta
+            acaataattgggattctgtccacatttggaaatggatatgtcctttacatgtcttctaga
+            cgaaagaagaagctgagacccgctgaaataatgactatcaatttagcagtctgtgatctg
+            gggatttcagttgtaggcaagccgttcaccatcatctcttgcttttgtcaccgctgggtg
+            tttggctggatcggctgccgctggtatggatgggctggatttttctttggctgtggaagc
+            cttatcaccatgactgctgtcagcctggatcgatatttgaaaatctgctatttatcttat
+            ggggtttggctgaaaagaaagcacgcctacatctgcctggcagccatctgggcctatgct
+            tccttctggaccaccatgcccttggtaggtctgggggactacgtacctgagcccttcgga
+            acctcgtgcaccctggactggtggctggcccaggcctcggtagggggccaggttttcatc
+            ctgaacatcctcttcttctgcctcttgctcccaacggctgtgatcgtgttctcctacgta
+            aagatcattgccaaggttaagtcctcttccaaagaagtagctcatttcgacagtcggatc
+            catagcagccatgtgctggaaatgaaactgacaaaggtagcgatgttgatttgtgctgga
+            ttcctgattgcctggattccttatgcagtggtgtctgtgtggtcagcttttggaaggcca
+            gactccattcccatacagctctctgtggtgccaaccctacttgcaaaatctgcagcgatg
+            tacaatcccatcatttaccaagttattgattacaaatttgcctgttgccaaactggtggt
+            ttgaaagcaaccaagaagaagtctctggaaggcttcaggctgcacaccgtaaccacagtc
+            aggaagtcttctgctgtgctggaaattcatgaagagtgggaataa
+///

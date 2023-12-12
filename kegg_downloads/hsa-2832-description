@@ -1,0 +1,55 @@
+ENTRY       2832              CDS       T01001
+SYMBOL      NPBWR2, GPR8
+NAME        (RefSeq) neuropeptides B and W receptor 2
+ORTHOLOGY   K08377  neuropeptides B/W receptor 2
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04080  Neuroactive ligand-receptor interaction
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09133 Signaling molecules and interaction
+               04080 Neuroactive ligand-receptor interaction
+                2832 (NPBWR2)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04030 G protein-coupled receptors [BR:hsa04030]
+                2832 (NPBWR2)
+            G protein-coupled receptors [BR:hsa04030]
+             Rhodopsin family
+              Peptide
+               Neuropeptide W / neuropeptide B
+                2832 (NPBWR2)
+POSITION    20:complement(64103802..64107565)
+MOTIF       Pfam: 7tm_1 7TM_GPCR_Srsx 7TM_GPCR_Srv 7TM_GPCR_Srw TRIQK 7TM_GPCR_Srx
+DBLINKS     NCBI-GeneID: 2832
+            NCBI-ProteinID: NP_005277
+            OMIM: 600731
+            HGNC: 4530
+            Ensembl: ENSG00000125522
+            Pharos: P48146(Tdark)
+            UniProt: P48146
+AASEQ       333
+            MQAAGHPEPLDSRGSFSLPTMGANVSQDNGTGHNATFSEPLPFLYVLLPAVYSGICAVGL
+            TGNTAVILVILRAPKMKTVTNVFILNLAVADGLFTLVLPVNIAEHLLQYWPFGELLCKLV
+            LAVDHYNIFSSIYFLAVMSVDRYLVVLATVRSRHMPWRTYRGAKVASLCVWLGVTVLVLP
+            FFSFAGVYSNELQVPSCGLSFPWPEQVWFKASRVYTLVLGFVLPVCTICVLYTDLLRRLR
+            AVRLRSGAKALGKARRKVTVLVLVVLAVCLLCWTPFHLASVVALTTDLPQTPLVISMSYV
+            ITSLSYANSCLNPFLYAFLDDNFRKNFRSILRC
+NTSEQ       1002
+            atgcaggccgctgggcacccagagccccttgacagcaggggctccttctccctccccacg
+            atgggtgccaacgtctctcaggacaatggcactggccacaatgccaccttctccgagcca
+            ctgccgttcctctatgtgctcctgcccgccgtgtactccgggatctgtgctgtggggctg
+            actggcaacacggccgtcatccttgtaatcctaagggcgcccaagatgaagacggtgacc
+            aacgtgttcatcctgaacctggccgtcgccgacgggctcttcacgctggtactgcccgtc
+            aacatcgcggagcacctgctgcagtactggcccttcggggagctgctctgcaagctggtg
+            ctggccgtcgaccactacaacatcttctccagcatctacttcctagccgtgatgagcgtg
+            gaccgatacctggtggtgctggccaccgtgaggtcccgccacatgccctggcgcacctac
+            cggggggcgaaggtcgccagcctgtgtgtctggctgggcgtcacggtcctggttctgccc
+            ttcttctctttcgctggcgtctacagcaacgagctgcaggtcccaagctgtgggctgagc
+            ttcccgtggcccgagcaggtctggttcaaggccagccgtgtctacacgttggtcctgggc
+            ttcgtgctgcccgtgtgcaccatctgtgtgctctacacagacctcctgcgcaggctgcgg
+            gccgtgcggctccgctctggagccaaggctctaggcaaggccaggcggaaggtgaccgtc
+            ctggtcctcgtcgtgctggccgtgtgcctcctctgctggacgcccttccacctggcctct
+            gtcgtggccctgaccacggacctgccccagaccccactggtcatcagtatgtcctacgtc
+            atcaccagcctcagctacgccaactcgtgcctgaaccccttcctctacgcctttctagat
+            gacaacttccggaagaacttccgcagcatattgcggtgctga
+///

@@ -1,0 +1,35 @@
+ENTRY       116224            CDS       T01001
+SYMBOL      PABIR1, C9orf42, FAM122A
+NAME        (RefSeq) PP2A Aalpha (PPP2R1A) and B55A (PPP2R2A) interacting phosphatase regulator 1
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    9:68780065..68785566
+DBLINKS     NCBI-GeneID: 116224
+            NCBI-ProteinID: NP_612206
+            OMIM: 617249
+            HGNC: 23490
+            Ensembl: ENSG00000187866
+            Pharos: Q96E09(Tdark)
+            UniProt: Q96E09 B3KX07
+AASEQ       287
+            MAQEKMELDLELPPGTGGSPAEGGGSGGGGGLRRSNSAPLIHGLSDTSPVFQAEAPSARR
+            NSTTFPSRHGLLLPASPVRMHSSRLHQIKQEEGMDLINRETVHEREVQTAMQISHSWEES
+            FSLSDNDVEKSASPKRIDFIPVSPAPSPTRGIGKQCFSPSLQSFVSSNGLPPSPIPSPTT
+            RFTTRRSQSPINCIRPSVLGPLKRKCEMETEYQPKRFFQGITNMLSSDVAQLSDPGVCVS
+            SDTLDGNSSSAGSSCNSPAKVSTTTDSPVSPAQAASPFIPLDELSSK
+NTSEQ       864
+            atggctcaggagaagatggagctagacctggagctgcctccgggtacgggcgggagcccg
+            gcggagggcggtggcagcggcggcggcgggggcctcaggaggtctaacagcgcccccctg
+            atccacggcctcagtgacacttcgccggtgttccaggccgaggcgccgagcgccaggcgg
+            aacagcacaacgttcccgagccgccacggcctgctgctgccggcctcccctgtccgcatg
+            cacagcagccgcttgcaccagatcaaacaagaagagggcatggacttgatcaaccgagag
+            acggtccacgaacgggaggtgcagaccgcaatgcagataagccactcctgggaggaaagt
+            ttcagcctgagtgacaacgacgtggagaaatccgcctcccccaagcgcatcgatttcatt
+            cctgtgtcaccagcaccgtcacccactcggggaattgggaagcagtgtttttcgccatcc
+            ttgcaaagttttgtaagtagcaacggattgcctccaagccctattcccagcccaacgacc
+            cgatttaccacccggagaagccagagccccatcaattgcattagaccaagtgttcttgga
+            ccattgaaaagaaaatgtgaaatggaaactgaatatcagccaaagagatttttccagggc
+            atcaccaacatgctttcttctgacgttgcacagctgtcagatcctggtgtgtgtgtatct
+            tcggatacccttgatggaaacagcagcagtgccggatcttcttgtaactcaccagcgaaa
+            gtcagcactaccaccgactctcctgtgtcacctgcccaagcggcttctccatttattcca
+            ctagatgaactttcgtctaagtga
+///

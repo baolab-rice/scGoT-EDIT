@@ -1,0 +1,63 @@
+ENTRY       80115             CDS       T01001
+SYMBOL      BAIAP2L2
+NAME        (RefSeq) BAR/IMD domain containing adaptor protein 2 like 2
+ORTHOLOGY   K23645  BAI1-associated protein 2-like protein 2
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                80115 (BAIAP2L2)
+            Membrane trafficking [BR:hsa04131]
+             Endocytosis
+              Bin/Amphiphysin/Rvs (BAR) family proteins
+               I-BAR proteins
+                80115 (BAIAP2L2)
+POSITION    22:complement(38084900..38110967)
+MOTIF       Pfam: IMD SH3_9 SH3_2 BAR_3 SH3_1 DUF5685 Serine_rich Prominin
+DBLINKS     NCBI-GeneID: 80115
+            NCBI-ProteinID: NP_079321
+            OMIM: 617536
+            HGNC: 26203
+            Ensembl: ENSG00000128298
+            Pharos: Q6UXY1(Tdark)
+            UniProt: Q6UXY1
+AASEQ       529
+            MAPEMDQFYRSTMAIYKSIMEQFNPALENLVYLGNNYLRAFHALSEAAEVYFSAIQKIGE
+            RALQSPTSQILGEILVQMSDTQRHLNSDLEVVVQTFHGGLLQHMEKNTKLDMQFIKDSRQ
+            HYELEYRHRAANLEKCMSELWRMERKRDKNVREMKESVNRLHAQMQAFVSESQRAAELEE
+            KRRYRFLAEKHLLLSNTFLQFFGRARGMLQNRVLLWKEQSEASRSPSRAHSPGLLGPALG
+            PPYPSGRLTPTCLDMPPRPLGEFSSPRSRHGSGSYGTEPDARPASQLEPDRRSLPRTPSA
+            SSLYSGSAQSSRSNSFGERPGGGGGARRVRALVSHSEGANHTLLRFSAGDVVEVLVPEAQ
+            NGWLYGKLEGSSASGWFPEAYVKALEEGPVNPMTPVTPMTSMTSMSPMTPMNPGNELPSR
+            SYPLRGSHSLDDLLDRPGNSIAPSEYWDGQSRSRTPSRVPSRAPSPAPPPLPSSRRSSMG
+            STAVATDVKKLMSSEQYPPQELFPRGTNPFATVKLRPTITNDRSAPLIR
+NTSEQ       1590
+            atggcccccgagatggaccagttctacaggtccaccatggccatctacaagagcatcatg
+            gagcagtttaaccccgccctggagaacctggtgtacctgggcaacaactacctgcgtgcc
+            ttccacgctctgtccgaggcggccgaggtctacttcagtgccatccagaagattggggag
+            cgtgccctgcagagccccacctcacagattctgggggagatcttggtgcagatgtctgac
+            acccagcggcacttgaactctgacctggaggtggtggtgcagacattccatggaggcctg
+            ctgcagcacatggagaagaacaccaagctggacatgcagttcatcaaagacagccgccag
+            cactatgagctcgagtaccgccaccgagcggccaacctggagaagtgcatgtctgagctg
+            tggcgcatggagcgcaagagagacaagaacgtgcgggagatgaaggagagtgtgaaccgg
+            ctgcacgcacagatgcaggccttcgtgtctgagagtcagcgggcggctgaattggaagag
+            aagcggcgctatcgcttcctagcagagaagcacctgctactttccaacaccttcctgcag
+            ttcttcggccgggcccgggggatgctccagaaccgcgtgctgctgtggaaggagcagtct
+            gaggccagccgcagcccgtcgcgcgcccactcccccggcctgctgggccccgcgctgggg
+            ccgccctacccctcgggccgcctgacgcccacctgcctggacatgcccccgaggcccctg
+            ggagagttcagctccccccgcagccggcacggctccggctcctacggcaccgagcccgac
+            gcgaggcccgcgtcccagctagagccagaccgtcgctccctgccccgcacgccgtcggcc
+            tcctcgctctacagcggcagcgcccaaagctcgcgctccaactcctttggcgagcgcccg
+            ggcggcggcgggggcgccaggagagtccgcgccctggtctcccactcggagggcgccaac
+            cacacgctgctgcgcttctccgctggggacgtggtggaggtgttggtgcccgaggcccag
+            aacggctggctctacggcaagctggagggctcgtccgcgagcggttggttccccgaggcg
+            tacgtgaaggctctggaggaggggcccgtgaatcccatgacccccgtgacccccatgacc
+            tccatgacctccatgtcccccatgacacccatgaaccccgggaacgagctgccttccagg
+            tcctacccactccggggcagccacagcctcgatgacctcctggaccggccgggcaactcc
+            atagcaccctcggagtactgggatggccagtcccgctcccgcaccccaagccgggtgcca
+            agccgtgcccccagccctgcacctccacccttgcccagcagccgccgcagcagcatgggc
+            agcacagcagttgccactgacgtcaagaaactgatgtcctcagagcagtacccaccacag
+            gagctcttcccgaggggcacaaatccttttgccactgtcaagcttcgtcccaccatcacc
+            aatgaccgctcagcacccctcatccgctga
+///

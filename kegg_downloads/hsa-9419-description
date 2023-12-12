@@ -1,0 +1,37 @@
+ENTRY       9419              CDS       T01001
+SYMBOL      CRIPT, HSPC139, SSMDF
+NAME        (RefSeq) CXXC repeat containing interactor of PDZ3 domain
+ORTHOLOGY   K24826  cysteine-rich PDZ-binding protein
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H02481  Syndromic disorder with short stature
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03041 Spliceosome [BR:hsa03041]
+                9419 (CRIPT)
+            Spliceosome [BR:hsa03041]
+             Other splicing related proteins
+              Minor spliceosome components
+               Minor spliceosome associated proteins
+                9419 (CRIPT)
+POSITION    2:46617215..46630176
+MOTIF       Pfam: Cript DZR_2 DUF2039 Rhodanese_C PLATZ
+DBLINKS     NCBI-GeneID: 9419
+            NCBI-ProteinID: NP_054890
+            OMIM: 604594
+            HGNC: 14312
+            Ensembl: ENSG00000119878
+            Pharos: Q9P021(Tbio)
+            UniProt: Q9P021
+STRUCTURE   PDB
+AASEQ       101
+            MVCEKCEKKLGTVITPDTWKDGARNTTESGGRKLNENKALTSKKARFDPYGKNKFSTCRI
+            CKSSVHQPGSHYCQGCAYKKGICAMCGKKVLDTKNYKQTSV
+NTSEQ       306
+            atggtgtgcgaaaaatgtgaaaagaaacttggtactgttatcactccagatacatggaaa
+            gatggtgctaggaataccacagaaagtggtggaagaaagctgaatgaaaataaagctttg
+            acttcaaaaaaagcaagatttgatccatatggaaagaataagttctccacttgtagaatt
+            tgtaaaagttctgtgcaccaaccaggttctcattactgccagggctgtgcctacaaaaaa
+            ggcatctgtgcgatgtgtggaaaaaaggttttggataccaaaaactacaagcaaacatct
+            gtctag
+///

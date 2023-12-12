@@ -1,0 +1,52 @@
+ENTRY       6886              CDS       T01001
+SYMBOL      TAL1, SCL, TCL5, bHLHa17, tal-1
+NAME        (RefSeq) TAL bHLH transcription factor 1, erythroid differentiation factor
+ORTHOLOGY   K09068  T-cell acute lymphocytic leukemia protein
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00002  T-cell acute lymphoblastic leukemia
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                6886 (TAL1)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Basic helix-loop-helix (bHLH)
+               Tal/Twist/Atonal/Hen, Lymphoid factors
+                6886 (TAL1)
+POSITION    1:complement(47216290..47232335)
+MOTIF       Pfam: HLH COE1_HLH SelK_SelG
+DBLINKS     NCBI-GeneID: 6886
+            NCBI-ProteinID: NP_001274276
+            OMIM: 187040
+            HGNC: 11556
+            Ensembl: ENSG00000162367
+            Pharos: P17542(Tbio)
+            UniProt: P17542 Q16509
+STRUCTURE   PDB
+AASEQ       331
+            MTERPPSEAARSDPQLEGRDAAEASMAPPHLVLLNGVAKETSRAAAAEPPVIELGARGGP
+            GGGPAGGGGAARDLKGRDAATAEARHRVPTTELCRPPGPAPAPAPASVTAELPGDGRMVQ
+            LSPPALAAPAAPGRALLYSLSQPLASLGSGFFGEPDAFPMFTTNNRVKRRPSPYEMEITD
+            GPHTKVVRRIFTNSRERWRQQNVNGAFAELRKLIPTHPPDKKLSKNEILRLAMKYINFLA
+            KLLNDQEEEGTQRAKTGKDPVVGAGGGGGGGGGGAPPDDLLQDVLSPNSSCGSSLDGAAS
+            PDSYTEEPAPKHTARSLHPAMLPAADGAGPR
+NTSEQ       996
+            atgaccgagcggccgccgagcgaggcggctcgcagtgacccccagctagagggacgggac
+            gcggccgaggccagcatggcccccccgcacctggtcctgctgaacggcgtcgccaaggag
+            acgagccgcgcggccgcagcggagcccccagtcatcgaactgggcgcgcgcggaggcccg
+            gggggcggccctgccggtgggggcggcgccgcgagagacttaaagggccgcgacgcggcg
+            acggccgaagcgcgccatcgggtgcccaccaccgagctgtgcagacctcccgggcccgcc
+            ccggcccccgcgcccgcctcggttacagcggagctgcccggcgacggccgcatggtgcag
+            ctgagtcctcccgcgctggctgcccccgccgcccccggccgcgcgctgctctacagcctc
+            agccagccgctggcctctctcggcagcgggttctttggggagccggatgccttccctatg
+            ttcaccaccaacaatcgagtgaagaggagaccttccccctatgagatggagattactgat
+            ggtccccacaccaaagttgtgcggcgtatcttcaccaacagccgggagcgatggcggcag
+            cagaatgtgaacggggcctttgccgagctccgcaagctgatccccacacatcccccggac
+            aagaagctcagcaagaatgagatcctccgcctggccatgaagtatatcaacttcttggcc
+            aagctgctcaatgaccaggaggaggagggcacccagcgggccaagactggcaaggaccct
+            gtggtgggggctggtgggggtggaggtgggggagggggcggcgcgcccccagatgacctc
+            ctgcaagacgtgctttcccccaactccagctgcggcagctccctggatggggcagccagc
+            ccggacagctacacggaggagcccgcgcccaagcacacggcccgcagcctccatcctgcc
+            atgctgcctgccgccgatggagccggccctcggtga
+///

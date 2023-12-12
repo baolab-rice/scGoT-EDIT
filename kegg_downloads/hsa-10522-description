@@ -1,0 +1,76 @@
+ENTRY       10522             CDS       T01001
+SYMBOL      DEAF1, MRD24, NEDHELS, NUDR, SPN, VSVS, ZMYND5
+NAME        (RefSeq) DEAF1 transcription factor
+ORTHOLOGY   K23041  deformed epidermal autoregulatory factor 1
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00773  Autosomal dominant intellectual developmental disorder
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                10522 (DEAF1)
+               03019 Messenger RNA biogenesis [BR:hsa03019]
+                10522 (DEAF1)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              beta-Scaffold factors with minor groove contacts
+               SAND domain-containing proteins
+                10522 (DEAF1)
+            Messenger RNA biogenesis [BR:hsa03019]
+             Eukaryotic type
+              mRNA surveillance and transport factors
+               Transport factors
+                eIF4F and regulatory proteins
+                 10522 (DEAF1)
+POSITION    11:complement(644220..707083)
+MOTIF       Pfam: SAND zf-MYND
+DBLINKS     NCBI-GeneID: 10522
+            NCBI-ProteinID: NP_066288
+            OMIM: 602635
+            HGNC: 14677
+            Ensembl: ENSG00000177030
+            Pharos: O75398(Tbio)
+            UniProt: O75398
+STRUCTURE   PDB
+AASEQ       565
+            MEDSDSAAKQLGLAEAAAVAAAAAVAAAAAAAAGGEAEEPVLSRDEDSEEDADSEAERET
+            PRVTAVAVMAAEPGHMDMGAEALPGPDEAAAAAAFAEVTTVTVANVGAAADNVFTTSVAN
+            AASISGHVLSGRTALQIGDSLNTEKATLIVVHTDGSIVETTGLKGPAAPLTPGPQSPPTP
+            LAPGQEKGGTKYNWDPSVYDSELPVRCRNISGTLYKNRLGSGGRGRCIKQGENWYSPTEF
+            EAMAGRASSKDWKRSIRYAGRPLQCLIQDGILNPHAASCTCAACCDDMTLSGPVRLFVPY
+            KRRKKENELPTTPVKKDSPKNITLLPATAATTFTVTPSGQITTSGALTFDRASTVEATAV
+            ISESPAQGDVFAGATVQEASVQPPCRASHPEPHYPGYQDSCQIAPFPEAALPTSHPKIVL
+            TSLPALAVPPPTPTKAAPPALVNGLELSEPRSWLYLEEMVNSLLNTAQQLKTLFEQAKHA
+            STYREAATNQAKIHADAERKEQSCVNCGREAMSECTGCHKVNYCSTFCQRKDWKDHQHIC
+            GQSAAVTVQADEVHVAESVMEKVTV
+NTSEQ       1698
+            atggaggactcggactcggcggcaaagcagctgggcctggctgaggcggcggcggtggcg
+            gccgcggccgctgtggcggcggcggccgcggccgcggcaggaggcgaggcggaggagccg
+            gtgctgagcagggacgaggactcggaggaggacgcagactcggaggcggagcgggagacg
+            ccgcgggtcacggcagtggcggtgatggcggcggagcccgggcacatggacatgggcgcc
+            gaggccctgcccggccccgacgaggccgccgctgccgcagccttcgcagaggtgaccaca
+            gtgacagtggccaacgtgggggctgctgcagacaatgtcttcaccacgtctgtggcgaac
+            gcggcatccatctcaggacatgttctgtctggtaggacggcccttcagatcggggacagc
+            ctgaacaccgaaaaagcgacactgattgtcgtccacacagatgggagcatcgtggagacc
+            accgggctgaaaggcccggcagctcccctcaccccaggtcctcagtctcctccaacccct
+            ctggctcccggccaagaaaaaggtggaactaaatacaactgggacccttctgtgtacgac
+            agtgagctgcccgtacggtgccggaacatcagcggcactctgtacaagaacaggctcggc
+            tcaggcggccggggacggtgcatcaagcagggggagaactggtacagtcccaccgagttt
+            gaggccatggcaggaagagccagcagtaaggactggaaaagaagcattcgctacgcgggc
+            cgacccttgcagtgcctcatccaggatgggatcttaaaccctcacgctgcctcttgcacc
+            tgtgctgcctgctgcgacgacatgaccttaagtggcccagtcaggctttttgtgccttac
+            aaaaggcgcaagaaggagaatgaactgcccacaactcccgtgaagaaggactcccccaag
+            aacatcacattgcttccagccaccgcggctaccaccttcaccgtgaccccctcgggacag
+            atcacgacctcgggggcactgacctttgaccgagcgtccacggtagaggccactgctgtc
+            atatcagagagtccggcccagggcgacgtcttcgcaggggccacagtccaagaggccagc
+            gtgcagcccccatgcagggccagccaccctgagcctcactaccccggctatcaggacagc
+            tgccagatcgcaccgtttccagaagctgcgttgccaacgtcacatcccaaaatagtgttg
+            acatccctgcctgcgctggcggtcccacccccgactcccaccaaagcggcacctcccgcg
+            ttggtcaatgggctggagctgtcagagccgcggagctggctgtacctagaagagatggtc
+            aactccttgctcaacacagcgcagcagctgaagacgctgtttgagcaagccaagcatgcc
+            agcacctaccgagaagctgccacaaaccaggccaagatccacgctgacgcagagcggaag
+            gagcagtcctgcgttaactgcggccgggaggctatgagcgagtgcaccggctgccacaag
+            gtcaactactgctccaccttctgccaacgcaaggactggaaggatcaccagcacatatgc
+            ggccagtcagcagctgtcaccgtccaggcagacgaagtccacgtggctgaaagcgtgatg
+            gagaaggtgaccgtgtga
+///

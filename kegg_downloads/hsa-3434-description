@@ -1,0 +1,56 @@
+ENTRY       3434              CDS       T01001
+SYMBOL      IFIT1, C56, G10P1, IFI-56, IFI-56K, IFI56, IFIT-1, IFNAI1, ISG56, P56, RNM561
+NAME        (RefSeq) interferon induced protein with tetratricopeptide repeats 1
+ORTHOLOGY   K14217  interferon-induced protein with tetratricopeptide repeats 1
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa05160  Hepatitis C
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09172 Infectious disease: viral
+               05160 Hepatitis C
+                3434 (IFIT1)
+POSITION    10:89392623..89406487
+MOTIF       Pfam: TPR_2 TPR_12 TPR_8 TPR_19 TPR_1 TPR_14 TPR_11 TPR_7 TPR_17 TPR_16 TPR_10 ANAPC3 TPR_15 TPR_MalT TPR-S NatA_aux_su Sec16_C ANAPC5 DUF4268 DUF4919 Fis1_TPR_C
+DBLINKS     NCBI-GeneID: 3434
+            NCBI-ProteinID: NP_001539
+            OMIM: 147690
+            HGNC: 5407
+            Ensembl: ENSG00000185745
+            Pharos: P09914(Tbio)
+            UniProt: P09914
+STRUCTURE   PDB
+AASEQ       478
+            MSTNGDDHQVKDSLEQLRCHFTWELSIDDDEMPDLENRVLDQIEFLDTKYSVGIHNLLAY
+            VKHLKGQNEEALKSLKEAENLMQEEHDNQANVRSLVTWGNFAWMYYHMGRLAEAQTYLDK
+            VENICKKLSNPFRYRMECPEIDCEEGWALLKCGGKNYERAKACFEKVLEVDPENPESSAG
+            YAISAYRLDGFKLATKNHKPFSLLPLRQAVRLNPDNGYIKVLLALKLQDEGQEAEGEKYI
+            EEALANMSSQTYVFRYAAKFYRRKGSVDKALELLKKALQETPTSVLLHHQIGLCYKAQMI
+            QIKEATKGQPRGQNREKLDKMIRSAIFHFESAVEKKPTFEVAHLDLARMYIEAGNHRKAE
+            ENFQKLLCMKPVVEETMQDIHFHYGRFQEFQKKSDVNAIIHYLKAIKIEQASLTRDKSIN
+            SLKKLVLRKLRRKALDLESLSLLGFVYKLEGNMNEALEYYERALRLAADFENSVRQGP
+NTSEQ       1437
+            atgagtacaaatggtgatgatcatcaggtcaaggatagtctggagcaattgagatgtcac
+            tttacatgggagttatccattgatgacgatgaaatgcctgatttagaaaacagagtcttg
+            gatcagattgaattcctagacaccaaatacagtgtgggaatacacaacctactagcctat
+            gtgaaacacctgaaaggccagaatgaggaagccctgaagagcttaaaagaagctgaaaac
+            ttaatgcaggaagaacatgacaaccaagcaaatgtgaggagtctggtgacctggggcaac
+            tttgcctggatgtattaccacatgggcagactggcagaagcccagacttacctggacaag
+            gtggagaacatttgcaagaagctttcaaatcccttccgctatagaatggagtgtccagaa
+            atagactgtgaggaaggatgggccttgctgaagtgtggaggaaaaaattatgaacgggcc
+            aaggcctgctttgaaaaggtgcttgaagtggaccctgaaaaccctgaatccagcgctggg
+            tatgcgatctctgcctatcgcctggatggctttaaattagccacaaaaaatcacaagcca
+            ttttctttgcttcccctaaggcaggctgtccgcttaaatccagacaatggatatattaag
+            gttctccttgccctgaagcttcaggatgaaggacaggaagctgaaggagaaaagtacatt
+            gaagaagctctagccaacatgtcctcacagacctatgtctttcgatatgcagccaagttt
+            taccgaagaaaaggctctgtggataaagctcttgagttattaaaaaaggccttgcaggaa
+            acacccacttctgtcttactgcatcaccagatagggctttgctacaaggcacaaatgatc
+            caaatcaaggaggctacaaaagggcagcctagagggcagaacagagaaaagctagacaaa
+            atgataagatcagccatatttcattttgaatctgcagtggaaaaaaagcccacatttgag
+            gtggctcatctagacctggcaagaatgtatatagaagcaggcaatcacagaaaagctgaa
+            gagaattttcaaaaattgttatgcatgaaaccagtggtagaagaaacaatgcaagacata
+            catttccactatggtcggtttcaggaatttcaaaagaaatctgacgtcaatgcaattatc
+            cattatttaaaagctataaaaatagaacaggcatcattaacaagggataaaagtatcaat
+            tctttgaagaaattggttttaaggaaacttcggagaaaggcattagatctggaaagcttg
+            agcctccttgggttcgtctacaaattggaaggaaatatgaatgaagccctggagtactat
+            gagcgggccctgagactggctgctgactttgagaactctgtgagacaaggtccttag
+///

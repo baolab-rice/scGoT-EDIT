@@ -1,0 +1,52 @@
+ENTRY       8838              CDS       T01001
+SYMBOL      CCN6, LIBC, PPAC, PPD, PPRD, WISP-3, WISP3
+NAME        (RefSeq) cellular communication network factor 6
+ORTHOLOGY   K23090  CCN family member 6
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00758  Progressive pseudorheumatoid dysplasia
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                8838 (CCN6)
+            Membrane trafficking [BR:hsa04131]
+             Endocytosis
+              Others
+               Insulin-like growth factor-binding proteins
+                8838 (CCN6)
+POSITION    6:112052813..112069686
+MOTIF       Pfam: TSP1_CCN IGFBP Cys_knot VWC
+DBLINKS     NCBI-GeneID: 8838
+            NCBI-ProteinID: NP_003871
+            OMIM: 603400
+            HGNC: 12771
+            Ensembl: ENSG00000112761
+            Pharos: O95389(Tbio)
+            UniProt: O95389 A0A384NYW3 I6L968
+AASEQ       354
+            MQGLLFSTLLLAGLAQFCCRVQGTGPLDTTPEGRPGEVSDAPQRKQFCHWPCKCPQQKPR
+            CPPGVSLVRDGCGCCKICAKQPGEICNEADLCDPHKGLYCDYSVDRPRYETGVCAYLVAV
+            GCEFNQVHYHNGQVFQPNPLFSCLCVSGAIGCTPLFIPKLAGSHCSGAKGGKKSDQSNCS
+            LEPLLQQLSTSYKTMPAYRNLPLIWKKKCLVQATKWTPCSRTCGMGISNRVTNENSNCEM
+            RKEKRLCYIQPCDSNILKTIKIPKGKTCQPTFQLSKAEKFVFSGCSSTQSYKPTFCGICL
+            DKRCCIPNKSKMITIQFDCPNEGSFKWKMLWITSCVCQRNCREPGDIFSELKIL
+NTSEQ       1065
+            atgcaggggctcctcttctccactcttctgcttgctggcctggcacagttctgctgcagg
+            gtacagggcactggaccattagatacaacacctgaaggaaggcctggagaagtgtcagat
+            gcacctcagcgtaaacagttttgtcactggccctgcaaatgccctcagcagaagccccgt
+            tgccctcctggagtgagcctggtgagagatggctgtggatgctgtaaaatctgtgccaag
+            caaccaggggaaatctgcaatgaagctgacctctgtgacccacacaaagggctgtattgt
+            gactactcagtagacaggcctaggtacgagactggagtgtgtgcataccttgtagctgtt
+            gggtgcgagttcaaccaggtacattatcataatggccaagtgtttcagcccaaccccttg
+            ttcagctgcctctgtgtgagtggggccattggatgcacacctctgttcataccaaagctg
+            gctggcagtcactgctctggagctaaaggtggaaagaagtctgatcagtcaaactgtagc
+            ctggaaccattactacagcagctttcaacaagctacaaaacaatgccagcttatagaaat
+            ctcccacttatttggaaaaaaaaatgtcttgtgcaagcaacaaaatggactccctgctcc
+            agaacatgtgggatgggaatatctaacagggtgaccaatgaaaacagcaactgtgaaatg
+            agaaaagagaaaagactgtgttacattcagccttgcgacagcaatatattaaagacaata
+            aagattcccaaaggaaaaacatgccaacctactttccaactctccaaagctgaaaaattt
+            gtcttttctggatgctcaagtactcagagttacaaacccactttttgtggaatatgcttg
+            gataagagatgctgtatccctaataagtctaaaatgattactattcaatttgattgccca
+            aatgaggggtcatttaaatggaagatgctgtggattacatcttgtgtgtgtcagagaaac
+            tgcagagaacctggagatatattttctgagctcaagattctgtaa
+///

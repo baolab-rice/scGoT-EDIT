@@ -1,0 +1,36 @@
+ENTRY       283869            CDS       T01001
+SYMBOL      NPW, L8, L8C, PPL8, PPNPW
+NAME        (RefSeq) neuropeptide W
+ORTHOLOGY   K23141  neuropeptide W
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04080  Neuroactive ligand-receptor interaction
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09133 Signaling molecules and interaction
+               04080 Neuroactive ligand-receptor interaction
+                283869 (NPW)
+POSITION    16:2019785..2020755
+MOTIF       Pfam: NPBW
+DBLINKS     NCBI-GeneID: 283869
+            NCBI-ProteinID: NP_001092926
+            OMIM: 607997
+            HGNC: 30509
+            Ensembl: ENSG00000183971
+            Pharos: Q8N729(Tbio)
+            CPD: C16032 C16033
+            UniProt: Q8N729
+AASEQ       165
+            MAWRPGERGAPASRPRLALLLLLLLLPLPSGAWYKHVASPRYHTVGRAAGLLMGLRRSPY
+            LWRRALRAAAGPLARDTLSPEPAAREAPLLLPSWVQELWETRRRSSQAGIPVRAPRSPRA
+            PEPALEPESLDFSGAGQRLRRDVSRPAVDPAANRLGLPCLAPGPF
+NTSEQ       498
+            ctggcgtggcgcccaggggagcggggggctcccgcgagccggccgcggctggcactgctg
+            ctgcttctgctcctgctgccgctgccctccggcgcgtggtacaagcacgtggcgagtccc
+            cgctaccacacggtgggccgcgccgctggcctgctcatggggctgcgtcgctcaccctat
+            ctgtggcgccgcgcgctgcgcgcggccgccgggcccctggccagggacaccctctccccc
+            gaacccgcagcccgcgaggctcctctcctgctgccctcgtgggttcaggagctgtgggag
+            acgcgacgcaggagctcccaggcagggatccccgtccgtgcgccccggagcccgcgcgcc
+            ccagagcctgcgctggaaccggagtccctggacttcagcggagctggccagagacttcgg
+            agagacgtctcccgcccagcggtggaccccgcagcaaaccgccttggcctgccctgcctg
+            gcccccggaccgttctga
+///

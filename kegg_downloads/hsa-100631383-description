@@ -1,0 +1,39 @@
+ENTRY       100631383         CDS       T01001
+SYMBOL      FAM47E-STBD1, FAM47E
+NAME        (RefSeq) FAM47E-STBD1 readthrough
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    4:76251721..76311130
+MOTIF       Pfam: FAM47
+DBLINKS     NCBI-GeneID: 100631383
+            NCBI-ProteinID: NP_001229868
+            HGNC: 44667
+            Ensembl: ENSG00000272414
+            Pharos: Q6ZV65(Tdark)
+            UniProt: Q6ZV65
+AASEQ       351
+            MADRRRRLRPGTLAPVREGVNCRSRCFTKHKNGLKFPTSLHSRQLVFPRKGLDDFRKGCP
+            PCTGLVTQVPVEGFLPQIYHRAPQLAPKKRQIKLLKEADVLSKLSPAQQARKAFLEDVEA
+            HLTPHPLALYLNLEEAMPIELLSKVLEVLDPDRKLEDTWAYCQDTRKGMKEPTKLLKKHS
+            TQVYLGPSKKTSVSNAGQWLYEEKPHKMDLLHENGPRPGLHENGISDIDEEFILKQFDID
+            YETKPSHDALHTMKLNQVPLELKRSVGLSKLQETEFFQKLGYERKLQKPQNPYKPKWVKM
+            RYGAWYLNPKLWKKQRVDEPLVDPEVSHKAQEENFKKELQEQSIFKKAMDI
+NTSEQ       1056
+            atggcggaccgcaggcggcggctccggccggggacgttggccccggtgcgcgagggcgtg
+            aactgcaggtccagatgtttcacaaagcacaagaacgggctgaagttccccacctctctg
+            cacagccggcagttggtatttccaagaaaggggctggacgacttcaggaagggctgcccg
+            ccttgcactggtctggtgactcaggtccctgtggagggctttctgccccagatttatcac
+            agagctccccaactggccccaaagaagaggcagatcaagctgctcaaggaagcagacgtg
+            ctttccaagctctcgccagcccagcaggctcggaaggcattcctggaggacgtggaggcc
+            cacctgaccccacatcccttagcgctctacctgaatctggaagaagctatgcccatagag
+            ctcttatcaaaggtgctggaagtgcttgatcctgaccggaagctggaggacacatgggct
+            tattgtcaggacaccaggaaaggaatgaaggaacccacgaagcttttaaaaaaacattct
+            acccaagtctacctgggaccttccaagaagacgtctgtgtcaaacgcaggccaatggctt
+            tatgaagaaaagccacataaaatggatttgctccatgaaaatggtcctcgtcctggtctt
+            catgaaaatggaatttcggacatcgatgaagagttcatcttgaaacagtttgacattgac
+            tatgagaccaaaccaagccatgatgcgctccacacgatgaagctaaatcaggttcctctg
+            gagctaaagcgtagtgtggggctcagtaaactgcaggagacagagttcttccagaaacta
+            ggctatgagaggaaactccagaaaccacagaatccttataagccaaagtgggtgaagatg
+            aggtatggagcatggtatttgaaccccaagttgtggaaaaagcaaagagtagacgagcct
+            ctggttgaccctgaggtctcacataaggctcaagaggagaattttaaaaaggagctgcag
+            gaacagagcatcttcaagaaagcaatggacatttga
+///

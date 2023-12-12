@@ -1,0 +1,68 @@
+ENTRY       3652              CDS       T01001
+SYMBOL      IPP, KLHL27
+NAME        (RefSeq) intracisternal A particle-promoted polypeptide
+ORTHOLOGY   K13956  actin-binding protein IPP
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04121 Ubiquitin system [BR:hsa04121]
+                3652 (IPP)
+            Ubiquitin system [BR:hsa04121]
+             Ubiquitin ligases (E3)
+              Multi subunit Ring-finger type E3
+               Cul3 complex
+                Adoptor and target recognizing subunit (BTB)
+                 3652 (IPP)
+POSITION    1:complement(45694324..45750653)
+MOTIF       Pfam: Kelch_1 Kelch_6 BTB BACK Kelch_4 Kelch_3 Kelch_2 Kelch_5 SANBR_BTB
+DBLINKS     NCBI-GeneID: 3652
+            NCBI-ProteinID: NP_005888
+            OMIM: 147485
+            HGNC: 6108
+            Ensembl: ENSG00000197429
+            Pharos: Q9Y573(Tdark)
+            UniProt: Q9Y573
+AASEQ       584
+            MANEDCPKAADSPFSSDKHAQLILAQINKMRNGQHFCDVQLQVGQESFKAHRLVLAASSP
+            YFAALFTGGMKESSKDVVPILGIEAGIFQILLDFIYTGIVNIGVNNVQELIIAADMLQLT
+            EVVHLCCEFLKGQIDPLNCIGIFQFSEQIACHDLLEFSENYIHVHFLEVHSGEEFLALTK
+            DQLIKILRSEELSIEDEYQVFLAAMQWILKDLGKRRKHVVEVLDPIRFPLLPPQRLLKYI
+            EGVSDFNLRVALQTLLKEYCEVCKSPKENKFCSFLQTSKVRPRKKARKYLYAVGGYTRLQ
+            GGRWSDSRALSCVERFDTFSQYWTTVSSLHQARSGLGVTVLGGMVYAIGGEKDSMIFDCT
+            ECYDPVTKQWTTVASMNHPRCGLGVCVCYGAIYALGGWVGAEIGNTIERFDPDENKWEVV
+            GNMAVSRYYFGCCEMQGLIYVIGGISNEGIELRSFEVYDPLSKRWSPLPPMGTRRAYLGV
+            AALNDCIYSVGGWNETQDALHTVEKYSFEEEKWVEVASMKVPRAGMCVVAVNGLLYVSGG
+            RSSSHDFLAPGTLDSVEVYNPHSDTWTEIGNMITSRCEGGVAVL
+NTSEQ       1755
+            atggctaatgaggactgtcccaaggctgctgatagtcctttttcatcagataaacatgcc
+            caactcatcttggcccaaatcaataagatgagaaatggacagcatttctgtgatgtgcag
+            ctgcaagttggacaggaaagttttaaagctcatcggctggttttggctgccagcagtcct
+            tactttgcagctttgttcactggaggaatgaaagagtcctcaaaagatgttgtaccgatt
+            ctaggaattgaagcaggaatctttcagatacttctagatttcatttacacaggtatagtg
+            aacataggtgtgaataatgtccaggagttgattattgcagcagacatgctacagttgact
+            gaagttgttcatctttgctgtgaatttctgaaaggacaaattgatccactgaactgcatt
+            ggaatttttcagttctctgagcaaattgcctgccatgatctcttggaattctcagaaaac
+            tacattcatgtccatttcttggaggttcatagtggagaagagttcctggcacttacgaaa
+            gatcagctgatcaaaattttgcgaagtgaagagcttagcattgaggatgaataccaggtc
+            ttcttagctgcaatgcaatggattctgaaagatttgggaaaaagaagaaaacatgtggtg
+            gaagtgctagacccaattcgattccctttattacctcctcagagacttttaaagtatata
+            gaaggagtatccgattttaatcttcgtgttgcattgcaaacacttctgaaagagtactgt
+            gaagtatgcaaatctcccaaagagaacaagttttgtagttttctgcagacatctaaggtt
+            cgacctcggaagaaagcaagaaagtacctgtatgcagtaggtggatatactcggttgcag
+            gggggtcgctggagtgatagcagagccctcagctgtgtagaacgttttgacacctttagc
+            cagtactggaccactgtgtcttcacttcatcaggctcgaagtgggctgggagtaacagtt
+            ctgggagggatggtctacgctattggaggtgaaaaggattcaatgatttttgattgtact
+            gaatgctatgatccagttactaaacagtggacaactgtagcttcgatgaatcatccccgc
+            tgcggcttaggagtgtgtgtgtgttatggggctatctatgctttgggtggatgggttgga
+            gctgagatagggaacaccattgaacgatttgatcctgatgaaaataaatgggaagtagtt
+            ggtaacatggctgtgtcacgctactactttgggtgctgtgaaatgcaaggtttaatttat
+            gtaattgggggcatcagcaatgaaggaatagaacttcgttcttttgaagtctatgatcca
+            ctttctaagcgttggtctccacttcctccaatgggaaccaggagagcatatcttggtgtg
+            gctgcactcaatgactgcatctattctgttggaggatggaatgagacccaagatgctctt
+            catactgtagaaaaatattcctttgaagaggaaaagtgggttgaagttgcctcaatgaaa
+            gtgcctagagcaggcatgtgtgttgtggcagtcaatggtcttctgtatgtttctggaggt
+            cgatcttccagccatgattttttggctccaggtaccttggactcagttgaagtttataac
+            cctcattcagatacatggacagaaattggtaacatgatcaccagtcgttgtgaagggggc
+            gttgctgtgctatga
+///

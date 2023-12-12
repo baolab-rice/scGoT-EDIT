@@ -1,0 +1,42 @@
+ENTRY       91574             CDS       T01001
+SYMBOL      MTRFR, C12orf65, COXPD7, SPG55, mtRF-R
+NAME        (RefSeq) mitochondrial translation release factor in rescue
+ORTHOLOGY   K23498  peptide chain release factor
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00266  Hereditary spastic paraplegia
+            H00891  Combined oxidative phosphorylation deficiency
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03029 Mitochondrial biogenesis [BR:hsa03029]
+                91574 (MTRFR)
+            Mitochondrial biogenesis [BR:hsa03029]
+             Mitochondrial DNA transcription, translation, and replication factors
+              Mitochondrial transcription and translation factors
+               Other mitochondrial DNA transcription and translation factors
+                91574 (MTRFR)
+POSITION    12:123232914..123257960
+MOTIF       Pfam: RF-1
+DBLINKS     NCBI-GeneID: 91574
+            NCBI-ProteinID: NP_001137377
+            OMIM: 613541
+            HGNC: 26784
+            Ensembl: ENSG00000130921
+            Pharos: Q9H3J6(Tbio)
+            UniProt: Q9H3J6
+STRUCTURE   PDB
+AASEQ       166
+            MSTVGLFHFPTPLTRICPAPWGLRLWEKLTLLSPGIAVTPVQMAGKKDYPALLSLDENEL
+            EEQFVKGHGPGGQATNKTSNCVVLKHIPSGIVVKCHQTRSVDQNRKLARKILQEKVDVFY
+            NGENSPVHKEKREAAKKKQERKKRAKETLEKKKLLKELWESSKKVH
+NTSEQ       501
+            atgagcaccgtgggtttatttcattttcctacaccactgacccgaatatgcccggcgcca
+            tggggactccggctttgggagaagctgacgttgttatccccaggaatagctgtcactccg
+            gtccagatggcaggcaagaaggactaccctgcactgctttccttggatgagaatgaactc
+            gaagagcagtttgtgaaaggacacggtccagggggccaggcaaccaacaaaaccagcaac
+            tgcgtggtgctgaagcacatcccctcaggcatcgttgtaaagtgccatcagacaagatca
+            gttgatcagaacagaaagctagctcggaaaatcctacaagagaaagtagatgttttctac
+            aatggtgaaaacagtcctgttcacaaagaaaaacgagaagcggcgaagaaaaaacaagaa
+            aggaaaaaaagagcaaaggaaaccctggaaaaaaagaagctacttaaagaactgtgggag
+            tcaagtaaaaaggtccactga
+///

@@ -1,0 +1,85 @@
+ENTRY       124               CDS       T01001
+SYMBOL      ADH1A, ADH1
+NAME        (RefSeq) alcohol dehydrogenase 1A (class I), alpha polypeptide
+ORTHOLOGY   K13951  alcohol dehydrogenase 1/7 [EC:1.1.1.1]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00010  Glycolysis / Gluconeogenesis
+            hsa00071  Fatty acid degradation
+            hsa00350  Tyrosine metabolism
+            hsa00620  Pyruvate metabolism
+            hsa00830  Retinol metabolism
+            hsa00980  Metabolism of xenobiotics by cytochrome P450
+            hsa00982  Drug metabolism - cytochrome P450
+            hsa01100  Metabolic pathways
+            hsa04936  Alcoholic liver disease
+DRUG_TARGET Fomepizole: D00707<JP/US>
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09101 Carbohydrate metabolism
+               00010 Glycolysis / Gluconeogenesis
+                124 (ADH1A)
+               00620 Pyruvate metabolism
+                124 (ADH1A)
+              09103 Lipid metabolism
+               00071 Fatty acid degradation
+                124 (ADH1A)
+              09105 Amino acid metabolism
+               00350 Tyrosine metabolism
+                124 (ADH1A)
+              09108 Metabolism of cofactors and vitamins
+               00830 Retinol metabolism
+                124 (ADH1A)
+              09111 Xenobiotics biodegradation and metabolism
+               00980 Metabolism of xenobiotics by cytochrome P450
+                124 (ADH1A)
+               00982 Drug metabolism - cytochrome P450
+                124 (ADH1A)
+             09160 Human Diseases
+              09167 Endocrine and metabolic disease
+               04936 Alcoholic liver disease
+                124 (ADH1A)
+            Enzymes [BR:hsa01000]
+             1. Oxidoreductases
+              1.1  Acting on the CH-OH group of donors
+               1.1.1  With NAD+ or NADP+ as acceptor
+                1.1.1.1  alcohol dehydrogenase
+                 124 (ADH1A)
+POSITION    4:complement(99276369..99290985)
+MOTIF       Pfam: ADH_zinc_N ADH_N ADH_zinc_N_2 Glu_dehyd_C AlaDh_PNT_C UDPG_MGDP_dh_N 2-Hacid_dh_C DUF6353
+DBLINKS     NCBI-GeneID: 124
+            NCBI-ProteinID: NP_000658
+            OMIM: 103700
+            HGNC: 249
+            Ensembl: ENSG00000187758
+            Pharos: P07327(Tclin)
+            UniProt: P07327
+STRUCTURE   PDB
+AASEQ       375
+            MSTAGKVIKCKAAVLWELKKPFSIEEVEVAPPKAHEVRIKMVAVGICGTDDHVVSGTMVT
+            PLPVILGHEAAGIVESVGEGVTTVKPGDKVIPLAIPQCGKCRICKNPESNYCLKNDVSNP
+            QGTLQDGTSRFTCRRKPIHHFLGISTFSQYTVVDENAVAKIDAASPLEKVCLIGCGFSTG
+            YGSAVNVAKVTPGSTCAVFGLGGVGLSAIMGCKAAGAARIIAVDINKDKFAKAKELGATE
+            CINPQDYKKPIQEVLKEMTDGGVDFSFEVIGRLDTMMASLLCCHEACGTSVIVGVPPDSQ
+            NLSMNPMLLLTGRTWKGAILGGFKSKECVPKLVADFMAKKFSLDALITHVLPFEKINEGF
+            DLLHSGKSIRTILMF
+NTSEQ       1128
+            atgagcacagcaggaaaagtaatcaaatgcaaagcagctgtgctatgggagttaaagaaa
+            cccttttccattgaggaggtggaggttgcacctcctaaggcccatgaagttcgtattaag
+            atggtggctgtaggaatctgtggcacagatgaccacgtggttagtggtaccatggtgacc
+            ccacttcctgtgattttaggccatgaggcagccggcatcgtggagagtgttggagaaggg
+            gtgactacagtcaaaccaggtgataaagtcatcccactcgctattcctcagtgtggaaaa
+            tgcagaatttgtaaaaacccggagagcaactactgcttgaaaaacgatgtaagcaatcct
+            caggggaccctgcaggatggcaccagcaggttcacctgcaggaggaagcccatccaccac
+            ttccttggcatcagcaccttctcacagtacacagtggtggatgaaaatgcagtagccaaa
+            attgatgcagcctcgcctctagagaaagtctgtctcattggctgtggattttcaactggt
+            tatgggtctgcagtcaatgttgccaaggtcaccccaggctctacctgtgctgtgtttggc
+            ctgggaggggtcggcctatctgctattatgggctgtaaagcagctggggcagccagaatc
+            attgcggtggacatcaacaaggacaaatttgcaaaggccaaagagttgggtgccactgaa
+            tgcatcaaccctcaagactacaagaaacccatccaggaggtgctaaaggaaatgactgat
+            ggaggtgtggatttttcatttgaagtcatcggtcggcttgacaccatgatggcttccctg
+            ttatgttgtcatgaggcatgtggcacaagtgtcatcgtaggggtacctcctgattcccaa
+            aacctctcaatgaaccctatgctgctactgactggacgtacctggaagggagctattctt
+            ggtggctttaaaagtaaagaatgtgtcccaaaacttgtggctgattttatggctaagaag
+            ttttcattggatgcattaataacccatgttttaccttttgaaaaaataaatgaaggattt
+            gacctgcttcactctgggaaaagtatccgtaccattctgatgttttga
+///

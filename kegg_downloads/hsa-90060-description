@@ -1,0 +1,69 @@
+ENTRY       90060             CDS       T01001
+SYMBOL      CCDC120, JM11
+NAME        (RefSeq) coiled-coil domain containing 120
+ORTHOLOGY   K25399  coiled-coil domain containing protein 120
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               03037 Cilium and associated proteins [BR:hsa03037]
+                90060 (CCDC120)
+            Cilium and associated proteins [BR:hsa03037]
+             Primary cilia and associated proteins
+              Other primary cilia associated proteins
+               90060 (CCDC120)
+POSITION    X:49053572..49069858
+MOTIF       Pfam: CUPID
+DBLINKS     NCBI-GeneID: 90060
+            NCBI-ProteinID: NP_001258764
+            OMIM: 300947
+            HGNC: 28910
+            Ensembl: ENSG00000147144
+            Pharos: Q96HB5(Tdark)
+            UniProt: Q96HB5
+AASEQ       630
+            MEVKGQLISSPTFNAPAALFGEAAPQVKSERLRGLLDRQRTLQEALSLKLQELRKVCLQE
+            AELTGQLPPECPLEPGERPQLVRRRPPTARAYPPPHPNQAHHSLCPAEELALEALEREVS
+            VQQQIAAAARRLALAPDLSTEQRRRRRQVQADALRRLHELEEQLRDVRARLGLPVLPLPQ
+            PLPLSTGSVITTQGVCLGMRLAQLSQEDVVLHSESSSLSESGASHDNEEPHGCFSLAERP
+            SPPKAWDQLRAVSGGSPERRTPWKPPPSDLYGDLKSRRNSVASPTSPTRSLPRSASSFEG
+            RSVPATPVLTRGAGPQLCKPEGLHSRQWSGSQDSQMGFPRADPASDRASLFVARTRRSNS
+            SEALLVDRAAGGGAGSPPAPLAPSASGPPVCKSSEVLYERPQPTPAFSSRTAGPPDPPRA
+            ARPSSAAPASRGAPRLPPVCGDFLLDYSLDRGLPRSGGGTGWGELPPAAEVPGPLSRRDG
+            LLTMLPGPPPVYAADSNSPLLRTKDPHTRATRTKPCGLPPEAAEGPEVHPNPLLWMPPPT
+            RIPSAGERSGHKNLALEGLRDWYIRNSGLAAGPQRRPVLPSVGPPHPPFLHARCYEVGQA
+            LYGAPSQAPLPHSRSFTAPPVSGRYGGCFY
+NTSEQ       1893
+            atggaagtcaaaggtcagctgatcagctctcctaccttcaatgccccagctgccctgttc
+            ggagaggctgccccccaggtgaagtcagagcgtctgcgggggctgcttgaccggcagcgg
+            accctgcaggaggccctgagcctgaaacttcaggagctccgcaaagtgtgtctccaggag
+            gcggagctgactggccagctgccccctgagtgcccactagagcctggtgaacggccccag
+            ttggtccgccggcggccccccacagcccgcgcctaccctccaccgcaccccaaccaagca
+            caccactccttgtgccctgctgaggagctggctcttgaggccctggaacgcgaggtgtca
+            gtgcaacagcagatcgcggcggccgcccgccgcctggccttggcccctgatctgagcacc
+            gagcagcgccggcgccggcgccaggtccaggcagatgcactgaggaggctgcatgagcta
+            gaggagcagctcagggatgtccgggcccgccttggcctcccagtgctcccgctgccccag
+            ccactgccactgtccacggggtcagtgatcaccacccagggagtctgcctgggcatgcgt
+            cttgctcagctcagccaagaggacgtagttctgcactcagagagcagctccctctcagag
+            tctggggccagccatgacaacgaggagccccatggctgcttctctctggccgagcgcccc
+            tcaccacccaaggcttgggaccagctgcgggcagtatctggggggagccctgagcggcga
+            accccatggaaaccacctccatcagatctttatggggatctgaagagccggcggaactct
+            gtggccagccccaccagccccacacgctcgctgcccaggagtgcctccagttttgagggg
+            cgaagtgtgcctgccacccctgtcctcacccggggcgctggcccccagctctgcaaacct
+            gaaggccttcattctcgtcagtggtccggcagccaggactcccagatgggcttcccccgg
+            gcggaccctgcctccgatcgcgcctccctcttcgtagctcgcacccgccgcagcaacagt
+            tctgaggccctgctggtggaccgggccgctggtgggggagctggctccccgcctgcccct
+            ctggctccctctgcctctggccccccagtctgcaagagcagtgaggtgctgtatgagcgc
+            ccccaaccaacccctgccttctcctcccgcacagcaggccccccagaccctccccgggcc
+            gcccggcctagctcagctgcccctgcctcccgaggtgccccccggctcccacctgtgtgt
+            ggagacttcctcttggactattccttggaccggggcctgccccgcagtggcggtggaaca
+            ggctggggggagctgccgcctgcagctgaggtcccaggacccctctcccgccgggatggg
+            ctcctcaccatgctccccggcccaccacctgtgtatgcagctgacagcaacagccccctc
+            ctccgcaccaaggacccccacacccgtgccacccgcactaagccctgtggcctgccccca
+            gaggctgccgaaggccctgaggtgcatccaaaccctctgctgtggatgcccccacccacc
+            cgtatcccctcggctggtgaacgcagtggccacaagaacctggctctggaggggctgcgg
+            gactggtacatccggaactcgggactggctgcggggccccagcgccggcctgtgctccct
+            tccgtgggcccgccacacccacccttcctccatgcccgctgctatgaggtgggccaggcg
+            ctgtacggggcccccagccaggcgccactcccacactcgaggagtttcacggcgccccct
+            gtctctggcaggtatggggggtgcttttactga
+///

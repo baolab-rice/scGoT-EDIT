@@ -1,0 +1,45 @@
+ENTRY       51250             CDS       T01001
+SYMBOL      MTRES1, C6orf203, HSPC230, PRED31
+NAME        (RefSeq) mitochondrial transcription rescue factor 1
+ORTHOLOGY   K26186  mitochondrial transcription rescue factor 1
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03029 Mitochondrial biogenesis [BR:hsa03029]
+                51250 (MTRES1)
+            Mitochondrial biogenesis [BR:hsa03029]
+             Mitochondrial DNA transcription, translation, and replication factors
+              Mitochondrial transcription and translation factors
+               Other mitochondrial DNA transcription and translation factors
+                51250 (MTRES1)
+POSITION    6:107028199..107051586
+MOTIF       Pfam: Bystin
+DBLINKS     NCBI-GeneID: 51250
+            NCBI-ProteinID: NP_001135940
+            OMIM: 618583
+            HGNC: 17971
+            Ensembl: ENSG00000130349
+            Pharos: Q9P0P8(Tdark)
+            UniProt: Q9P0P8
+STRUCTURE   PDB
+AASEQ       240
+            MAMASVKLLAGVLRKPDAWIGLWGVLRGTPSSYKLCTSWNRYLYFSSTKLRAPNYKTLFY
+            NIFSLRLPGLLLSPECIFPFSVRLKSNIRSTKSTKKSLQKVDEEDSDEESHHDEMSEQEE
+            ELEDDPTVVKNYKDLEKAVQSFRYDVVLKTGLDIGRNKVEDAFYKGELRLNEEKLWKKSR
+            TVKVGDTLDLLIGEDKEAGTETVMRILLKKVFEEKTESEKYRVVLRRWKSLKLPKKRMSK
+NTSEQ       723
+            atggctatggctagtgttaaattgcttgccggtgttttaagaaagccagatgcctggatt
+            ggactctggggtgttctccgagggacaccttcatcatacaaactctgtacttcctggaat
+            cgatacttgtatttttctagtaccaagttacgtgcaccaaattataaaacacttttttat
+            aatattttctcactgagactcccagggcttttactatctccagaatgtatttttcctttt
+            tccgtaagactcaaaagtaatataaggtctacaaaatctactaaaaagtctctgcaaaaa
+            gtagatgaagaggactctgatgaagaaagccatcatgatgagatgagtgagcaggaagag
+            gagcttgaggatgatcctactgtagtcaaaaactataaagacctggaaaaagcagttcag
+            tcttttcggtatgatgttgtcctgaagacggggctagatattgggagaaacaaagtggaa
+            gatgctttctacaaaggtgaactcaggctgaatgaggaaaaattatggaagaaaagcaga
+            acggtgaaagtgggagatacattggatcttctcattggagaggataaagaagcaggaaca
+            gagacagttatgcggattctcttgaaaaaagtgtttgaagagaagactgaaagtgaaaaa
+            tacagagtggtgttacggcggtggaaaagtttaaagttgcctaagaagagaatgtctaaa
+            taa
+///

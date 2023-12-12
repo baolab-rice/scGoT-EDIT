@@ -1,0 +1,40 @@
+ENTRY       10551             CDS       T01001
+SYMBOL      AGR2, AG-2, AG2, GOB-4, HAG-2, HEL-S-116, HPC8, PDIA17, RIFTD, XAG-2
+NAME        (RefSeq) anterior gradient 2, protein disulphide isomerase family member
+ORTHOLOGY   K20356  anterior gradient protein 2
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                10551 (AGR2)
+            Membrane trafficking [BR:hsa04131]
+             Endoplasmic reticulum (ER) - Golgi transport
+              Forward pathways
+               PDI family proteins
+                10551 (AGR2)
+POSITION    7:complement(16791811..16804999)
+MOTIF       Pfam: Thioredoxin_7 Thioredoxin_2 DUF2847
+DBLINKS     NCBI-GeneID: 10551
+            NCBI-ProteinID: NP_006399
+            OMIM: 606358
+            HGNC: 328
+            Ensembl: ENSG00000106541
+            Pharos: O95994(Tbio)
+            UniProt: O95994 Q4JM46
+STRUCTURE   PDB
+AASEQ       175
+            MEKIPVSAFLLLVALSYTLARDTTVKPGAKKDTKDSRPKLPQTLSRGWGDQLIWTQTYEE
+            ALYKSKTSNKPLMIIHHLDECPHSQALKKVFAENKEIQKLAEQFVLLNLVYETTDKHLSP
+            DGQYVPRIMFVDPSLTVRADITGRYSNRLYAYEPADTALLLDNMKKALKLLKTEL
+NTSEQ       528
+            atggagaaaattccagtgtcagcattcttgctccttgtggccctctcctacactctggcc
+            agagataccacagtcaaacctggagccaaaaaggacacaaaggactctcgacccaaactg
+            ccccagaccctctccagaggttggggtgaccaactcatctggactcagacatatgaagaa
+            gctctatataaatccaagacaagcaacaaacccttgatgattattcatcacttggatgag
+            tgcccacacagtcaagctttaaagaaagtgtttgctgaaaataaagaaatccagaaattg
+            gcagagcagtttgtcctcctcaatctggtttatgaaacaactgacaaacacctttctcct
+            gatggccagtatgtccccaggattatgtttgttgacccatctctgacagttagagccgat
+            atcactggaagatattcaaatcgtctctatgcttacgaacctgcagatacagctctgttg
+            cttgacaacatgaagaaagctctcaagttgctgaagactgaattgtaa
+///

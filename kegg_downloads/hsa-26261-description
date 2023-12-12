@@ -1,0 +1,68 @@
+ENTRY       26261             CDS       T01001
+SYMBOL      FBXO24, FBX24
+NAME        (RefSeq) F-box protein 24
+ORTHOLOGY   K10304  F-box protein 24
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04121 Ubiquitin system [BR:hsa04121]
+                26261 (FBXO24)
+            Ubiquitin system [BR:hsa04121]
+             Ubiquitin ligases (E3)
+              Multi subunit Ring-finger type E3
+               SCF complex
+                Target recognizing subunit (F-box)
+                 26261 (FBXO24)
+POSITION    7:100586328..100601117
+MOTIF       Pfam: F-box-like F-box RCC1 F-box_4
+DBLINKS     NCBI-GeneID: 26261
+            NCBI-ProteinID: NP_277041
+            OMIM: 609097
+            HGNC: 13595
+            Ensembl: ENSG00000106336
+            Pharos: O75426(Tdark)
+            UniProt: O75426 A4D2D3
+AASEQ       580
+            MGEKAVPLLRRRRVKRSCPSCGSELGVEEKRGKGNPISIQLFPPELVEHIISFLPVRDLV
+            ALGQTCRYFHEVCDGEGVWRRICRRLSPRLQDQGSGVRPWKRAAILNYTKGLYFQAFGGR
+            RRCLSKSVAPLLAHGYRRFLPTKDHVFILDYVGTLFFLKNALVSTLGQMQWKRACRYVVL
+            CRGAKDFASDPRCDTVYRKYLYVLATREPQEVVGTTSSRACDCVEVYLQSSGQRVFKMTF
+            HHSMTFKQIVLVGQETQRALLLLTEEGKIYSLVVNETQLDQPRSYTVQLALRKVSHYLPH
+            LRVACMTSNQSSTLYVTDQGGVYFEVHTPGVYRDLFGTLQAFDPLDQQMPLALSLPAKIL
+            FCALGYNHLGLVDEFGRIFMQGNNRYGQLGTGDKMDRGEPTQVCYLQRPITLWCGLNHSL
+            VLSQSSEFSKELLGCGCGAGGRLPGWPKGSASFVKLQVKVPLCACALCATRECLYILSSH
+            DIEQHAPYRHLPASRVVGTPEPSLGARAPQDPGGMAQACEEYLSQIHSCQTLQDRTEKMK
+            EIVGWMPLMAAQKDFFWEALDMLQRAEGGGGGVGPPAPET
+NTSEQ       1743
+            atgggcgagaaggcggtccctttgctaaggaggaggcgggtgaagagaagctgcccttct
+            tgtggctcggagcttggggttgaagagaagagggggaaaggaaatccgatttccatccag
+            ttgttccccccagagctggtggagcatatcatctcattcctcccagtcagagaccttgtt
+            gccctcggccagacctgccgctacttccacgaagtgtgcgatggggaaggcgtgtggaga
+            cgcatctgtcgcagactcagtccgcgcctccaagatcagggttctggagtccggccctgg
+            aagagagctgccattctgaactacacgaagggcctgtatttccaggcatttggaggccgc
+            cgccgatgtctcagcaagagcgtggcccccttgctagcccacggctaccgccgcttcttg
+            cccaccaaggatcacgtcttcattcttgactacgtggggaccctcttcttcctcaaaaat
+            gccctggtctccaccctcggccagatgcagtggaagcgggcctgtcgctatgttgtgttg
+            tgtcgtggagccaaggattttgcctcggacccaaggtgtgacacagtttaccgtaaatac
+            ctctacgtcttggccactcgggagccgcaggaagtggtgggtaccaccagcagccgggcc
+            tgtgactgtgttgaggtctatctgcagtctagtgggcagcgggtcttcaagatgacattc
+            caccactcaatgaccttcaagcagatcgtgctggttggtcaggagacccagcgggctcta
+            ctgctcctcacagaggaaggaaagatctactctttggtagtgaatgagacccagcttgac
+            cagccacgctcctacacggttcagctggccctgaggaaggtgtcccactacctgcctcac
+            ctgcgcgtggcctgcatgacttccaaccagagcagcaccctctacgtcacagaccagggg
+            ggagtgtattttgaggtgcataccccaggggtgtatcgcgatctctttgggacccttcaa
+            gcctttgaccccctggaccagcagatgccgcttgctctctcactgcctgccaagatccta
+            ttctgtgctcttggctacaaccaccttggcctggtggatgaatttggccgaatcttcatg
+            caaggaaataacagatacgggcagctaggaacaggggacaaaatggaccgaggggaaccc
+            acacaggtttgttacctgcagcggcccatcaccctgtggtgcggcctcaaccactccctg
+            gtgctgagccagagctcagagttcagcaaggagctgctgggctgcggctgtggggctggg
+            ggccgcctcccaggctggcccaaggggagtgcctccttcgtcaagctccaagtcaaggtc
+            cctctgtgtgcctgtgccctctgtgccaccagggagtgcctatacatcctgtccagccac
+            gacattgagcagcacgccccctatcgccacctgccagccagcagggtggtggggactcct
+            gagcccagcctgggggccagagcaccccaggaccccggggggatggcccaggcctgcgag
+            gagtacctcagccagatccacagttgccaaacgttgcaggaccgcacggagaagatgaag
+            gagatcgtagggtggatgcccctgatggccgcacagaaggacttcttctgggaggccctg
+            gacatgctgcagagggctgaaggaggcgggggtggtgtagggcccccagcccctgagacc
+            taa
+///

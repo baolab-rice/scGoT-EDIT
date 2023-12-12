@@ -1,0 +1,38 @@
+ENTRY       84262             CDS       T01001
+SYMBOL      PSMG3, C7orf48, PAC3
+NAME        (RefSeq) proteasome assembly chaperone 3
+ORTHOLOGY   K11877  proteasome assembly chaperone 3
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03051 Proteasome [BR:hsa03051]
+                84262 (PSMG3)
+            Proteasome [BR:hsa03051]
+             Eukaryotic proteasome
+              Assembling factors
+               Assembling chaperones
+                84262 (PSMG3)
+POSITION    7:complement(1567332..1570032)
+MOTIF       Pfam: PAC3
+DBLINKS     NCBI-GeneID: 84262
+            NCBI-ProteinID: NP_001127812
+            OMIM: 617528
+            HGNC: 22420
+            Ensembl: ENSG00000157778
+            Pharos: Q9BT73(Tchem)
+            UniProt: Q9BT73 A0A024R806
+STRUCTURE   PDB
+AASEQ       122
+            MEDTPLVISKQKTEVVCGVPTQVVCTAFSSHILVVVTQFGKMGTLVSLEPSSVASDVSKP
+            VLTTKVLLGQDEPLIHVFAKNLVAFVSQEAGNRAVLLAVAVKDKSMEGLKALREVIRVCQ
+            VW
+NTSEQ       369
+            atggaagacacgccgttggtgatatcgaagcagaagacggaggtggtgtgcggggtcccc
+            acccaggtggtgtgtacggccttcagcagtcacatcctggtggtggtgacccagtttggg
+            aagatgggcaccctggtctccctggagcccagcagcgtggccagtgacgtcagcaagcct
+            gtgctcaccacaaaagtccttctggggcaggatgagcctctcatccatgtctttgcaaag
+            aacctggtagcgtttgtgtctcaagaagctggaaacagagcagtcctcctcgccgtggcc
+            gtgaaggacaaaagcatggaggggctgaaggcgctgagggaggtgatccgggtgtgccag
+            gtgtggtga
+///

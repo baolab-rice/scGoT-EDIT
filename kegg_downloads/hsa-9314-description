@@ -1,0 +1,74 @@
+ENTRY       9314              CDS       T01001
+SYMBOL      KLF4, EZF, GKLF
+NAME        (RefSeq) KLF transcription factor 4
+ORTHOLOGY   K17846  krueppel-like factor 4
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04550  Signaling pathways regulating pluripotency of stem cells
+            hsa05207  Chemical carcinogenesis - receptor activation
+DISEASE     H01556  Meningioma
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09140 Cellular Processes
+              09144 Cellular community - eukaryotes
+               04550 Signaling pathways regulating pluripotency of stem cells
+                9314 (KLF4)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05207 Chemical carcinogenesis - receptor activation
+                9314 (KLF4)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                9314 (KLF4)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Zinc finger
+               Cys2His2 SP/KLF family and related proteins
+                9314 (KLF4)
+POSITION    9:complement(107484852..107489769)
+MOTIF       Pfam: zf-C2H2 zf-H2C2_2 zf-C2H2_4 zf-C2H2_8
+DBLINKS     NCBI-GeneID: 9314
+            NCBI-ProteinID: NP_001300981
+            OMIM: 602253
+            HGNC: 6348
+            Ensembl: ENSG00000136826
+            Pharos: O43474(Tbio)
+            UniProt: O43474
+STRUCTURE   PDB
+AASEQ       513
+            MRQPPGESDMAVSDALLPSFSTFASGPAGREKTLRQAGAPNNRWREELSHMKRLPPVLPG
+            RPYDLAAATVATDLESGGAGAACGGSNLAPLPRRETEEFNDLLDLDFILSNSLTHPPESV
+            AATVSSSASASSSSSPSSSGPASAPSTCSFTYPIRAGNDPGVAPGGTGGGLLYGRESAPP
+            PTAPFNLADINDVSPSGGFVAELLRPELDPVYIPPQQPQPPGGGLMGKFVLKASLSAPGS
+            EYGSPSVISVSKGSPDGSHPVVVAPYNGGPPRTCPKIKQEAVSSCTHLGAGPPLSNGHRP
+            AAHDFPLGRQLPSRTTPTLGLEEVLSSRDCHPALPLPPGFHPHPGPNYPSFLPDQMQPQV
+            PPLHYQGQSRGFVARAGEPCVCWPHFGTHGMMLTPPSSPLELMPPGSCMPEEPKPKRGRR
+            SWPRKRTATHTCDYAGCGKTYTKSSHLKAHLRTHTGEKPYHCDWDGCGWKFARSDELTRH
+            YRKHTGHRPFQCQKCDRAFSRSDHLALHMKRHF
+NTSEQ       1542
+            atgaggcagccacctggcgagtctgacatggctgtcagcgacgcgctgctcccatctttc
+            tccacgttcgcgtctggcccggcgggaagggagaagacactgcgtcaagcaggtgccccg
+            aataaccgctggcgggaggagctctcccacatgaagcgacttcccccagtgcttcccggc
+            cgcccctatgacctggcggcggcgaccgtggccacagacctggagagcggcggagccggt
+            gcggcttgcggcggtagcaacctggcgcccctacctcggagagagaccgaggagttcaac
+            gatctcctggacctggactttattctctccaattcgctgacccatcctccggagtcagtg
+            gccgccaccgtgtcctcgtcagcgtcagcctcctcttcgtcgtcgccgtcgagcagcggc
+            cctgccagcgcgccctccacctgcagcttcacctatccgatccgggccgggaacgacccg
+            ggcgtggcgccgggcggcacgggcggaggcctcctctatggcagggagtccgctccccct
+            ccgacggctcccttcaacctggcggacatcaacgacgtgagcccctcgggcggcttcgtg
+            gccgagctcctgcggccagaattggacccggtgtacattccgccgcagcagccgcagccg
+            ccaggtggcgggctgatgggcaagttcgtgctgaaggcgtcgctgagcgcccctggcagc
+            gagtacggcagcccgtcggtcatcagcgtcagcaaaggcagccctgacggcagccacccg
+            gtggtggtggcgccctacaacggcgggccgccgcgcacgtgccccaagatcaagcaggag
+            gcggtctcttcgtgcacccacttgggcgctggaccccctctcagcaatggccaccggccg
+            gctgcacacgacttccccctggggcggcagctccccagcaggactaccccgaccctgggt
+            cttgaggaagtgctgagcagcagggactgtcaccctgccctgccgcttcctcccggcttc
+            catccccacccggggcccaattacccatccttcctgcccgatcagatgcagccgcaagtc
+            ccgccgctccattaccaaggtcagtcccggggatttgtagctcgggctggggagccctgt
+            gtgtgctggccccacttcgggacacacgggatgatgctcaccccaccttcttcaccccta
+            gagctcatgccacccggttcctgcatgccagaggagcccaagccaaagaggggaagacga
+            tcgtggccccggaaaaggaccgccacccacacttgtgattacgcgggctgcggcaaaacc
+            tacacaaagagttcccatctcaaggcacacctgcgaacccacacaggtgagaaaccttac
+            cactgtgactgggacggctgtggatggaaattcgcccgctcagatgaactgaccaggcac
+            taccgtaaacacacggggcaccgcccgttccagtgccaaaaatgcgaccgagcattttcc
+            aggtcggaccacctcgccttacacatgaagaggcatttttaa
+///

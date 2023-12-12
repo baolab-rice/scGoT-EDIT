@@ -1,0 +1,49 @@
+ENTRY       892               CDS       T01001
+SYMBOL      CCNC, CycC, SRB11, hSRB11
+NAME        (RefSeq) cyclin C
+ORTHOLOGY   K15161  cyclin-C
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                892 (CCNC)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Mediator complex
+                CDK-module
+                 892 (CCNC)
+POSITION    6:complement(99542387..99568814)
+MOTIF       Pfam: Cyclin_N Cyclin_C_2 TFIIB Cyclin_C
+DBLINKS     NCBI-GeneID: 892
+            NCBI-ProteinID: NP_005181
+            OMIM: 123838
+            HGNC: 1581
+            Ensembl: ENSG00000112237
+            Pharos: P24863(Tbio)
+            UniProt: P24863 Q7Z4L3
+STRUCTURE   PDB
+AASEQ       283
+            MAGNFWQSSHYLQWILDKQDLLKERQKDLKFLSEEEYWKLQIFFTNVIQALGEHLKLRQQ
+            VIATATVYFKRFYARYSLKSIDPVLMAPTCVFLASKVEEFGVVSNTRLIAAATSVLKTRF
+            SYAFPKEFPYRMNHILECEFYLLELMDCCLIVYHPYRPLLQYVQDMGQEDMLLPLAWRIV
+            NDTYRTDLCLLYPPFMIALACLHVACVVQQKDARQWFAELSVDMEKILEIIRVILKLYEQ
+            WKNFDERKEMATILSKMPKPKPPPNSEGEQGPNGSQNSSYSQS
+NTSEQ       852
+            atggcagggaacttttggcagagctcccactatttgcaatggattttggataaacaagat
+            ctgttgaaggagcgccaaaaggatttaaagtttctctcagaggaagaatattggaagtta
+            caaatattttttacaaatgttatccaagcattaggtgaacatcttaaattaagacaacaa
+            gttattgccactgctacggtatatttcaagagattctatgccaggtattctctgaaaagt
+            atagatcctgtattaatggctcctacatgtgtgtttttggcatccaaagtagaggaattt
+            ggagtagtttcaaatacaagattgattgctgctgctacttctgtattaaaaactagattt
+            tcatatgcctttccaaaggaatttccttataggatgaatcatatattagaatgtgaattc
+            tatctgttagaactaatggattgttgcttgatagtgtatcatccttatagacctttgctc
+            cagtatgtgcaggacatgggccaagaagacatgttgcttccccttgcatggaggatagtg
+            aatgatacctacagaacggatctttgcctactgtatcctcctttcatgatagctttagct
+            tgcctacatgtagcctgtgttgtacagcagaaagatgccaggcaatggtttgctgagctt
+            tctgtggatatggaaaagattttggaaataatcagggttattttaaaactatatgagcag
+            tggaagaatttcgatgagagaaaagagatggcaaccattcttagtaagatgccaaaacca
+            aaaccacctccaaacagtgaaggagagcagggtccaaatggaagtcagaactctagctac
+            agccaatcttaa
+///

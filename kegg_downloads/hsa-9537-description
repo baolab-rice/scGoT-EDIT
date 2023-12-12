@@ -1,0 +1,30 @@
+ENTRY       9537              CDS       T01001
+SYMBOL      TP53I11, PIG11
+NAME        (RefSeq) tumor protein p53 inducible protein 11
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    11:complement(44932348..44951306)
+MOTIF       Pfam: p53-inducible11
+DBLINKS     NCBI-GeneID: 9537
+            NCBI-ProteinID: NP_001245249
+            OMIM: 617867
+            HGNC: 16842
+            Ensembl: ENSG00000175274
+            Pharos: O14683(Tbio)
+            UniProt: O14683
+AASEQ       189
+            MAAKQPPPLMKKHSQTDLVSRLKTRKILGVGGEDDDGEVHRSKISQVLGNEIKFTIREPL
+            GLRVWQFVSAVLFSGIAIMALAFPDQLYDAVFDGAQVTSKTPIRLYGGALLSISLIMWNA
+            LYTAEKVIIRWTLLTEACYFGVQFLVVTATLAETGLMSLGILLLLVSRLLFVVISIYYYY
+            QVGRRPKKA
+NTSEQ       570
+            atggcggccaagcagcccccgcctctgatgaagaagcacagccagacggacctcgtgagc
+            cgcctgaagacccgcaagatcctcggcgtgggcggggaggatgacgacggggaggtgcat
+            cgctccaagatcagccaggtcttaggcaatgaaatcaagtttaccattcgggagcctttg
+            gggctcagggtctggcagttcgtctctgctgtgctcttctccggcattgccatcatggcg
+            cttgccttccctgaccagctctatgatgcggtctttgatggagcccaggtgaccagcaag
+            acccccatccgcctctacggcggtgccctcctcagcatctccctgatcatgtggaacgct
+            ctctacacggctgagaaggtcatcattcgatggaccctgctcaccgaagcttgctatttc
+            ggggtccagttcttggtggtcactgccacgctagctgagacgggcctcatgtccctgggg
+            atcctgctgctcctggtcagccgcctcctttttgtcgtcatcagcatttactactattac
+            caagtcggccgaagacccaagaaggcctag
+///

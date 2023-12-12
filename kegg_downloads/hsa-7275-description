@@ -1,0 +1,68 @@
+ENTRY       7275              CDS       T01001
+SYMBOL      TUB, RDOB, rd5
+NAME        (RefSeq) TUB bipartite transcription factor
+ORTHOLOGY   K19600  tubby and related proteins
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               03037 Cilium and associated proteins [BR:hsa03037]
+                7275 (TUB)
+               04990 Domain-containing proteins not elsewhere classified [BR:hsa04990]
+                7275 (TUB)
+            Cilium and associated proteins [BR:hsa03037]
+             Primary cilia and associated proteins
+              Other primary cilia associated proteins
+               7275 (TUB)
+            Domain-containing proteins not elsewhere classified [BR:hsa04990]
+             Other domain-containing proteins
+              Tubby family proteins
+               7275 (TUB)
+POSITION    11:8019059..8106243
+MOTIF       Pfam: Tub Tub_N DUF3527
+DBLINKS     NCBI-GeneID: 7275
+            NCBI-ProteinID: NP_813977
+            OMIM: 601197
+            HGNC: 12406
+            Ensembl: ENSG00000166402
+            Pharos: P50607(Tbio)
+            UniProt: P50607
+STRUCTURE   PDB
+AASEQ       506
+            MTSKPHSDWIPYSVLDDEGRNLRQQKLDRQRALLEQKQKKKRQEPLMVQANADGRPRSRR
+            ARQSEEQAPLVESYLSSSGSTSYQVQEADSLASVQLGATRPTAPASAKRTKAAATAGGQG
+            GAARKEKKGKHKGTSGPAALAEDKSEAQGPVQILTVGQSDHAQDAGETAAGGGERPSGQD
+            LRATMQRKGISSSMSFDEDEEDEEENSSSSSQLNSNTRPSSATSRKSVREAASAPSPTAP
+            EQPVDVEVQDLEEFALRPAPQGITIKCRITRDKKGMDRGMYPTYFLHLDREDGKKVFLLA
+            GRKRKKSKTSNYLISVDPTDLSRGGDSYIGKLRSNLMGTKFTVYDNGVNPQKASSSTLES
+            GTLRQELAAVCYETNVLGFKGPRKMSVIVPGMNMVHERVSIRPRNEHETLLARWQNKNTE
+            SIIELQNKTPVWNDDTQSYVLNFHGRVTQASVKNFQIIHGNDPDYIVMQFGRVAEDVFTM
+            DYNYPLCALQAFAIALSSFDSKLACE
+NTSEQ       1521
+            atgacttccaagccgcattccgactggattccctacagtgtcttagatgatgagggcaga
+            aacctgaggcagcagaagcttgatcggcagcgggccctgctggagcagaagcagaagaag
+            aagcgccaggagcccctgatggtgcaggccaatgcagatgggcggccccggagccggcgg
+            gcccggcagtcagaggaacaagcccccctggtggagtcctacctcagcagcagtggcagc
+            accagctaccaagttcaagaggccgactcactcgccagtgtgcagctgggagccacgcgc
+            ccaacagcaccagcttcagccaagagaaccaaggcggcagctacagcagggggccagggt
+            ggcgccgctaggaaggagaagaagggaaagcacaaaggcaccagcgggccagcagcactg
+            gcagaagacaagtctgaggcccaaggcccagtgcagattctgactgtgggccagtcagac
+            cacgcccaggacgcaggggagacggcagctggtgggggcgaacggcccagcgggcaggat
+            ctccgtgccacgatgcagaggaagggcatctccagcagcatgagctttgacgaggatgag
+            gaggatgaggaggagaatagctccagctcctcccagctaaatagtaacacccgccccagc
+            tctgctactagcaggaagtccgtcagggaggcagcctcagcccctagcccaacagctcca
+            gagcaaccagtggacgttgaggtccaggatcttgaggagtttgcactgaggccggccccc
+            cagggtatcaccatcaaatgccgcatcactcgggacaagaaagggatggaccggggcatg
+            taccccacctactttctgcacctggaccgtgaggatgggaagaaggtgttcctcctggcg
+            ggaaggaagagaaagaagagtaaaacttccaattacctcatctctgtggacccaacagac
+            ttgtctcgaggaggggacagctatatcgggaaactgcggtccaacttgatgggcaccaag
+            ttcactgtttatgacaatggagtcaaccctcagaaggcctcatcctccactttggaaagt
+            ggaaccttacgtcaggagctggcagctgtgtgctacgagacaaacgtcttaggcttcaag
+            gggcctcggaagatgagcgtgattgtcccaggcatgaacatggttcatgagagagtctct
+            atccgcccccgcaacgagcatgagacactgctagcacgctggcagaataagaacacggag
+            agtatcatcgagctgcaaaacaagacacctgtctggaatgatgacacacagtcctatgta
+            ctcaacttccatgggcgcgtcacacaggcctccgtgaagaacttccagatcatccatggc
+            aatgacccggactacatcgtgatgcagtttggccgggtagcagaggatgtgttcaccatg
+            gattacaactacccgctgtgtgcactgcaggcctttgccattgccctgtccagcttcgac
+            agcaagctggcgtgcgagtag
+///

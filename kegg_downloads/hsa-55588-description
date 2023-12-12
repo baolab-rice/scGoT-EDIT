@@ -1,0 +1,44 @@
+ENTRY       55588             CDS       T01001
+SYMBOL      MED29, IXL, MED2
+NAME        (RefSeq) mediator complex subunit 29
+ORTHOLOGY   K15142  mediator of RNA polymerase II transcription subunit 29
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                55588 (MED29)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Mediator complex
+                Head
+                 55588 (MED29)
+POSITION    19:39391378..39400641
+MOTIF       Pfam: Med29
+DBLINKS     NCBI-GeneID: 55588
+            NCBI-ProteinID: NP_060062
+            OMIM: 612914
+            HGNC: 23074
+            Ensembl: ENSG00000063322
+            Pharos: Q9NX70(Tbio)
+            UniProt: Q9NX70 B4DUA7
+STRUCTURE   PDB
+AASEQ       200
+            MAASQQQASAASSAAGVSGPSSAGGPGPQQQPQPPAQLVGPAQSGLLQQQQQDFDPVQRY
+            KMLIPQLKESLQTLMKVAAQNLIQNTNIDNGQKSSDGPIQRFDKCLEEFYALCDQLELCL
+            RLAHECLSQSCDSAKHSPTLVPTATKPDAVQPDSLPYPQYLAVIKAQISCAKDIHTALLD
+            CANKVTGKTPAPPAGPGGTL
+NTSEQ       603
+            atggctgcatcccagcagcaagcttcagcggcttcctcagctgctggtgtatcgggtcct
+            agttcggctggcggcccgggtccccagcagcagccgcaaccgccagcacaactggtgggc
+            cctgcccagagcggcctcctgcagcaacagcaacaggacttcgatcctgtgcagcgttat
+            aagatgctcatcccgcagctgaaggagagtctacagaccttgatgaaggttgcggcccaa
+            aacttgattcagaacactaacatcgacaatggacaaaagagcagtgatggacccatacag
+            cgctttgacaagtgcctggaagagttctatgcactctgtgaccagctggagctgtgcctg
+            cgcctggcgcatgagtgcctgtcacagagttgtgacagtgccaagcactctccaacgttg
+            gtgcccacagccaccaagcccgacgcagtgcagcctgacagcctcccctacccacagtac
+            ctggcggtcatcaaagcccagatttcctgtgccaaggacattcacaccgccctgctggac
+            tgtgccaacaaggtcacgggcaagacacccgcaccacctgctggccctgggggcactctg
+            tga
+///

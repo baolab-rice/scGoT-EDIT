@@ -1,0 +1,54 @@
+ENTRY       1761              CDS       T01001
+SYMBOL      DMRT1, CT154, DMT1
+NAME        (RefSeq) doublesex and mab-3 related transcription factor 1
+ORTHOLOGY   K19488  doublesex- and mab-3-related transcription factor 1
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                1761 (DMRT1)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Other transcription factors
+               DMRT
+                1761 (DMRT1)
+POSITION    9:841697..969090
+MOTIF       Pfam: Dmrt1 DM
+DBLINKS     NCBI-GeneID: 1761
+            NCBI-ProteinID: NP_068770
+            OMIM: 602424
+            HGNC: 2934
+            Ensembl: ENSG00000137090
+            Pharos: Q9Y5R6(Tbio)
+            UniProt: Q9Y5R6
+STRUCTURE   PDB
+AASEQ       373
+            MPNDEAFSKPSTPSEAPHAPGVPPQGRAGGFGKASGALVGAASGSSAGGSSRGGGSGSGA
+            SDLGAGSKKSPRLPKCARCRNHGYASPLKGHKRFCMWRDCQCKKCNLIAERQRVMAAQVA
+            LRRQQAQEEELGISHPIPLPSAAELLVKRENNGSNPCLMTECSGTSQPPPASVPTTAASE
+            GRMVIQDIPAVTSRGHVENTPDLVSDSTYYSSFYQPSLFPYYNNLYNCPQYSMALAADSA
+            SGEVGNPLGGSPVKNSLRGLPGPYVPGQTGNQWQMKNMENRHAMSSQYRMHSYYPPPSYL
+            GQSVPQFFTFEDAPSYPEARASVFSPPSSQDSGLVSLSSSSPISNKSTKAVLECEPASEP
+            SSFTVTPVIEEDE
+NTSEQ       1122
+            atgcccaacgacgaggcattcagcaagccctctacaccgtcggaagcccctcacgccccc
+            ggggtaccgccgcagggcagagccgggggctttggcaaagcgtctggggcgctagtgggg
+            gcggccagcggctcgagcgccgggggcagcagcagaggaggcggctccggctccggggcg
+            tcggacctgggtgccgggagcaagaagtccccgcggctgcccaagtgcgcacgctgcagg
+            aaccacggctacgcctcgccgctcaagggccacaagcgcttctgcatgtggcgcgactgc
+            cagtgcaagaagtgcaacctgatcgccgagaggcagcgcgtgatggccgcgcaggtggcc
+            ctgagaaggcagcaggcccaggaggaggaattgggtatcagccaccccatcccactgccc
+            agtgcggccgagctgcttgtcaaaagagagaacaatggcagtaacccgtgcctcatgact
+            gagtgcagtggcacctctcagccaccgccggccagtgtccccaccactgcagcttcagag
+            ggacgtatggtcatccaggatattcctgctgtcaccagcagagggcatgtggagaacaca
+            cctgacctggtttcagactccacctactacagcagcttctaccagccgtctctgtttcct
+            tattacaacaatctatacaactgcccgcagtactccatggccttggctgctgattctgct
+            tctggggaggtgggaaatcccctcgggggatcccctgtgaagaacagccttcggggcctc
+            cccggaccttatgtgcctggtcagacaggaaaccagtggcagatgaagaacatggagaac
+            cgccatgcaatgagctcccagtacaggatgcattcttactacccgcctccctcttacctg
+            ggccagagcgtgccccagttcttcacttttgaggatgctccctcttacccggaagccagg
+            gcgagcgtattctcgccgcccagcagtcaagattctggcttggtttccctctcgagcagc
+            tctcctattagtaacaagagcacaaaggcagtgcttgaatgtgagcctgcgtcggagccc
+            agcagcttcacagtcactcccgtcatcgaggaggacgagtga
+///

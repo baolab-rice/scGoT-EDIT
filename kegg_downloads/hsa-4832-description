@@ -1,0 +1,66 @@
+ENTRY       4832              CDS       T01001
+SYMBOL      NME3, DR-nm23, NDPK-C, NDPKC, NM23-H3, NM23H3, c371H6.2
+NAME        (RefSeq) NME/NM23 nucleoside diphosphate kinase 3
+ORTHOLOGY   K00940  nucleoside-diphosphate kinase [EC:2.7.4.6]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00230  Purine metabolism
+            hsa00240  Pyrimidine metabolism
+            hsa00983  Drug metabolism - other enzymes
+            hsa01100  Metabolic pathways
+            hsa01232  Nucleotide metabolism
+            hsa01240  Biosynthesis of cofactors
+MODULE      hsa_M00049  Adenine ribonucleotide biosynthesis, IMP => ADP,ATP
+            hsa_M00050  Guanine ribonucleotide biosynthesis, IMP => GDP,GTP
+            hsa_M00052  Pyrimidine ribonucleotide biosynthesis, UMP => UDP/UTP,CDP/CTP
+            hsa_M00053  Deoxyribonucleotide biosynthesis, ADP/GDP/CDP/UDP => dATP/dGTP/dCTP/dUTP
+            hsa_M00938  Pyrimidine deoxyribonucleotide biosynthesis, UDP => dTTP
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09104 Nucleotide metabolism
+               00230 Purine metabolism
+                4832 (NME3)
+               00240 Pyrimidine metabolism
+                4832 (NME3)
+              09111 Xenobiotics biodegradation and metabolism
+               00983 Drug metabolism - other enzymes
+                4832 (NME3)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                4832 (NME3)
+            Enzymes [BR:hsa01000]
+             2. Transferases
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.6  nucleoside-diphosphate kinase
+                 4832 (NME3)
+            Membrane trafficking [BR:hsa04131]
+             Exocytosis
+              Calcium ion-dependent exocytosis
+               Kinases and associated proteins
+                4832 (NME3)
+POSITION    16:complement(1770320..1771543)
+MOTIF       Pfam: NDK Amidohydro_2
+DBLINKS     NCBI-GeneID: 4832
+            NCBI-ProteinID: NP_002504
+            OMIM: 601817
+            HGNC: 7851
+            Ensembl: ENSG00000103024
+            Pharos: Q13232(Tbio)
+            UniProt: Q13232
+STRUCTURE   PDB
+AASEQ       169
+            MICLVLTIFANLFPAACTGAHERTFLAVKPDGVQRRLVGEIVRRFERKGFKLVALKLVQA
+            SEELLREHYAELRERPFYGRLVKYMASGPVVAMVWQGLDVVRTSRALIGATNPADAPPGT
+            IRGDFCIEVGKNLIHGSDSVESARREIALWFRADELLCWEDSAGHWLYE
+NTSEQ       510
+            atgatctgcctggtgctgaccatcttcgctaacctcttccccgcggcctgcaccggcgca
+            cacgaacgcaccttcctggccgtgaagccggacggcgtgcagcggcggctggtgggcgag
+            attgtgcggcgcttcgagaggaagggcttcaagttggtggcgctgaagctggtgcaggcc
+            tccgaggagctgctgcgtgagcactacgccgagctgcgtgaacgcccgttctacggccgc
+            cttgtcaagtatatggcctccgggccggtggtggccatggtatggcaggggctggacgtg
+            gtgcgcacctcgcgggcgctcatcggagccacgaacccggccgacgccccgcccggcacc
+            atccgcggggatttctgcatcgaggttggcaagaacctgattcacggcagcgactcggtg
+            gagagtgcccgccgcgagatcgctctctggttccgcgcagacgagctcctctgctgggag
+            gacagcgctgggcactggctgtatgagtag
+///

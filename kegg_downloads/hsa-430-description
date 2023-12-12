@@ -1,0 +1,41 @@
+ENTRY       430               CDS       T01001
+SYMBOL      ASCL2, ASH2, HASH2, MASH2, bHLHa45
+NAME        (RefSeq) achaete-scute family bHLH transcription factor 2
+ORTHOLOGY   K09067  achaete-scute complex protein
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                430 (ASCL2)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Basic helix-loop-helix (bHLH)
+               Achaete-Scute
+                430 (ASCL2)
+POSITION    11:complement(2268498..2270588)
+MOTIF       Pfam: HLH
+DBLINKS     NCBI-GeneID: 430
+            NCBI-ProteinID: NP_005161
+            OMIM: 601886
+            HGNC: 739
+            Ensembl: ENSG00000183734
+            Pharos: Q99929(Tbio)
+            UniProt: Q99929
+AASEQ       193
+            MDGGTLPRSAPPAPPVPVGCAARRRPASPELLRCSRRRRPATAETGGGAAAVARRNERER
+            NRVKLVNLGFQALRQHVPHGGASKKLSKVETLRSAVEYIRALQRLLAEHDAVRNALAGGL
+            RPQAVRPSAPRGPPGTTPVAASPSRASSSPGRGGSSEPGSPRSAYSSDDSGCEGALSPAE
+            RELLDFSSWLGGY
+NTSEQ       582
+            atggacggcggcacactgcccaggtccgcgccccctgcgccccccgtccctgtcggctgc
+            gctgcccggcggagacccgcgtccccggaactgttgcgctgcagccggcggcggcgaccg
+            gccaccgcagagaccggaggcggcgcagcggccgtagcgcggcgcaatgagcgcgagcgc
+            aaccgcgtgaagctggtgaacttgggcttccaggcgctgcggcagcacgtgccgcacggc
+            ggcgccagcaagaagctgagcaaggtggagacgctgcgctcagccgtggagtacatccgc
+            gcgctgcagcgcctgctggccgagcacgacgccgtgcgcaacgcgctggcgggagggctg
+            aggccgcaggccgtgcggccgtctgcgccccgcgggccgccagggaccaccccggtcgcc
+            gcctcgccctcccgcgcttcttcgtccccgggccgcgggggcagctcggagcccggctcc
+            ccgcgttccgcctactcgtcggacgacagcggctgcgaaggcgcgctgagtcctgcggag
+            cgcgagctactcgacttctccagctggttagggggctactga
+///

@@ -1,0 +1,614 @@
+hsa:7248	TSC1, LAM, TSC; TSC complex subunit 1
+hsa:9897	WASHC5, KIAA0196, RTSC, RTSC1, SPG8; WASH complex subunit 5
+ptr:464818	TSC1; hamartin isoform X1
+pps:100975575	TSC1; hamartin isoform X2
+ggo:101137273	TSC1; hamartin isoform X2
+pon:100147742	TSC1; hamartin
+nle:100587112	TSC1; hamartin isoform X2
+hmh:116475805	TSC1; hamartin isoform X1
+mcc:714645	TSC1; hamartin isoform X1
+mcf:102124229	TSC1; hamartin isoform X1
+mni:105464069	TSC1; LOW QUALITY PROTEIN: hamartin
+csab:103239711	TSC1; tuberous sclerosis 1
+caty:105594171	TSC1; hamartin isoform X1
+panu:101024169	TSC1; hamartin isoform X4
+tge:112607854	TSC1; hamartin isoform X1
+mleu:105542939	TSC1; hamartin isoform X1
+rro:104669743	TSC1; hamartin isoform X2
+rbb:108513580	TSC1; hamartin isoform X1
+tfn:117073735	TSC1; hamartin isoform X1
+pteh:111523975	TSC1; hamartin isoform X1
+cang:105503993	TSC1; hamartin isoform X1
+cjc:100407741	TSC1; tuberous sclerosis 1
+sbq:101028002	TSC1; hamartin isoform X1
+cimi:108295422	TSC1; hamartin
+csyr:103250930	TSC1; hamartin isoform X1
+mmur:105859868	TSC1; hamartin isoform X1
+lcat:123646562	TSC1; hamartin
+pcoq:105806636	TSC1; hamartin
+oga:100954949	TSC1; hamartin isoform X2
+mmu:64930	Tsc1; TSC complex subunit 1
+mcal:110312162	Tsc1; hamartin isoform X2
+mpah:110318637	Tsc1; hamartin isoform X1
+rno:60445	Tsc1; hamartin
+mcoc:116089904	Tsc1; hamartin isoform X1
+anu:117703026	Tsc1; hamartin isoform X1
+mun:110550703	Tsc1; hamartin isoform X1
+cge:100767621	Tsc1; hamartin isoform X1
+maua:101834514	Tsc1; hamartin isoform X3
+prob:127222678	Tsc1; hamartin isoform X1
+pleu:114702777	Tsc1; hamartin isoform X1
+morg:121462616	Tsc1; hamartin isoform X1
+aamp:119818627	Tsc1; hamartin isoform X1
+ngi:103742835	Tsc1; tuberous sclerosis 1
+hgl:101708424	Tsc1, Hamartin; tuberous sclerosis 1
+cpoc:100732297	Tsc1; hamartin
+ccan:109691000	Tsc1; LOW QUALITY PROTEIN: hamartin
+dord:105989408	Tsc1; hamartin isoform X1
+dsp:122108951	Tsc1; hamartin isoform X1
+plop:125350743	Tsc1; hamartin isoform X1
+opi:101520687	TSC1; hamartin
+tup:102483474	TSC1, Hamartin; tuberous sclerosis 1
+gvr:103582022	TSC1; hamartin
+cfa:480688	TSC1; hamartin isoform X1
+clud:112677368	TSC1; hamartin isoform X1
+vvp:112928006	TSC1; hamartin isoform X1
+vlg:121473130	TSC1; hamartin
+aml:100471530	TSC1; hamartin isoform X1
+umr:103670250	TSC1; tuberous sclerosis 1
+uah:113266547	TSC1; hamartin isoform X1
+uar:123775611	TSC1; hamartin isoform X1
+mpuf:101676115	TSC1; hamartin isoform X1
+nvs:122917138	TSC1; hamartin
+oro:101363167	TSC1; hamartin isoform X2
+eju:114198841	TSC1; hamartin isoform X1
+zca:113934213	TSC1; hamartin isoform X1
+mlx:118017558	TSC1; hamartin isoform X1
+nsu:110581464	TSC1; hamartin isoform X1
+lww:102740017	TSC1; hamartin isoform X1
+fca:101101514	TSC1; hamartin isoform X1
+pyu:121035151	TSC1; hamartin isoform X1
+pcoo:112871843	TSC1; hamartin
+pbg:122474995	TSC1; hamartin isoform X1
+ptg:102953770	TSC1; tuberous sclerosis 1
+ppad:109249982	TSC1; hamartin isoform X1
+hhv:120230192	TSC1; hamartin isoform X1
+bta:533440	TSC1; hamartin isoform X1
+bom:102280709	TSC1, Hamartin; tuberous sclerosis 1
+biu:109566571	TSC1; hamartin isoform X1
+bbub:102401735	TSC1; hamartin isoform X1
+bbis:105000870	TSC1; hamartin
+chx:102178739	TSC1; hamartin
+oas:101119127	TSC1; hamartin isoform X1
+btax:128056632	TSC1; hamartin isoform X1
+oda:120852124	TSC1; hamartin isoform X1
+ccad:122442300	TSC1; hamartin isoform X1
+ssc:100154726	TSC1; LOW QUALITY PROTEIN: hamartin
+cfr:102504505	TSC1; LOW QUALITY PROTEIN: hamartin
+cbai:105069721	TSC1; hamartin
+cdk:105085191	TSC1; hamartin isoform X1
+vpc:102545424	TSC1; hamartin isoform X1
+bacu:103010162	TSC1; tuberous sclerosis 1
+lve:103088278	TSC1; hamartin isoform X1
+oor:101275677	TSC1; hamartin isoform X1
+dle:111177090	TSC1; hamartin
+pcad:102991442	TSC1; hamartin isoform X2
+psiu:116755497	TSC1; hamartin isoform X1
+nasi:112411342	TSC1; hamartin isoform X1
+ecb:100066615	TSC1; hamartin isoform X1
+epz:103553676	TSC1; tuberous sclerosis 1
+eai:106845368	TSC1; hamartin isoform X1
+myb:102245381	TSC1, Hamartin; tuberous sclerosis 1
+myd:102752713	TSC1, Hamartin; tuberous sclerosis 1
+mmyo:118666926	TSC1; hamartin isoform X1
+mlf:102440346	TSC1; hamartin
+mna:107524632	TSC1; hamartin
+pkl:118708902	TSC1; hamartin isoform X1
+hai:109380979	TSC1; hamartin isoform X1
+dro:112306281	TSC1; hamartin
+shon:118980068	TSC1; hamartin isoform X1
+ajm:119059019	TSC1; hamartin
+pdic:114502990	TSC1; LOW QUALITY PROTEIN: hamartin
+phas:123823356	TSC1; hamartin isoform X1
+mmf:118629416	TSC1; hamartin isoform X1
+rfq:117031806	TSC1; hamartin isoform X1
+pale:102878835	TSC1; LOW QUALITY PROTEIN: hamartin
+pgig:120602738	TSC1; hamartin isoform X1
+pvp:105298655	TSC1; hamartin isoform X1
+ray:107504576	TSC1; hamartin isoform X1
+mjv:108386004	TSC1; hamartin isoform X1
+tod:119231219	TSC1; hamartin
+sara:101554144	TSC1; hamartin isoform X1
+lav:100667008	TSC1; hamartin isoform X1
+etf:101654757	TSC1; hamartin isoform X2
+dnm:101446801	TSC1; hamartin isoform X1
+mdo:100017591	TSC1; tuberous sclerosis 1
+gas:123235210	TSC1; hamartin isoform X1
+shr:100918165	TSC1; hamartin isoform X1
+pcw:110198888	TSC1; hamartin
+oaa:100080641	TSC1; hamartin isoform X4
+gga:417166	TSC1; hamartin isoform X2
+pcoc:116234278	TSC1; hamartin isoform X1
+mgp:100539473	TSC1; hamartin isoform X1
+cjo:107321823	TSC1; hamartin isoform X1
+tpai:128073987	TSC1; hamartin isoform X1
+nmel:110406741	TSC1; hamartin isoform X1
+apla:101798545	TSC1; LOW QUALITY PROTEIN: hamartin
+acyg:106044091	TSC1; hamartin isoform X1
+aful:116496812	TSC1; hamartin isoform X1
+tgu:100228268	TSC1; hamartin isoform X1
+lsr:110477611	TSC1; hamartin isoform X1
+scan:103818978	TSC1; hamartin isoform X1
+pmoa:120507498	TSC1; hamartin isoform X1
+otc:121336850	TSC1; hamartin isoform X1
+pruf:121357501	TSC1; hamartin isoform X1
+gfr:102040493	TSC1; tuberous sclerosis 1
+fab:101806512	TSC1; tuberous sclerosis 1
+phi:102103020	TSC1; hamartin
+pmaj:107212076	TSC1; hamartin isoform X1
+ccae:111937022	TSC1; hamartin isoform X1
+ccw:104688322	TSC1; hamartin isoform X5
+cbrc:103623138	TSC1; hamartin isoform X2
+etl:114073788	TSC1; hamartin isoform X1
+zab:102069656	TSC1; hamartin isoform X1
+achl:103798457	TSC1; hamartin isoform X1
+svg:106851361	TSC1; hamartin isoform X1
+fpg:101921096	TSC1; tuberous sclerosis 1
+fch:102050812	TSC1; hamartin isoform X1
+clv:102094746	TSC1; hamartin isoform X1
+egz:104128282	TSC1; hamartin isoform X1
+nni:104023182	TSC1; hamartin isoform X1
+plet:104617340	TSC1; hamartin isoform X1
+pcri:104024385	TSC1; hamartin isoform X1
+pcao:104053163	TSC1; hamartin isoform X1
+acun:113486658	TSC1; hamartin isoform X1
+tala:104366662	TSC1; hamartin isoform X1
+padl:103915274	TSC1; hamartin isoform X1
+afor:103905322	TSC1; hamartin isoform X1
+achc:115334918	TSC1; hamartin isoform X1
+hald:104319997	TSC1; hamartin isoform X1
+hle:104833882	TSC1; hamartin isoform X1
+ccri:104165372	TSC1; LOW QUALITY PROTEIN: hamartin
+csti:104558696	TSC1; hamartin isoform X1
+ehs:104511266	TSC1; hamartin isoform X1
+cmac:104479773	TSC1; hamartin isoform X1
+mui:104535819	TSC1; hamartin isoform X1
+fga:104077738	TSC1; hamartin isoform X1
+gste:104265045	TSC1; hamartin isoform X1
+ldi:104351575	TSC1; LOW QUALITY PROTEIN: hamartin
+mnb:103774360	TSC1; hamartin isoform X1
+oha:104329135	TSC1; LOW QUALITY PROTEIN: hamartin
+nnt:104399485	TSC1; hamartin isoform X1
+shab:115616933	TSC1; hamartin isoform X1
+dpub:104296397	TSC1; hamartin isoform X1
+pguu:104466325	TSC1; hamartin isoform X1
+acar:104518272	TSC1; hamartin isoform X1
+cpea:104389825	TSC1; hamartin isoform X1
+avit:104267635	TSC1; hamartin isoform X1
+cvf:104292814	TSC1; hamartin isoform X1
+cuca:104066929	TSC1; hamartin
+teo:104382932	TSC1; LOW QUALITY PROTEIN: hamartin
+brhi:104493433	TSC1; hamartin
+aam:106483762	TSC1; tuberous sclerosis 1
+arow:112964238	TSC1; hamartin isoform X1
+npd:112955817	TSC1; hamartin
+tgt:104565745	TSC1; hamartin
+dne:112984141	TSC1; hamartin isoform X1
+scam:104138251	TSC1; hamartin isoform X1
+asn:102383470	TSC1; LOW QUALITY PROTEIN: hamartin
+amj:102560300	TSC1; tuberous sclerosis 1
+cpoo:109313966	TSC1; hamartin isoform X1
+ggn:109292989	TSC1; hamartin isoform X1
+pss:102453047	TSC1; hamartin isoform X2
+cmy:102939516	TSC1; hamartin isoform X2
+cpic:101947761	TSC1; hamartin isoform X3
+tst:117867206	TSC1; hamartin isoform X1
+cabi:116824084	TSC1; hamartin isoform X1
+mrv:120386778	TSC1; hamartin
+acs:100560493	tsc1; tuberous sclerosis 1
+pvt:110079595	TSC1; hamartin
+sund:121936339	TSC1; hamartin
+pbi:103052506	TSC1; hamartin
+pmur:107296501	TSC1; hamartin
+ctig:120298815	TSC1; hamartin
+tsr:106554224	TSC1; LOW QUALITY PROTEIN: hamartin
+pgut:117656776	TSC1; hamartin
+vko:123028227	TSC1; hamartin isoform X1
+pmua:114589564	TSC1; hamartin isoform X1
+zvi:118078373	TSC1; hamartin
+hcg:128338909	TSC1; hamartin isoform X1
+gja:107112796	TSC1; tuberous sclerosis 1
+stow:125441757	TSC1; LOW QUALITY PROTEIN: hamartin
+xla:108698219	tsc1.L; hamartin isoform X1
+xla:108699932	tsc1.S; hamartin isoform X1
+xtr:100380126	tsc1; hamartin isoform X1
+npr:108794671	TSC1; hamartin
+rtem:120914013	TSC1; hamartin isoform X1
+bbuf:121009179	TSC1; hamartin
+bgar:122946118	TSC1; hamartin isoform X1
+dre:337167	tsc1a; TSC complex subunit 1a
+dre:100330617	tsc1b; TSC complex subunit 1b
+srx:107708349	tsc1; hamartin
+sanh:107679850	tsc1; hamartin isoform X1
+ptet:122326532	tsc1b; TSC complex subunit 1b
+ptet:122345163	tsc1a; TSC complex subunit 1a isoform X1
+pprm:120469653	tsc1a; TSC complex subunit 1a isoform X1
+pprm:120490767	tsc1b; TSC complex subunit 1b
+mamb:125252238	tsc1b; TSC complex subunit 1b isoform X1
+mamb:125266734	tsc1a; TSC complex subunit 1a isoform X1
+ipu:108255875	tsc1a; TSC complex subunit 1a isoform X1
+ipu:108279310	tsc1b; TSC complex subunit 1b
+smeo:124380586	tsc1a; LOW QUALITY PROTEIN: TSC complex subunit 1a
+smeo:124398007	tsc1b; LOW QUALITY PROTEIN: TSC complex subunit 1b
+tfd:113646434	tsc1b; TSC complex subunit 1b isoform X1
+tfd:113653285	tsc1a; TSC complex subunit 1a isoform X1
+amex:103025705	tsc1; hamartin isoform X1
+eee:113573747	tsc1; LOW QUALITY PROTEIN: hamartin
+tru:101064275	tsc1; hamartin isoform X1
+lco:104923614	tsc1; hamartin
+ncc:104947658	tsc1; hamartin
+cgob:115016568	tsc1; hamartin isoform X1
+ely:117252779	tsc1a; TSC complex subunit 1a isoform X1
+ely:117269635	tsc1b; TSC complex subunit 1b isoform X1
+efo:125890855	tsc1a; TSC complex subunit 1a isoform X1
+efo:125905504	tsc1b; TSC complex subunit 1b
+plep:121959984	tsc1b; TSC complex subunit 1b
+sluc:116034777	tsc1b; TSC complex subunit 1b isoform X2
+sluc:116051629	tsc1a; TSC complex subunit 1a isoform X1
+ecra:117944830	tsc1a; TSC complex subunit 1a isoform X1
+ecra:117959348	tsc1b; TSC complex subunit 1b
+esp:116689998	tsc1; LOW QUALITY PROTEIN: hamartin
+gat:120831883	tsc1b; TSC complex subunit 1b isoform X1
+ppug:119226595	tsc1b; TSC complex subunit 1b isoform X1
+msam:119891527	tsc1a; TSC complex subunit 1a isoform X1
+msam:119914204	tsc1b; TSC complex subunit 1b
+schu:122865188	tsc1b; TSC complex subunit 1b isoform X1
+schu:122876153	tsc1a; TSC complex subunit 1a
+cud:121509650	tsc1a; TSC complex subunit 1a isoform X1
+cud:121524985	tsc1b; TSC complex subunit 1b
+alat:119019368	tsc1a; TSC complex subunit 1a isoform X1
+alat:119029532	tsc1b; TSC complex subunit 1b
+oau:116319602	tsc1b; TSC complex subunit 1b isoform X1
+oau:116324075	tsc1a; TSC complex subunit 1a isoform X1
+ola:101175335	tsc1; hamartin isoform X1
+oml:112140338	tsc1b; TSC complex subunit 1b
+oml:112148929	tsc1a; hamartin
+pret:103473966	tsc1; hamartin
+pfor:103154408	tsc1; hamartin
+plai:106937649	tsc1; hamartin
+pmei:106907537	tsc1; hamartin
+gaf:122828597	tsc1a; TSC complex subunit 1a isoform X1
+gaf:122846931	tsc1b; TSC complex subunit 1b
+ctul:119772024	tsc1b; TSC complex subunit 1b
+ctul:119776717	tsc1a; TSC complex subunit 1a isoform X1
+gmu:124872672	tsc1b; TSC complex subunit 1b isoform X1
+gmu:124877475	tsc1a; TSC complex subunit 1a isoform X1
+kmr:108241421	tsc1b; TSC complex subunit 1b isoform X1
+kmr:108248101	tsc1a; TSC complex subunit 1a isoform X1
+alim:106513555	tsc1; hamartin
+nwh:119413737	tsc1a; TSC complex subunit 1a
+nwh:119424924	tsc1b; TSC complex subunit 1b
+mcep:124996605	tsc1b; TSC complex subunit 1b isoform X1
+mcep:125012374	tsc1a; TSC complex subunit 1a isoform X1
+csem:103389287	tsc1; hamartin
+pov:109640306	tsc1; hamartin isoform X1
+ssen:122758312	tsc1b; TSC complex subunit 1b isoform X1
+ssen:122769569	tsc1a; TSC complex subunit 1a isoform X1
+hhip:117768560	tsc1a; TSC complex subunit 1a isoform X1
+hhip:117771698	tsc1b; TSC complex subunit 1b isoform X1
+hsp:118114670	tsc1a; TSC complex subunit 1a isoform X1
+hsp:118125796	tsc1b; TSC complex subunit 1b
+lcf:108894795	tsc1a; TSC complex subunit 1a isoform X1
+slal:111650122	tsc1; hamartin
+xgl:120804922	tsc1a; TSC complex subunit 1a isoform X1
+xgl:120806376	tsc1b; TSC complex subunit 1b isoform X1
+hcq:109530634	tsc1; hamartin isoform X1
+bpec:110161175	tsc1; hamartin
+bspl:114866608	tsc1b; TSC complex subunit 1b isoform X1
+sasa:100380649	tsc1; hamartin
+sasa:106587014	tsc1; tuberous sclerosis 1
+stru:115167676	tsc1; hamartin isoform X1
+otw:112248911	tsc1a; TSC complex subunit 1a isoform X1
+otw:112219359	tsc1b; LOW QUALITY PROTEIN: hamartin
+omy:110526086	tsc1a; TSC complex subunit 1a isoform X1
+omy:110522917	tsc1b; TSC complex subunit 1b
+one:115111984	tsc1; hamartin isoform X1
+salp:111974703	tsc1; hamartin isoform X1
+snh:120044832	tsc1a; TSC complex subunit 1a isoform X1
+cclu:121584591	tsc1a; TSC complex subunit 1a
+els:105024185	tsc1; hamartin isoform X1
+sfm:108938614	tsc1; hamartin isoform X1
+pki:111842691	tsc1; hamartin isoform X1
+aang:118237071	tsc1a; TSC complex subunit 1a isoform X1
+lcm:102358393	TSC1; tuberous sclerosis 1
+cmk:103184683	tsc1b; TSC complex subunit 1b isoform X1
+rtp:109916041	tsc1; hamartin isoform X1
+cpla:122564998	tsc1b; TSC complex subunit 1b isoform X1
+dme:Dmel_CG6147	Tsc1; Tsc1
+lcq:111683422	3-dehydrosphinganine reductase TSC10B-like
+cqu:CpipJ_CPIJ000640	Tsc1
+ath:AT3G06060	TSC10A; NAD(P)-binding Rossmann-fold superfamily protein
+ath:AT5G19200	TSC10B; NAD(P)-binding Rossmann-fold superfamily protein
+aly:9307940	3-dehydrosphinganine reductase TSC10B
+aly:9320622	3-dehydrosphinganine reductase TSC10A
+crb:17883655	3-dehydrosphinganine reductase TSC10B
+crb:17893497	3-dehydrosphinganine reductase TSC10A
+csat:104719332	3-dehydrosphinganine reductase TSC10A
+csat:104744769	3-dehydrosphinganine reductase TSC10A-like
+csat:104764291	3-dehydrosphinganine reductase TSC10A
+csat:104770278	3-dehydrosphinganine reductase TSC10B-like isoform X1
+brp:103854449	3-dehydrosphinganine reductase TSC10A
+brp:103845770	3-dehydrosphinganine reductase TSC10B
+brp:117133339	3-dehydrosphinganine reductase TSC10A-like
+brp:117133340	3-dehydrosphinganine reductase TSC10A-like
+bna:111206526	3-dehydrosphinganine reductase TSC10A-like
+bna:106433640	3-dehydrosphinganine reductase TSC10B-like
+bna:106400578	3-dehydrosphinganine reductase TSC10A
+boe:106319364	LOW QUALITY PROTEIN: 3-dehydrosphinganine reductase TSC10B
+boe:106343764	3-dehydrosphinganine reductase TSC10A
+rsz:108814340	LOW QUALITY PROTEIN: 3-dehydrosphinganine reductase TSC10B-like
+rsz:108862108	3-dehydrosphinganine reductase TSC10A
+thj:104818806	3-dehydrosphinganine reductase TSC10A-like
+thj:104822305	3-dehydrosphinganine reductase TSC10A-like
+cpap:110809330	3-dehydrosphinganine reductase TSC10A-like
+cit:102610829	3-dehydrosphinganine reductase TSC10A isoform X3
+pvy:116135029	3-dehydrosphinganine reductase TSC10A-like isoform X1
+minc:123221631	3-dehydrosphinganine reductase TSC10A
+tcc:18602920	3-dehydrosphinganine reductase TSC10A
+tcc:18602919	3-dehydrosphinganine reductase TSC10B
+tcc:18600959	3-dehydrosphinganine reductase TSC10A
+gra:105769595	3-dehydrosphinganine reductase TSC10A
+gra:105779759	3-dehydrosphinganine reductase TSC10A
+gra:105785114	3-dehydrosphinganine reductase TSC10B isoform X1
+ghi:107899707	3-dehydrosphinganine reductase TSC10A
+ghi:107957006	3-dehydrosphinganine reductase TSC10A
+ghi:107957921	3-dehydrosphinganine reductase TSC10B-like isoform X1
+ghi:121217842	3-dehydrosphinganine reductase TSC10A-like
+ghi:121229498	3-dehydrosphinganine reductase TSC10A-like
+gab:108450806	3-dehydrosphinganine reductase TSC10A-like
+gab:108457858	3-dehydrosphinganine reductase TSC10A-like
+dzi:111293452	3-dehydrosphinganine reductase TSC10A-like
+dzi:111293453	3-dehydrosphinganine reductase TSC10A-like
+dzi:111299531	LOW QUALITY PROTEIN: 3-dehydrosphinganine reductase TSC10A-like
+dzi:111309883	3-dehydrosphinganine reductase TSC10A-like
+dzi:111314746	3-dehydrosphinganine reductase TSC10A-like
+egr:104424660	3-dehydrosphinganine reductase TSC10A
+egr:104424669	3-dehydrosphinganine reductase TSC10A
+gmx:100804733	3-dehydrosphinganine reductase TSC10A isoform X3
+gmx:100789771	3-dehydrosphinganine reductase TSC10A
+gsj:114376242	3-dehydrosphinganine reductase TSC10A-like isoform X1
+gsj:114388522	3-dehydrosphinganine reductase TSC10A-like isoform X1
+vra:106774532	3-dehydrosphinganine reductase TSC10A
+var:108322772	3-dehydrosphinganine reductase TSC10A-like
+var:108326511	3-dehydrosphinganine reductase TSC10A-like
+var:108341089	3-dehydrosphinganine reductase TSC10A-like
+vun:114188999	3-dehydrosphinganine reductase TSC10A
+ccaj:109805649	3-dehydrosphinganine reductase TSC10A
+aprc:113871112	3-dehydrosphinganine reductase TSC10A isoform X1
+mtr:25486113	3-dehydrosphinganine reductase TSC10A
+cam:101494089	3-dehydrosphinganine reductase TSC10A
+psat:127078440	3-dehydrosphinganine reductase TSC10A-like
+adu:107482639	3-dehydrosphinganine reductase TSC10A isoform X2
+adu:107468903	3-dehydrosphinganine reductase TSC10A isoform X1
+aip:107638603	3-dehydrosphinganine reductase TSC10A
+ahf:112715031	3-dehydrosphinganine reductase TSC10A isoform X1
+ahf:112741186	3-dehydrosphinganine reductase TSC10A isoform X1
+ahf:112795882	3-dehydrosphinganine reductase TSC10A isoform X1
+lang:109330399	3-dehydrosphinganine reductase TSC10A
+lang:109345317	3-dehydrosphinganine reductase TSC10A-like
+fve:101309820	3-dehydrosphinganine reductase TSC10A-like
+rcn:112171205	3-dehydrosphinganine reductase TSC10A
+rcn:112171210	3-dehydrosphinganine reductase TSC10A
+rcn:112171211	3-dehydrosphinganine reductase TSC10A
+rcn:112198084	3-dehydrosphinganine reductase TSC10A isoform X1
+pper:18775448	3-dehydrosphinganine reductase TSC10A
+pper:18774118	3-dehydrosphinganine reductase TSC10A
+pmum:103331440	3-dehydrosphinganine reductase TSC10A-like
+pmum:103344063	3-dehydrosphinganine reductase TSC10A-like
+pmum:103344249	3-dehydrosphinganine reductase TSC10A-like
+pavi:110770908	3-dehydrosphinganine reductase TSC10A
+pdul:117632445	3-dehydrosphinganine reductase TSC10A-like
+pdul:117632575	3-dehydrosphinganine reductase TSC10A-like
+pdul:117632941	3-dehydrosphinganine reductase TSC10A-like
+mdm:103453083	3-dehydrosphinganine reductase TSC10A
+pxb:103930815	3-dehydrosphinganine reductase TSC10A-like
+zju:107423024	3-dehydrosphinganine reductase TSC10A
+mnt:21390747	3-dehydrosphinganine reductase TSC10A
+csav:115707058	3-dehydrosphinganine reductase TSC10A
+csv:101208848	3-dehydrosphinganine reductase TSC10A
+cmo:103483732	3-dehydrosphinganine reductase TSC10A
+bhj:120081571	3-dehydrosphinganine reductase TSC10A-like isoform X1
+mcha:111009463	3-dehydrosphinganine reductase TSC10A-like
+cmax:111472258	3-dehydrosphinganine reductase TSC10A
+cmos:111441069	3-dehydrosphinganine reductase TSC10A
+cpep:111799936	3-dehydrosphinganine reductase TSC10A-like
+rcu:8271593	3-dehydrosphinganine reductase TSC10A
+jcu:105631934	3-dehydrosphinganine reductase TSC10A isoform X1
+mesc:110621145	3-dehydrosphinganine reductase TSC10A
+pop:18102699	3-dehydrosphinganine reductase TSC10A isoform X2
+peu:105133621	3-dehydrosphinganine reductase TSC10A-like
+palz:118042971	3-dehydrosphinganine reductase TSC10A-like
+jre:109005878	3-dehydrosphinganine reductase TSC10A-like
+jre:108982880	3-dehydrosphinganine reductase TSC10A-like
+cill:122274724	3-dehydrosphinganine reductase TSC10A-like
+cill:122300523	3-dehydrosphinganine reductase TSC10A-like isoform X1
+qsu:112007593	3-dehydrosphinganine reductase TSC10A
+qlo:115950553	3-dehydrosphinganine reductase TSC10A-like isoform X1
+twl:120003397	3-dehydrosphinganine reductase TSC10A-like isoform X1
+twl:120012934	3-dehydrosphinganine reductase TSC10A-like
+vvi:100251050	3-dehydrosphinganine reductase TSC10A
+vri:117914237	3-dehydrosphinganine reductase TSC10A-like
+sly:101262727	3-dehydrosphinganine reductase TSC10A
+spen:107023545	3-dehydrosphinganine reductase TSC10A-like
+spen:107027913	3-dehydrosphinganine reductase TSC10A-like
+sot:102600214	3-dehydrosphinganine reductase TSC10A-like
+sot:102603207	3-dehydrosphinganine reductase TSC10A-like
+sstn:125843875	3-dehydrosphinganine reductase TSC10A-like
+sstn:125874428	3-dehydrosphinganine reductase TSC10A-like
+cann:107866917	3-dehydrosphinganine reductase TSC10A
+nta:107785912	3-dehydrosphinganine reductase TSC10A-like
+nta:107782703	3-dehydrosphinganine reductase TSC10A-like
+nta:107790734	3-dehydrosphinganine reductase TSC10A-like
+nta:107801646	3-dehydrosphinganine reductase TSC10A-like
+nta:107825367	3-dehydrosphinganine reductase TSC10A-like
+nsy:104212756	3-dehydrosphinganine reductase TSC10A-like
+nsy:104235090	3-dehydrosphinganine reductase TSC10A-like
+nsy:104235741	3-dehydrosphinganine reductase TSC10A-like isoform X1
+nto:104119506	3-dehydrosphinganine reductase TSC10A-like
+nau:109205924	3-dehydrosphinganine reductase TSC10A-like
+ini:109175760	3-dehydrosphinganine reductase TSC10A-like
+ini:109176403	3-dehydrosphinganine reductase TSC10A-like
+ini:109181181	3-dehydrosphinganine reductase TSC10A-like
+ini:109162962	3-dehydrosphinganine reductase TSC10A-like
+ini:109171333	3-dehydrosphinganine reductase TSC10A-like
+itr:116002116	3-dehydrosphinganine reductase TSC10A-like
+itr:116015199	3-dehydrosphinganine reductase TSC10A-like
+sind:105171378	3-dehydrosphinganine reductase TSC10A
+sind:105171398	3-dehydrosphinganine reductase TSC10A-like
+oeu:111382562	3-dehydrosphinganine reductase TSC10A-like
+oeu:111393439	3-dehydrosphinganine reductase TSC10B-like
+egt:105953353	3-dehydrosphinganine reductase TSC10A
+egt:105961619	3-dehydrosphinganine reductase TSC10A-like
+sspl:121783668	3-dehydrosphinganine reductase TSC10A-like
+sspl:121797416	3-dehydrosphinganine reductase TSC10A-like
+sspl:121799572	3-dehydrosphinganine reductase TSC10A-like
+sspl:121808483	3-dehydrosphinganine reductase TSC10A-like
+apan:127249088	3-dehydrosphinganine reductase TSC10A-like
+han:110884414	3-dehydrosphinganine reductase TSC10A
+han:110888933	3-dehydrosphinganine reductase TSC10A
+han:110891350	3-dehydrosphinganine reductase TSC10A
+han:110891363	3-dehydrosphinganine reductase TSC10A
+han:110882685	3-dehydrosphinganine reductase TSC10A
+ecad:122581057	3-dehydrosphinganine reductase TSC10A-like
+ecad:122581094	3-dehydrosphinganine reductase TSC10A-like
+ecad:122581095	3-dehydrosphinganine reductase TSC10B-like
+lsv:111906575	3-dehydrosphinganine reductase TSC10A
+ccav:112519618	3-dehydrosphinganine reductase TSC10A-like
+dcr:108197234	3-dehydrosphinganine reductase TSC10A
+csin:114284435	3-dehydrosphinganine reductase TSC10A
+bvg:104885491	3-dehydrosphinganine reductase TSC10A-like
+soe:110787450	3-dehydrosphinganine reductase TSC10A
+cqi:110703806	3-dehydrosphinganine reductase TSC10A-like
+cqi:110705562	3-dehydrosphinganine reductase TSC10A-like
+nnu:104612425	3-dehydrosphinganine reductase TSC10A
+ming:122089985	3-dehydrosphinganine reductase TSC10A-like
+tss:122670115	3-dehydrosphinganine reductase TSC10A-like
+psom:113275619	3-dehydrosphinganine reductase TSC10A-like
+psom:113281995	3-dehydrosphinganine reductase TSC10A-like
+psom:113319337	3-dehydrosphinganine reductase TSC10A-like isoform X1
+psom:113354347	3-dehydrosphinganine reductase TSC10A-like
+osa:4330439	3-dehydrosphinganine reductase TSC10A
+obr:102703012	3-dehydrosphinganine reductase TSC10A-like
+ogl:127762776	3-dehydrosphinganine reductase TSC10A-like
+bdi:100842960	3-dehydrosphinganine reductase TSC10A
+ats:109744851	3-dehydrosphinganine reductase TSC10A-like
+ats:109782089	3-dehydrosphinganine reductase TSC10A-like
+tdc:119317552	3-dehydrosphinganine reductase TSC10A-like
+tdc:119324994	3-dehydrosphinganine reductase TSC10A-like
+taes:123128105	3-dehydrosphinganine reductase TSC10A-like
+taes:123137892	3-dehydrosphinganine reductase TSC10A-like
+taes:123145194	3-dehydrosphinganine reductase TSC10A-like
+tua:125514259	3-dehydrosphinganine reductase TSC10A-like
+lper:127306534	3-dehydrosphinganine reductase TSC10A
+sbi:8073166	3-dehydrosphinganine reductase TSC10A
+sita:101779245	3-dehydrosphinganine reductase TSC10A
+svs:117834540	3-dehydrosphinganine reductase TSC10A-like
+pvir:120639798	3-dehydrosphinganine reductase TSC10A-like isoform X1
+pvir:120656930	3-dehydrosphinganine reductase TSC10A-like
+phai:112881390	3-dehydrosphinganine reductase TSC10A-like
+pda:103696514	3-dehydrosphinganine reductase TSC10A-like
+pda:103715513	3-dehydrosphinganine reductase TSC10A-like
+pda:120103997	3-dehydrosphinganine reductase TSC10A-like
+egu:105059284	3-dehydrosphinganine reductase TSC10A
+egu:105060816	LOW QUALITY PROTEIN: 3-dehydrosphinganine reductase TSC10A
+mus:103973642	3-dehydrosphinganine reductase TSC10A
+mus:103974513	3-dehydrosphinganine reductase TSC10A-like
+mus:103982361	3-dehydrosphinganine reductase TSC10A-like
+mus:103970548	3-dehydrosphinganine reductase TSC10A
+mus:103972119	3-dehydrosphinganine reductase TSC10A-like
+zof:121969804	3-dehydrosphinganine reductase TSC10A-like
+zof:121974930	3-dehydrosphinganine reductase TSC10A-like
+zof:121989735	3-dehydrosphinganine reductase TSC10A-like
+zof:121989737	3-dehydrosphinganine reductase TSC10A-like
+zof:121998684	3-dehydrosphinganine reductase TSC10A-like
+zof:121998686	3-dehydrosphinganine reductase TSC10A-like
+dct:110101786	3-dehydrosphinganine reductase TSC10A
+dct:110106640	3-dehydrosphinganine reductase TSC10A-like
+dct:110108349	3-dehydrosphinganine reductase TSC10A-like isoform X1
+peq:110027164	3-dehydrosphinganine reductase TSC10A-like
+peq:110030403	3-dehydrosphinganine reductase TSC10A-like
+aof:109825384	3-dehydrosphinganine reductase TSC10B-like
+aof:109837036	3-dehydrosphinganine reductase TSC10A-like
+ncol:116267644	3-dehydrosphinganine reductase TSC10A isoform X1
+atr:18440524	3-dehydrosphinganine reductase TSC10A isoform X9
+atr:105421693	3-dehydrosphinganine reductase TSC10A-like
+ppp:112274968	3-dehydrosphinganine reductase TSC10B-like isoform X1
+ppp:112275381	3-dehydrosphinganine reductase TSC10A-like isoform X1
+ppp:112276431	3-dehydrosphinganine reductase TSC10A-like
+ppp:112287438	3-dehydrosphinganine reductase TSC10A-like
+sce:YBR265W	TSC10; 3-dehydrosphinganine reductase
+sce:YDL015C	TSC13; trans-2-enoyl-CoA reductase (NADPH) TSC13
+sce:YDR062W	LCB2, SCS1, TSC1; serine C-palmitoyltransferase LCB2
+sce:YER093C	TSC11, AVO3; TORC2 complex subunit TSC11
+seub:DI49_1039	TSC13-like protein
+seub:DI49_1290	TSC10-like protein
+seub:DI49_1499	TSC11-like protein
+spao:SPAR_B03620	Tsc10
+spao:SPAR_D02100	Tsc13
+spao:SPAR_E01720	Tsc11
+spao:SPAR_E01730	Tsc11
+kmx:KLMA_10196	TSC13; enoyl reductase TSC13
+kmx:KLMA_50073	TSC10; 3-ketodihydrosphingosine reductase TSC10
+kmx:KLMA_80350	TSC11; target of rapamycin complex 2 subunit TSC11
+pic:PICST_36953	TSC10; 3-ketosphinganine reductase
+pic:PICST_39084	TSC13; 3-oxo-5a-steroid 4- dehydrogenase
+lel:LELG_05404	3-ketodihydrosphingosine reductase TSC10
+cal:CAALFM_CR07580CA	TSC11, CaO19.728; TORC2 complex subunit
+cot:CORT_0D01980	Tsc11 protein
+cdu:CD36_33190	subunit of TORC2 (Tor2p-Lst8p-Avo1-Avo2-Tsc11p-Bit61p), a membrane-associated complex that regulates actin cytoskeletal dynamics during polarized growth and cell wall integrity, putative
+cten:CANTEDRAFT_114429	3-ketodihydrosphingosine reductase TSC10
+clus:A9F13_06g03366	putative 3-ketodihydrosphingosine reductase TSC10
+caur:CJI96_0000802	trans-2-enoyl-CoA reductase (NADPH) TSC13
+caur:CJI96_0002757	TORC2 complex subunit TSC11
+slb:AWJ20_103	TSC11; Tsc11p
+slb:AWJ20_1731	TSC13; trans-2-enoyl-CoA reductase (NADPH) TSC13
+slb:AWJ20_2977	TSC10; 3-dehydrosphinganine reductase
+mgr:MGG_03250	enoyl reductase TSC13
+mgr:MGG_00362	3-ketodihydrosphingosine reductase tsc10
+tmn:UCRPA7_5310	putative 3-ketodihydrosphingosine reductase tsc10 protein
+maw:MAC_07171	3-ketodihydrosphingosine reductase , Tsc10
+maj:MAA_09498	3-ketodihydrosphingosine reductase tsc10
+ptkz:JDV02_000732	TSC10; 3-dehydrosphinganine reductase
+ptkz:JDV02_006346	TSC13; Very-long-chain enoyl-CoA reductase
+val:VDBG_06901	3-ketodihydrosphingosine reductase tsc10
+ela:UCREL1_11219	putative 3-ketodihydrosphingosine reductase tsc10 protein
+bfu:BCIN_03g06820	Bctsc11
+bfu:BCIN_04g05010	Bctsc13
+psco:LY89DRAFT_580015	3-ketodihydrosphingosine reductase-like protein tsc10
+afm:AFUA_1G11150	3-ketosphinganine reductase (Tsc10)
+act:ACLA_024400	3-ketosphinganine reductase (Tsc10), putative
+nfi:NFIA_014480	3-ketosphinganine reductase (Tsc10), putative
+ang:ANI_1_1836074	An08g03450; 3-ketodihydrosphingosine reductase tsc10
+aluc:AKAW2_30683S	TSC10; 3-dehydrosphinganine reductase
+aluc:AKAW2_51558S	TSC13; 3-oxo-5A-steroid 4-dehydrogenase
+ache:ACHE_10810A	TSC13; 3-oxo-5A-steroid 4-dehydrogenase
+ache:ACHE_30213A	TSC10; 3-dehydrosphinganine reductase
+apuu:APUU_21089A	TSC13; 3-oxo-5A-steroid 4-dehydrogenase
+apuu:APUU_50583A	TSC10; 3-dehydrosphinganine reductase
+pdp:PDIP_30430	3-ketosphinganine reductase (Tsc10), putative
+cpw:CPC735_019550	3-ketodihydrosphingosine reductase tsc10, putative
+pbl:PAAG_03024	3-ketodihydrosphingosine reductase tsc10
+pbn:PADG_00329	TORC2 complex subunit TSC11
+pbn:PADG_01649	trans-2-enoyl-CoA reductase (NADPH) TSC13
+ffu:CLAFUR5_00798	3-ketodihydrosphingosine reductase tsc10
+spo:SPAC22F3.13	tsc1; hamartin
+cng:CNAG_07749	3-ketodihydrosphingosine reductase TSC10
+tvs:TRAVEDRAFT_20006	TORC2 complex subunit TSC11
+tvs:TRAVEDRAFT_126270	trans-2-enoyl-CoA reductase (NADPH) TSC13
+pcub:JR316_0010450	3-ketodihydrosphingosine reductase TSC10
+pcub:JR316_0010578	3-ketodihydrosphingosine reductase TSC10
+mrr:Moror_11285	3-ketodihydrosphingosine reductase tsc10
+wic:J056_000941	3-ketodihydrosphingosine reductase TSC10
+mbh:MMB_0252	gtsC1; glycerol ABC transporter, permease component
+sma:SAVERM_5167	ptsC1; putative phosphotransferase system IIC component
+ksk:KSE_28190	ptsC1; putative phosphotransferase system IIC component

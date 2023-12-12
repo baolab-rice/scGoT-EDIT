@@ -1,0 +1,64 @@
+ENTRY       1801              CDS       T01001
+SYMBOL      DPH1, DEDSSH, DPH2L, DPH2L1, OVCA1
+NAME        (RefSeq) diphthamide biosynthesis 1
+ORTHOLOGY   K07561  2-(3-amino-3-carboxypropyl)histidine synthase [EC:2.5.1.108]
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H02368  Developmental delay with short stature, dysmorphic facial features, and sparse hair
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03012 Translation factors [BR:hsa03012]
+                1801 (DPH1)
+            Enzymes [BR:hsa01000]
+             2. Transferases
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.108  2-(3-amino-3-carboxypropyl)histidine synthase
+                 1801 (DPH1)
+            Translation factors [BR:hsa03012]
+             Eukaryotic type
+              Elongation factors
+               Elongation associated factors
+                1801 (DPH1)
+POSITION    17:2030112..2043898
+MOTIF       Pfam: Diphthamide_syn
+DBLINKS     NCBI-GeneID: 1801
+            NCBI-ProteinID: NP_001374
+            OMIM: 603527
+            HGNC: 3003
+            Ensembl: ENSG00000108963
+            Pharos: Q9BZG8(Tbio)
+            UniProt: Q9BZG8
+AASEQ       438
+            MAALVVSGAAEQGGRDGPGRGRAPRGRVANQIPPEILKNPQLQAAIRVLPSNYNFEIPKT
+            IWRIQQAQAKKVALQMPEGLLLFACTIVDILERFTEAEVMVMGDVTYGACCVDDFTARAL
+            GADFLVHYGHSCLIPMDTSAQDFRVLYVFVDIRIDTTHLLDSLRLTFPPATALALVSTIQ
+            FVSTLQAAAQELKAEYRVSVPQCKPLSPGEILGCTSPRLSKEVEAVVYLGDGRFHLESVM
+            IANPNVPAYRYDPYSKVLSREHYDHQRMQAARQEAIATARSAKSWGLILGTLGRQGSPKI
+            LEHLESRLRALGLSFVRLLLSEIFPSKLSLLPEVDVWVQVACPRLSIDWGTAFPKPLLTP
+            YEAAVALRDISWQQPYPMDFYAGSSLGPWTVNHGQDRRPHAPGRPARGKVQEGSARPPSA
+            VACEDCSCRDEKVAPLAP
+NTSEQ       1317
+            atggcggcgctggtcgtatccggggcagcggagcagggcggccgagacggccctggcaga
+            ggtcgggcccctcggggccgcgtggccaatcagatcccccctgagatcctgaagaaccct
+            cagctgcaggcagcaatccgggtcctgccttccaactacaactttgagatccccaagacc
+            atctggaggatccaacaagcccaggccaagaaggtggccttgcaaatgccggaaggcctc
+            ctcctctttgcctgtaccattgtggatatcttggaaaggttcacggaggccgaagtgatg
+            gtgatgggtgacgtgacctacggggcttgctgtgtggatgacttcacagcgagggccctg
+            ggagctgacttcttggtgcactacggccacagttgcctgattcccatggacacctcggcc
+            caagacttccgggtgctgtacgtctttgtggacatccggatagacactacacacctcctg
+            gactctctccgcctcacctttcccccagccactgcccttgccctggtcagcaccattcag
+            tttgtgtcgaccttgcaggcagccgcccaggagctgaaagccgagtatcgtgtgagtgtc
+            ccacagtgcaagcccctgtcccctggagagatcctgggctgcacatccccccgactgtcc
+            aaagaggtggaggccgttgtgtatcttggagatggccgcttccatctggagtctgtcatg
+            attgccaaccccaatgtccccgcttaccggtatgacccatatagcaaagtcctatccaga
+            gaacactatgaccaccagcgcatgcaggctgctcgccaagaagccatagccactgcccgc
+            tcagctaagtcctggggccttattctgggcactttgggccgccagggcagtcctaagatc
+            ctggagcacctggaatctcgactccgagccttgggcctttcctttgtgaggctgctgctc
+            tctgagatcttccccagcaagcttagcctacttcctgaggtggatgtgtgggtgcaggtg
+            gcatgtccacgtctctccattgactggggcacagccttccccaagccgctgctgacaccc
+            tatgaggcggccgtggctctgagggacatttcctggcagcagccctacccgatggacttc
+            tacgctggcagctccttggggccctggacggtgaaccacggccaggaccgccgtccccac
+            gccccgggccggcccgcgcgggggaaggtgcaggaggggtccgcgcgtcccccttcggcc
+            gtggcttgcgaggactgcagctgcagggacgagaaggtggcgccgctggctccttga
+///

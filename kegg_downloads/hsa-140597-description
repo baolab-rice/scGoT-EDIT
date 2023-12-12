@@ -1,0 +1,31 @@
+ENTRY       140597            CDS       T01001
+SYMBOL      TCEAL2, MY0876G05, WEX1, my048
+NAME        (RefSeq) transcription elongation factor A like 2
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    X:102125679..102127712
+MOTIF       Pfam: BEX Get2_like
+DBLINKS     NCBI-GeneID: 140597
+            NCBI-ProteinID: NP_525129
+            HGNC: 29818
+            Ensembl: ENSG00000184905
+            Pharos: Q9H3H9(Tdark)
+            UniProt: Q9H3H9
+AASEQ       227
+            MEKLFNENEGMPSNQGKIDNEEQPPHEGKPEVACILEDKKLENEGNTENTGKRVEEPLKD
+            KEKPESAGKAKGEGKSERKGKSEMQGGSKTEGKPERGGRAEGEGEPDSEREPESEGEPES
+            ETRAAGKRPAEDDIPRKAKRKTNKGLAQYLKQYKEAIHDMNFSNEDMIREFDNMARVEDK
+            RRKSKQKLGAFLWMQRNLQDPFYPRGPREFRGGCRAPRRDTEDIPYV
+NTSEQ       684
+            atggaaaaactcttcaatgaaaatgaaggaatgccttcgaatcaaggaaagatagacaat
+            gaagaacagccaccgcacgagggaaagccagaagtagcttgtattctggaagacaagaag
+            ttagaaaacgagggaaacacagaaaacacgggcaagagagttgaggaaccgttaaaggat
+            aaagaaaagccagagagtgcgggaaaggcaaaaggagaaggaaagtcagagaggaaggga
+            aagtcagagatgcagggaggatcaaagacagagggaaagccagagagagggggaagggca
+            gagggtgaaggagagccagacagtgaaagagagccagagagtgagggagagccagaaagt
+            gaaacaagggctgcaggaaagcgcccagctgaggatgatatacccaggaaagccaaaaga
+            aaaaccaacaaggggctggctcagtacctcaagcaatataaggaagccatacatgatatg
+            aatttcagcaatgaggacatgataagagaatttgacaacatggctagggtggaggataaa
+            aggagaaaaagcaaacagaaattgggggcgtttttgtggatgcaaagaaatttacaggac
+            cccttctatcctaggggtccaagggaattcaggggtggctgcagggccccacgaagggac
+            actgaagacattccttatgtgtag
+///

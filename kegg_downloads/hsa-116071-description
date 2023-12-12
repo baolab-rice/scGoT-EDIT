@@ -1,0 +1,51 @@
+ENTRY       116071            CDS       T01001
+SYMBOL      BATF2, SARI
+NAME        (RefSeq) basic leucine zipper ATF-like transcription factor 2
+ORTHOLOGY   K09034  ATF-like basic leucine zipper transcriptional factor
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa05235  PD-L1 expression and PD-1 checkpoint pathway in cancer
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09161 Cancer: overview
+               05235 PD-L1 expression and PD-1 checkpoint pathway in cancer
+                116071 (BATF2)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                116071 (BATF2)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Basic leucine zipper (bZIP)
+               AP-1(-like) components, Fos
+                116071 (BATF2)
+POSITION    11:complement(64987945..64996971)
+MOTIF       Pfam: bZIP_1 bZIP_2 bZIP_Maf HALZ HAP1_N DUF3287
+DBLINKS     NCBI-GeneID: 116071
+            NCBI-ProteinID: NP_612465
+            OMIM: 614983
+            HGNC: 25163
+            Ensembl: ENSG00000168062
+            Pharos: Q8N1L9(Tbio)
+            UniProt: Q8N1L9
+AASEQ       274
+            MHLCGGNGLLTQTDPKEQQRQLKKQKNRAAAQRSRQKHTDKADALHQQHESLEKDNLALR
+            KEIQSLQAELAWWSRTLHVHERLCPMDCASCSAPGLLGCWDQAEGLLGPGPQGQHGCREQ
+            LELFQTPGSCYPAQPLSPGPQPHDSPSLLQCPLPSLSLGPAVVAEPPVQLSPSPLLFASH
+            TGSSLQGSSSKLSALQPSLTAQTAPPQPLELEHPTRGKLGSSPDNPSSALGLARLQSREH
+            KPALSAATWQGLVVDPSPHPLLAFPLLSSAQVHF
+NTSEQ       825
+            atgcacctctgtgggggcaatgggctgctgacccagacagaccccaaggagcaacaaagg
+            cagctgaagaagcagaagaaccgggcagccgcccagcgaagccggcagaagcacacagac
+            aaggcagacgccctgcaccagcagcacgagtctctggaaaaagacaacctcgccctgcgg
+            aaggagatccagtccctgcaggccgagctggcgtggtggagccggaccctgcacgtgcat
+            gagcgcctgtgccccatggattgtgcctcctgctcagctccagggctcctgggctgctgg
+            gaccaggctgaggggctcctgggccctggcccacagggacaacatggctgccgggagcag
+            ctggagctgttccagaccccgggttcctgttacccagctcagccgctctctccaggtcca
+            cagcctcatgattctcccagcctcctccagtgccccctgccctcactgtcccttggcccc
+            gctgtggttgctgaacctcctgtccagctgtcccccagccctctcctgtttgcctcgcac
+            actggttccagcctgcaggggtcttcctctaagctcagtgccctccagcccagcctcacg
+            gcccaaactgcccctccacagcccctcgagctggagcatcccaccagagggaagctgggg
+            tcctctcccgacaacccttcctctgccctggggcttgcacgtctgcagagcagggagcac
+            aaacctgctctctcagcagccacttggcaagggctggttgtggatcccagccctcaccct
+            ctcctggcctttcctctgctctcctctgctcaagtccacttctaa
+///

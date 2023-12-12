@@ -1,0 +1,41 @@
+ENTRY       140686            CDS       T01001
+SYMBOL      WFDC3, WAP14, dJ447F3.3
+NAME        (RefSeq) WAP four-disulfide core domain 3
+ORTHOLOGY   K23637  WAP four-disulfide core domain protein 3
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09181 Protein families: metabolism
+               01002 Peptidases and inhibitors [BR:hsa01002]
+                140686 (WFDC3)
+            Peptidases and inhibitors [BR:hsa01002]
+             Peptidase inhibitors
+              Family I17: WAP-type family
+               140686 (WFDC3)
+POSITION    20:complement(45774213..45791883)
+MOTIF       Pfam: WAP Inhibitor_I68
+DBLINKS     NCBI-GeneID: 140686
+            NCBI-ProteinID: NP_542181
+            HGNC: 15957
+            Ensembl: ENSG00000124116
+            Pharos: Q8IUB2(Tdark)
+            UniProt: Q8IUB2
+AASEQ       231
+            MMLSCLFLLKALLALGSLESWITAGEHAKEGECPPHKNPCKELCQGDELCPAEQKCCTTG
+            CGRICRDIPKGRKRDCPRVIRKQSCLKRCITDETCPGVKKCCTLGCNKSCVVPISKQKLA
+            EFGGECPADPLPCEELCDGDASCPQGHKCCSTGCGRTCLGDIEGGRGGDCPKVLVGLCIV
+            GCVMDENCQAGEKCCKSGCGRFCVPPVLPPKLTMNPNWTVRSDSELEIPVP
+NTSEQ       696
+            atgatgttaagctgcctctttcttctgaaggcacttcttgctcttgggtctctggaatcc
+            tggataactgcaggagaacatgcaaaagagggagaatgccctccccataagaacccatgc
+            aaagagctgtgccagggtgatgaattgtgtccggctgaacagaagtgctgcaccacaggc
+            tgtggtcggatctgccgagacattcctaaggggaggaaaagagattgccctagggttatt
+            cggaaacaatcctgtttgaaaaggtgcatcactgatgagacatgtccaggtgtaaagaaa
+            tgctgcacgcttggctgcaacaagagctgtgtagtcccaatctctaaacagaagctggca
+            gagtttggtggtgaatgtcccgctgacccccttccgtgtgaggagctgtgtgatggggat
+            gcatcctgtccccaggggcataaatgctgcagcaccggctgtggccgcacctgcctcgga
+            gacattgagggagggcggggcggtgattgtccaaaagttctggtgggcctgtgcattgtt
+            ggctgtgtgatggatgagaattgtcaagctggagaaaaatgttgcaagtcaggctgtggc
+            cgcttctgtgtcccaccagtcctgcccccaaaactgaccatgaaccccaactggactgtg
+            aggtctgattccgaattagagatcccggtgccctag
+///

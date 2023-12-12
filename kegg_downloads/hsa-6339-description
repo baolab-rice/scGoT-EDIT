@@ -1,0 +1,82 @@
+ENTRY       6339              CDS       T01001
+SYMBOL      SCNN1D, ENaCd, ENaCdelta, SCNED, dNaCh
+NAME        (RefSeq) sodium channel epithelial 1 subunit delta
+ORTHOLOGY   K04826  amiloride-sensitive sodium channel subunit delta
+ORGANISM    hsa  Homo sapiens (human)
+DRUG_TARGET Idrevloride: D12346
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04040 Ion channels [BR:hsa04040]
+                6339 (SCNN1D)
+            Ion channels [BR:hsa04040]
+             Ligand-gated channels
+              Epithelial sodium channel (ENaC)
+               6339 (SCNN1D)
+POSITION    1:1280436..1292025
+MOTIF       Pfam: ASC Resistin
+DBLINKS     NCBI-GeneID: 6339
+            NCBI-ProteinID: NP_001123885
+            OMIM: 601328
+            HGNC: 10601
+            Ensembl: ENSG00000162572
+            Pharos: P51172(Tbio)
+            UniProt: P51172
+AASEQ       802
+            MRAVLSQKTTPLPRYLWPGHLSGPRRLTWSWCSDHRTPTCRELGSPHPTPCTGPARGWPR
+            RGGGPCGFTSAGHVLCGYPLCLLSGPIQGCGTGLGDSSMAFLSRTSPVAAASFQSRQEAR
+            GSILLQSCQLPPQWLSTEAWTGEWKQPHGGALTSRSPGPVAPQRPCHLKGWQHRPTQHNA
+            ACKQGQAAAQTPPRPGPPSAPPPPPKEGHQEGLVELPASFRELLTFFCTNATIHGAIRLV
+            CSRGNRLKTTSWGLLSLGALVALCWQLGLLFERHWHRPVLMAVSVHSERKLLPLVTLCDG
+            NPRRPSPVLRHLELLDEFARENIDSLYNVNLSKGRAALSATVPRHEPPFHLDREIRLQRL
+            SHSGSRVRVGFRLCNSTGGDCFYRGYTSGVAAVQDWYHFHYVDILALLPAAWEDSHGSQD
+            GHFVLSCSYDGLDCQARQFRTFHHPTYGSCYTVDGVWTAQRPGITHGVGLVLRVEQQPHL
+            PLLSTLAGIRVMVHGRNHTPFLGHHSFSVRPGTEATISIREDEVHRLGSPYGHCTAGGEG
+            VEVELLHNTSYTRQACLVSCFQQLMVETCSCGYYLHPLPAGAEYCSSARHPAWGHCFYRL
+            YQDLETHRLPCTSRCPRPCRESAFKLSTGTSRWPSAKSAGWTLATLGEQGLPHQSHRQRS
+            SLAKINIVYQELNYRSVEEAPVYSVPQLLSAMGSLCSLWFGASVLSLLELLELLLDASAL
+            TLVLGGRRLRRAWFSWPRASPASGASSIKPEASQMPPPAGGTSDDPEPSGPHLPRVMLPG
+            VLAGVSAEESWAGPQPLETLDT
+NTSEQ       2409
+            atgagggcagtgctgtcacagaagacaacaccgctccctcgttacctgtggcccggccac
+            ctcagcggcccaaggaggctcacctggtcatggtgcagtgaccacaggacccccacatgc
+            cgggagctgggttcgccccaccccaccccctgcaccgggccagcgaggggatggcccaga
+            agagggggaggaccatgtggattcaccagtgctggacatgtgctctgtggctaccccctc
+            tgcctactctctggcccgatacaggggtgtgggacaggcctgggtgactccagcatggct
+            ttcctctccaggacgtcaccggtggcagctgcttccttccagagccggcaggaggccaga
+            ggctccatcctgcttcagagctgccagctgcccccgcaatggctgagcaccgaagcatgg
+            acgggagaatggaagcagccacacgggggggctctcacctccagatcgcctgggcctgtg
+            gctccccagaggccctgccacctgaagggatggcagcacagacccactcagcacaacgct
+            gcctgcaaacagggccaggctgcagcccagacgccccccaggccggggccaccatcagca
+            ccaccaccaccacccaaggaggggcaccaggaggggctggtggagctgcccgcctcgttc
+            cgggagctgctcaccttcttctgcaccaatgccaccatccacggcgccatccgcctggtc
+            tgctcccgcgggaaccgcctcaagacgacgtcctgggggctgctgtccctgggagccctg
+            gtcgcgctctgctggcagctggggctcctctttgagcgtcactggcaccgcccggtcctc
+            atggccgtctctgtgcactcggagcgcaagctgctcccgctggtcaccctgtgtgacggg
+            aacccacgtcggccgagtccggtcctccgccatctggagctgctggacgagtttgccagg
+            gagaacattgactccctgtacaacgtcaacctcagcaaaggcagagccgccctctccgcc
+            actgtcccccgccacgagccccccttccacctggaccgggagatccgtctgcagaggctg
+            agccactcgggcagccgggtcagagtggggttcagactgtgcaacagcacgggcggcgac
+            tgcttttaccgaggctacacgtcaggcgtggcggctgtccaggactggtaccacttccac
+            tatgtggatatcctggccctgctgcccgcggcatgggaggacagccacgggagccaggac
+            ggccacttcgtcctctcctgcagttacgatggcctggactgccaggcccgacagttccgg
+            accttccaccaccccacctacggcagctgctacacggtcgatggcgtctggacagctcag
+            cgccccggcatcacccacggagtcggcctggtcctcagggttgagcagcagcctcacctc
+            cctctgctgtccacgctggccggcatcagggtcatggttcacggccgtaaccacacgccc
+            ttcctggggcaccacagcttcagcgtccggccagggacggaggccaccatcagcatccga
+            gaggacgaggtgcaccggctcgggagcccctacggccactgcaccgccggcggggaaggc
+            gtggaggtggagctgctacacaacacctcctacaccaggcaggcctgcctggtgtcctgc
+            ttccagcagctgatggtggagacctgctcctgtggctactacctccaccctctgccggcg
+            ggggctgagtactgcagctctgcccggcaccctgcctggggacactgcttctaccgcctc
+            taccaggacctggagacccaccggctcccctgtacctcccgctgccccaggccctgcagg
+            gagtctgcattcaagctctccactgggacctccaggtggccttccgccaagtcagctgga
+            tggactctggccacgctaggtgaacaggggctgccgcatcagagccacagacagaggagc
+            agcctggccaaaatcaacatcgtctaccaggagctcaactaccgctcagtggaggaggcg
+            cccgtgtactcggtgccgcagctgctctcggccatgggcagcctctgcagcctgtggttt
+            ggggcctccgtcctctccctcctggagctcctggagctgctgctcgatgcttctgccctc
+            accctggtgctaggcggccgccggctccgcagggcgtggttctcctggcccagagccagc
+            cctgcctcaggggcgtccagcatcaagccagaggccagtcagatgcccccgcctgcaggc
+            ggcacgtcagatgacccggagcccagcgggcctcatctcccacgggtgatgcttccaggg
+            gttctggcgggagtctcagccgaagagagctgggctgggccccagccccttgagactctg
+            gacacctga
+///

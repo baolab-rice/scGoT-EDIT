@@ -1,0 +1,73 @@
+ENTRY       22980             CDS       T01001
+SYMBOL      TCF25, FKSG26, Hulp1, NULP1, PRO2620, hKIAA1049
+NAME        (RefSeq) transcription factor 25
+ORTHOLOGY   K24970  transcription factor 25
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03009 Ribosome biogenesis [BR:hsa03009]
+                22980 (TCF25)
+            Ribosome biogenesis [BR:hsa03009]
+             Eukaryotic type
+              Pre-60S particles
+               Ribosome quality control proteins
+                22980 (TCF25)
+POSITION    16:89873592..89911379
+MOTIF       Pfam: Tcf25 Get2_like
+DBLINKS     NCBI-GeneID: 22980
+            NCBI-ProteinID: NP_055787
+            OMIM: 612326
+            HGNC: 29181
+            Ensembl: ENSG00000141002
+            Pharos: Q9BQ70(Tbio)
+            UniProt: Q9BQ70
+AASEQ       676
+            MSRRALRRLRGEQRGQEPLGPGALHFDLRDDDDAEEEGPKRELGVRRPGGAGKEGVRVNN
+            RFELINIDDLEDDPVVNGERSGCALTDAVAPGNKGRGQRGNTESKTDGDDTETVPSEQSH
+            ASGKLRKKKKKQKNKKSSTGEASENGLEDIDRILERIEDSTGLNRPGPAPLSSRKHVLYV
+            EHRHLNPDTELKRYFGARAILGEQRPRQRQRVYPKCTWLTTPKSTWPRYSKPGLSMRLLE
+            SKKGLSFFAFEHSEEYQQAQHKFLVAVESMEPNNIVVLLQTSPYHVDSLLQLSDACRFQE
+            DQEMARDLVERALYSMECAFHPLFSLTSGACRLDYRRPENRSFYLALYKQMSFLEKRGCP
+            RTALEYCKLILSLEPDEDPLCMLLLIDHLALRARNYEYLIRLFQEWEAHRNLSQLPNFAF
+            SVPLAYFLLSQQTDLPECEQSSARQKASLLIQQALTMFPGVLLPLLESCSVRPDASVSSH
+            RFFGPNAEISQPPALSQLVNLYLGRSHFLWKEPATMSWLEENVHEVLQAVDAGDPAVEAC
+            ENRRKVLYQRAPRNIHRHVILSEIKEAVAALPPDVTTQSVMGFDPLPPSDTIYSYVRPER
+            LSPISHGNTIALFFRSLLPNYTMEGERPEEGVAGGLNRNQGLNRLMLAVRDMMANFHLND
+            LEAPHEDDAEGEGEWD
+NTSEQ       2031
+            atgtcgcgccgggccctccggaggctgaggggggaacagcgcggccaggagcccctcggg
+            cccggcgccttgcatttcgatctccgtgatgacgatgacgcggaagaagaagggcccaag
+            cgggagcttggtgtccggcgtcccgggggcgcagggaaggagggcgtccgagtcaacaac
+            cgcttcgagctgataaacattgacgatcttgaggatgaccctgtggtgaacggggagagg
+            tctggctgtgcgctcacagacgctgtggcaccagggaacaaaggaaggggtcagcgtgga
+            aacacagagagcaagacggatggagatgacaccgagacagtgccctcagagcagtctcat
+            gcaagtggcaaactccggaagaagaaaaaaaaacagaaaaacaagaaaagcagcacggga
+            gaagcatcggaaaacggactagaagatatcgatcgcatcctagagaggattgaggacagc
+            actgggttgaaccgtcccggcccagctcccctgagctccaggaagcacgttctctacgtg
+            gagcacagacacttgaatccagacacagaactgaaaaggtattttggtgcccgggcaatc
+            ctgggggagcaaaggccacggcagagacaacgtgtgtaccccaagtgcacatggctgacc
+            acccctaaaagcacctggccccgctacagcaaaccaggtctgtccatgcggctgctggaa
+            tcaaaaaaaggcctctccttctttgcgtttgagcacagtgaggagtaccagcaggctcag
+            cacaagttcctggtggccgtggagtctatggagccgaacaacatcgtggttctgctccag
+            acgagcccttaccacgttgactcactcctgcagctcagcgatgcctgccgctttcaagag
+            gatcaggagatggctcgagacctcgtagagagagcgctgtacagcatggaatgtgcgttc
+            caccccctgttcagtctcaccagtggggcctgccggctggattaccgcagacccgagaac
+            aggagcttctacctggccctctacaagcagatgagcttcctggagaagcgaggctgcccg
+            cgcacggcgctggagtactgcaagctcatcctgagtctcgagccggatgaggaccccctc
+            tgcatgctgctgctcatcgaccacctggccttgcgggcccggaactacgagtacctgatc
+            cgcctcttccaggagtgggaggctcatcggaacctgtcccagctccctaattttgccttc
+            tctgttccactggcgtatttcctgctgagccagcagacagacctccctgagtgtgagcag
+            agctctgccaggcagaaggcctctctcctgatacagcaggcgctcaccatgttccctgga
+            gtcctcctgcccctgctcgagtcttgcagtgtgcggcccgacgccagcgtttccagtcac
+            cgcttctttggacccaatgctgaaataagccagccccctgccctgagccagctggtgaac
+            ctgtaccttgggaggtcacactttctctggaaagagcccgccaccatgagctggctggag
+            gagaacgtccacgaggttctgcaagcagtggacgccggggacccagccgtggaagcctgt
+            gagaaccggcggaaggtgctctaccagcgtgcacccaggaatatccaccgccatgtgatc
+            ctctctgagatcaaggaagccgtcgctgccctgcccccggacgtgaccacgcagtctgtg
+            atggggtttgatcctctgcctccttcggacacaatctactcctacgtcaggccagagagg
+            ctaagtcctatcagccatggaaacaccattgctctcttcttccggtcactgttgccaaac
+            tataccatggagggggagaggcccgaggaaggagtggctgggggtctgaaccgcaaccag
+            ggcctgaacaggctgatgctggctgtgcgcgacatgatggccaacttccacctcaacgac
+            ctggaggcgccgcacgaggacgacgctgagggggagggggagtgggactga
+///

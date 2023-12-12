@@ -1,0 +1,56 @@
+ENTRY       4736              CDS       T01001
+SYMBOL      RPL10A, CSA19, Csa-19, L10A, NEDD6, uL1
+NAME        (RefSeq) ribosomal protein L10a
+ORTHOLOGY   K02865  large subunit ribosomal protein L10Ae
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa03010  Ribosome
+            hsa05171  Coronavirus disease - COVID-19
+NETWORK     nt06141  Translation (viruses)
+            nt06171  Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)
+  ELEMENT   N01317  Translation initiation
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09122 Translation
+               03010 Ribosome
+                4736 (RPL10A)
+             09160 Human Diseases
+              09172 Infectious disease: viral
+               05171 Coronavirus disease - COVID-19
+                4736 (RPL10A)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03011 Ribosome [BR:hsa03011]
+                4736 (RPL10A)
+            Ribosome [BR:hsa03011]
+             Ribosomal proteins
+              Eukaryotes
+               Large subunit
+                4736 (RPL10A)
+POSITION    6:35468401..35470780
+MOTIF       Pfam: Ribosomal_L1 TetR
+DBLINKS     NCBI-GeneID: 4736
+            NCBI-ProteinID: NP_009035
+            OMIM: 615660
+            HGNC: 10299
+            Ensembl: ENSG00000198755
+            Pharos: P62906(Tbio)
+            UniProt: P62906
+STRUCTURE   PDB
+AASEQ       217
+            MSSKVSRDTLYEAVREVLHGNQRKRRKFLETVELQISLKNYDPQKDKRFSGTVRLKSTPR
+            PKFSVCVLGDQQHCDEAKAVDIPHMDIEALKKLNKNKKLVKKLAKKYDAFLASESLIKQI
+            PRILGPGLNKAGKFPSLLTHNENMVAKVDEVKSTIKFQMKKVLCLAVAVGHVKMTDDELV
+            YNIHLAVNFLVSLLKKNWQNVRALYIKSTMGKPQRLY
+NTSEQ       654
+            atgagcagcaaagtctctcgcgacaccctgtacgaggcggtgcgggaagtcctgcacggg
+            aaccagcgcaagcgccgcaagttcctggagacggtggagttgcagatcagcttgaagaac
+            tatgatccccagaaggacaagcgcttctcgggcaccgtcaggcttaagtccactccccgc
+            cctaagttctctgtgtgtgtcctgggggaccagcagcactgtgacgaggctaaggccgtg
+            gatatcccccacatggacatcgaggcgctgaaaaaactcaacaagaataaaaaactggtc
+            aagaagctggccaagaagtatgatgcgtttttggcctcagagtctctgatcaagcagatt
+            ccacgaatcctcggcccaggtttaaataaggcaggaaagttcccttccctgctcacacac
+            aacgaaaacatggtggccaaagtggatgaggtgaagtccacaatcaagttccaaatgaag
+            aaggtgttatgtctggctgtagctgttggtcacgtgaagatgacagacgatgagcttgtg
+            tataacattcacctggctgtcaacttcttggtgtcattgctcaagaaaaactggcagaat
+            gtccgggccttatatatcaagagcaccatgggcaagccccagcgcctatattaa
+///

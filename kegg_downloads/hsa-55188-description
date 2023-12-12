@@ -1,0 +1,52 @@
+ENTRY       55188             CDS       T01001
+SYMBOL      RIC8B, RIC8, hSyn
+NAME        (RefSeq) RIC8 guanine nucleotide exchange factor B
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    12:106774682..106889316
+MOTIF       Pfam: Ric8
+DBLINKS     NCBI-GeneID: 55188
+            NCBI-ProteinID: NP_060627
+            OMIM: 609147
+            HGNC: 25555
+            Ensembl: ENSG00000111785
+            Pharos: Q9NVN3(Tbio)
+            UniProt: Q9NVN3
+AASEQ       520
+            MDEERALYIVRAGEAGAIERVLRDYSDKHRATFKFESTDEDKRKKLCEGIFKVLIKDIPT
+            TCQVSCLEVLRILSRDKKVLVPVTTKENMQILLRLAKLNELDDSLEKVSEFPVIVESLKC
+            LCNIVFNSQMAQQLSLELNLAAKLCNLLRKCKDRKFINDIKCFDLRLLFLLSLLHTDIRS
+            QLRYELQGLPLLTQILESAFSIKWTDEYESAIDHNGPPLSPQETDCAIEALKALFNVTVD
+            SWKVHKESDSHQFRVMAAVLRHCLLIVGPTEDKTEELHSNAVNLLSNVPVSCLDVLICPL
+            THEETAQEATTLDELPSNKTAEKETVLKNNTMVYNGMNMEAIHVLLNFMEKRIDKGSSYR
+            EGLTPVLSLLTECSRAHRNIRKFLKDQVLPPLRDVTNRPEVGSTVRNKLVRLMTHVDLGV
+            KQIAAEFLFVLCKERVDSLLKYTGYGNAAGLLAARGLLAGGRGDNWYSEDEDTDTEEYKN
+            AKPKEELLKPMGLKPDGTITPLEEALNQYSVIEETSSDTD
+NTSEQ       1563
+            atggatgaggagcgcgccctctacatcgtccgggccggcgaagcaggggctatcgagcgg
+            gtcctgagggattacagcgacaagcatagggctactttcaaatttgaatcaacagatgaa
+            gataaaagaaagaaactctgtgaaggcatatttaaagtccttataaaggacatcccaaca
+            acatgtcaagtgtcctgcctggaagtactccgcattctctccagagacaaaaaggtttta
+            gttcctgtgacaactaaggaaaatatgcagatactgctgcgactagccaagctaaatgag
+            ttagatgattctttggagaaagtatcagagttcccagttattgtggagtcattaaaatgt
+            ctgtgtaatatagtgttcaacagtcagatggcacagcagctcagcctggaacttaatctt
+            gctgcaaagctctgtaacctcctgagaaagtgcaaggaccggaaatttatcaatgacatt
+            aagtgctttgacttgcgcttgctcttccttctgtcacttttgcacaccgacatcaggtca
+            caattgcgctatgagctccagggactaccgctgctaacgcagatcttggaaagtgccttt
+            agcatcaagtggaccgatgagtatgaatcggccatagaccataatggacctcctctctca
+            cctcaggagacagactgtgccattgaggccctcaaagctctcttcaatgtgacggtagac
+            agttggaaggtgcataaagagagtgattctcatcagttccgtgtaatggcagctgtcctt
+            cgtcattgtttactaatcgtaggtccaactgaagacaaaacagaagagctacacagcaat
+            gcagtcaaccttttaagcaatgttccagtctcttgtttggatgttctcatttgtccgtta
+            acccatgaagaaacagcccaagaggcaacgactctagatgaactgcccagtaataaaaca
+            gctgagaaagaaacagttttgaaaaacaataccatggtatacaatggtatgaatatggag
+            gccattcatgttttactgaattttatggagaagagaatagacaagggaagcagctataga
+            gagggtctaactccagttctcagcttattaaccgaatgttcccgagcccatcgaaacatc
+            cgaaaatttctcaaagatcaggttttaccaccgttgagggatgtgacaaatcgacctgaa
+            gttggctcaactgtgagaaataagctggtgcgcctcatgacacatgttgaccttggagtc
+            aagcaaattgctgctgaattcctttttgtcctttgcaaagagagagtggatagtctgctg
+            aaatacactggctatgggaatgctgcaggactgttggcggccaggggcctcttggctgga
+            ggaagaggagataattggtactcagaggatgaggacacagacactgaagaatacaaaaat
+            gcaaaaccaaaagaggagttgcttaaaccaatgggactaaaacctgatgggacaataacg
+            cctttggaggaagcactcaaccagtactctgtcatcgaagagaccagctctgacacagac
+            taa
+///

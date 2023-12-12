@@ -1,0 +1,37 @@
+ENTRY       400569            CDS       T01001
+SYMBOL      MED11, HSPC296
+NAME        (RefSeq) mediator complex subunit 11
+ORTHOLOGY   K15131  mediator of RNA polymerase II transcription subunit 11
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                400569 (MED11)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Mediator complex
+                Head
+                 400569 (MED11)
+POSITION    17:4731428..4733607
+MOTIF       Pfam: Med11 Nuf2_DHR10-like DUF5446
+DBLINKS     NCBI-GeneID: 400569
+            NCBI-ProteinID: NP_001001683
+            OMIM: 612383
+            HGNC: 32687
+            Ensembl: ENSG00000161920
+            Pharos: Q9P086(Tdark)
+            UniProt: Q9P086
+STRUCTURE   PDB
+AASEQ       117
+            MATYSLANERLRALEDIEREIGAILQNAGTVILELSKEKTNERLLDRQAAAFTASVQHVE
+            AELSAQIRYLTQVATGQPHEGSSYSSRKDCQMALKRVDYARLKLSDVARTCEQMLEN
+NTSEQ       354
+            atggctacctacagcctggcgaacgagagactacgcgctctggaagacattgaacgggaa
+            atcggcgccatccttcagaatgcaggtactgtgatcctagaattgtccaaggaaaaaact
+            aacgagcggctcctagaccggcaggcggcggccttcaccgcttcagtgcaacacgtggag
+            gcggagctgtcagctcagatccgctacctcacccaggtggccacagggcagccccatgag
+            ggctccagctactcttcgaggaaggactgtcagatggctctgaagcgagtggactatgcc
+            cgcctcaagctcagtgatgtggctcgaacctgtgagcagatgctggagaactag
+///

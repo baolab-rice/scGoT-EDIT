@@ -1,0 +1,860 @@
+hsa:493861	EID3, NS4EB, NSE4B, NSMCE4B; EP300 interacting inhibitor of differentiation 3
+hsa:163126	EID2, CRI2, EID-2; EP300 interacting inhibitor of differentiation 2
+hsa:126272	EID2B, EID-2B, EID-3; EP300 interacting inhibitor of differentiation 2B
+hsa:23741	EID1, C15orf3, CRI1, EID-1, IRO45620, PNAS-22, PTD014, RBP21; EP300 interacting inhibitor of differentiation 1
+hsa:2033	EP300, KAT3B, MKHK2, RSTS2, p300; E1A binding protein p300
+ptr:458862	EP300; histone acetyltransferase p300
+ptr:744803	EID1; EP300-interacting inhibitor of differentiation 1
+ptr:736693	EID2B; EP300-interacting inhibitor of differentiation 2B
+ptr:742004	EID3; EP300-interacting inhibitor of differentiation 3
+ptr:100614838	EID2; EP300-interacting inhibitor of differentiation 2
+pps:100971197	EID2B; EP300-interacting inhibitor of differentiation 2B
+pps:100983185	EP300; histone acetyltransferase p300 isoform X2
+pps:100972260	EP300-interacting inhibitor of differentiation 1
+pps:100991371	EID1; EP300-interacting inhibitor of differentiation 1
+pps:100970525	EID2; EP300-interacting inhibitor of differentiation 2
+ggo:101132739	EID3; EP300-interacting inhibitor of differentiation 3
+ggo:101123831	EID1; EP300-interacting inhibitor of differentiation 1
+ggo:101129895	EID2B; EP300-interacting inhibitor of differentiation 2B
+ggo:101130630	EID2; EP300-interacting inhibitor of differentiation 2
+ggo:101153383	EP300; histone acetyltransferase p300 isoform X2
+pon:100171915	EID1; EP300-interacting inhibitor of differentiation 1
+pon:100455324	EID3; EP300-interacting inhibitor of differentiation 3
+pon:100434630	EID2B; EP300-interacting inhibitor of differentiation 2B
+pon:100435373	EID2; EP300-interacting inhibitor of differentiation 2
+pon:100455260	EP300; histone acetyltransferase p300 isoform X2
+nle:100601967	EID3; EP300-interacting inhibitor of differentiation 3
+nle:100591661	EID2B; EP300-interacting inhibitor of differentiation 2B
+nle:100589857	EID2; EP300-interacting inhibitor of differentiation 2
+nle:100607014	EID1; EP300-interacting inhibitor of differentiation 1
+nle:100589381	EP300; histone acetyltransferase p300
+hmh:116458301	EP300; histone acetyltransferase p300
+hmh:116478018	EID3; EP300-interacting inhibitor of differentiation 3
+hmh:116480698	EID2; EP300-interacting inhibitor of differentiation 2
+hmh:116480700	EID2B; EP300-interacting inhibitor of differentiation 2B
+hmh:116481524	EID1; EP300-interacting inhibitor of differentiation 1
+mcc:717578	EID2; EP300-interacting inhibitor of differentiation 2
+mcc:717621	EID2B; EP300-interacting inhibitor of differentiation 2B
+mcc:714659	EID1; EP300-interacting inhibitor of differentiation 1
+mcc:706258	EP300; histone acetyltransferase p300
+mcc:701175	EID3; EP300-interacting inhibitor of differentiation 3
+mcf:102129991	EID1; EP300-interacting inhibitor of differentiation 1
+mcf:102131731	EP300; histone acetyltransferase p300 isoform X2
+mcf:102142099	EID2; EP300-interacting inhibitor of differentiation 2
+mcf:102142869	EID2B; EP300-interacting inhibitor of differentiation 2B
+mthb:126930907	EP300-interacting inhibitor of differentiation 3
+mthb:126942086	EP300-interacting inhibitor of differentiation 2
+mthb:126942107	EP300-interacting inhibitor of differentiation 2B
+mthb:126958708	EP300-interacting inhibitor of differentiation 1
+mni:105464388	EP300; histone acetyltransferase p300
+mni:105490667	EID1; EP300-interacting inhibitor of differentiation 1
+mni:105495361	EID2; EP300-interacting inhibitor of differentiation 2
+mni:105495363	EID2B; EP300-interacting inhibitor of differentiation 2B
+mni:105497719	EID3; EP300-interacting inhibitor of differentiation 3
+csab:103234676	EID2B; EP300 interacting inhibitor of differentiation 2B
+csab:103234680	EID2; EP300 interacting inhibitor of differentiation 2
+csab:103223371	EP300; E1A binding protein p300
+csab:103245658	EID1; EP300 interacting inhibitor of differentiation 1
+caty:105572514	EP300; histone acetyltransferase p300 isoform X1
+caty:105573281	EID3; EP300-interacting inhibitor of differentiation 3
+caty:105588204	EID1; EP300-interacting inhibitor of differentiation 1
+caty:105593984	EID2; EP300-interacting inhibitor of differentiation 2
+caty:105593997	EID2B; EP300-interacting inhibitor of differentiation 2B
+panu:101015003	EP300-interacting inhibitor of differentiation 1
+panu:101027061	EP300; histone acetyltransferase p300 isoform X1
+panu:101019544	EID3; EP300-interacting inhibitor of differentiation 3
+panu:101009637	EID2B; EP300-interacting inhibitor of differentiation 2B
+panu:101009986	EID2; EP300-interacting inhibitor of differentiation 2
+panu:116272725	EP300-interacting inhibitor of differentiation 1
+panu:116272730	EP300-interacting inhibitor of differentiation 1
+panu:116272734	EP300-interacting inhibitor of differentiation 1
+panu:116272790	EP300-interacting inhibitor of differentiation 1
+panu:116275853	EP300-interacting inhibitor of differentiation 1
+tge:112612669	EID2; EP300-interacting inhibitor of differentiation 2
+tge:112612979	EID2B; EP300-interacting inhibitor of differentiation 2B
+tge:112627394	EID1; EP300-interacting inhibitor of differentiation 1 isoform X1
+tge:112632825	EP300; histone acetyltransferase p300 isoform X1
+tge:112634826	EID3; EP300-interacting inhibitor of differentiation 3
+mleu:105529989	EID1; EP300-interacting inhibitor of differentiation 1 isoform X1
+mleu:105534614	EID2B; EP300-interacting inhibitor of differentiation 2B
+mleu:105534644	EID2; EP300-interacting inhibitor of differentiation 2
+mleu:105536211	EID3; EP300-interacting inhibitor of differentiation 3
+mleu:105538831	EP300; histone acetyltransferase p300 isoform X1
+rro:104657476	EID3; EP300-interacting inhibitor of differentiation 3
+rro:104657940	EID1; EP300-interacting inhibitor of differentiation 1
+rro:104673260	EP300; histone acetyltransferase p300
+rro:104676140	EID2; EP300-interacting inhibitor of differentiation 2
+rro:104676141	EID2B; EP300-interacting inhibitor of differentiation 2B
+rro:115896823	EP300-interacting inhibitor of differentiation 1
+rbb:108528445	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+rbb:108530107	EID1; EP300-interacting inhibitor of differentiation 1
+rbb:108539003	EID2; EP300-interacting inhibitor of differentiation 2
+rbb:108539004	EID2B; EP300-interacting inhibitor of differentiation 2B
+rbb:108544266	EID3; EP300-interacting inhibitor of differentiation 3
+tfn:117070689	EID1; EP300-interacting inhibitor of differentiation 1
+tfn:117089506	EID3; EP300-interacting inhibitor of differentiation 3
+tfn:117092522	EID2B; EP300-interacting inhibitor of differentiation 2B
+tfn:117092523	EID2; EP300-interacting inhibitor of differentiation 2
+tfn:117096425	EP300; histone acetyltransferase p300 isoform X1
+pteh:111525754	EID3; EP300-interacting inhibitor of differentiation 3
+pteh:111548964	EP300; histone acetyltransferase p300 isoform X1
+pteh:111552723	EID1; EP300-interacting inhibitor of differentiation 1
+pteh:111554055	EID2B; EP300-interacting inhibitor of differentiation 2B
+pteh:111554100	EID2; EP300-interacting inhibitor of differentiation 2
+cang:105502187	EID1; EP300-interacting inhibitor of differentiation 1 isoform X1
+cang:105506945	EID3; EP300-interacting inhibitor of differentiation 3
+cang:105519160	EID2B; EP300-interacting inhibitor of differentiation 2B
+cang:105519162	EID2; EP300-interacting inhibitor of differentiation 2
+cang:105527738	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+cjc:100395278	EP300; E1A binding protein p300
+cjc:100392592	EID1; EP300 interacting inhibitor of differentiation 1
+cjc:100386282	EID2; EP300 interacting inhibitor of differentiation 2
+cjc:100386634	EID2B; EP300 interacting inhibitor of differentiation 2B
+cjc:103795389	EID3; EP300 interacting inhibitor of differentiation 3
+sbq:101032946	EID1; EP300-interacting inhibitor of differentiation 1
+sbq:101041543	EID3; EP300-interacting inhibitor of differentiation 3
+sbq:101033803	EP300; histone acetyltransferase p300
+sbq:101037793	EID2; EP300-interacting inhibitor of differentiation 2
+sbq:101038114	EID2B; EP300-interacting inhibitor of differentiation 2B
+cimi:108285682	EID2B; EP300-interacting inhibitor of differentiation 2B
+cimi:108285683	EID2; EP300-interacting inhibitor of differentiation 2
+cimi:108290506	EP300; histone acetyltransferase p300 isoform X1
+cimi:108312522	EID3; EP300-interacting inhibitor of differentiation 3
+cimi:108315610	EID1; EP300-interacting inhibitor of differentiation 1
+csyr:103262342	EID2B; EP300-interacting inhibitor of differentiation 2B
+csyr:103271980	EP300; histone acetyltransferase p300
+csyr:103272387	EID1; EP300-interacting inhibitor of differentiation 1 isoform X1
+csyr:103262341	EID2; EP300-interacting inhibitor of differentiation 2
+csyr:103262789	EID3; EP300-interacting inhibitor of differentiation 3
+mmur:105858560	EP300; histone acetyltransferase p300
+mmur:105870731	EID1; EP300-interacting inhibitor of differentiation 1
+mmur:105875590	EID3; EP300-interacting inhibitor of differentiation 3
+mmur:105876784	EID2; EP300-interacting inhibitor of differentiation 2
+mmur:105877037	EID2B; EP300-interacting inhibitor of differentiation 2B
+lcat:123622392	EID1; EP300-interacting inhibitor of differentiation 1
+lcat:123624337	EID2; EP300-interacting inhibitor of differentiation 2
+lcat:123638348	EID2B; EP300-interacting inhibitor of differentiation 2B
+lcat:123639358	EID3; EP300-interacting inhibitor of differentiation 3
+lcat:123640316	EP300; histone acetyltransferase p300
+pcoq:105805288	EP300; histone acetyltransferase p300
+pcoq:105810238	EID1; EP300-interacting inhibitor of differentiation 1
+pcoq:105815127	EID3; EP300-interacting inhibitor of differentiation 3
+pcoq:105820490	EID2; EP300-interacting inhibitor of differentiation 2
+pcoq:105820588	EID2B; EP300-interacting inhibitor of differentiation 2B
+oga:100963040	EP300; histone acetyltransferase p300 isoform X1
+oga:100945856	EID1; EP300-interacting inhibitor of differentiation 1
+oga:100966046	EP300-interacting inhibitor of differentiation 1-like
+oga:100942203	EP300-interacting inhibitor of differentiation 1-like
+oga:100964645	EID2; EP300-interacting inhibitor of differentiation 2
+oga:105886371	EID3; EP300-interacting inhibitor of differentiation 3
+oga:100947946	EID2B; EP300-interacting inhibitor of differentiation 2B
+mmu:58521	Eid1, 2610002K20Rik, Cri1, EID-1, ORF12, PNAS-22, PTD014; EP300 interacting inhibitor of differentiation 1
+mmu:66341	Eid3, 1700027M21Rik, NS4EB; EP300 interacting inhibitor of differentiation 3
+mmu:328572	Ep300, A430090G16, A730011L11, KAT3B, p300, p300_HAT; E1A binding protein p300
+mmu:434156	Eid2b, 3010005C08Rik; EP300 interacting inhibitor of differentiation 2B
+mmu:386655	Eid2, Cri2, EID-2; EP300 interacting inhibitor of differentiation 2
+mcal:110289727	Eid1; EP300-interacting inhibitor of differentiation 1
+mcal:110299078	Eid2; EP300-interacting inhibitor of differentiation 2
+mcal:110299397	Eid2b; EP300-interacting inhibitor of differentiation 2B
+mcal:110303866	Eid3; EP300-interacting inhibitor of differentiation 3
+mcal:110310313	Ep300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+mpah:110318127	Eid1; EP300-interacting inhibitor of differentiation 1
+mpah:110326340	Eid3; EP300-interacting inhibitor of differentiation 3 isoform X1
+mpah:110332115	Eid2; EP300-interacting inhibitor of differentiation 2
+mpah:110334288	Eid2b; EP300-interacting inhibitor of differentiation 2B
+mpah:110334526	Ep300; histone acetyltransferase p300
+rno:691688	Eid3; EP300-interacting inhibitor of differentiation 3
+rno:499882	Eid1; EP300-interacting inhibitor of differentiation 1
+rno:103690162	Eid2b; EP300-interacting inhibitor of differentiation 2B
+rno:685691	Eid2; EP300-interacting inhibitor of differentiation 2
+rno:170915	Ep300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+mcoc:116075696	Eid3; EP300-interacting inhibitor of differentiation 3
+mcoc:116076368	Ep300; histone acetyltransferase p300 isoform X1
+mcoc:116090850	Eid1; EP300-interacting inhibitor of differentiation 1
+mcoc:116100429	Eid2b; EP300-interacting inhibitor of differentiation 2B
+mcoc:116101904	Eid2; EP300-interacting inhibitor of differentiation 2
+anu:117694121	Eid2; EP300-interacting inhibitor of differentiation 2
+anu:117696195	Eid3; EP300-interacting inhibitor of differentiation 3
+anu:117698271	Eid2b; EP300-interacting inhibitor of differentiation 2B
+anu:117704138	Eid1; EP300-interacting inhibitor of differentiation 1
+anu:117718741	Ep300; histone acetyltransferase p300 isoform X1
+mun:110550774	Eid3; EP300-interacting inhibitor of differentiation 3
+mun:110550938	Eid1; EP300-interacting inhibitor of differentiation 1
+mun:110554089	Ep300; histone acetyltransferase p300
+mun:110564720	Eid2; EP300-interacting inhibitor of differentiation 2
+mun:110564727	Eid2b; EP300-interacting inhibitor of differentiation 2B
+cge:100771887	Eid3; EP300-interacting inhibitor of differentiation 3
+cge:100762260	Ep300; histone acetyltransferase p300
+cge:100760502	Eid1; EP300-interacting inhibitor of differentiation 1
+cge:113837207	LOW QUALITY PROTEIN: EP300-interacting inhibitor of differentiation 2-like
+cge:113837218	EP300-interacting inhibitor of differentiation 2B-like
+maua:101838297	Ep300; histone acetyltransferase p300 isoform X1
+maua:101833358	Eid3; EP300-interacting inhibitor of differentiation 3
+maua:101822361	Eid2; EP300-interacting inhibitor of differentiation 2
+maua:101827576	Eid1; EP300-interacting inhibitor of differentiation 1
+maua:101835990	Eid2b; EP300-interacting inhibitor of differentiation 2B
+prob:127221518	Eid1; EP300-interacting inhibitor of differentiation 1
+prob:127225831	Ep300; histone acetyltransferase p300 isoform X1
+prob:127237812	Eid3; EP300-interacting inhibitor of differentiation 3
+prob:127238891	Eid2; EP300-interacting inhibitor of differentiation 2
+prob:127238892	Eid2b; EP300-interacting inhibitor of differentiation 2B
+pleu:114683898	Eid1; EP300-interacting inhibitor of differentiation 1
+pleu:114684646	Eid2; EP300-interacting inhibitor of differentiation 2
+pleu:114684649	Eid2b; EP300-interacting inhibitor of differentiation 2B
+pleu:114694299	Ep300; histone acetyltransferase p300 isoform X1
+pleu:114700609	Eid3; EP300-interacting inhibitor of differentiation 3
+morg:121449078	Eid2; EP300-interacting inhibitor of differentiation 2
+morg:121449468	Eid2b; EP300-interacting inhibitor of differentiation 2B
+morg:121457643	Eid3; EP300-interacting inhibitor of differentiation 3
+morg:121465650	Eid1; EP300-interacting inhibitor of differentiation 1
+mfot:126486784	EP300-interacting inhibitor of differentiation 2
+mfot:126496506	EP300-interacting inhibitor of differentiation 2B
+mfot:126496690	EP300-interacting inhibitor of differentiation 1
+mfot:126503732	EP300-interacting inhibitor of differentiation 3
+aamp:119803272	Eid3; EP300-interacting inhibitor of differentiation 3
+aamp:119815647	Eid1; EP300-interacting inhibitor of differentiation 1
+aamp:119821066	Eid2b; EP300-interacting inhibitor of differentiation 2B
+aamp:119821567	Eid2; EP300-interacting inhibitor of differentiation 2
+aamp:119822927	Ep300; histone acetyltransferase p300
+ngi:103733035	Eid1; EP300 interacting inhibitor of differentiation 1
+ngi:103742137	Eid3; EP300 interacting inhibitor of differentiation 3
+ngi:103743486	Ep300; E1A binding protein p300
+ngi:103750793	Eid2; EP300 interacting inhibitor of differentiation 2
+ngi:103750747	Eid2b; EP300 interacting inhibitor of differentiation 2B
+hgl:101717455	Eid1; EP300 interacting inhibitor of differentiation 1
+hgl:101700021	Eid3; EP300 interacting inhibitor of differentiation 3
+hgl:101711512	Ep300; E1A binding protein p300
+hgl:101724494	Eid2; EP300 interacting inhibitor of differentiation 2
+hgl:101724842	Eid2b; EP300 interacting inhibitor of differentiation 2B
+cpoc:100733956	Eid2b; EP300-interacting inhibitor of differentiation 2B
+cpoc:100714658	Eid2; EP300-interacting inhibitor of differentiation 2
+cpoc:100718125	Eid1; LOW QUALITY PROTEIN: EP300-interacting inhibitor of differentiation 1
+cpoc:106028343	Eid3; LOW QUALITY PROTEIN: EP300-interacting inhibitor of differentiation 3
+ccan:109675820	Eid3; EP300-interacting inhibitor of differentiation 3
+ccan:109684253	Eid1; EP300-interacting inhibitor of differentiation 1
+ccan:109690951	Ep300; histone acetyltransferase p300
+ccan:109698500	Eid2; EP300-interacting inhibitor of differentiation 2
+ccan:109698501	Eid2b; EP300-interacting inhibitor of differentiation 2B
+dord:105981141	Eid1; EP300-interacting inhibitor of differentiation 1
+dord:105989591	Eid3; EP300-interacting inhibitor of differentiation 3
+dord:105991983	Ep300; histone acetyltransferase p300
+dord:106000888	Eid2b; EP300-interacting inhibitor of differentiation 2B
+dord:106000896	Eid2; EP300-interacting inhibitor of differentiation 2
+dsp:122097355	Eid2b; EP300-interacting inhibitor of differentiation 2B
+dsp:122097621	Eid2; EP300-interacting inhibitor of differentiation 2
+dsp:122114465	Eid1; EP300-interacting inhibitor of differentiation 1
+dsp:122119135	Eid3; EP300-interacting inhibitor of differentiation 3
+dsp:122123534	Ep300; histone acetyltransferase p300
+plop:125338712	Eid2; EP300-interacting inhibitor of differentiation 2
+plop:125338713	Eid2b; EP300-interacting inhibitor of differentiation 2B
+plop:125340756	Eid1; EP300-interacting inhibitor of differentiation 1 isoform X1
+plop:125357982	Ep300; histone acetyltransferase p300 isoform X1
+plop:125359254	Eid3; EP300-interacting inhibitor of differentiation 3
+ncar:124966117	LOW QUALITY PROTEIN: EP300-interacting inhibitor of differentiation 2B-like
+ncar:124967552	EP300-interacting inhibitor of differentiation 2-like
+ncar:124978228	EP300-interacting inhibitor of differentiation 1
+ncar:124982106	EP300-interacting inhibitor of differentiation 3-like
+ocu:100339384	EP300-interacting inhibitor of differentiation 2B
+ocu:103348426	EP300-interacting inhibitor of differentiation 2
+ocu:100358975	EP300-interacting inhibitor of differentiation 1
+ocu:108178129	LOW QUALITY PROTEIN: EP300-interacting inhibitor of differentiation 1
+ocu:127486010	EP300-interacting inhibitor of differentiation 3-like
+ocu:127491069	LOW QUALITY PROTEIN: EP300-interacting inhibitor of differentiation 3
+ocu:103348419	EP300-interacting inhibitor of differentiation 2
+opi:101521674	EID1; EP300-interacting inhibitor of differentiation 1
+opi:101518802	EP300; histone acetyltransferase p300 isoform X1
+opi:101523941	EID3; EP300-interacting inhibitor of differentiation 3
+opi:101525703	EID2B; EP300-interacting inhibitor of differentiation 2B
+opi:101525945	EID2; EP300-interacting inhibitor of differentiation 2
+tup:102481185	EID2; EP300-interacting inhibitor of differentiation 2
+tup:102499236	EID3; EP300 interacting inhibitor of differentiation 3
+tup:102483766	EP300-interacting inhibitor of differentiation 1-like
+tup:102468175	EP300; E1A binding protein p300
+tup:102471404	EP300-interacting inhibitor of differentiation 1
+tup:102478891	EID1; EP300 interacting inhibitor of differentiation 1
+gvr:103587214	EID1; EP300-interacting inhibitor of differentiation 1
+gvr:103588572	EID3; EP300-interacting inhibitor of differentiation 3
+gvr:103591893	EP300; histone acetyltransferase p300
+gvr:103598236	EID2; EP300-interacting inhibitor of differentiation 2
+gvr:103598538	EID2B; EP300-interacting inhibitor of differentiation 2B
+cfa:100687031	EID3; EP300-interacting inhibitor of differentiation 3
+cfa:100684945	EP300; histone acetyltransferase p300 isoform X1
+cfa:608367	EID1; EP300-interacting inhibitor of differentiation 1
+cfa:612523	EP300-interacting inhibitor of differentiation 2
+clud:112643714	LOW QUALITY PROTEIN: EP300-interacting inhibitor of differentiation 2-like
+clud:112667202	EP300; histone acetyltransferase p300 isoform X1
+clud:112675961	EID1; EP300-interacting inhibitor of differentiation 1
+clud:112669378	EID3; EP300-interacting inhibitor of differentiation 3
+vvp:112920046	EID1; EP300-interacting inhibitor of differentiation 1
+vvp:112928386	EP300-interacting inhibitor of differentiation 2-like
+vvp:112929035	EID3; EP300-interacting inhibitor of differentiation 3
+vvp:112934069	EP300; histone acetyltransferase p300 isoform X1
+vlg:121476148	EP300-interacting inhibitor of differentiation 2-like
+vlg:121477695	EP300-interacting inhibitor of differentiation 2-like
+vlg:121485136	EID1; EP300-interacting inhibitor of differentiation 1
+vlg:121486910	EP300-interacting inhibitor of differentiation 1-like
+vlg:121490691	EP300; histone acetyltransferase p300 isoform X1
+vlg:121492057	EID3; EP300-interacting inhibitor of differentiation 3
+aml:100475549	EID3; EP300-interacting inhibitor of differentiation 3
+aml:100475391	EID1; EP300-interacting inhibitor of differentiation 1
+aml:100468694	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+aml:100467519	EP300-interacting inhibitor of differentiation 2
+umr:103661032	EP300-interacting inhibitor of differentiation 2
+umr:103674159	EP300; E1A binding protein p300
+umr:103676481	EID3; EP300 interacting inhibitor of differentiation 3
+umr:103676721	EID1; EP300 interacting inhibitor of differentiation 1
+uah:113241737	EP300; histone acetyltransferase p300
+uah:113243583	EP300-interacting inhibitor of differentiation 2-like
+uah:113256060	EID3; EP300-interacting inhibitor of differentiation 3
+uah:113269596	EID1; EP300-interacting inhibitor of differentiation 1
+uar:123780884	EID3; EP300-interacting inhibitor of differentiation 3
+uar:123780918	EP300; histone acetyltransferase p300 isoform X1
+uar:123784973	EP300-interacting inhibitor of differentiation 2-like
+uar:123801855	EID1; EP300-interacting inhibitor of differentiation 1
+elk:111142083	EP300-interacting inhibitor of differentiation 3
+elk:111161548	EP300-interacting inhibitor of differentiation 2
+elk:111162148	EP300-interacting inhibitor of differentiation 1
+llv:125089843	EP300-interacting inhibitor of differentiation 2-like
+llv:125099017	LOW QUALITY PROTEIN: EP300-interacting inhibitor of differentiation 1-like
+llv:125105043	EP300-interacting inhibitor of differentiation 1
+llv:125106406	EP300-interacting inhibitor of differentiation 3-like
+mpuf:101692576	EID3; EP300-interacting inhibitor of differentiation 3
+mpuf:101688931	EID1; EP300-interacting inhibitor of differentiation 1
+mpuf:101686721	EP300; histone acetyltransferase p300
+mpuf:101671511	EP300-interacting inhibitor of differentiation 2
+nvs:122891321	EID3; EP300-interacting inhibitor of differentiation 3
+nvs:122891583	EP300; histone acetyltransferase p300
+nvs:122893235	EID1; EP300-interacting inhibitor of differentiation 1
+nvs:122912026	EID2; EP300-interacting inhibitor of differentiation 2
+oro:101378428	EP300-interacting inhibitor of differentiation 2
+oro:101376017	EID1; EP300-interacting inhibitor of differentiation 1
+oro:101362815	EP300; histone acetyltransferase p300
+oro:101382876	EID3; EP300-interacting inhibitor of differentiation 3
+eju:114198908	EP300-interacting inhibitor of differentiation 2-like
+eju:114206516	EID1; EP300-interacting inhibitor of differentiation 1
+eju:114218518	EP300; histone acetyltransferase p300
+eju:114222936	EID3; EP300-interacting inhibitor of differentiation 3
+zca:113909495	EID1; EP300-interacting inhibitor of differentiation 1
+zca:113921421	EID3; EP300-interacting inhibitor of differentiation 3
+zca:113921697	EP300; histone acetyltransferase p300 isoform X1
+zca:113936759	EP300-interacting inhibitor of differentiation 2-like
+mlx:117998639	EP300; histone acetyltransferase p300 isoform X1
+mlx:117998793	EID3; EP300-interacting inhibitor of differentiation 3
+mlx:118002972	EID1; EP300-interacting inhibitor of differentiation 1
+mlx:118022667	EP300-interacting inhibitor of differentiation 2-like
+nsu:110577904	EID3; EP300-interacting inhibitor of differentiation 3
+nsu:110577947	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+nsu:110584024	EID1; EP300-interacting inhibitor of differentiation 1
+nsu:110590313	EP300-interacting inhibitor of differentiation 2-like
+lww:102749228	EP300; histone acetyltransferase p300
+lww:102732282	EID1; EP300-interacting inhibitor of differentiation 1
+lww:102749773	EID3; EP300-interacting inhibitor of differentiation 3 isoform X1
+lww:102744304	EID2; EP300-interacting inhibitor of differentiation 2
+fca:101085479	EID3; EP300-interacting inhibitor of differentiation 3
+fca:101088344	EP300; histone acetyltransferase p300
+fca:101099302	EID1; EP300-interacting inhibitor of differentiation 1
+fca:102902632	EP300-interacting inhibitor of differentiation 2
+pyu:121011459	EID2; EP300-interacting inhibitor of differentiation 2
+pyu:121040286	EP300; histone acetyltransferase p300 isoform X1
+pyu:121040505	EID3; EP300-interacting inhibitor of differentiation 3
+pyu:121041674	EID1; EP300-interacting inhibitor of differentiation 1
+pcoo:112851384	EID2; EP300-interacting inhibitor of differentiation 2
+pcoo:112856266	EID1; EP300-interacting inhibitor of differentiation 1
+pcoo:112863262	EP300; histone acetyltransferase p300
+pcoo:112863525	EID3; EP300-interacting inhibitor of differentiation 3
+pbg:122494055	EP300-interacting inhibitor of differentiation 2-like
+pbg:122468672	EID1; EP300-interacting inhibitor of differentiation 1
+pbg:122472624	EID3; EP300-interacting inhibitor of differentiation 3
+pbg:122472804	EP300; histone acetyltransferase p300 isoform X1
+lruf:124502654	EP300-interacting inhibitor of differentiation 3-like
+lruf:124508609	EP300-interacting inhibitor of differentiation 1
+lruf:124511584	EP300-interacting inhibitor of differentiation 2-like
+ptg:102953207	EP300; E1A binding protein p300
+ptg:102954821	EID1; EP300 interacting inhibitor of differentiation 1
+ptg:102957086	EID3; EP300 interacting inhibitor of differentiation 3
+ppad:109256665	EP300-interacting inhibitor of differentiation 2-like
+ppad:109263017	EID1; EP300-interacting inhibitor of differentiation 1
+ppad:109265439	EID3; EP300-interacting inhibitor of differentiation 3
+ppad:109265617	EP300; histone acetyltransferase p300
+puc:125909990	EP300-interacting inhibitor of differentiation 1
+puc:125915145	EP300-interacting inhibitor of differentiation 2-like
+puc:125919505	EP300-interacting inhibitor of differentiation 3
+aju:106971917	EP300-interacting inhibitor of differentiation 3
+aju:106979591	EP300-interacting inhibitor of differentiation 2-like
+aju:106967222	EP300-interacting inhibitor of differentiation 1
+hhv:120220859	EID1; EP300-interacting inhibitor of differentiation 1
+hhv:120235007	EP300; histone acetyltransferase p300
+hhv:120243891	EP300-interacting inhibitor of differentiation 2-like
+hhv:120245706	EID3; EP300-interacting inhibitor of differentiation 3
+bta:615269	EID2; EP300-interacting inhibitor of differentiation 2
+bta:506056	EID1; EP300-interacting inhibitor of differentiation 1
+bta:507232	EID3; EP300-interacting inhibitor of differentiation 3
+bta:100299757	EP300-interacting inhibitor of differentiation 1
+bta:112446776	EP300; histone acetyltransferase p300
+bom:102265571	EID2; EP300 interacting inhibitor of differentiation 2
+bom:102284214	EID1; EP300 interacting inhibitor of differentiation 1
+bom:102266470	EID3; EP300 interacting inhibitor of differentiation 3
+bom:102276202	EP300-interacting inhibitor of differentiation 1
+bom:102273007	EP300; E1A binding protein p300
+biu:109559463	EID3; EP300-interacting inhibitor of differentiation 3
+biu:109559852	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+biu:109565144	EID1; EP300-interacting inhibitor of differentiation 1
+biu:109573020	EID2; EP300-interacting inhibitor of differentiation 2
+bbub:102395245	EID2; EP300-interacting inhibitor of differentiation 2
+bbub:102394197	EP300; histone acetyltransferase p300 isoform X2
+bbub:102401803	EID3; EP300-interacting inhibitor of differentiation 3
+bbub:102405493	EID1; EP300-interacting inhibitor of differentiation 1
+bbis:104981243	EP300; histone acetyltransferase p300
+bbis:104988261	EID1; EP300-interacting inhibitor of differentiation 1
+bbis:104995347	EID2; EP300-interacting inhibitor of differentiation 2
+bbis:104998306	EID3; EP300-interacting inhibitor of differentiation 3
+bbis:104999775	EP300-interacting inhibitor of differentiation 1-like
+chx:102182571	EID3; EP300-interacting inhibitor of differentiation 3
+chx:102185769	EID2; EP300-interacting inhibitor of differentiation 2
+chx:102179481	EID1; EP300-interacting inhibitor of differentiation 1
+chx:102178267	EP300-interacting inhibitor of differentiation 1-like
+chx:102187383	EP300; histone acetyltransferase p300 isoform X1
+oas:101113401	EID3; EP300-interacting inhibitor of differentiation 3
+oas:101110136	EP300; histone acetyltransferase p300 isoform X1
+oas:101110514	EID1; EP300-interacting inhibitor of differentiation 1
+oas:101116852	EID2; EP300-interacting inhibitor of differentiation 2
+btax:128047516	EP300; histone acetyltransferase p300
+btax:128048924	EID3; EP300-interacting inhibitor of differentiation 3
+btax:128054010	EID1; EP300-interacting inhibitor of differentiation 1
+btax:128063739	EID2; EP300-interacting inhibitor of differentiation 2
+oda:120852961	EID1; EP300-interacting inhibitor of differentiation 1
+oda:120857601	EP300; histone acetyltransferase p300
+oda:120858644	EID3; EP300-interacting inhibitor of differentiation 3
+oda:120872448	EP300-interacting inhibitor of differentiation 2
+ccad:122443634	EID1; EP300-interacting inhibitor of differentiation 1
+ccad:122420346	EP300-interacting inhibitor of differentiation 2
+ccad:122423237	EP300; histone acetyltransferase p300 isoform X1
+ccad:122423279	EID3; EP300-interacting inhibitor of differentiation 3
+ccad:122435101	EP300-interacting inhibitor of differentiation 1-like
+ssc:100155122	EID1; EP300-interacting inhibitor of differentiation 1
+ssc:100156226	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+ssc:100520248	LOW QUALITY PROTEIN: EP300-interacting inhibitor of differentiation 2
+ssc:100514233	EID3; EP300-interacting inhibitor of differentiation 3
+cfr:102515619	EP300; histone acetyltransferase p300
+cfr:102519533	EID3; EP300-interacting inhibitor of differentiation 3
+cfr:102519355	EID1; EP300-interacting inhibitor of differentiation 1
+cfr:102511061	EP300-interacting inhibitor of differentiation 2
+cbai:105062846	EP300-interacting inhibitor of differentiation 2-like
+cbai:105072273	EP300-interacting inhibitor of differentiation 2-like
+cbai:105073084	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+cbai:105077006	EID1; EP300-interacting inhibitor of differentiation 1
+cbai:105081303	EID3; EP300-interacting inhibitor of differentiation 3
+cdk:105091909	EP300; histone acetyltransferase p300
+cdk:105093327	EP300-interacting inhibitor of differentiation 2
+cdk:105097483	EID3; EP300-interacting inhibitor of differentiation 3
+cdk:105104823	EID1; EP300-interacting inhibitor of differentiation 1
+vpc:102545206	EID3; EP300-interacting inhibitor of differentiation 3
+vpc:102531948	EP300; histone acetyltransferase p300
+vpc:102528442	EID1; EP300-interacting inhibitor of differentiation 1
+vpc:102526910	EP300-interacting inhibitor of differentiation 2
+bacu:103007696	EID3; EP300 interacting inhibitor of differentiation 3
+bacu:103007964	EID2; EP300 interacting inhibitor of differentiation 2
+bacu:103000044	EP300; E1A binding protein p300
+bacu:103017727	EP300-interacting inhibitor of differentiation 2-like
+lve:103090797	EP300-interacting inhibitor of differentiation 3-like
+lve:103068420	EP300-interacting inhibitor of differentiation 2-like
+lve:103079020	EP300; histone acetyltransferase p300
+lve:103088634	EID1; EP300-interacting inhibitor of differentiation 1
+oor:101288392	EID3; EP300-interacting inhibitor of differentiation 3
+oor:101275085	EID2; EP300-interacting inhibitor of differentiation 2
+oor:101287751	EP300; histone acetyltransferase p300
+oor:101289844	EID1; EP300-interacting inhibitor of differentiation 1
+dle:111180481	EID2; EP300-interacting inhibitor of differentiation 2
+dle:111181616	EID1; EP300-interacting inhibitor of differentiation 1
+dle:111186470	EP300; histone acetyltransferase p300
+dle:111187914	EID3; EP300-interacting inhibitor of differentiation 3
+pcad:102984356	EID3; EP300-interacting inhibitor of differentiation 3
+pcad:102993798	EID2; EP300-interacting inhibitor of differentiation 2
+pcad:102988373	EID1; EP300-interacting inhibitor of differentiation 1
+pcad:102983478	EP300; histone acetyltransferase p300 isoform X1
+psiu:116744182	EID2; EP300-interacting inhibitor of differentiation 2
+psiu:116749592	EID1; EP300-interacting inhibitor of differentiation 1
+psiu:116760164	EP300; histone acetyltransferase p300
+psiu:116760958	EID3; EP300-interacting inhibitor of differentiation 3 isoform X1
+nasi:112391067	EID3; EP300-interacting inhibitor of differentiation 3
+nasi:112394621	EP300; histone acetyltransferase p300
+nasi:112402175	EID1; EP300-interacting inhibitor of differentiation 1
+nasi:112415566	EID2; EP300-interacting inhibitor of differentiation 2
+ecb:100055626	EP300; histone acetyltransferase p300 isoform X2
+ecb:100067694	EP300-interacting inhibitor of differentiation 2
+ecb:100146978	EID1; EP300-interacting inhibitor of differentiation 1
+ecb:102147697	EID3; EP300-interacting inhibitor of differentiation 3
+epz:103551856	EID1; EP300 interacting inhibitor of differentiation 1
+epz:103554082	EID3; EP300 interacting inhibitor of differentiation 3
+epz:103556116	EP300; E1A binding protein p300
+epz:103558853	EP300-interacting inhibitor of differentiation 2-like
+eai:106838636	EID1; EP300-interacting inhibitor of differentiation 1
+eai:106842456	EP300; histone acetyltransferase p300 isoform X1
+eai:106843282	EP300-interacting inhibitor of differentiation 2-like
+eai:106846794	EID3; EP300-interacting inhibitor of differentiation 3
+myb:102250292	EID3; EP300 interacting inhibitor of differentiation 3
+myb:102241963	EID2; EP300 interacting inhibitor of differentiation 2
+myb:106726843	EID1; EP300 interacting inhibitor of differentiation 1
+myb:102260716	EP300; E1A binding protein p300
+myd:102773739	EID3; EP300 interacting inhibitor of differentiation 3
+myd:102760017	EP300; E1A binding protein p300
+mmyo:118651024	EP300; histone acetyltransferase p300 isoform X1
+mmyo:118651547	EID1; EP300-interacting inhibitor of differentiation 1
+mmyo:118651686	EID3; EP300-interacting inhibitor of differentiation 3
+mmyo:118674711	EID2; LOW QUALITY PROTEIN: EP300-interacting inhibitor of differentiation 2
+mlf:102431231	EID1; EP300-interacting inhibitor of differentiation 1
+mlf:102430864	EP300; histone acetyltransferase p300 isoform X2
+mlf:102419449	EID3; EP300-interacting inhibitor of differentiation 3
+mlf:102441639	EID2; LOW QUALITY PROTEIN: EP300-interacting inhibitor of differentiation 2
+mna:107531280	EP300; histone acetyltransferase p300
+mna:107535569	EID1; EP300-interacting inhibitor of differentiation 1
+mna:107545138	EID3; EP300-interacting inhibitor of differentiation 3
+pkl:118721630	EID1; EP300-interacting inhibitor of differentiation 1
+pkl:118728280	EP300; histone acetyltransferase p300 isoform X1
+pkl:118728332	EID3; EP300-interacting inhibitor of differentiation 3
+hai:109387779	EID3; EP300-interacting inhibitor of differentiation 3
+hai:109392262	EP300; histone acetyltransferase p300 isoform X1
+hai:109394495	EID1; EP300-interacting inhibitor of differentiation 1
+hai:109395345	EP300-interacting inhibitor of differentiation 2-like
+dro:112311776	EID1; EP300-interacting inhibitor of differentiation 1
+dro:112321623	EP300; histone acetyltransferase p300 isoform X1
+dro:112321627	EID3; EP300-interacting inhibitor of differentiation 3
+shon:118992601	EID1; EP300-interacting inhibitor of differentiation 1
+shon:119002487	EP300; histone acetyltransferase p300 isoform X1
+shon:119002545	EID3; EP300-interacting inhibitor of differentiation 3
+ajm:119057613	EID1; EP300-interacting inhibitor of differentiation 1
+ajm:119060197	EID3; EP300-interacting inhibitor of differentiation 3
+ajm:119060587	EP300; histone acetyltransferase p300 isoform X1
+pdic:114492961	EID1; EP300-interacting inhibitor of differentiation 1
+pdic:114512901	EP300; histone acetyltransferase p300
+pdic:114513186	EID3; EP300-interacting inhibitor of differentiation 3
+phas:123808640	EID1; EP300-interacting inhibitor of differentiation 1
+phas:123810593	EID3; EP300-interacting inhibitor of differentiation 3
+phas:123816025	EP300; histone acetyltransferase p300 isoform X1
+mmf:118623243	EID3; EP300-interacting inhibitor of differentiation 3
+mmf:118624243	EP300; histone acetyltransferase p300 isoform X1
+mmf:118631535	EID1; EP300-interacting inhibitor of differentiation 1
+mmf:118641385	EP300-interacting inhibitor of differentiation 1-like
+rfq:117023570	EID1; EP300-interacting inhibitor of differentiation 1
+rfq:117028155	EP300; histone acetyltransferase p300
+rfq:117028172	EID3; EP300-interacting inhibitor of differentiation 3
+rfq:117034362	EP300-interacting inhibitor of differentiation 2-like
+rfq:117035361	EP300-interacting inhibitor of differentiation 2-like
+pale:102887259	EID3; EP300-interacting inhibitor of differentiation 3
+pale:102888684	EID1; EP300-interacting inhibitor of differentiation 1
+pale:102881042	EP300; histone acetyltransferase p300
+pgig:120602971	EP300; histone acetyltransferase p300 isoform X1
+pgig:120614937	EID3; EP300-interacting inhibitor of differentiation 3
+pgig:120622673	EID1; EP300-interacting inhibitor of differentiation 1
+pvp:105288734	EID1; EP300-interacting inhibitor of differentiation 1
+pvp:105298051	EP300; histone acetyltransferase p300 isoform X1
+pvp:105310807	EID3; EP300-interacting inhibitor of differentiation 3
+ray:107501158	EID3; EP300-interacting inhibitor of differentiation 3
+ray:107519966	EID1; EP300-interacting inhibitor of differentiation 1
+mjv:108392369	EP300-interacting inhibitor of differentiation 2-like
+mjv:108394315	EP300; histone acetyltransferase p300
+mjv:108395212	EID3; EP300-interacting inhibitor of differentiation 3
+mjv:108399425	EID2; EP300-interacting inhibitor of differentiation 2
+mjv:108402353	EID1; EP300-interacting inhibitor of differentiation 1
+tod:119238600	EID1; EP300-interacting inhibitor of differentiation 1
+tod:119247225	EP300; histone acetyltransferase p300
+tod:119247355	EID3; EP300-interacting inhibitor of differentiation 3
+sara:101543273	EID3; EP300-interacting inhibitor of differentiation 3
+sara:101542504	EP300; histone acetyltransferase p300
+sara:101552842	EID2; EP300-interacting inhibitor of differentiation 2
+sara:105943125	EID1; EP300-interacting inhibitor of differentiation 1
+lav:100661096	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+lav:104846859	EID1; EP300-interacting inhibitor of differentiation 1
+lav:104846890	EID3; EP300-interacting inhibitor of differentiation 3
+tmu:101356154	EP300-interacting inhibitor of differentiation 1
+tmu:105756155	EP300-interacting inhibitor of differentiation 3
+etf:101647070	EP300; histone acetyltransferase p300 isoform X2
+etf:105979329	EP300-interacting inhibitor of differentiation 2
+etf:105979223	EID1; EP300-interacting inhibitor of differentiation 1
+etf:101648332	EID3; EP300-interacting inhibitor of differentiation 3
+dnm:101413387	EID1; EP300-interacting inhibitor of differentiation 1
+dnm:101443141	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+dnm:101433614	EID3; EP300-interacting inhibitor of differentiation 3
+mdo:100028102	EP300; E1A binding protein p300
+gas:123250301	EP300; histone acetyltransferase p300
+shr:100921187	EP300; histone acetyltransferase p300 isoform X1
+pcw:110205826	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+oaa:100076960	EP300; histone acetyltransferase p300 isoform X1
+gga:418000	EP300; histone acetyltransferase p300
+pcoc:116233384	EP300; histone acetyltransferase p300
+mgp:100543704	EP300; histone acetyltransferase p300
+cjo:107312938	EP300; histone acetyltransferase p300
+tpai:128073176	EP300; histone acetyltransferase p300 isoform X1
+nmel:110392288	EP300; histone acetyltransferase p300
+apla:101796241	EP300; histone acetyltransferase p300 isoform X1
+acyg:106035803	EP300; histone acetyltransferase p300
+aful:116488293	EP300; histone acetyltransferase p300
+tgu:100231106	EP300; histone acetyltransferase p300
+lsr:110483149	EP300; histone acetyltransferase p300
+scan:103813289	EP300; histone acetyltransferase p300
+pmoa:120510118	EP300; histone acetyltransferase p300
+otc:121342442	EP300; histone acetyltransferase p300 isoform X1
+pruf:121361225	EP300; histone acetyltransferase p300 isoform X1
+gfr:102038495	EP300; E1A binding protein p300
+fab:101810784	EP300; E1A binding protein p300
+phi:102103022	EP300; histone acetyltransferase p300
+pmaj:107204429	EP300; histone acetyltransferase p300 isoform X1
+ccae:111934592	EP300; histone acetyltransferase p300
+ccw:104696533	EP300; histone acetyltransferase p300
+cbrc:103618244	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+etl:114058048	EP300; histone acetyltransferase p300
+zab:102069892	EP300; histone acetyltransferase p300
+achl:103811286	EP300; histone acetyltransferase p300
+svg:106856905	EP300; histone acetyltransferase p300
+fpg:101924103	EP300; E1A binding protein p300
+fch:102045802	EP300; histone acetyltransferase p300 isoform X2
+clv:102085000	EP300; histone acetyltransferase p300
+egz:104134337	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+nni:104021637	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+plet:104613944	EP300; histone acetyltransferase p300
+pcao:104053009	EP300; histone acetyltransferase p300
+acun:113490095	EP300; histone acetyltransferase p300 isoform X1
+tala:104359441	EP300; histone acetyltransferase p300
+padl:103915110	EP300; histone acetyltransferase p300
+afor:103907771	EP300; histone acetyltransferase p300 isoform X1
+achc:115352350	EP300; histone acetyltransferase p300 isoform X1
+csti:104561878	EP300; histone acetyltransferase p300
+cmac:104477231	EP300; histone acetyltransferase p300
+mui:104538464	EP300-interacting inhibitor of differentiation 3-like
+mui:104543391	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+mnb:103771025	EP300; histone acetyltransferase p300
+oha:104329874	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+nnt:104406465	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+shab:115605946	EP300; histone acetyltransferase p300 isoform X1
+dpub:104302083	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+pguu:104470743	EP300; histone acetyltransferase p300
+cpea:104387577	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+cvf:104295489	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+cuca:104055501	EP300; histone acetyltransferase p300
+teo:104377528	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+brhi:104494067	EP300; histone acetyltransferase p300
+arow:112965716	EP300; histone acetyltransferase p300 isoform X1
+npd:112946445	EP300; histone acetyltransferase p300
+tgt:104565354	EP300-interacting inhibitor of differentiation 3-like
+tgt:104574104	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+dne:112984045	EP300; histone acetyltransferase p300
+scam:104137896	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+asn:102371912	EP300; histone acetyltransferase p300 isoform X1
+amj:106736758	EP300; E1A binding protein p300
+cpoo:109316719	EP300; histone acetyltransferase p300 isoform X1
+ggn:109295956	EP300; histone acetyltransferase p300 isoform X1
+pss:102451352	EP300; histone acetyltransferase p300 isoform X8
+cmy:102943973	EP300; histone acetyltransferase p300 isoform X6
+cpic:101930946	EP300; histone acetyltransferase p300
+tst:117880058	EP300; histone acetyltransferase p300 isoform X1
+cabi:116829048	EP300; histone acetyltransferase p300 isoform X1
+acs:100566746	ep300; E1A binding protein p300
+pvt:110076024	EP300; histone acetyltransferase p300 isoform X1
+sund:121930473	EP300; histone acetyltransferase p300
+pbi:103059972	EP300; histone acetyltransferase p300
+pmur:107285414	EP300; histone acetyltransferase p300
+ctig:120304682	EP300; histone acetyltransferase p300
+tsr:106537821	EP300; histone acetyltransferase p300
+pgut:117655439	EP300; histone acetyltransferase p300
+vko:123036524	EP300; histone acetyltransferase p300 isoform X1
+pmua:114605351	EP300; histone acetyltransferase p300 isoform X1
+zvi:118090622	EP300; histone acetyltransferase p300
+hcg:128327102	EP300; histone acetyltransferase p300
+gja:107117161	EP300; E1A binding protein p300
+stow:125435348	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+xla:108714480	ep300.L; histone acetyltransferase p300 isoform X1
+xla:108715729	ep300.S; histone acetyltransferase p300 isoform X1
+xtr:734023	ep300; histone acetyltransferase p300 isoform X4
+npr:108793027	EP300; histone acetyltransferase p300
+rtem:120946201	EP300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+bbuf:120979588	EP300; histone acetyltransferase p300 isoform X1
+bgar:122944091	EP300; histone acetyltransferase p300 isoform X1
+dre:565612	ep300b; histone acetyltransferase p300 isoform X1
+dre:559273	ep300a; histone acetyltransferase p300 isoform X1
+ptet:122341844	ep300b; histone acetyltransferase p300 isoform X1
+ptet:122355234	ep300a; histone acetyltransferase p300 isoform X1
+pprm:120462301	ep300b; histone acetyltransferase p300 isoform X1
+pprm:120464026	ep300a; histone acetyltransferase p300 isoform X1
+mamb:125255280	ep300a; LOW QUALITY PROTEIN: histone acetyltransferase p300
+mamb:125273590	ep300b; histone acetyltransferase p300 isoform X1
+ipu:108272975	ep300b; histone acetyltransferase p300 isoform X1
+ipu:108273944	ep300a; histone acetyltransferase p300 isoform X1
+phyp:113527092	ep300; histone acetyltransferase p300 isoform X1
+smeo:124382004	ep300b; LOW QUALITY PROTEIN: histone acetyltransferase p300
+smeo:124389343	ep300a; histone acetyltransferase p300 isoform X1
+tfd:113637131	ep300a; histone acetyltransferase p300 isoform X1
+tfd:113640116	ep300b; histone acetyltransferase p300 isoform X1
+amex:103032522	ep300; histone acetyltransferase p300 isoform X1
+eee:113574829	ep300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+tru:101063862	EP300-interacting inhibitor of differentiation 3-like
+tru:101070643	ep300; histone acetyltransferase p300 isoform X1
+tru:101066730	EP300-interacting inhibitor of differentiation 3-like
+cgob:115012711	ep300; histone acetyltransferase p300 isoform X1
+ely:117246714	ep300a; histone acetyltransferase p300 isoform X1
+ely:117268829	ep300b; histone acetyltransferase p300 isoform X1
+efo:125878921	ep300b; histone acetyltransferase p300 isoform X1
+efo:125880439	ep300a; histone acetyltransferase p300 isoform X1
+plep:121956602	ep300b; histone acetyltransferase p300 isoform X1
+plep:121959159	ep300a; histone acetyltransferase p300 isoform X1
+sluc:116048733	ep300a; histone acetyltransferase p300 isoform X9
+sluc:116065293	ep300b; histone acetyltransferase p300 isoform X1
+ecra:117936554	ep300a; CREB-binding protein isoform X1
+ecra:117958044	ep300b; histone acetyltransferase p300 isoform X1
+gat:120819164	ep300a; histone acetyltransferase p300 isoform X1
+gat:120827420	ep300b; histone acetyltransferase p300
+ppug:119212555	ep300a; histone acetyltransferase p300 isoform X1
+ppug:119220793	ep300b; histone acetyltransferase p300
+msam:119884942	ep300b; histone acetyltransferase p300 isoform X1
+msam:119916588	ep300a; histone acetyltransferase p300 isoform X1
+schu:122867407	ep300a; histone acetyltransferase p300 isoform X1
+schu:122869593	ep300b; LOW QUALITY PROTEIN: histone acetyltransferase p300
+cud:121503664	ep300b; histone acetyltransferase p300 isoform X1
+cud:121528745	ep300a; histone acetyltransferase p300 isoform X1
+alat:119009531	ep300a; histone acetyltransferase p300 isoform X1
+alat:119013337	ep300b; histone acetyltransferase p300 isoform X1
+mze:101478121	ep300; histone acetyltransferase p300 isoform X1
+oau:116327273	ep300a; histone acetyltransferase p300 isoform X4
+oau:116327844	ep300b; histone acetyltransferase p300 isoform X2
+oml:112146043	ep300b; histone acetyltransferase p300 isoform X1
+oml:112153984	ep300a; histone acetyltransferase p300 isoform X1
+plai:106961601	ep300; histone acetyltransferase p300
+gaf:122822199	ep300b; histone acetyltransferase p300 isoform X1
+gaf:122823185	ep300a; histone acetyltransferase p300 isoform X1
+cvg:107093100	ep300; histone acetyltransferase p300
+ctul:119790981	ep300a; histone acetyltransferase p300 isoform X1
+ctul:119799453	ep300b; histone acetyltransferase p300 isoform X1
+gmu:124875764	ep300a; histone acetyltransferase p300 isoform X1
+nfu:107376331	ep300; histone acetyltransferase p300 isoform X1
+kmr:108236199	ep300b; histone acetyltransferase p300 isoform X1
+kmr:108250440	ep300a; histone acetyltransferase p300 isoform X1
+alim:106520639	ep300; histone acetyltransferase p300
+nwh:119421525	ep300b; histone acetyltransferase p300
+mcep:124997461	ep300b; histone acetyltransferase p300 isoform X1
+mcep:125022195	ep300a; histone acetyltransferase p300 isoform X1
+csem:103393331	ep300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+pov:109633988	EP300-interacting inhibitor of differentiation 3-like
+ssen:122761436	ep300a; histone acetyltransferase p300 isoform X1
+ssen:122785810	ep300b; LOW QUALITY PROTEIN: histone acetyltransferase p300
+hhip:117753189	ep300a; histone acetyltransferase p300 isoform X1
+hhip:117766207	ep300b; histone acetyltransferase p300 isoform X1
+hsp:118122980	ep300b; histone acetyltransferase p300 isoform X1
+hsp:118123682	EP300-interacting inhibitor of differentiation 3
+lcf:108877577	ep300b; histone acetyltransferase p300 isoform X1
+xgl:120788269	ep300b; histone acetyltransferase p300 isoform X1
+bpec:110159740	ep300; histone acetyltransferase p300
+malb:109952643	ep300; LOW QUALITY PROTEIN: histone acetyltransferase p300
+bspl:114846151	ep300a; histone acetyltransferase p300 isoform X1
+bspl:114860119	ep300b; histone acetyltransferase p300 isoform X1
+otw:112226125	ep300b; LOW QUALITY PROTEIN: histone acetyltransferase p300
+aang:118216889	ep300b; histone acetyltransferase p300 isoform X1
+aang:118220634	ep300a; histone acetyltransferase p300 isoform X1
+loc:102694958	ep300; histone acetyltransferase p300
+psex:120536925	ep300b; histone acetyltransferase p300 isoform X1
+lcm:102353074	EP300; histone acetyltransferase p300
+bfo:118414536	EP300-interacting inhibitor of differentiation 3-like
+bbel:109463167	EP300-interacting inhibitor of differentiation 3-like
+bbel:109463226	EP300-interacting inhibitor of differentiation 3-like
+spu:100890292	EP300-interacting inhibitor of differentiation 3
+der:6542949	EP300-interacting inhibitor of differentiation 3
+dan:6498598	EP300-interacting inhibitor of differentiation 3
+dsr:110183366	EP300-interacting inhibitor of differentiation 3
+ccat:101450926	EP300-interacting inhibitor of differentiation 3
+bod:106618719	EP300-interacting inhibitor of differentiation 3
+rze:108376349	EP300-interacting inhibitor of differentiation 3
+mde:101890913	EP300-interacting inhibitor of differentiation 3
+scac:106088802	EP300-interacting inhibitor of differentiation 3
+acoz:120956787	EP300-interacting inhibitor of differentiation 3
+aara:120901638	EP300-interacting inhibitor of differentiation 3
+amer:121596453	EP300-interacting inhibitor of differentiation 3
+aste:118511205	EP300-interacting inhibitor of differentiation 3
+aag:5570703	EP300-interacting inhibitor of differentiation 3
+aalb:109422967	EP300-interacting inhibitor of differentiation 3-like
+aalb:109403568	EP300-interacting inhibitor of differentiation 3-like
+cpii:120419620	EP300-interacting inhibitor of differentiation 3
+cns:116342343	EP300-interacting inhibitor of differentiation 3
+alab:122711376	EP300-interacting inhibitor of differentiation 3 isoform X1
+bim:100743920	EP300-interacting inhibitor of differentiation 3
+bbif:117204517	EP300-interacting inhibitor of differentiation 3
+bvk:117243371	EP300-interacting inhibitor of differentiation 3
+bvan:117155315	EP300-interacting inhibitor of differentiation 3
+bter:100646843	EP300-interacting inhibitor of differentiation 3
+bpyo:122574623	EP300-interacting inhibitor of differentiation 3 isoform X1
+obb:114877223	EP300-interacting inhibitor of differentiation 3
+nmea:116427162	EP300-interacting inhibitor of differentiation 3-like
+cgig:122400819	EP300-interacting inhibitor of differentiation 3-like isoform X1
+soc:105200962	EP300-interacting inhibitor of differentiation 3
+aec:105152430	EP300-interacting inhibitor of differentiation 3-like
+acep:105626468	EP300-interacting inhibitor of differentiation 3-like
+pbar:105425451	EP300-interacting inhibitor of differentiation 3-like
+hst:105189663	EP300-interacting inhibitor of differentiation 3 isoform X1
+dqu:106740646	EP300-interacting inhibitor of differentiation 3-like isoform X1
+lhu:105668001	EP300-interacting inhibitor of differentiation 3-like
+pgc:109860115	EP300-interacting inhibitor of differentiation 3-like
+obo:105285641	EP300-interacting inhibitor of differentiation 3 isoform X1
+pfuc:122520602	EP300-interacting inhibitor of differentiation 3
+vps:122637569	EP300-interacting inhibitor of differentiation 3
+lht:122512086	EP300-interacting inhibitor of differentiation 3
+lbd:127282775	EP300-interacting inhibitor of differentiation 3-like
+mdl:103580395	EP300-interacting inhibitor of differentiation 3
+cglo:123269350	EP300-interacting inhibitor of differentiation 3 isoform X1
+fas:105265876	EP300-interacting inhibitor of differentiation 3 isoform X1
+dam:107037503	EP300-interacting inhibitor of differentiation 3
+dsm:124413298	EP300-interacting inhibitor of differentiation 3
+npt:124222354	EP300-interacting inhibitor of differentiation 3
+nfb:124184567	EP300-interacting inhibitor of differentiation 3
+tca:659965	EP300-interacting inhibitor of differentiation 3
+soy:115886762	EP300-interacting inhibitor of differentiation 3-like
+cset:123315149	EP300-interacting inhibitor of differentiation 3
+nvl:108568121	EP300-interacting inhibitor of differentiation 3
+ppyr:116160281	EP300-interacting inhibitor of differentiation 3-like
+ppyr:116167395	EP300-interacting inhibitor of differentiation 3-like
+bmor:101744464	EP300-interacting inhibitor of differentiation 3
+bman:114241676	EP300-interacting inhibitor of differentiation 3-like
+msex:115454249	EP300-interacting inhibitor of differentiation 3
+bany:112054371	EP300-interacting inhibitor of differentiation 3
+niq:126779619	EP300-interacting inhibitor of differentiation 3
+pmac:106707288	EP300-interacting inhibitor of differentiation 3-like
+pmac:106713197	EP300-interacting inhibitor of differentiation 3-like
+ppot:106109562	EP300-interacting inhibitor of differentiation 3-like
+pxu:106122782	EP300-interacting inhibitor of differentiation 3-like
+prap:110995422	EP300-interacting inhibitor of differentiation 3
+pbx:123718075	EP300-interacting inhibitor of differentiation 3-like
+pnap:125058475	EP300-interacting inhibitor of differentiation 3-like
+ccrc:123702134	EP300-interacting inhibitor of differentiation 3-like
+haw:110381771	EP300-interacting inhibitor of differentiation 3
+hze:124644046	EP300-interacting inhibitor of differentiation 3-like
+tnl:113492349	EP300-interacting inhibitor of differentiation 3
+ofu:114356391	EP300-interacting inhibitor of differentiation 3-like
+cfel:113367836	EP300-interacting inhibitor of differentiation 3-like
+cfel:113381081	EP300-interacting inhibitor of differentiation 3-like
+dci:103509336	EP300-interacting inhibitor of differentiation 3-like isoform X2
+nlu:111058082	EP300-interacting inhibitor of differentiation 3
+tpal:117641515	EP300-interacting inhibitor of differentiation 3 isoform X1
+sgre:126279047	EP300-interacting inhibitor of differentiation 3 isoform X1
+fcd:110852092	EP300-interacting inhibitor of differentiation 3-like
+dmk:116924963	EP300-interacting inhibitor of differentiation 3
+dpz:124321049	EP300-interacting inhibitor of differentiation 3-like
+hame:121855007	EP300-interacting inhibitor of differentiation 3-like isoform X1
+ptru:123499343	EP300-interacting inhibitor of differentiation 3-like
+esn:126980493	EP300-interacting inhibitor of differentiation 3-like
+lsm:121121078	EP300-interacting inhibitor of differentiation 3-like
+isc:IscW_ISCW013213	EP300-interacting inhibitor of differentiation, putative
+vde:111251982	EP300-interacting inhibitor of differentiation 3-like isoform X1
+cscu:111637006	EP300-interacting inhibitor of differentiation 3-like
+cscu:111637013	EP300-interacting inhibitor of differentiation 3-like
+ptep:107454109	EP300-interacting inhibitor of differentiation 3 isoform X1
+sdm:118191748	EP300-interacting inhibitor of differentiation 3-like
+bgt:106051049	EP300-interacting inhibitor of differentiation 3-like
+gae:121383054	EP300-interacting inhibitor of differentiation 3-like
+hrf:124147221	EP300-interacting inhibitor of differentiation 3-like
+hrj:124292021	EP300-interacting inhibitor of differentiation 3-like
+crg:105337248	EP300-interacting inhibitor of differentiation 3
+mcaf:127734310	EP300-interacting inhibitor of differentiation 3-like
+dpol:127871094	EP300-interacting inhibitor of differentiation 3-like
+obi:106878663	EP300-interacting inhibitor of differentiation 3
+osn:115222934	EP300-interacting inhibitor of differentiation 3-like
+adf:107327334	EP300-interacting inhibitor of differentiation 3-like
+amil:114960250	EP300-interacting inhibitor of differentiation 3-like
+xen:124444353	EP300-interacting inhibitor of differentiation 3-like
+aqu:105314991	EP300-interacting inhibitor of differentiation 3-like
+ats:109748301	EP300-interacting inhibitor of differentiation 2-like

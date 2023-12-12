@@ -1,0 +1,44 @@
+ENTRY       6837              CDS       T01001
+SYMBOL      MED22, MED24, SRB6, SURF5, surf-5
+NAME        (RefSeq) mediator complex subunit 22
+ORTHOLOGY   K15139  mediator of RNA polymerase II transcription subunit 22
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                6837 (MED22)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Mediator complex
+                Head
+                 6837 (MED22)
+POSITION    9:complement(133338312..133348131)
+MOTIF       Pfam: Med22 UPRTase
+DBLINKS     NCBI-GeneID: 6837
+            NCBI-ProteinID: NP_598395
+            OMIM: 185641
+            HGNC: 11477
+            Ensembl: ENSG00000148297
+            Pharos: Q15528(Tbio)
+            UniProt: Q15528 A0A024R8C5
+STRUCTURE   PDB
+AASEQ       200
+            MAQQRALPQSKETLLQSYNKRLKDDIKSIMDNFTEIIKTAKIEDETQVSRATQGEQDNYE
+            MHVRAANIVRAGESLMKLVSDLKQFLILNDFPSVNEAIDQRNQQLRTLQEECDRKLITLR
+            DEISIDLYELEEEYYSSSSSLCEANDLPLCEAYGRLDLDTDSADGLSAPLLASPEPSAGP
+            LQVAAPAHSHAGGPGPTEHA
+NTSEQ       603
+            atggcccagcagagagccctgccccagagcaaggagacgctgctgcagtcctacaacaag
+            cggctgaaggacgacattaagtccatcatggacaacttcaccgagatcatcaagaccgcc
+            aagattgaggacgagacgcaggtgtcacgggccactcagggtgaacaggacaattacgag
+            atgcatgtgcgagccgccaacatcgtccgagccggcgagtccctgatgaagctggtgtcc
+            gacctcaagcagttcctgatcctcaatgacttcccctccgtgaacgaggccattgaccag
+            cgcaaccagcagctgcgcacactgcaggaggagtgcgaccggaagctcatcacgctgcga
+            gacgagatctccattgacctctacgagctggaggaggagtattactcgtccagctcaagc
+            ctttgcgaagctaatgacctgcctctgtgcgaagcttacgggaggctggacctcgacaca
+            gactctgctgatggcctctcggcccctctgctggcgtccccggagcccagtgctggcccc
+            ctacaggtggcagcccctgcccactcccatgctggtggccctggccccactgagcacgcc
+            tga
+///

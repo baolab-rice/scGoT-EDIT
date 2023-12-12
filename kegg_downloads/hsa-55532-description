@@ -1,0 +1,61 @@
+ENTRY       55532             CDS       T01001
+SYMBOL      SLC30A10, HMDPC, HMNDYT1, ZNT10, ZNT8, ZRC1, ZnT-10
+NAME        (RefSeq) solute carrier family 30 member 10
+ORTHOLOGY   K14697  solute carrier family 30 (zinc transporter), member 10
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H01938  Hypermanganesemia with dystonia
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               02000 Transporters [BR:hsa02000]
+                55532 (SLC30A10)
+            Transporters [BR:hsa02000]
+             Solute carrier family (SLC)
+              SLC30: Zinc efflux transporter
+               55532 (SLC30A10)
+POSITION    1:complement(219910445..219959098)
+MOTIF       Pfam: Cation_efflux DUF2530 Dicty_CAR
+DBLINKS     NCBI-GeneID: 55532
+            NCBI-ProteinID: NP_061183
+            OMIM: 611146
+            HGNC: 25355
+            Ensembl: ENSG00000196660
+            Pharos: Q6XR72(Tbio)
+            UniProt: Q6XR72 B3KR19
+AASEQ       485
+            MGRYSGKTCRLLFMLVLTVAFFVAELVSGYLGNSIALLSDSFNMLSDLISLCVGLSAGYI
+            ARRPTRGFSATYGYARAEVVGALSNAVFLTALCFTIFVEAVLRLARPERIDDPELVLIVG
+            VLGLLVNVVGLLIFQDCAAWFACCLRGRSRRLQQRQQLAEGCVPGAFGGPQGAEDPRRAA
+            DPTAPGSDSAVTLRGTSVERKREKGATVFANVAGDSFNTQNEPEDMMKKEKKSEALNIRG
+            VLLHVMGDALGSVVVVITAIIFYVLPLKSEDPCNWQCYIDPSLTVLMVIIILSSAFPLIK
+            ETAAILLQMVPKGVNMEELMSKLSAVPGISSVHEVHIWELVSGKIIATLHIKYPKDRGYQ
+            DASTKIREIFHHAGIHNVTIQFENVDLKEPLEQKDLLLLCNSPCISKGCAKQLCCPPGAL
+            PLAHVNGCAEHNGGPSLDTYGSDGLSRRDAREVAIEVSLDSCLSDHGQSLNKTQEDQCYV
+            NRTHF
+NTSEQ       1458
+            atgggccgctactctggcaagacgtgccggctgctcttcatgctggtgctcaccgtcgcc
+            ttcttcgtggcggagctggtctccggctacctgggcaactccatcgcgctgctctccgac
+            tccttcaacatgctctccgacctgatctcgctgtgcgtgggcctgagcgccggctacatc
+            gcccggcgccccacccggggcttcagcgccacctacggctacgcccgcgccgaggtggtg
+            ggcgcgctgagcaacgcggtcttcctcaccgcgctctgcttcaccatcttcgtggaggcc
+            gtgctgcgcctggcccggcccgagcgcatcgatgaccccgagctggtgctcatcgtcggc
+            gtcctggggctgttggtcaacgtggtggggctgctcatcttccaggactgcgccgcctgg
+            ttcgcgtgctgcctccggggacgcagtcgccgcctgcagcagcggcagcagctggcggag
+            ggctgtgtccccggcgctttcggggggcctcagggcgcggaggacccgcggcgcgcggcg
+            gacccgacagccccaggctcggactcggccgtaaccctccgggggacctcggtggaaagg
+            aagcgggagaagggggcgaccgtgttcgcaaacgtagcaggtgattccttcaacacccag
+            aatgagccagaagacatgatgaaaaaagagaaaaagtctgaagctctgaatatcagaggt
+            gtacttttgcatgtgatgggagatgccctggggtccgtggttgtggtcatcacggccatc
+            atattctatgtgcttcccctgaagagtgaggacccgtgtaactggcagtgttacattgac
+            cccagcctgactgtcctcatggtcatcatcattttgtcatctgccttcccgcttatcaag
+            gagaccgctgccattctgctacagatggtcccaaaaggagtcaacatggaagagctgatg
+            agtaaactctctgctgtgcctggaattagcagtgtacatgaagtgcacatctgggaactt
+            gtaagtggaaagattattgccaccctgcacatcaagtatcctaaggacaggggatatcaa
+            gatgccagcacaaaaattcgagaaatcttccaccatgcgggaatccacaatgtgaccatc
+            cagtttgaaaatgtggacttgaaggaacccctggagcagaaggacttactgttgctctgc
+            aactcaccctgcatctccaagggctgtgctaagcagctgtgttgtccccccggggcactg
+            cctctggctcacgtcaatggctgtgctgagcacaatggtgggccctctctagacacatac
+            ggaagtgatggcctcagtagaagagacgcaagagaagtggctattgaagtgtctttggat
+            agctgtctgagtgaccacggacaaagtcttaacaaaactcaggaggaccaatgttatgtc
+            aacagaacgcatttttaa
+///

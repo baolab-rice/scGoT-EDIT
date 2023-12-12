@@ -1,0 +1,107 @@
+ENTRY       3516              CDS       T01001
+SYMBOL      RBPJ, AOS3, CBF-1, CBF1, IGKJRB, IGKJRB1, KBF2, RBP-J, RBP-J_kappa, RBP-JK, RBPJK, RBPSUH, SUH, csl
+NAME        (RefSeq) recombination signal binding protein for immunoglobulin kappa J region
+ORTHOLOGY   K06053  recombining binding protein suppressor of hairless
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04330  Notch signaling pathway
+            hsa04658  Th1 and Th2 cell differentiation
+            hsa05017  Spinocerebellar ataxia
+            hsa05165  Human papillomavirus infection
+            hsa05169  Epstein-Barr virus infection
+            hsa05203  Viral carcinogenesis
+NETWORK     nt06140  Transcription (viruses)
+            nt06165  Epstein-Barr virus (EBV)
+            nt06166  Human papillomavirus (HPV)
+            nt06216  NOTCH signaling
+            nt06270  Breast cancer
+            nt06465  Prion disease
+            nt06511  NOTCH signaling
+  ELEMENT   N00086  Notch signaling pathway
+            N00087  NOTCH-overexpression to Notch signaling pathway
+            N00224  EBV EBNALP RBP-Jk-mediated transcription
+            N00225  EBV EBNA2 to RBP-Jk-mediated transcription
+            N00226  EBV EBNA3A/3B/3C to RBP-Jk-mediated transcription
+            N00380  HPV E6 to Notch signaling pathway
+            N00381  HPV E6 to Notch signaling pathway
+            N00382  HPV E6 to Notch signaling pathway
+            N01480  Notch-HES7 signaling
+            N01481  Notch-MESP2 signaling
+DISEASE     H01413  Adams-Oliver syndrome
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04330 Notch signaling pathway
+                3516 (RBPJ)
+             09150 Organismal Systems
+              09151 Immune system
+               04658 Th1 and Th2 cell differentiation
+                3516 (RBPJ)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05203 Viral carcinogenesis
+                3516 (RBPJ)
+              09172 Infectious disease: viral
+               05169 Epstein-Barr virus infection
+                3516 (RBPJ)
+               05165 Human papillomavirus infection
+                3516 (RBPJ)
+              09164 Neurodegenerative disease
+               05017 Spinocerebellar ataxia
+                3516 (RBPJ)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                3516 (RBPJ)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Other transcription factors
+               Others
+                3516 (RBPJ)
+POSITION    4:26105449..26435131
+MOTIF       Pfam: BTD LAG1-DNAbind TIG_SUH TIG RHD_dimer
+DBLINKS     NCBI-GeneID: 3516
+            NCBI-ProteinID: NP_005340
+            OMIM: 147183
+            HGNC: 5724
+            Ensembl: ENSG00000168214
+            Pharos: Q06330(Tbio)
+            UniProt: Q06330
+STRUCTURE   PDB
+AASEQ       500
+            MDHTEGSPAEEPPAHAPSPGKFGERPPPKRLTREAMRNYLKERGDQTVLILHAKVAQKSY
+            GNEKRFFCPPPCVYLMGSGWKKKKEQMERDGCSEQESQPCAFIGIGNSDQEMQQLNLEGK
+            NYCTAKTLYISDSDKRKHFMLSVKMFYGNSDDIGVFLSKRIKVISKPSKKKQSLKNADLC
+            IASGTKVALFNRLRSQTVSTRYLHVEGGNFHASSQQWGAFFIHLLDDDESEGEEFTVRDG
+            YIHYGQTVKLVCSVTGMALPRLIIRKVDKQTALLDADDPVSQLHKCAFYLKDTERMYLCL
+            SQERIIQFQATPCPKEPNKEMINDGASWTIISTDKAEYTFYEGMGPVLAPVTPVPVVESL
+            QLNGGGDVAMLELTGQNFTPNLRVWFGDVEAETMYRCGESMLCVVPDISAFREGWRWVRQ
+            PVQVPVTLVRNDGIIYSTSLTFTYTPEPGPRPHCSAAGAILRANSSQVPPNESNTNSEGS
+            YTNASTNSTSVTSSTATVVS
+NTSEQ       1503
+            atggaccacacggagggctcgcccgcggaggagccgcctgcgcatgctccatcgcctggg
+            aaatttggtgagcggcctccacctaaacgacttactagggaagctatgcgaaattattta
+            aaagagcgaggggatcaaacagtacttattcttcatgcaaaagttgcacagaagtcatat
+            ggaaatgaaaaaaggtttttttgcccacctccttgtgtatatcttatgggcagtggatgg
+            aagaaaaaaaaagaacaaatggaacgcgatggttgttctgaacaagagtctcaaccgtgt
+            gcatttattgggataggaaatagtgaccaagaaatgcagcagctaaacttggaaggaaag
+            aactattgcacagccaaaacattgtatatatctgactcagacaagcgaaagcacttcatg
+            ttgtctgtaaagatgttctatggcaacagtgatgacattggtgtgttcctcagcaagcgg
+            ataaaagtcatctccaaaccttccaaaaagaagcagtcattgaaaaatgctgacttatgc
+            attgcctcaggaacaaaggtggctctgtttaatcgactacgatcccagacagttagtacc
+            agatacttgcatgtagaaggaggtaattttcatgccagttcacagcagtggggagccttt
+            tttattcatctcttggatgatgatgaatcagaaggagaagaattcacagtccgagatggc
+            tacatccattatggacaaacagtcaaacttgtgtgctcagttactggcatggcactccca
+            agattgataattaggaaagttgataagcagaccgcattattggatgcagatgatcctgtg
+            tcacaactccataaatgtgcattttaccttaaggatacagaaagaatgtatttgtgcctt
+            tctcaagaaagaataattcaatttcaggccactccatgtccaaaagaaccaaataaagag
+            atgataaatgatggcgcttcctggacaatcattagcacagataaggcagagtatacattt
+            tatgagggaatgggccctgtccttgccccagtcactcctgtgcctgtggtagagagcctt
+            cagttgaatggcggtggggacgtagcaatgcttgaacttacaggacagaatttcactcca
+            aatttacgagtgtggtttggggatgtagaagctgaaactatgtacaggtgtggagagagt
+            atgctctgtgtcgtcccagacatttctgcattccgagaaggttggagatgggtccggcaa
+            ccagtccaggttccagtaactttggtccgaaatgatggaatcatttattccaccagcctt
+            acctttacctacacaccagaaccagggccgcggccacattgcagtgcagcaggagcaatc
+            cttcgagccaattcaagccaggtgccccctaacgaatcaaacacaaacagcgagggaagt
+            tacacaaacgccagcacaaattcaaccagtgtcacatcatctacagccacagtggtatcc
+            taa
+///

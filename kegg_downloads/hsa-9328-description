@@ -1,0 +1,65 @@
+ENTRY       9328              CDS       T01001
+SYMBOL      GTF3C5, TFIIIC63, TFIIICepsilon, TFiiiC2-63
+NAME        (RefSeq) general transcription factor IIIC subunit 5
+ORTHOLOGY   K15202  general transcription factor 3C polypeptide 5 (transcription factor C subunit 1)
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                9328 (GTF3C5)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase III system
+               Basal transcription factors
+                TFIIIC
+                 9328 (GTF3C5)
+                TFIIIC, fungi type
+                 9328 (GTF3C5)
+POSITION    9:133030708..133058503
+MOTIF       Pfam: Tau95 Tau95_N TFIIF_beta
+DBLINKS     NCBI-GeneID: 9328
+            NCBI-ProteinID: NP_036219
+            OMIM: 604890
+            HGNC: 4668
+            Ensembl: ENSG00000148308
+            Pharos: Q9Y5Q8(Tdark)
+            UniProt: Q9Y5Q8
+AASEQ       519
+            MAAEAADLGLGAAVPVELRRERRMVCVEYPGVVRDVAKMLPTLGGEEGVSRIYADPTKRL
+            ELYFRPKDPYCHPVCANRFSTSSLLLRIRKRTRRQKGVLGTEAHSEVTFDMEILGIISTI
+            YKFQGMSDFQYLAVHTEAGGKHTSMYDKVLMLRPEKEAFFHQELPLYIPPPIFSRLDAPV
+            DYFYRPETQHREGYNNPPISGENLIGLSRARRPHNAIFVNFEDEEVPKQPLEAAAQTWRR
+            VCTNPVDRKVEEELRKLFDIRPIWSRNAVKANISVHPDKLKVLLPFIAYYMITGPWRSLW
+            IRFGYDPRKNPDAKIYQVLDFRIRCGMKHGYAPSDLPVKAKRSTYNYSLPITVKKTSSQL
+            VTMHDLKQGLGPSGTSGARKPASSKYKLKDSVYIFREGALPPYRQMFYQLCDLNVEELQK
+            IIHRNDGAENSCTERDGWCLPKTSDELRDTMSLMIRQTIRSKRPALFSSSAKADGGKEQL
+            TYESGEDEEDEEEEEEEEEDFKPSDGSENEMETEILDYV
+NTSEQ       1560
+            atggcggcggaggcggccgatttggggctgggggccgccgtccccgtggagctgaggcgg
+            gagcgacgcatggtgtgcgtggagtacccgggagtggtgcgtgatgtggctaagatgctg
+            ccgactctgggcggcgaggaaggcgtctcccggatctacgcagaccccaccaagaggctg
+            gagctgtacttccggcccaaggacccatactgccacccagtgtgcgccaaccgcttcagt
+            accagcagcctgctgctccgcatcaggaagagaacgaggcggcagaaaggggtgctgggc
+            actgaggcccactccgaggtcacatttgacatggagatccttggcatcatctccaccatt
+            tacaaatttcaggggatgtctgacttccagtacttggctgtgcatacggaagcaggcggc
+            aagcatacgtcaatgtatgacaaggtgctcatgctccggcccgagaaggaggcctttttc
+            caccaggagctgccgctctacatccccccacccatcttctcccggctggacgccccggtg
+            gactacttctaccgaccagagacccagcaccgggaaggctacaacaatccccccatctca
+            ggtgagaatctgattggcctgagcagagcccggcgcccccacaatgccatctttgtcaac
+            tttgaggatgaggaggtgcccaagcagccactggaggctgcagcccagacgtggaggaga
+            gtctgcactaaccccgtggaccggaaggtggaggaggagctgaggaagctgtttgacatc
+            cgtcccatctggtcccgaaatgctgtcaaggccaacatcagcgtccacccagacaagctc
+            aaggtcttgcttcccttcatagcctattacatgataacaggcccctggcgcagcctatgg
+            attcgatttgggtatgacccccgaaaaaacccagatgccaagatttatcaagtcctcgat
+            ttccgaatccgttgtggaatgaaacacggttacgcccccagtgacttgccggtcaaagca
+            aagcgcagcacctacaactacagcctccccatcaccgtcaagaagacatccagccagctt
+            gtcaccatgcatgacctgaagcagggcctgggcccgtcggggacgagtggtgctcggaaa
+            ccagcttccagcaagtacaagctcaaggactctgtctacatcttccgggaaggggccttg
+            ccaccctatcggcagatgttctaccagttatgcgacttgaatgtggaagagttgcagaag
+            atcattcaccgcaatgacggggcagagaattcctgcacagaacgggatgggtggtgcctc
+            cccaagaccagcgacgagctcagggacaccatgtccctcatgatccggcagaccatccgc
+            tccaagaggcctgctctcttttccagctcagccaaggctgatggcggaaaagagcagctg
+            acgtacgagtctggggaagacgaggaggatgaggaggaggaggaagaggaggaggaggac
+            ttcaagccatccgacggcagtgaaaacgaaatggagacagagattctggactacgtgtga
+///

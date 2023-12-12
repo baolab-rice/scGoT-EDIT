@@ -1,0 +1,126 @@
+ENTRY       5978              CDS       T01001
+SYMBOL      REST, DFNA27, GINGF5, HGF5, NRSF, WT6, XBR
+NAME        (RefSeq) RE1 silencing transcription factor
+ORTHOLOGY   K09222  RE1-silencing transcription factor
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04550  Signaling pathways regulating pluripotency of stem cells
+            hsa05016  Huntington disease
+NETWORK     nt06440  Transcription
+            nt06461  Huntington disease
+  ELEMENT   N00980  Mutation-caused aberrant Htt to REST-mediated transcriptional repression
+DISEASE     H00604  Deafness, autosomal dominant
+            H01250  Hereditary gingival fibromatosis
+            H02301  Nephroblastoma
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09140 Cellular Processes
+              09144 Cellular community - eukaryotes
+               04550 Signaling pathways regulating pluripotency of stem cells
+                5978 (REST)
+             09160 Human Diseases
+              09164 Neurodegenerative disease
+               05016 Huntington disease
+                5978 (REST)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                5978 (REST)
+               03036 Chromosome and associated proteins [BR:hsa03036]
+                5978 (REST)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Zinc finger
+               Cys2His2 others
+                5978 (REST)
+            Chromosome and associated proteins [BR:hsa03036]
+             Eukaryotic type
+              Histone modification proteins
+               HDAC complexes
+                REST complex
+                 5978 (REST)
+POSITION    4:56907900..56935844
+MOTIF       Pfam: zf-H2C2_2 zf-H2C2_5 zf-C2H2 zf-C2H2_4
+DBLINKS     NCBI-GeneID: 5978
+            NCBI-ProteinID: NP_001180437
+            OMIM: 600571
+            HGNC: 9966
+            Ensembl: ENSG00000084093
+            Pharos: Q13127(Tbio)
+            UniProt: Q13127
+STRUCTURE   PDB
+AASEQ       1097
+            MATQVMGQSSGGGGLFTSSGNIGMALPNDMYDLHDLSKAELAAPQLIMLANVALTGEVNG
+            SCCDYLVGEERQMAELMPVGDNNFSDSEEGEGLEESADIKGEPHGLENMELRSLELSVVE
+            PQPVFEASGAPDIYSSNKDLPPETPGAEDKGKSSKTKPFRCKPCQYEAESEEQFVHHIRV
+            HSAKKFFVEESAEKQAKARESGSSTAEEGDFSKGPIRCDRCGYNTNRYDHYTAHLKHHTR
+            AGDNERVYKCIICTYTTVSEYHWRKHLRNHFPRKVYTCGKCNYFSDRKNNYVQHVRTHTG
+            ERPYKCELCPYSSSQKTHLTRHMRTHSGEKPFKCDQCSYVASNQHEVTRHARQVHNGPKP
+            LNCPHCDYKTADRSNFKKHVELHVNPRQFNCPVCDYAASKKCNLQYHFKSKHPTCPNKTM
+            DVSKVKLKKTKKREADLPDNITNEKTEIEQTKIKGDVAGKKNEKSVKAEKRDVSKEKKPS
+            NNVSVIQVTTRTRKSVTEVKEMDVHTGSNSEKFSKTKKSKRKLEVDSHSLHGPVNDEESS
+            TKKKKKVESKSKNNSQEVPKGDSKVEENKKQNTCMKKSTKKKTLKNKSSKKSSKPPQKEP
+            VEKGSAQMDPPQMGPAPTEAVQKGPVQVEPPPPMEHAQMEGAQIRPAPDEPVQMEVVQEG
+            PAQKELLPPVEPAQMVGAQIVLAHMELPPPMETAQTEVAQMGPAPMEPAQMEVAQVESAP
+            MQVVQKEPVQMELSPPMEVVQKEPVQIELSPPMEVVQKEPVKIELSPPIEVVQKEPVQME
+            LSPPMGVVQKEPAQREPPPPREPPLHMEPISKKPPLRKDKKEKSNMQSERARKEQVLIEV
+            GLVPVKDSWLLKESVSTEDLSPPSPPLPKENLREEASGDQKLLNTGEGNKEAPLQKVGAE
+            EADESLPGLAANINESTHISSSGQNLNTPEGETLNGKHQTDSIVCEMKMDTDQNTRENLT
+            GINSTVEEPVSPMLPPSAVEEREAVSKTALASPPATMAANESQEIDEDEGIHSHEGSDLS
+            DNMSEGSDDSGLHGARPVPQESSRKNAKEALAVKAAKGDFVCIFCDRSFRKGKDYSKHLN
+            RHLVNVYYLEEAAQGQE
+NTSEQ       3294
+            atggccacccaggtaatggggcagtcttctggaggaggagggctgtttaccagcagtggc
+            aacattggaatggccctgcctaacgacatgtatgacttgcatgacctttccaaagctgaa
+            ctggccgcacctcagcttattatgctggcaaatgtggccttaactggggaagtaaatggc
+            agctgctgtgattacctggtcggtgaagaaagacagatggcagaactgatgccggttggg
+            gataacaacttttcagatagtgaagaaggagaaggacttgaagagtctgctgatataaaa
+            ggtgaacctcatggactggaaaacatggaactgagaagtttggaactcagcgtcgtagaa
+            cctcagcctgtatttgaggcatcaggtgctccagatatttacagttcaaataaagatctt
+            ccccctgaaacacctggagcggaggacaaaggcaagagctcgaagaccaaaccctttcgc
+            tgtaagccatgccaatatgaagcagaatctgaagaacagtttgtgcatcacatcagagtt
+            cacagtgctaagaaattttttgtggaagagagtgcagagaagcaggcaaaagccagggaa
+            tctggctcttccactgcagaagagggagatttctccaagggccccattcgctgtgaccgc
+            tgcggctacaatactaatcgatatgatcactatacagcacacctgaaacaccacaccaga
+            gctggggataatgagcgagtctacaagtgtatcatttgcacatacacaacagtgagcgag
+            tatcactggaggaaacatttaagaaaccattttccaaggaaagtatacacatgtggaaaa
+            tgcaactatttttcagacagaaaaaacaattatgttcagcatgttagaactcatacagga
+            gaacgcccatataaatgtgaactttgtccttactcaagttctcagaagactcatctaact
+            agacatatgcgtactcattcaggtgagaagccatttaaatgtgatcagtgcagttatgtg
+            gcctctaatcaacatgaagtaacccgccatgcaagacaggttcacaatgggcctaaacct
+            cttaattgcccacactgtgattacaaaacagcagatagaagcaacttcaaaaaacatgta
+            gagctacatgtgaacccacggcagttcaattgccctgtatgtgactatgcagcttccaag
+            aagtgtaatctacagtatcacttcaaatctaagcatcctacttgtcctaataaaacaatg
+            gatgtctcaaaagtgaaactaaagaaaaccaaaaaacgagaggctgacttgcctgataat
+            attaccaatgaaaaaacagaaatagaacaaacaaaaataaaaggggatgtggctggaaag
+            aaaaatgaaaagtccgtcaaagcagagaaaagagatgtctcaaaagagaaaaagccttct
+            aataatgtgtcagtgatccaggtgactaccagaactcgaaaatcagtaacagaggtgaaa
+            gagatggatgtgcatacaggaagcaattcagaaaaattcagtaaaactaagaaaagcaaa
+            aggaagctggaagttgacagccattctttacatggtcctgtgaatgatgaggaatcttca
+            acaaaaaagaaaaagaaggtagaaagcaaatccaaaaataatagtcaggaagtgccaaag
+            ggtgacagcaaagtggaggagaataaaaagcaaaatacttgcatgaaaaaaagtacaaag
+            aagaaaactctgaaaaataaatcaagtaagaaaagcagtaagcctcctcagaaggaacct
+            gttgagaagggatctgctcagatggaccctcctcagatggggcctgctcccacagaggcg
+            gttcagaaggggcccgttcaggtggagccgccacctcccatggagcatgctcagatggag
+            ggtgcccagatacggcctgctcctgacgagcctgttcagatggaggtggttcaggagggg
+            cctgctcagaaggagctgctgcctcccgtggagcctgctcagatggtgggtgcccaaatt
+            gtacttgctcacatggagctgcctcctcccatggagactgctcagacggaggttgcccaa
+            atggggcctgctcccatggaacctgctcagatggaggttgcccaggtagaatctgctccc
+            atgcaggtggtccagaaggagcctgttcagatggagctgtctcctcccatggaggtggtc
+            cagaaggagcctgttcagatagagctgtctcctcccatggaggtggtccagaaggaacct
+            gttaagatagagctgtctcctcccatagaggtggtccagaaggagcctgttcagatggag
+            ttgtctcctcccatgggggtggttcagaaggagcctgctcagagggagccacctcctccc
+            agagagcctccccttcacatggagccaatttccaaaaagcctcctctccgaaaagataaa
+            aaggaaaagtctaacatgcagagtgaaagggcacggaaggagcaagtccttattgaagtt
+            ggcttagtgcctgttaaagatagctggcttctaaaggaaagtgtaagcacagaggatctc
+            tcaccaccatcaccaccactgccaaaggaaaatttaagagaagaggcatcaggagaccaa
+            aaattactcaacacaggtgaaggaaataaagaagcccctcttcagaaagtaggagcagaa
+            gaggcagatgagagcctacctggtcttgctgctaatatcaacgaatctacccatatttca
+            tcctctggacaaaacttgaatacgccagagggtgaaactttaaatggtaaacatcagact
+            gacagtatagtttgtgaaatgaaaatggacactgatcagaacacaagagagaatctcact
+            ggtataaattcaacagttgaagaaccagtttcaccaatgcttcccccttcagcagtagaa
+            gaacgtgaagcagtgtccaaaactgcactggcatcacctcctgctacaatggcagcaaat
+            gagtctcaggaaattgatgaagatgaaggcatccacagccatgaaggaagtgacctaagt
+            gacaacatgtcagagggtagtgatgattctggattgcatggggctcggccagttccacaa
+            gaatctagcagaaaaaatgcaaaggaagccttggcagtcaaagcggctaagggagatttt
+            gtttgtatcttctgtgatcgttctttcagaaagggaaaagattacagcaaacacctcaat
+            cgccatttggttaatgtgtactatcttgaagaagcagctcaagggcaggagtaa
+///

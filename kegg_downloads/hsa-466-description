@@ -1,0 +1,59 @@
+ENTRY       466               CDS       T01001
+SYMBOL      ATF1, EWS-ATF1, FUS/ATF-1, TREB36
+NAME        (RefSeq) activating transcription factor 1
+ORTHOLOGY   K09053  activating transcription factor 1
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04925  Aldosterone synthesis and secretion
+            hsa05202  Transcriptional misregulation in cancer
+NETWORK     nt06240  Transcription
+  ELEMENT   N00136  EWSR1-ATF1 fusion to transcriptional activation
+DISEASE     H00052  Clear cell sarcoma of soft tissue
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09150 Organismal Systems
+              09152 Endocrine system
+               04925 Aldosterone synthesis and secretion
+                466 (ATF1)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05202 Transcriptional misregulation in cancer
+                466 (ATF1)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                466 (ATF1)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Basic leucine zipper (bZIP)
+               CREB
+                466 (ATF1)
+POSITION    12:50763459..50821162
+MOTIF       Pfam: bZIP_1 pKID bZIP_2 bZIP_Maf ASD2
+DBLINKS     NCBI-GeneID: 466
+            NCBI-ProteinID: NP_005162
+            OMIM: 123803
+            HGNC: 783
+            Ensembl: ENSG00000123268
+            Pharos: P18846(Tchem)
+            UniProt: P18846
+AASEQ       271
+            MEDSHKSTTSETAPQPGSAVQGAHISHIAQQVSSLSESEESQDSSDSIGSSQKAHGILAR
+            RPSYRKILKDLSSEDTRGRKGDGENSGVSAAVTSMSVPTPIYQTSSGQYIAIAPNGALQL
+            ASPGTDGVQGLQTLTMTNSGSTQQGTTILQYAQTSDGQQILVPSNQVVVQTASGDMQTYQ
+            IRTTPSATSLPQTVVMTSPVTLTSQTTKTDDPQLKREIRLMKNREAARECRRKKKEYVKC
+            LENRVAVLENQNKTLIEELKTLKDLYSNKSV
+NTSEQ       816
+            atggaagattcccacaagagtaccacgtcagagacagcacctcaacctggttcagcagtt
+            cagggagctcacatttctcatattgctcaacaggtatcatctttatcagaaagtgaggag
+            tcccaggactcatccgacagcataggctcctcacagaaagcccacgggatcctagcacgg
+            cgcccatcttacagaaaaattttgaaagacttatcttctgaagatacacggggcagaaaa
+            ggagacggagaaaattctggagtttctgctgctgtcacttctatgtctgttccaactccc
+            atctatcagactagcagcggacagtacattgccattgccccaaatggagccttacagttg
+            gcaagtccaggcacagatggagtacagggacttcagacattaaccatgacaaattcaggc
+            agtactcagcaaggtacaactattcttcagtatgcacagacctctgatggacagcagata
+            cttgtgcccagcaatcaggtggtcgtacaaactgcatcaggagatatgcaaacatatcag
+            atccgaactacaccttcagctacttctctgccacaaactgtggtgatgacatctcctgtg
+            actctcacctctcagacaactaagacagatgacccccaattgaaaagagaaataaggtta
+            atgaaaaacagagaagctgctcgagaatgtcgcagaaagaagaaagaatatgtgaaatgc
+            ctggaaaaccgagttgcagtcctggaaaatcaaaataaaactctaatagaagagttaaaa
+            actttgaaggatctttattccaataaaagtgtttga
+///

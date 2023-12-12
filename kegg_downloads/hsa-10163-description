@@ -1,0 +1,101 @@
+ENTRY       10163             CDS       T01001
+SYMBOL      WASF2, IMD2, SCAR2, WASF4, WAVE2, dJ393P12.2
+NAME        (RefSeq) WASP family member 2
+ORTHOLOGY   K05748  WAS protein family, member 2
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04520  Adherens junction
+            hsa04666  Fc gamma R-mediated phagocytosis
+            hsa04810  Regulation of actin cytoskeleton
+            hsa05100  Bacterial invasion of epithelial cells
+            hsa05130  Pathogenic Escherichia coli infection
+            hsa05131  Shigellosis
+            hsa05135  Yersinia infection
+            hsa05231  Choline metabolism in cancer
+NETWORK     nt06135  Cytoskeletal regulation (viruses and bacteria)
+  ELEMENT   N01066  ARNO-ARF-ACTB_G signaling pathway
+            N01067  Shigella IpgD to ARNO-ARF-ACTB_G signaling pathway
+            N01086  Escherichia EspT to RAC signaling pathway
+            N01128  Salmonella SopE to RAC signaling pathway
+            N01129  Salmonella SopB to ARNO-ARF-ACTB/G signaling pathway
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09140 Cellular Processes
+              09144 Cellular community - eukaryotes
+               04520 Adherens junction
+                10163 (WASF2)
+              09142 Cell motility
+               04810 Regulation of actin cytoskeleton
+                10163 (WASF2)
+             09150 Organismal Systems
+              09151 Immune system
+               04666 Fc gamma R-mediated phagocytosis
+                10163 (WASF2)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05231 Choline metabolism in cancer
+                10163 (WASF2)
+              09171 Infectious disease: bacterial
+               05130 Pathogenic Escherichia coli infection
+                10163 (WASF2)
+               05131 Shigellosis
+                10163 (WASF2)
+               05135 Yersinia infection
+                10163 (WASF2)
+               05100 Bacterial invasion of epithelial cells
+                10163 (WASF2)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04812 Cytoskeleton proteins [BR:hsa04812]
+                10163 (WASF2)
+            Cytoskeleton proteins [BR:hsa04812]
+             Eukaryotic cytoskeleton proteins
+              Actin filaments / Microfilaments
+               Actin-binding proteins
+                WASP / WAVE
+                 10163 (WASF2)
+POSITION    1:complement(27404230..27490167)
+MOTIF       Pfam: WH2 WASH_WAHD GBR2_CC RasGAP
+DBLINKS     NCBI-GeneID: 10163
+            NCBI-ProteinID: NP_008921
+            OMIM: 605875
+            HGNC: 12733
+            Ensembl: ENSG00000158195
+            Pharos: Q9Y6W5(Tbio)
+            UniProt: Q9Y6W5
+STRUCTURE   PDB
+AASEQ       498
+            MPLVTRNIEPRHLCRQTLPSVRSELECVTNITLANVIRQLGSLSKYAEDIFGELFTQANT
+            FASRVSSLAERVDRLQVKVTQLDPKEEEVSLQGINTRKAFRSSTIQDQKLFDRNSLPVPV
+            LETYNTCDTPPPLNNLTPYRDDGKEALKFYTDPSYFFDLWKEKMLQDTKDIMKEKRKHRK
+            EKKDNPNRGNVNPRKIKTRKEEWEKMKMGQEFVESKEKLGTSGYPPTLVYQNGSIGCVEN
+            VDASSYPPPPQSDSASSPSPSFSEDNLPPPPAEFSYPVDNQRGSGLAGPKRSSVVSPSHP
+            PPAPPLGSPPGPKPGFAPPPAPPPPPPPMIGIPPPPPPVGFGSPGTPPPPSPPSFPPHPD
+            FAAPPPPPPPPAADYPTLPPPPLSQPTGGAPPPPPPPPPPGPPPPPFTGADGQPAIPPPL
+            SDTTKPKSSLPAVSDARSDLLSAIRQGFQLRRVEEQREQEKRDVVGNDVATILSRRIAVE
+            YSDSEDDSSEFDEDDWSD
+NTSEQ       1497
+            atgccgttagtaacgaggaacatcgagccaaggcacctgtgccgtcagacgttgcctagc
+            gttagaagcgagctggaatgcgtgaccaacatcaccctggcaaatgtcatccgacagctg
+            ggcagcctgagtaaatatgcagaggacatttttggagagctctttactcaggcaaatacc
+            tttgcctctcgggtaagctcccttgctgagagggtcgaccgactacaggttaaagtcact
+            cagctggatcccaaggaagaagaagtgtcactgcaaggaatcaacacccgaaaagccttc
+            agaagttccaccattcaagaccagaagctttttgacagaaactctctcccagtgcctgtc
+            ttagaaacatacaatacctgtgatactcctccccctctcaacaatcttaccccttacagg
+            gacgatggaaaagaggcactcaaattctacacagacccttcatacttctttgatctttgg
+            aaggagaagatgctgcaggacaccaaggatatcatgaaagagaagagaaagcataggaaa
+            gaaaagaaagataatccaaatcgagggaatgtaaacccacgtaaaatcaagacacgtaag
+            gaagagtgggagaaaatgaagatggggcaagaatttgtggagtccaaagaaaagctgggg
+            acttctgggtatccacccactttggtgtaccagaatggcagcattggctgtgttgaaaac
+            gtggatgcaagtagctatccgccaccaccacagtcagactctgcttcttcaccttctcct
+            tccttctccgaggacaacttgcctcctccaccagcagaattcagttacccagtggacaac
+            caaagaggatctggtttggctggacccaaaagatccagtgtggtcagcccaagccatcca
+            ccaccagctcctcctctaggctctccaccaggccctaaacccgggtttgctccaccacct
+            gcccctccgccacctccgcctccaatgataggcatcccacctccaccaccgcctgtagga
+            tttgggtctccagggacgcctccaccaccctcacccccatctttcccacctcaccctgat
+            tttgctgcccctccacctcctcctccaccaccagcagctgactacccaactctgccacca
+            cctcccttgtcccagccaacaggaggagcacctcctcctccccctcctcctcctcctccg
+            gggccccctcctccccctttcactggtgcagatggccagcctgctataccaccaccgctt
+            tctgataccaccaagcccaagtcctccttgcctgccgtgagcgatgcccgtagcgacctg
+            ctttcagccatccgtcaaggttttcagctgcgcagggttgaggagcagcgggaacaagag
+            aagcgggatgttgtgggcaatgacgtggccaccatcttgtctcgtcgcattgctgttgag
+            tacagtgactcagaagatgactcctctgaatttgatgaggacgactggtccgattaa
+///

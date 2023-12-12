@@ -1,0 +1,69 @@
+ENTRY       4802              CDS       T01001
+SYMBOL      NFYC, CBF-C, CBFC, H1TF2A, HAP5, HSM, NF-YC
+NAME        (RefSeq) nuclear transcription factor Y subunit gamma
+ORTHOLOGY   K08066  nuclear transcription factor Y, gamma
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04612  Antigen processing and presentation
+            hsa05152  Tuberculosis
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09150 Organismal Systems
+              09151 Immune system
+               04612 Antigen processing and presentation
+                4802 (NFYC)
+             09160 Human Diseases
+              09171 Infectious disease: bacterial
+               05152 Tuberculosis
+                4802 (NFYC)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                4802 (NFYC)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              beta-Scaffold factors with minor groove contacts
+               Heteromeric CCAAT factors
+                4802 (NFYC)
+POSITION    1:40691704..40771603
+MOTIF       Pfam: Histone CBFD_NFYB_HMF E1-E2_ATPase CENP-X
+DBLINKS     NCBI-GeneID: 4802
+            NCBI-ProteinID: NP_001295043
+            OMIM: 605344
+            HGNC: 7806
+            Ensembl: ENSG00000066136
+            Pharos: Q13952(Tbio)
+            UniProt: Q13952
+STRUCTURE   PDB
+AASEQ       458
+            MSTEGGFGGTSSSDAQQSLQSFWPRVMEEIRNLTVKDFRVQELPLARIKKIMKLDEDVKM
+            ISAEAPVLFAKAAQIFITELTLRAWIHTEDNKRRTLQRNDIAMAITKFDQFDFLIDIVPR
+            DELKPPKRQEEVRQSVTPAEPVQYYFTLAQQPTAVQVQGQQQGQQTTSSTTTIQPGQIII
+            AQPQQGQTTPVTMQVGEGQQVQIVQAQPQGQAQQAQSGTGQTMQVMQQIITNTGEIQQIP
+            VQLNAGQLQYIRLAQPVSGTQVVQGQIQTLATNAQQGQRNASQGKPRRCLKETLQITQTE
+            VQQGQQQFSQFTDGQRNSVQQARVSELTGEAEPREVKATGNSTPCTSSLPTTHPPSHRAG
+            ASCVCCSQPQQSSTSPPPSDALQWVVVEVSGTPNQLETHRELHAPLPGMTSLSPLHPSQQ
+            LYQIQQVTMPAGQDLAQPMFIQSANQPSDGQAPQVTGD
+NTSEQ       1377
+            atgtccacagaaggaggatttggtggtactagcagcagtgatgcccagcaaagcctacag
+            tcgttctggcctcgggtcatggaagaaatccggaatttaacagtgaaagacttccgagtg
+            caggaactcccactggctcgtattaagaagattatgaaactggatgaagatgtgaagatg
+            atcagtgcagaagcgcctgtactctttgccaaggcagcccagatttttatcacagagttg
+            actcttcgagcctggattcacacagaagataacaagcgccggactctacagagaaatgat
+            atcgccatggcaattacaaaatttgatcagtttgattttctcatcgatattgttccaaga
+            gatgaactgaaacctccaaagcgtcaggaggaggtgcgccagtctgtaactcctgccgag
+            ccagtccagtactatttcacgctggctcagcaacccaccgctgtccaagtccagggccag
+            cagcaaggccagcagaccaccagctccacgaccaccatccagcctgggcagatcatcatc
+            gcacagcctcagcagggccagaccacacctgtgacaatgcaggttggagaaggtcagcag
+            gtgcagattgtccaggctcagccacagggtcaagcccaacaggcccagagtggcactgga
+            cagaccatgcaggtgatgcagcagatcatcactaacacaggagagatccagcagatcccg
+            gtgcagctgaatgccggccagctgcagtatatccgcttagcccagcctgtatcaggcact
+            caagttgtgcagggacagatccagacacttgccaccaatgctcaacaggggcaaagaaat
+            gcaagtcaggggaagcctcgaaggtgcctgaaagaaaccttacagattacacagacagag
+            gtccagcaaggacagcagcagttcagccagttcacagatggacagaggaacagcgtgcag
+            caagctcgagtctctgagctaacgggagaggcagagcccagagaagtgaaagccacagga
+            aattcaactccctgcacctcttccctgcccaccacacaccccccctcacaccgggctggt
+            gcctcctgtgtctgctgctcccaaccccagcagagctccacttcccctcctccttctgac
+            gccttgcagtgggtggtggttgaggtatctgggacccccaaccagctcgagacccatagg
+            gagctgcatgcccctctcccagggatgacctcactctctcctctccacccctcgcagcag
+            ctctaccagatccagcaagtcaccatgcctgcgggccaggacctcgcccagcccatgttc
+            atccagtcagccaaccagccctccgacgggcaggccccccaggtgaccggcgactga
+///

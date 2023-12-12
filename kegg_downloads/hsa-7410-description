@@ -1,0 +1,134 @@
+ENTRY       7410              CDS       T01001
+SYMBOL      VAV2, VAV-2
+NAME        (RefSeq) vav guanine nucleotide exchange factor 2
+ORTHOLOGY   K05730  guanine nucleotide exchange factor VAV
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04015  Rap1 signaling pathway
+            hsa04024  cAMP signaling pathway
+            hsa04062  Chemokine signaling pathway
+            hsa04510  Focal adhesion
+            hsa04650  Natural killer cell mediated cytotoxicity
+            hsa04660  T cell receptor signaling pathway
+            hsa04662  B cell receptor signaling pathway
+            hsa04664  Fc epsilon RI signaling pathway
+            hsa04666  Fc gamma R-mediated phagocytosis
+            hsa04670  Leukocyte transendothelial migration
+            hsa04810  Regulation of actin cytoskeleton
+            hsa05135  Yersinia infection
+            hsa05205  Proteoglycans in cancer
+            hsa05417  Lipid and atherosclerosis
+NETWORK     nt06120  Calcium signaling (viruses and bacteria)
+  ELEMENT   N01106  TCR-PLCG signaling pathway
+            N01108  Yersinia YopH to TCR-NFAT signaling pathway
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04015 Rap1 signaling pathway
+                7410 (VAV2)
+               04024 cAMP signaling pathway
+                7410 (VAV2)
+             09140 Cellular Processes
+              09144 Cellular community - eukaryotes
+               04510 Focal adhesion
+                7410 (VAV2)
+              09142 Cell motility
+               04810 Regulation of actin cytoskeleton
+                7410 (VAV2)
+             09150 Organismal Systems
+              09151 Immune system
+               04650 Natural killer cell mediated cytotoxicity
+                7410 (VAV2)
+               04660 T cell receptor signaling pathway
+                7410 (VAV2)
+               04662 B cell receptor signaling pathway
+                7410 (VAV2)
+               04664 Fc epsilon RI signaling pathway
+                7410 (VAV2)
+               04666 Fc gamma R-mediated phagocytosis
+                7410 (VAV2)
+               04670 Leukocyte transendothelial migration
+                7410 (VAV2)
+               04062 Chemokine signaling pathway
+                7410 (VAV2)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05205 Proteoglycans in cancer
+                7410 (VAV2)
+              09171 Infectious disease: bacterial
+               05135 Yersinia infection
+                7410 (VAV2)
+              09166 Cardiovascular disease
+               05417 Lipid and atherosclerosis
+                7410 (VAV2)
+POSITION    9:complement(133761894..133992324)
+MOTIF       Pfam: RhoGEF CAMSAP_CH SH3_2 CH SH3_1 SH3_9 SH2 C1_1 PH CDC24 C1_2 PH_10 zf-RING-like zf-RING_16
+DBLINKS     NCBI-GeneID: 7410
+            NCBI-ProteinID: NP_001127870
+            OMIM: 600428
+            HGNC: 12658
+            Ensembl: ENSG00000160293
+            Pharos: P52735(Tbio)
+            UniProt: P52735
+STRUCTURE   PDB
+AASEQ       878
+            MEQWRQCGRWLIDCKVLPPNHRVVWPSAVVFDLAQALRDGVLLCQLLHNLSPGSIDLKDI
+            NFRPQMSQFLCLKNIRTFLKVCHDKFGLRNSELFDPFDLFDVRDFGKVISAVSRLSLHSI
+            AQNKGIRPFPSEETTENDDDVYRSLEELADEHDLGEDIYDCVPCEDGGDDIYEDIIKVEV
+            QQPMIRYMQKMGMTEDDKRNCCLLEIQETEAKYYRTLEDIEKNYMSPLRLVLSPADMAAV
+            FINLEDLIKVHHSFLRAIDVSVMVGGSTLAKVFLDFKERLLIYGEYCSHMEHAQNTLNQL
+            LASREDFRQKVEECTLKVQDGKFKLQDLLVVPMQRVLKYHLLLKELLSHSAERPERQQLK
+            EALEAMQDLAMYINEVKRDKETLRKISEFQSSIENLQVKLEEFGRPKIDGELKVRSIVNH
+            TKQDRYLFLFDKVVIVCKRKGYSYELKEIIELLFHKMTDDPMNNKDVKKSHGKMWSYGFY
+            LIHLQGKQGFQFFCKTEDMKRKWMEQFEMAMSNIKPDKANANHHSFQMYTFDKTTNCKAC
+            KMFLRGTFYQGYMCTKCGVGAHKECLEVIPPCKFTSPADLDASGAGPGPKMVAMQNYHGN
+            PAPPGKPVLTFQTGDVLELLRGDPESPWWEGRLVQTRKSGYFPSSSVKPCPVDGRPPISR
+            PPSREIDYTAYPWFAGNMERQQTDNLLKSHASGTYLIRERPAEAERFAISIKFNDEVKHI
+            KVVEKDNWIHITEAKKFDSLLELVEYYQCHSLKESFKQLDTTLKYPYKSRERSASRASSR
+            SPASCASYNFSFLSPQGLSFASQGPSAPFWSVFTPRVIGTAVARYNFAARDMRELSLREG
+            DVVRIYSRIGGDQGWWKGETNGRIGWFPSTYVEEEGIQ
+NTSEQ       2637
+            atggagcagtggcggcagtgcggccgctggctcatcgattgcaaggtcctgccgcccaac
+            caccgggtggtgtggccctcggccgtggtcttcgacctggcgcaggcgctgcgcgacggg
+            gtccttctgtgccagctgctgcacaacctctcccccggctccatcgacctcaaggacatc
+            aacttccggccgcagatgtcccagtttctgtgtttgaagaacatacgcaccttcctgaaa
+            gtctgccacgataaatttggattaaggaacagcgagctgtttgacccctttgacctcttc
+            gatgtgcgagactttggaaaggtcatctccgcggtgtcgaggctctccctgcacagcatc
+            gcgcagaacaaagggatcaggccttttccctcagaggagaccacagagaatgacgatgac
+            gtctaccgcagcctggaggagctggccgacgagcatgacctgggggaggacatctacgac
+            tgcgtcccgtgtgaggatggaggggacgacatctacgaggacatcatcaaggtggaggtg
+            cagcagcccatgattagatacatgcagaaaatgggcatgactgaagatgacaagaggaac
+            tgctgcctgctggagatccaggagaccgaggccaagtactaccgcaccctggaggacatt
+            gagaagaactacatgagccccctgcggctggtgctgagcccggcggacatggcagctgtc
+            ttcattaacctggaggacctgatcaaggtgcatcacagcttcctgagggccatcgacgtg
+            tccgtgatggtggggggcagcacgctggccaaggtcttcctcgatttcaaggaaaggctt
+            ctgatctacggggagtactgcagccacatggagcacgcccagaacacactgaaccagctc
+            ctggccagccgggaggacttcaggcagaaagtcgaggagtgcacactgaaggtccaggat
+            ggaaaatttaagctgcaagacctgctggtggtccccatgcagagggtgctcaaataccac
+            ctgctcttgaaggagcttctgagccattctgcggaacggcctgagaggcagcagctcaaa
+            gaagcactggaagccatgcaggacttggcgatgtacatcaatgaagttaaacgggacaag
+            gagaccttgaggaaaatcagcgaatttcagagttctatagaaaatttgcaagtgaaactg
+            gaggaatttggaagaccaaagattgacggggaactgaaagtccggtccatagtcaaccac
+            accaagcaggacaggtacttgttcctgtttgacaaggtggtcatcgtctgcaagcggaag
+            ggctacagctacgagctcaaggagatcatcgagctgctgttccacaagatgaccgacgac
+            cccatgaacaacaaggacgtcaagaagtctcacgggaaaatgtggtcctacggcttctac
+            ctaattcaccttcaaggaaagcagggcttccagtttttctgcaaaacagaagatatgaag
+            aggaagtggatggagcagtttgagatggccatgtcaaacatcaagccagacaaagccaat
+            gccaaccaccacagtttccagatgtacacgtttgacaagaccaccaactgcaaagcctgc
+            aaaatgttcctcaggggcaccttctaccagggatacatgtgtaccaagtgtggcgtcggg
+            gcacacaaggagtgcctggaagtgatacctccctgcaagttcacttctcctgcagatctg
+            gacgcctccggagcgggaccaggtcccaagatggtggccatgcagaattaccatggcaac
+            ccagcccctcccgggaagcctgtgctgaccttccagacgggcgacgtgcttgagctgctg
+            aggggcgaccctgagtctccgtggtgggagggtcgtctggtacaaaccaggaagtcaggg
+            tatttccccagctcatctgtgaagccctgccctgtggatggaaggccgcccatcagccgg
+            ccgccatcccgggagatcgactacactgcatacccctggtttgcaggtaacatggagagg
+            cagcagacggacaacctgctcaagtcccacgccagcgggacctacctgatcagggagcgg
+            cctgccgaggctgagcgctttgcaataagcatcaagttcaatgatgaggtgaagcacatc
+            aaggtggtggagaaggacaactggatccacatcacagaggccaagaaattcgacagcctc
+            ctggagttggtggagtactaccagtgccactcactgaaggagagcttcaagcagctggac
+            accacactcaagtacccctacaagtcccgggaacgttcggcctccagggcctccagccgg
+            tccccagcttcctgtgcttcctacaacttttcttttctcagtcctcagggcctcagcttt
+            gcttctcagggcccctccgctcccttctggtcagtgttcacgccccgcgtcatcggcaca
+            gctgtggccaggtataactttgccgcccgagatatgagggagctttcgctgcgggagggt
+            gacgtggtgaggatctacagccgcatcggcggagaccagggctggtggaagggcgagacc
+            aacggacggattggctggtttccttcaacgtacgtagaagaggagggcatccagtga
+///

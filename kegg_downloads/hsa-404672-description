@@ -1,0 +1,58 @@
+ENTRY       404672            CDS       T01001
+SYMBOL      GTF2H5, C6orf175, TFB5, TFIIH, TGF2H5, TTD, TTD-A, TTD3, TTDA, bA120J8.2
+NAME        (RefSeq) general transcription factor IIH subunit 5
+ORTHOLOGY   K10845  TFIIH basal transcription factor complex TTD-A subunit
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa03022  Basal transcription factors
+            hsa03420  Nucleotide excision repair
+NETWORK     nt06502  Nucleotide excision repair
+  ELEMENT   N01425  Global genome NER
+            N01430  Transcription-coupled NER
+            N01431  Core NER reaction
+DISEASE     H00403  Disorders of nucleotide excision repair
+            H00866  Trichothiodystrophy
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09121 Transcription
+               03022 Basal transcription factors
+                404672 (GTF2H5)
+              09124 Replication and repair
+               03420 Nucleotide excision repair
+                404672 (GTF2H5)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                404672 (GTF2H5)
+               03400 DNA repair and recombination proteins [BR:hsa03400]
+                404672 (GTF2H5)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Basal transcription factors
+                TFIIH
+                 404672 (GTF2H5)
+            DNA repair and recombination proteins [BR:hsa03400]
+             Eukaryotic type
+              SSBR (single strand breaks repair)
+               NER (nucleotide excision repair)
+                TFIIH complex
+                 404672 (GTF2H5)
+POSITION    6:158168350..158199344
+MOTIF       Pfam: Tfb5
+DBLINKS     NCBI-GeneID: 404672
+            NCBI-ProteinID: NP_997001
+            OMIM: 608780
+            HGNC: 21157
+            Ensembl: ENSG00000272047
+            Pharos: Q6ZYL4(Tbio)
+            UniProt: Q6ZYL4
+STRUCTURE   PDB
+AASEQ       71
+            MVNVLKGVLIECDPAMKQFLLYLDESNALGKKFIIQDIDDTHVFVIAELVNVLQERVGEL
+            MDQNAFSLTQK
+NTSEQ       216
+            atggtcaacgtcttgaaaggagtgcttatagaatgtgatcctgccatgaagcagtttctg
+            ctgtacttggatgagtccaatgccctggggaagaagttcatcattcaagacattgatgac
+            actcacgtctttgtaatagcagaattggttaatgtcctccaggagcgagtgggtgaatta
+            atggaccaaaatgctttttcccttacccagaaatga
+///

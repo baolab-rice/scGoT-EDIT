@@ -1,0 +1,85 @@
+ENTRY       26168             CDS       T01001
+SYMBOL      SENP3, SMT3IP1, SSP3, Ulp1
+NAME        (RefSeq) SUMO specific peptidase 3
+ORTHOLOGY   K08593  sentrin-specific protease 3 [EC:3.4.22.68]
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09181 Protein families: metabolism
+               01002 Peptidases and inhibitors [BR:hsa01002]
+                26168 (SENP3)
+              09182 Protein families: genetic information processing
+               03009 Ribosome biogenesis [BR:hsa03009]
+                26168 (SENP3)
+               04121 Ubiquitin system [BR:hsa04121]
+                26168 (SENP3)
+            Enzymes [BR:hsa01000]
+             3. Hydrolases
+              3.4  Acting on peptide bonds (peptidases)
+               3.4.22  Cysteine endopeptidases
+                3.4.22.68  Ulp1 peptidase
+                 26168 (SENP3)
+            Peptidases and inhibitors [BR:hsa01002]
+             Cysteine peptidases
+              Family C48: Ulp1 endopeptidase family
+               26168 (SENP3)
+            Ribosome biogenesis [BR:hsa03009]
+             Eukaryotic type
+              Pre-60S particles
+               5-FMC complex
+                26168 (SENP3)
+            Ubiquitin system [BR:hsa04121]
+             Deubiquitinating enzyme (DUB)
+              UBL-specific proteases (ULPs)
+               26168 (SENP3)
+POSITION    17:7561919..7571969
+MOTIF       Pfam: Peptidase_C48 SENP3_5_N Nop53
+DBLINKS     NCBI-GeneID: 26168
+            NCBI-ProteinID: NP_056485
+            OMIM: 612844
+            HGNC: 17862
+            Ensembl: ENSG00000161956
+            Pharos: Q9H4L4(Tbio)
+            UniProt: Q9H4L4
+AASEQ       574
+            MKETIQGTGSWGPEPPGPGIPPAYSSPRRERLRWPPPPKPRLKSGGGFGPDPGSGTTVPA
+            RRLPVPRPSFDASASEEEEEEEEEEDEDEEEEVAAWRLPPRWSQLGTSQRPRPSRPTHRK
+            TCSQRRRRAMRAFRMLLYSKSTSLTFHWKLWGRHRGRRRGLAHPKNHLSPQQGGATPQVP
+            SPCCRFDSPRGPPPPRLGLLGALMAEDGVRGSPPVPSGPPMEEDGLRWTPKSPLDPDSGL
+            LSCTLPNGFGGQSGPEGERSLAPPDASILISNVCSIGDHVAQELFQGSDLGMAEEAERPG
+            EKAGQHSPLREEHVTCVQSILDEFLQTYGSLIPLSTDEVVEKLEDIFQQEFSTPSRKGLV
+            LQLIQSYQRMPGNAMVRGFRVAYKRHVLTMDDLGTLYGQNWLNDQVMNMYGDLVMDTVPE
+            KVHFFNSFFYDKLRTKGYDGVKRWTKNVDIFNKELLLIPIHLEVHWSLISVDVRRRTITY
+            FDSQRTLNRRCPKHIAKYLQAEAVKKDRLDFHQGWKGYFKMNVARQNNDSDCGAFVLQYC
+            KHLALSQPFSFTQQDMPKLRRQIYKELCHCKLTV
+NTSEQ       1725
+            atgaaagagactatacaagggaccgggtcctgggggcctgagcctcctggacccggcata
+            cccccagcttactcaagtcccaggcgggagcgtcttcgttggcccccacctcccaaaccc
+            cgactcaagtcaggtggagggtttgggccagatcctgggtcagggaccacagtgccagcc
+            agacgcctccctgtcccccgaccctcttttgatgcctcagcaagtgaagaggaggaagaa
+            gaggaggaggaggaggatgaagatgaagaggaggaagtggcagcttggaggctgccccca
+            agatggagtcagctgggaacctcccagcggccccgcccttcccgccccactcatcgaaaa
+            acctgctcacagcgccgccgccgagccatgagagccttccggatgctgctctactcaaaa
+            agcacctcgctgacattccactggaagctttgggggcgccaccggggccggcggcggggc
+            ctcgcacaccccaagaaccatctttcaccccagcaagggggtgcgacgccacaggtgcca
+            tccccctgttgtcgttttgactccccccgggggccacctccaccccggctgggtctgcta
+            ggtgctctcatggctgaggatggggtgagagggtctccaccagtgccctctgggcccccc
+            atggaggaagatggactcaggtggactccaaagtctcctctggaccctgactcgggcctc
+            ctttcatgtactctgcccaacggttttgggggacaatctgggccagaaggggagcgcagc
+            ttggcaccccctgatgccagcatcctcatcagcaatgtgtgcagcatcggggaccatgtg
+            gcccaggagctttttcagggctcagatttgggcatggcagaagaggcagagaggcctggg
+            gagaaagccggccagcacagccccctgcgagaggagcatgtgacctgcgtacagagcatc
+            ttggacgaattccttcaaacgtatggcagcctcatacccctcagcactgatgaggtagta
+            gagaagctggaggacattttccagcaggagttttccaccccttccaggaagggcctggtg
+            ttgcagctgatccagtcttaccagcggatgccaggcaatgccatggtgaggggcttccga
+            gtggcttataagcggcacgtgctgaccatggatgacttggggaccttgtatggacagaac
+            tggctcaatgaccaggtgatgaacatgtatggagacctggtcatggacacagtccctgaa
+            aaggtgcatttcttcaatagtttcttctatgataaactccgtaccaagggttatgatggg
+            gtgaaaaggtggaccaaaaacgtggacatcttcaataaggagctactgctaatccccatc
+            cacctggaggtgcattggtccctcatctctgttgatgtgaggcgacgcaccatcacctat
+            tttgactcgcagcgtaccctaaaccgccgctgccctaagcatattgccaagtatctacag
+            gcagaggcggtaaagaaagaccgactggatttccaccagggctggaaaggttacttcaaa
+            atgaatgtggccaggcagaataatgacagtgactgtggtgcttttgtgttgcagtactgc
+            aagcatctggccctgtctcagccattcagcttcacccagcaggacatgcccaaacttcgt
+            cggcagatctacaaggagctgtgtcactgcaaactcactgtgtga
+///

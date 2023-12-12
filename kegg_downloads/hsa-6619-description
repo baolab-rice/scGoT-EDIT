@@ -1,0 +1,56 @@
+ENTRY       6619              CDS       T01001
+SYMBOL      SNAPC3, PTFbeta, SNAP50
+NAME        (RefSeq) small nuclear RNA activating complex polypeptide 3
+ORTHOLOGY   K15210  snRNA-activating protein complex subunit 3
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                6619 (SNAPC3)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase III system
+               Other transcription-related factors
+                snRNA-activating protein complex (SNAPc)
+                 6619 (SNAPC3)
+POSITION    9:15422876..15466735
+MOTIF       Pfam: SNAPC3
+DBLINKS     NCBI-GeneID: 6619
+            NCBI-ProteinID: NP_001034786
+            OMIM: 602348
+            HGNC: 11136
+            Ensembl: ENSG00000164975
+            Pharos: Q92966(Tbio)
+            UniProt: Q92966
+AASEQ       411
+            MAEGSRGGPTCSGVGGRQDPVSGSGGCNFPEYELPELNTRAFHVGAFGELWRGRLRGAGD
+            LSLREPPASALPGSQAADSDREDAAVARDLDCSLEAAAELRAVCGLDKLKCLEDGEDPEV
+            IPENTDLVTLGVRKRFLEHREETITIDRACRQETFVYEMESHAIGKKPENSADMIEEGEL
+            ILSVNILYPVIFHKHKEHKPYQTMLVLGSQKLTQLRDSIRCVSDLQIGGEFSNTPDQAPE
+            HISKDLYKSAFFYFEGTFYNDKRYPECRDLSRTIIEWSESHDRGYGKFQTARMEDFTFND
+            LCIKLGFPYLYCHQGDCEHVIVITDIRLVHHDDCLDRTLYPLLIKKHWLWTRKCFVCKMY
+            TARWVTNNDSFAPEDPCFFCDVCFRMLHYDSEGNKLGEFLAYPYVDPGTFN
+NTSEQ       1236
+            atggctgaaggaagccgaggtggccctacgtgtagcggggtgggtggcaggcaggaccca
+            gtctccggcagtggcggctgcaactttccagagtatgagcttcccgagctaaatacgcgc
+            gctttccatgtgggcgcctttggggagctgtggcggggccgtctgcgcggggccggggac
+            ttgtcgctgagggagccgccggcatccgctctgcctgggagccaggcagctgactccgac
+            cgggaggatgccgcggtggccagggatctggactgcagcctggaggcggcggctgagctg
+            agggcggtgtgcggccttgataaactgaaatgccttgaggacggtgaggatccagaagtc
+            attccggagaatactgacctggtgactttgggggttagaaaaaggttcttggaacatcgg
+            gaagaaaccattacaatagatcgagcctgcagacaagaaacattcgtttatgagatggag
+            tcacatgccataggaaaaaagcctgaaaattcagcagacatgattgaagaaggggagctt
+            atcctatctgtgaatatcttgtaccctgttatatttcataagcacaaagaacacaaacca
+            taccaaacaatgctggtgttgggcagtcaaaaactcacacaactgagggattcaattcga
+            tgtgtcagtgacctccagattggtggtgaattcagcaacactcctgaccaagcccctgag
+            cacatcagcaaagacctatacaaatcagccttcttttattttgaaggaacattttataat
+            gataaaagatacccagaatgcagagatttgagcagaactatcattgagtggtcagagtcc
+            catgatagaggctatggaaagtttcagactgctagaatggaagatttcaccttcaatgac
+            ttgtgtattaaactgggttttccttacttatactgtcatcagggagactgtgaacatgtc
+            attgtcattactgacataaggcttgtgcatcatgatgactgcttggataggacattgtat
+            cccctccttatcaagaagcattggctatggaccagaaaatgttttgtttgtaaaatgtat
+            acagccagatgggtgacgaacaatgacagttttgcaccagaggacccatgcttcttttgt
+            gatgtttgcttccgaatgctgcactatgattcagaaggcaacaaactgggggaattcctt
+            gcttatccttatgttgatcctggaacctttaattaa
+///

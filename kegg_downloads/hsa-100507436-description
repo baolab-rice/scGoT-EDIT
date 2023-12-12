@@ -1,0 +1,60 @@
+ENTRY       100507436         CDS       T01001
+SYMBOL      MICA, MIC-A, PERB11.1
+NAME        (RefSeq) MHC class I polypeptide-related sequence A
+ORTHOLOGY   K07985  MHC class I-related protein
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04650  Natural killer cell mediated cytotoxicity
+            hsa05167  Kaposi sarcoma-associated herpesvirus infection
+NETWORK     nt06129  MHC presentation (viruses)
+            nt06164  Kaposi sarcoma-associated herpesvirus (KSHV)
+            nt06229  MHC presentation
+  ELEMENT   N00185  KSHV MIR2 to cell surface molecule-endocytosis
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09150 Organismal Systems
+              09151 Immune system
+               04650 Natural killer cell mediated cytotoxicity
+                100507436 (MICA)
+             09160 Human Diseases
+              09172 Infectious disease: viral
+               05167 Kaposi sarcoma-associated herpesvirus infection
+                100507436 (MICA)
+POSITION    6:31400711..31415315
+MOTIF       Pfam: MHC_I C1-set Ig_3 TDH C2-set_2
+DBLINKS     NCBI-GeneID: 100507436
+            NCBI-ProteinID: NP_000238
+            OMIM: 600169
+            HGNC: 7090
+            Ensembl: ENSG00000204520
+            Pharos: Q29983(Tbio)
+            UniProt: Q29983
+STRUCTURE   PDB
+AASEQ       383
+            MGLGPVFLLLAGIFPFAPPGAAAEPHSLRYNLTVLSWDGSVQSGFLTEVHLDGQPFLRCD
+            RQKCRAKPQGQWAEDVLGNKTWDRETRDLTGNGKDLRMTLAHIKDQKEGLHSLQEIRVCE
+            IHEDNSTRSSQHFYYDGELFLSQNLETKEWTMPQSSRAQTLAMNVRNFLKEDAMKTKTHY
+            HAMHADCLQELRRYLKSGVVLRRTVPPMVNVTRSEASEGNITVTCRASGFYPWNITLSWR
+            QDGVSLSHDTQQWGDVLPDGNGTYQTWVATRICQGEEQRFTCYMEHSGNHSTHPVPSGKV
+            LVLQSHWQTFHVSAVAAAAIFVIIIFYVRCCKKKTSAAEGPELVSLQVLDQHPVGTSDHR
+            DATQLGFQPLMSDLGSTGSTEGA
+NTSEQ       1152
+            atggggctgggcccggtcttcctgcttctggctggcatcttcccttttgcacctccggga
+            gctgctgctgagccccacagtcttcgttataacctcacggtgctgtcctgggatggatct
+            gtgcagtcagggtttctcactgaggtacatctggatggtcagcccttcctgcgctgtgac
+            aggcagaaatgcagggcaaagccccagggacagtgggcagaagatgtcctgggaaataag
+            acatgggacagagagaccagagacttgacagggaacggaaaggacctcaggatgaccctg
+            gctcatatcaaggaccagaaagaaggcttgcattccctccaggagattagggtctgtgag
+            atccatgaagacaacagcaccaggagctcccagcatttctactacgatggggagctcttc
+            ctctcccaaaacctggagactaaggaatggacaatgccccagtcctccagagctcagacc
+            ttggccatgaacgtcaggaatttcttgaaggaagatgccatgaagaccaagacacactat
+            cacgctatgcatgcagactgcctgcaggaactacggcgatatctaaaatccggcgtagtc
+            ctgaggagaacagtgccccccatggtgaatgtcacccgcagcgaggcctcagagggcaac
+            attaccgtgacatgcagggcttctggcttctatccctggaatatcacactgagctggcgt
+            caggatggggtatctttgagccacgacacccagcagtggggggatgtcctgcctgatggg
+            aatggaacctaccagacctgggtggccaccaggatttgccaaggagaggagcagaggttc
+            acctgctacatggaacacagcgggaatcacagcactcaccctgtgccctctgggaaagtg
+            ctggtgcttcagagtcattggcagacattccatgtttctgctgttgctgctgctgctatt
+            tttgttattattattttctatgtccgttgttgtaagaagaaaacatcagctgcagagggt
+            ccagagctcgtgagcctgcaggtcctggatcaacacccagttgggacgagtgaccacagg
+            gatgccacacagctcggatttcagcctctgatgtcagatcttgggtccactggctccact
+            gagggcgcctag
+///

@@ -1,0 +1,55 @@
+ENTRY       7023              CDS       T01001
+SYMBOL      TFAP4, AP-4, bHLHc41
+NAME        (RefSeq) transcription factor AP-4
+ORTHOLOGY   K09108  transcription factor AP-4
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa05205  Proteoglycans in cancer
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09161 Cancer: overview
+               05205 Proteoglycans in cancer
+                7023 (TFAP4)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                7023 (TFAP4)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Basic helix-loop-helix/leucine zipper (bHLH-ZIP)
+               Ubiquitous bHLH-ZIP factors
+                7023 (TFAP4)
+POSITION    16:complement(4257186..4273023)
+MOTIF       Pfam: HLH COE1_HLH
+DBLINKS     NCBI-GeneID: 7023
+            NCBI-ProteinID: NP_003214
+            OMIM: 600743
+            HGNC: 11745
+            Ensembl: ENSG00000090447
+            Pharos: Q01664(Tbio)
+            UniProt: Q01664
+AASEQ       338
+            MEYFMVPTQKVPSLQHFRKTEKEVIGGLCSLANIPLTPETQRDQERRIRREIANSNERRR
+            MQSINAGFQSLKTLIPHTDGEKLSKAAILQQTAEYIFSLEQEKTRLLQQNTQLKRFIQEL
+            SGSSPKRRRAEDKDEGIGSPDIWEDEKAEDLRREMIELRQQLDKERSVRMMLEEQVRSLE
+            AHMYPEKLKVIAQQVQLQQQQEQVRLLHQEKLEREQQQLRTQLLPPPAPTHHPTVIVPAP
+            PPPPSHHINVVTMGPSSVINSVSTSRQNLDTIVQAIQHIEGTQEKQELEEEQRRAVIVKP
+            VRSCPEAPTSDTASDSEASDSDAMDQSREEPSGDGELP
+NTSEQ       1017
+            atggagtatttcatggtgcccactcagaaggtgccctctttgcaacatttcaggaaaaca
+            gagaaagaagtgataggagggctctgtagccttgccaacattccactaacccccgagact
+            cagcgggaccaggagcggcggattcggcgggagatcgccaacagcaacgagcggagacgc
+            atgcagagcatcaacgcgggattccagtccctcaagaccctcatcccccacacagacgga
+            gagaagctcagcaaggcagccattctccagcagacagccgagtacatcttctccctggag
+            caggagaagaccaggctcttgcagcagaacacacagctcaagcgcttcatccaggagctg
+            agcggctcgtcccccaagcgacggcgggcagaggacaaggacgaaggcataggctccccg
+            gacatctgggaggacgagaaggcggaggacctgcggcgggagatgattgagctgcggcag
+            cagctggacaaggagcgctcggtgcgcatgatgctggaggagcaggtgcgctcgctggag
+            gcccacatgtacccggaaaagctcaaggtgattgcgcagcaggtgcagctgcagcagcag
+            caggaacaggtgaggctgctgcaccaggagaagctggagcgggaacagcagcagctgcgg
+            acccagcttctgccccctccggcccccacccaccaccccacggtgatcgtgccagcaccg
+            cctcctcctccctcccaccacatcaatgtcgtcaccatgggcccctcctcggtcatcaac
+            tctgtttccacatcccggcaaaatctggacaccatcgtgcaggcaatccagcacatcgag
+            ggcacccaggaaaagcaggagctggaggaggagcagcggcgagctgtcatcgtgaagcct
+            gtccgcagctgcccggaggcccccacctctgacaccgcctccgactccgaggcctcagac
+            agtgacgccatggaccagagccgggaggagccgtcgggggacggggagcttccctga
+///

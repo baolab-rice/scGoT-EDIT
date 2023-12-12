@@ -1,0 +1,5 @@
+/path/to/cellranger-6.0.2/bin/cellranger count 
+--id=AHWMLHDSX2(NAME OF ILLUMINA RUN)
+--fastqs=/path/to/fastqs
+--transcriptome=/path/to/custom/reference/genome
+--expect-cells=10000

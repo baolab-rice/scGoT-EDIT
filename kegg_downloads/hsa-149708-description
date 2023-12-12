@@ -1,0 +1,36 @@
+ENTRY       149708            CDS       T01001
+SYMBOL      WFDC5, PRG5, WAP1, dJ211D12.5
+NAME        (RefSeq) WAP four-disulfide core domain 5
+ORTHOLOGY   K23639  WAP four-disulfide core domain protein 5
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09181 Protein families: metabolism
+               01002 Peptidases and inhibitors [BR:hsa01002]
+                149708 (WFDC5)
+            Peptidases and inhibitors [BR:hsa01002]
+             Peptidase inhibitors
+              Family I17: WAP-type family
+               149708 (WFDC5)
+POSITION    20:complement(45109463..45116319)
+MOTIF       Pfam: WAP Conotoxin_I2
+DBLINKS     NCBI-GeneID: 149708
+            NCBI-ProteinID: NP_663627
+            OMIM: 605161
+            HGNC: 20477
+            Ensembl: ENSG00000175121
+            Pharos: Q8TCV5(Tbio)
+            UniProt: Q8TCV5
+AASEQ       123
+            MRTQSLLLLGALLAVGSQLPAVFGRKKGEKSGGCPPDDGPCLLSVPDQCVEDSQCPLTRK
+            CCYRACFRQCVPRVSVKLGSCPEDQLRCLSPMNHLCHKDSDCSGKKRCCHSACGRDCRDP
+            ARG
+NTSEQ       372
+            atgaggacccagagccttctcctcctgggggccctcctggctgtggggagtcagctgcct
+            gctgtctttggcaggaagaagggagagaaatcggggggctgcccgccagatgatgggccc
+            tgcctcctatcggtgcctgaccagtgcgtggaagacagccagtgtcccttgaccaggaag
+            tgctgctacagagcttgcttccgccagtgtgtccccagggtctctgtgaagctgggcagc
+            tgcccagaggaccaactgcgctgcctcagccccatgaaccacctgtgtcacaaggactca
+            gactgctcgggcaaaaagcgatgctgccacagcgcctgcgggcgggattgccgggatcct
+            gccagaggctaa
+///

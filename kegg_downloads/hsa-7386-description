@@ -1,0 +1,102 @@
+ENTRY       7386              CDS       T01001
+SYMBOL      UQCRFS1, MC3DN10, RIP1, RIS1, RISP, UQCR5
+NAME        (RefSeq) ubiquinol-cytochrome c reductase, Rieske iron-sulfur polypeptide 1
+ORTHOLOGY   K00411  ubiquinol-cytochrome c reductase iron-sulfur subunit [EC:7.1.1.8]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00190  Oxidative phosphorylation
+            hsa01100  Metabolic pathways
+            hsa04260  Cardiac muscle contraction
+            hsa04714  Thermogenesis
+            hsa04932  Non-alcoholic fatty liver disease
+            hsa05010  Alzheimer disease
+            hsa05012  Parkinson disease
+            hsa05014  Amyotrophic lateral sclerosis
+            hsa05016  Huntington disease
+            hsa05020  Prion disease
+            hsa05022  Pathways of neurodegeneration - multiple diseases
+            hsa05208  Chemical carcinogenesis - reactive oxygen species
+            hsa05415  Diabetic cardiomyopathy
+MODULE      hsa_M00151  Cytochrome bc1 complex respiratory unit
+            hsa_M00152  Cytochrome bc1 complex
+NETWORK     nt06252  Mitochondrial ROS formation
+            nt06418  Oxidative phosphorylation
+            nt06461  Huntington disease
+            nt06463  Parkinson disease
+  ELEMENT   N00990  Electron transfer in Complex III
+            N00991  Mutation-caused aberrant Htt to electron transfer in Complex III
+            N01046  Maneb to electron transfer in Complex III
+            N01395  Cadmium to electron transfer in complex III
+DISEASE     H02086  Mitochondrial complex III deficiency
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09102 Energy metabolism
+               00190 Oxidative phosphorylation
+                7386 (UQCRFS1)
+             09150 Organismal Systems
+              09153 Circulatory system
+               04260 Cardiac muscle contraction
+                7386 (UQCRFS1)
+              09159 Environmental adaptation
+               04714 Thermogenesis
+                7386 (UQCRFS1)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05208 Chemical carcinogenesis - reactive oxygen species
+                7386 (UQCRFS1)
+              09164 Neurodegenerative disease
+               05010 Alzheimer disease
+                7386 (UQCRFS1)
+               05012 Parkinson disease
+                7386 (UQCRFS1)
+               05014 Amyotrophic lateral sclerosis
+                7386 (UQCRFS1)
+               05016 Huntington disease
+                7386 (UQCRFS1)
+               05020 Prion disease
+                7386 (UQCRFS1)
+               05022 Pathways of neurodegeneration - multiple diseases
+                7386 (UQCRFS1)
+              09166 Cardiovascular disease
+               05415 Diabetic cardiomyopathy
+                7386 (UQCRFS1)
+              09167 Endocrine and metabolic disease
+               04932 Non-alcoholic fatty liver disease
+                7386 (UQCRFS1)
+            Enzymes [BR:hsa01000]
+             7. Translocases
+              7.1  Catalysing the translocation of hydrons
+               7.1.1  Linked to oxidoreductase reactions
+                7.1.1.8  quinol---cytochrome-c reductase
+                 7386 (UQCRFS1)
+POSITION    19:complement(29205320..29213151)
+MOTIF       Pfam: UCR_TM Ubiq-Cytc-red_N Rieske TPK_B1_binding
+DBLINKS     NCBI-GeneID: 7386
+            NCBI-ProteinID: NP_005994
+            OMIM: 191327
+            HGNC: 12587
+            Ensembl: ENSG00000169021
+            Pharos: P47985(Tbio)
+            UniProt: P47985
+STRUCTURE   PDB
+AASEQ       274
+            MLSVASRSGPFAPVLSATSRGVAGALRPLVQATVPATPEQPVLDLKRPFLSRESLSGQAV
+            RRPLVASVGLNVPASVCYSHTDIKVPDFSEYRRLEVLDSTKSSRESSEARKGFSYLVTGV
+            TTVGVAYAAKNAVTQFVSSMSASADVLALAKIEIKLSDIPEGKNMAFKWRGKPLFVRHRT
+            QKEIEQEAAVELSQLRDPQHDLDRVKKPEWVILIGVCTHLGCVPIANAGDFGGYYCPCHG
+            SHYDASGRIRLGPAPLNLEVPTYEFTSDDMVIVG
+NTSEQ       825
+            atgttgtcggtagcatcccgctcaggcccgttcgcgcccgtcctgtcggccacgtcccgc
+            ggggtggcgggcgcgctgcggcccttggtgcaggccacggtgcccgccaccccggagcag
+            cctgtgttggacctgaagcggcccttcctcagccgggagtcgctgagcggccaggccgtg
+            cgccggcctttggtcgcctccgtgggcctcaatgtccctgcttctgtttgttattcccac
+            acagacatcaaggtgcctgacttctctgaataccgccgccttgaagttttagatagtacg
+            aagtcttcaagagaaagcagcgaggctaggaaaggtttctcctatttggtaactggagta
+            actactgtgggtgtcgcatatgctgccaagaatgccgtcacccagttcgtttccagcatg
+            agtgcttctgctgatgtgttggccctggcgaaaatcgaaatcaagttatccgatattcca
+            gaaggcaagaacatggctttcaaatggagaggcaaacccctgtttgtgcgtcatagaacc
+            cagaaggaaattgagcaggaagctgcagttgaattatcacagttgagggacccacagcat
+            gatctagatcgagtaaagaaacctgaatgggttatcctgataggtgtttgcactcatctt
+            ggctgtgtacccattgcaaatgcaggagattttggtggttattactgcccttgccatggg
+            tcacactatgatgcatctggcaggatcagattgggtcctgctcctctcaaccttgaagtc
+            cccacgtatgagttcaccagtgacgatatggtgattgttggttaa
+///

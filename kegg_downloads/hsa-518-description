@@ -1,0 +1,69 @@
+ENTRY       518               CDS       T01001
+SYMBOL      ATP5MC3, ATP5G3, DYTSPG, P3
+NAME        (RefSeq) ATP synthase membrane subunit c locus 3
+ORTHOLOGY   K02128  F-type H+-transporting ATPase subunit c
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00190  Oxidative phosphorylation
+            hsa01100  Metabolic pathways
+            hsa04714  Thermogenesis
+            hsa05010  Alzheimer disease
+            hsa05012  Parkinson disease
+            hsa05014  Amyotrophic lateral sclerosis
+            hsa05016  Huntington disease
+            hsa05020  Prion disease
+            hsa05022  Pathways of neurodegeneration - multiple diseases
+            hsa05208  Chemical carcinogenesis - reactive oxygen species
+            hsa05415  Diabetic cardiomyopathy
+MODULE      hsa_M00158  F-type ATPase, eukaryotes
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09102 Energy metabolism
+               00190 Oxidative phosphorylation
+                518 (ATP5MC3)
+             09150 Organismal Systems
+              09159 Environmental adaptation
+               04714 Thermogenesis
+                518 (ATP5MC3)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05208 Chemical carcinogenesis - reactive oxygen species
+                518 (ATP5MC3)
+              09164 Neurodegenerative disease
+               05010 Alzheimer disease
+                518 (ATP5MC3)
+               05012 Parkinson disease
+                518 (ATP5MC3)
+               05014 Amyotrophic lateral sclerosis
+                518 (ATP5MC3)
+               05016 Huntington disease
+                518 (ATP5MC3)
+               05020 Prion disease
+                518 (ATP5MC3)
+               05022 Pathways of neurodegeneration - multiple diseases
+                518 (ATP5MC3)
+              09166 Cardiovascular disease
+               05415 Diabetic cardiomyopathy
+                518 (ATP5MC3)
+POSITION    2:complement(175176258..175181710)
+MOTIF       Pfam: ATP-synt_C TM1506 Phage_holin_3_6
+DBLINKS     NCBI-GeneID: 518
+            NCBI-ProteinID: NP_001002258
+            OMIM: 602736
+            HGNC: 843
+            Ensembl: ENSG00000154518
+            Pharos: P48201(Tdark)
+            UniProt: P48201
+AASEQ       142
+            MFACAKLACTPSLIRAGSRVAYRPISASVLSRPEASRTGEGSTVFNGAQNGVSQLIQREF
+            QTSAISRDIDTAAKFIGAGAATVGVAGSGAGIGTVFGSLIIGYARNPSLKQQLFSYAILG
+            FALSEAMGLFCLMVAFLILFAM
+NTSEQ       429
+            atgttcgcctgcgccaagctcgcctgcaccccctctctgatccgagctggatccagagtt
+            gcatacagaccaatttctgcatcagtgttatctcgaccagaggctagtaggactggagag
+            ggctctacggtatttaatggggcccagaatggtgtgtctcagctaatccaaagggagttt
+            cagaccagtgcaatcagcagagacattgatactgctgccaaatttattggtgcaggtgct
+            gcaacagtaggagtggctggttctggtgctggtattggaacagtctttggcagccttatc
+            attggttatgccagaaacccttcgctgaagcagcagctgttctcatatgctatcctggga
+            tttgccttgtctgaagctatgggtctcttttgtttgatggttgctttcttgattttgttt
+            gccatgtaa
+///

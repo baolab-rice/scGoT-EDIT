@@ -1,0 +1,24 @@
+ENTRY       24150             CDS       T01001
+SYMBOL      TP53TG3, P53TG3, TP53TG3A, TP53TG3E, TP53TG3F
+NAME        (RefSeq) TP53 target 3
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    16:complement(32673530..32676165)
+DBLINKS     NCBI-GeneID: 24150
+            NCBI-ProteinID: NP_057296
+            OMIM: 617482
+            HGNC: 30759
+            Ensembl: ENSG00000183632
+            UniProt: Q9ULZ0
+AASEQ       124
+            MRASPCISQPAASWHPRPSALRPTAGSGPDTRTPGTVEDGSAPCPAFRSPAVSPCGEEPC
+            CFQISPAEETLELGRLVSPGNCDTLSPRAAGFYACHVRSLIPCRSTKGRWPLTASAAGLS
+            SFSG
+NTSEQ       375
+            atgcgcgcctcaccctgcatctcccagcccgcagccagctggcatcctagaccctctgcc
+            ctgcgaccaacagccgggagcggaccagacaccagaactcccggaacggttgaagacggt
+            tccgctccctgtcccgcctttcgcagcccagcagtttcgccctgcggagaggagccttgc
+            tgtttccaaatctctcctgctgaagagacattggagctagggcggctagtttcacctggt
+            aattgtgacaccctgtctcctcgagctgcaggcttttatgcttgtcatgttcgaagtttg
+            ataccttgcagatcaacaaagggccggtggcctctcactgcctccgcggcagggttgtca
+            agtttttcaggttaa
+///

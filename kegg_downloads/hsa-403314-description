@@ -1,0 +1,54 @@
+ENTRY       403314            CDS       T01001
+SYMBOL      APOBEC4, C1orf169
+NAME        (RefSeq) apolipoprotein B mRNA editing enzyme catalytic polypeptide like 4
+ORTHOLOGY   K18773  C->U-editing enzyme APOBEC4 [EC:3.5.4.-]
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09190 Not Included in Pathway or Brite
+              09191 Unclassified: metabolism
+               99980 Enzymes with EC numbers
+                403314 (APOBEC4)
+            Enzymes [BR:hsa01000]
+             3. Hydrolases
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.-
+                 403314 (APOBEC4)
+POSITION    1:complement(183646275..183653316)
+MOTIF       Pfam: APOBEC_N NAD1 APOBEC4 SNAD4 APOBEC2 APOBEC4_like APOBEC1 NAD2 APOBEC3 DddA-like
+DBLINKS     NCBI-GeneID: 403314
+            NCBI-ProteinID: NP_982279
+            OMIM: 609908
+            HGNC: 32152
+            Ensembl: ENSG00000173627
+            Pharos: Q8WW27(Tdark)
+            UniProt: Q8WW27
+AASEQ       367
+            MEPIYEEYLANHGTIVKPYYWLSFSLDCSNCPYHIRTGEEARVSLTEFCQIFGFPYGTTF
+            PQTKHLTFYELKTSSGSLVQKGHASSCTGNYIHPESMLFEMNGYLDSAIYNNDSIRHIIL
+            YSNNSPCNEANHCCISKMYNFLITYPGITLSIYFSQLYHTEMDFPASAWNREALRSLASL
+            WPRVVLSPISGGIWHSVLHSFISGVSGSHVFQPILTGRALADRHNAYEINAITGVKPYFT
+            DVLLQTKRNPNTKAQEALESYPLNNAFPGQFFQMPSGQLQPNLPPDLRAPVVFVLVPLRD
+            LPPMHMGQNPNKPRNIVRHLNMPQMSFQETKDLGRLPTGRSVEIVEITEQFASSKEADEK
+            KKKKGKK
+NTSEQ       1104
+            atggagcccatatatgaggagtacctagcaaatcatggaacaatagtaaaaccatattac
+            tggctaagcttctctctcgattgctctaattgtccttaccatattcgaacaggtgaagaa
+            gcaagagtttccctcacagaattttgtcagatttttggattcccttatgggacaacattt
+            cctcaaacaaaacacctcacattttatgaactaaaaacttcttctggtagcctggtgcaa
+            aagggccatgctagcagttgcactgggaattatatccatccagaatcaatgctctttgaa
+            atgaatggttatcttgactcagccatatacaataatgacagcatcaggcatatcattctg
+            tattccaacaactccccttgtaatgaagctaaccactgctgcatcagcaaaatgtataat
+            ttcctgattacgtatccaggcatcactcttagtatttatttttctcagctctatcatact
+            gagatggactttcctgcctcagcatggaaccgcgaagctctccggagcctggccagctta
+            tggccgcgggttgttttgagtccaataagtggtgggatctggcattctgttctccacagc
+            tttataagtggtgtctcaggatcacatgtttttcagcccattttaactgggagagcactg
+            gctgacaggcacaacgcatatgaaatcaatgccataacaggcgtaaaaccttacttcact
+            gatgttcttctccagacaaaaaggaatccaaacacaaaagctcaggaggctttagagagc
+            taccccttaaacaatgcctttcctggacagttttttcaaatgccgagtggacaactccaa
+            cccaacctacctccagacctcagggctcctgttgtttttgtgctagtgcctctcagggac
+            ttaccaccaatgcatatgggccaaaacccaaataaacccaggaatatcgtaaggcactta
+            aatatgcctcaaatgtcattccaggaaaccaaggaccttggaaggcttcccactggaagg
+            tcagtggagatagtggaaatcacagaacagtttgcaagtagcaaggaggcagatgaaaag
+            aagaagaagaaagggaagaaataa
+///

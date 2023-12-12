@@ -1,0 +1,43 @@
+ENTRY       90199             CDS       T01001
+SYMBOL      WFDC8, C20orf170, HEL-S-292, WAP8, dJ461P17.1
+NAME        (RefSeq) WAP four-disulfide core domain 8
+ORTHOLOGY   K23623  WAP four-disulfide core domain protein 8
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09181 Protein families: metabolism
+               01002 Peptidases and inhibitors [BR:hsa01002]
+                90199 (WFDC8)
+            Peptidases and inhibitors [BR:hsa01002]
+             Peptidase inhibitors
+              Family I2: Kunitz - BPTI family
+               90199 (WFDC8)
+POSITION    20:complement(45551152..45579284)
+MOTIF       Pfam: WAP Kunitz_BPTI
+DBLINKS     NCBI-GeneID: 90199
+            NCBI-ProteinID: NP_570966
+            HGNC: 16163
+            Ensembl: ENSG00000158901
+            Pharos: Q8IUA0(Tdark)
+            UniProt: Q8IUA0 A0A140VK68
+AASEQ       241
+            MWTVRTEGGHFPLHSPTFSWRNVAFLLLLSLALEWTSAMLTKKIKHKPGLCPKERLTCTT
+            ELPDSCNTDFDCKEYQKCCFFACQKKCMDPFQEPCMLPVRHGNCNHEAQRWHFDFKNYRC
+            TPFKYRGCEGNANNFLNEDACRTACMLIVKDGQCPLFPFTERKECPPSCHSDIDCPQTDK
+            CCESRCGFVCARAWTVKKGFCPRKPLLCTKIDKPKCLQDEECPLVEKCCSHCGLKCMDPR
+            R
+NTSEQ       726
+            atgtggactgtccgaactgaaggagggcactttcctctccatagccccaccttctcctgg
+            aggaatgtagctttcctgctgcttctctcccttgctttggagtggacttctgcaatgctg
+            accaagaagatcaaacacaaaccagggttatgtcccaaagagaggctcacctgtaccact
+            gaacttccggactcatgtaacacagattttgactgcaaggaataccagaagtgctgcttt
+            tttgcctgtcagaagaagtgcatggatccctttcaagaaccctgcatgctacctgtgagg
+            catggaaactgtaatcatgaggcacagcgctggcattttgactttaaaaattaccgctgc
+            acacccttcaaatacaggggctgcgaagggaatgccaacaacttcttaaatgaggatgcc
+            tgcagaacggcctgcatgttaattgttaaggatggacaatgcccactcttccctttcact
+            gaacgtaaggagtgtccaccttcatgtcacagtgacatcgattgtccccagacagacaaa
+            tgttgtgaatccaggtgtggctttgtttgtgccagggcctggacagtcaaaaaaggtttc
+            tgcccacgcaagcccttgctatgtaccaagattgataaacccaagtgcctgcaggatgag
+            gagtgcccattggtggaaaagtgctgctcacattgtggactgaaatgtatggaccccaga
+            cgttga
+///

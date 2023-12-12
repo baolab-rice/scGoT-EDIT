@@ -1,0 +1,21 @@
+ENTRY       124905945         CDS       T01001
+NAME        (RefSeq) signal peptide, CUB and EGF-like domain-containing protein 3
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    2
+MOTIF       Pfam: Ephrin_rec_like TNFR_c6
+DBLINKS     NCBI-GeneID: 124905945
+            NCBI-ProteinID: XP_047299880
+AASEQ       146
+            MGPASGSLRRYAACRLCEAGTYRSRALDALPLQPCPPGFSCPQGSESYQGHSCPVGHYCP
+            AGTRSPRPCPAGTFRSSSRARAAEDCRLCPADTFSALPGQVGCLTCQSAAFSPPGECQVC
+            LLQMPCLGPAALRAQDVRFQETATYG
+NTSEQ       441
+            atgggaccagcctcagggtctctgaggagatatgctgcctgccgcctctgtgaagcgggc
+            acctaccgcagccgggccctggatgctctacccttacagccctgcccgcctggattcagc
+            tgcccccaggggtcagagagctaccagggccattcctgcccggtgggccactactgccct
+            gcagggactcgcagcccaaggccctgcccagcagggaccttcagaagcagcagcagggcc
+            agggcagctgaagactgccggctctgccctgcggacaccttcagtgccctgcctggacag
+            gtgggctgcctcacctgccagagcgccgctttctctccaccaggcgagtgtcaggtctgc
+            ctgctccaaatgccctgtctggggcctgcagctttgagggcccaagatgtaaggtttcag
+            gaaacagccacctatggctga
+///

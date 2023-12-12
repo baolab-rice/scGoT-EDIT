@@ -1,0 +1,47 @@
+ENTRY       79949             CDS       T01001
+SYMBOL      PLEKHS1, C10orf81, HEL185
+NAME        (RefSeq) pleckstrin homology domain containing S1
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    10:113751682..113783429
+MOTIF       Pfam: PH_11 PH PH_8
+DBLINKS     NCBI-GeneID: 79949
+            NCBI-ProteinID: NP_872407
+            HGNC: 26285
+            Ensembl: ENSG00000148735
+            Pharos: Q5SXH7(Tdark)
+            UniProt: Q5SXH7 A0A384P5Z2
+AASEQ       465
+            MAGGKQFTFSYENEVCKQDYFIKSPPSQLFSSVTSWKKRFFILSKAGEKSFSLSYYKDHH
+            HRGSIEIDQNSSVEVGISSQEKMQSVQKMFKCHPDEVMSIRTTNREYFLIGHDREKIKDW
+            VSFMSSFRQDIKATQQNTEEELSLGNKRTLFYSSPLLGPSSTSEAVGSSSPRNGLQDKHL
+            MEQSSPGFRQTHLQDLSEATQDVKEENHYLTPRSVLLELDNIIASSDSGESIETDGPDQV
+            SGRIECHYEPMESYFFKETSHESVDSSKEEPQTLPETQDGDLHLQEQGSGIDWCLSPADV
+            EAQTTNDQKGNIPDESQVEKLNVFLSPPDVINYLALTEATGRICVSQWEGPPRLGCIFCH
+            GDHLLAVNDLKPQSLEEVSLFLTRSIQKEDSFRILSYQVAFGEGTELRDRAPGFRTSDRH
+            DVAKRACMESDWCRDSKTAPSTNLCLSFLFCKIMTNDGAGCWIIK
+NTSEQ       1398
+            atggctggaggcaaacaatttacattttcttatgaaaatgaagtctgcaaacaagattac
+            tttattaaatcaccaccttctcagctgttctcctctgtgacctcttggaaaaagcggttt
+            ttcatcctgtcaaaggctggggaaaagagctttagtctttcctattataaagaccatcat
+            caccgaggttccattgaaattgatcaaaattccagtgtagaagttggcataagtagccag
+            gaaaagatgcaatctgtgcagaagatgtttaaatgccaccctgatgaggtcatgtccatc
+            agaaccactaacagggaatacttcctcattggccacgacagggagaagattaaagactgg
+            gtctccttcatgtcatcatttcgccaggatataaaagcaacacagcagaacacagaggag
+            gaactctcattgggtaataaaagaaccctcttctactccagccctctccttggcccttcc
+            agcacatcagaggctgttggctccagctcaccaagaaatggtctccaagacaagcattta
+            atggaacaaagttctccaggatttaggcaaactcacctacaagatttatcagaagccact
+            caagatgtgaaggaagagaatcattatcttactcctcgaagtgttcttttagagttggat
+            aatatcattgcttccagtgattctggtgaatccattgaaactgatggtccagaccaggtc
+            tctggaagaattgagtgtcattatgagccaatggaatcctattttttcaaagagacatcc
+            catgagtctgtggatagcagcaaagaggaaccccagacccttccagagacccaggatggg
+            gacctccacctgcaagaacaaggctcaggaattgattggtgtctttcccctgccgatgtg
+            gaagcacagaccacaaatgaccaaaagggtaatatccccgatgaaagccaagtggagaaa
+            ctgaacgttttcctttctcctcctgatgtcatcaactatcttgctctcacagaagccaca
+            ggacggatatgtgtgtctcagtgggaaggccccccacgtttgggatgcatattttgccac
+            ggagatcatcttctggcagtgaatgacctgaaaccccagagcctggaggaggtctccctg
+            tttcttacccggtccatccagaaggaggactctttcaggattctttcatatcaagtagca
+            tttggagaaggcactgagctaagagacagagcacctgggttcaggacctcagatcggcat
+            gatgtagcaaaaagagcttgcatggaatcagactggtgcagggattccaaaacagctcct
+            tcaaccaatttgtgcctcagttttcttttctgtaaaattatgactaatgatggtgctggt
+            tgttggataattaaatga
+///

@@ -1,0 +1,75 @@
+ENTRY       1187              CDS       T01001
+SYMBOL      CLCNKA, CLCK1, ClC-K1, hClC-Ka
+NAME        (RefSeq) chloride voltage-gated channel Ka
+ORTHOLOGY   K05017  chloride channel Ka
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00239  Bartter syndrome
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04040 Ion channels [BR:hsa04040]
+                1187 (CLCNKA)
+            Ion channels [BR:hsa04040]
+             Chloride channels
+              Chloride channel (CLC)
+               1187 (CLCNKA)
+POSITION    1:16022036..16034050
+MOTIF       Pfam: Voltage_CLC CBS Flavi_NS4A
+DBLINKS     NCBI-GeneID: 1187
+            NCBI-ProteinID: NP_004061
+            OMIM: 602024
+            HGNC: 2026
+            Ensembl: ENSG00000186510
+            Pharos: P51800(Tbio)
+            UniProt: P51800
+STRUCTURE   PDB
+AASEQ       687
+            MEELVGLREGFSGDPVTLQELWGPCPHIRRAIQGGLEWLKQKVFRLGEDWYFLMTLGVLM
+            ALVSYAMNFAIGCVVRAHQWLYREIGDSHLLRYLSWTVYPVALVSFSSGFSQSITPSSGG
+            SGIPELKTMLAGVILEDYLDIKNFGAKVVGLSCTLATGSTLFLGKVGPFVHLSVMIAAYL
+            GRVRTTTIGEPENKSKQNEMLVAAAAVGVATVFAAPFSGVLFSIEVMSSHFSVRDYWRGF
+            FAATCGAFIFRLLAVFNSEQETITSLYKTSFRVDVPFDLPEIFFFVALGGICGVLSCAYL
+            FCQRTFLSFIKTNRYSSKLLATSKPVYSALATLLLASITYPPGVGHFLASRLSMKQHLDS
+            LFDNHSWALMTQNSSPPWPEELDPQHLWWEWYHPRFTIFGTLAFFLVMKFWMLILATTIP
+            MPAGYFMPIFILGAAIGRLLGEALAVAFPEGIVTGGVTNPIMPGGYALAGAAAFSGAVTH
+            TISTALLAFELTGQIVHALPVLMAVLAANAIAQSCQPSFYDGTIIVKKLPYLPRILGRNI
+            GSHHVRVEHFMNHSITTLAKDTPLEEVVKVVTSTDVTEYPLVESTESQILVGIVQRAQLV
+            QALQAEPPSRAPGHQQCLQDILARGCPTEPVTLTLFSETTLHQAQNLFKLLNLQSLFVTS
+            RGRAVGCVSWVEMKKAISNLTNPPAPK
+NTSEQ       2064
+            atggaggagttggtggggctgcgtgagggcttctcaggggaccctgtgactctgcaggag
+            ctgtggggcccctgtccccacatccgccgagccatccaaggtggcctggagtggctaaag
+            cagaaggtgttccgcctgggagaagactggtacttcctgatgaccctcggggtgctcatg
+            gccctggtcagctatgccatgaactttgccatcgggtgtgtggtccgagcacaccagtgg
+            ctgtacagggagattggggacagccacctgctccggtatctttcctggactgtgtaccct
+            gtggccctcgtctctttctcctcaggcttctcccagagcatcacgccctcctctggaggt
+            tctggaatcccggagctgaagaccatgttggcgggtgtgatcttggaggactacctggat
+            atcaagaactttggggccaaggtggtgggcctctcctgcaccctggccaccggcagcacc
+            ctgttcctgggcaaagtgggccctttcgtgcacctgtctgtaatgatcgctgcctacctg
+            ggccgtgtgcgcaccacgaccatcggggagcctgagaacaagagcaagcaaaacgaaatg
+            ctggtggcagcggcggcagtgggcgtggccacagtctttgcagctcccttcagcggcgtc
+            ctgttcagcatcgaggtcatgtcttcccacttctctgtccgggattactggaggggcttc
+            tttgcggccacctgcggggccttcatattccggctcctggcagtcttcaacagcgagcag
+            gagaccatcacctccctctacaagaccagtttccgggtggacgttcccttcgacctgcct
+            gagatcttcttttttgtggcgctgggtggcatctgcggcgtcctgagctgtgcttacctc
+            ttctgtcagcgaaccttcctcagcttcatcaagaccaatcggtacagctccaaactgctg
+            gctactagcaagcctgtgtactccgctctggccaccttgcttctcgcctccatcacctac
+            ccgcctggtgtgggccacttcctagcttctcggctgtccatgaagcagcatctggactcg
+            ctgttcgacaaccactcctgggcgctgatgacccagaactccagcccaccctggcccgag
+            gagctcgacccccagcacctttggtgggaatggtaccacccgcggttcaccatctttggg
+            acccttgccttcttcctggttatgaagttctggatgctgattctggccaccaccatcccc
+            atgcctgccgggtacttcatgcccatctttatccttggagctgccatcgggcgcctcttg
+            ggagaggctcttgccgtcgccttccctgagggcattgtgactggaggggttaccaatccc
+            atcatgcccggggggtatgctctggcaggggctgcagccttctcaggggctgtgacccac
+            accatctccacggcgctgctggcctttgagctgaccggccagatagtgcatgcactgccc
+            gtgctgatggcggtgctggcagccaacgccattgcacagagctgccagccctccttctat
+            gatggcaccatcattgtcaagaagctgccatacctgccacggattctgggccgcaacatc
+            ggctcccaccatgtgagggtggagcacttcatgaaccacagcatcaccacactggccaag
+            gacacgccgctggaggaggtggtcaaggttgtgacctccacagacgtgaccgagtatccc
+            ctggtggagagcacagagtcccagatcctggtaggcatcgtgcagagggcccagctggtg
+            caggccctccaggctgagcctccttccagggctccaggacaccagcagtgtctccaggac
+            atcttggccaggggctgccccacggaaccagtgaccctgacgctattctcagagaccacc
+            ttgcaccaggcacaaaacctctttaagctgttgaaccttcagtccctcttcgtgacatcg
+            cggggcagagctgtgggctgcgtgtcctgggtggagatgaagaaagcaatttccaacctg
+            acaaatccgccagctccaaagtga
+///

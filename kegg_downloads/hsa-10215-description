@@ -1,0 +1,50 @@
+ENTRY       10215             CDS       T01001
+SYMBOL      OLIG2, BHLHB1, OLIGO2, PRKCBP2, RACK17, bHLHe19
+NAME        (RefSeq) oligodendrocyte transcription factor 2
+ORTHOLOGY   K09085  class B basic helix-loop-helix protein 1/6/7
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                10215 (OLIG2)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Basic helix-loop-helix (bHLH)
+               Tal/Twist/Atonal/Hen, Atonal
+                10215 (OLIG2)
+POSITION    21:33025935..33029185
+MOTIF       Pfam: HLH CCDC106 UBN_AB
+DBLINKS     NCBI-GeneID: 10215
+            NCBI-ProteinID: NP_005797
+            OMIM: 606386
+            HGNC: 9398
+            Ensembl: ENSG00000205927
+            Pharos: Q13516(Tbio)
+            UniProt: Q13516
+AASEQ       323
+            MDSDASLVSSRPSSPEPDDLFLPARSKGSSGSAFTGGTVSSSTPSDCPPELSAELRGAMG
+            SAGAHPGDKLGGSGFKSSSSSTSSSTSSAAASSTKKDKKQMTEPELQQLRLKINSRERKR
+            MHDLNIAMDGLREVMPYAHGPSVRKLSKIATLLLARNYILMLTNSLEEMKRLVSEIYGGH
+            HAGFHPSACGGLAHSAPLPAATAHPAAAAHAAHHPAVHHPILPPAAAAAAAAAAAAAVSS
+            ASLPGSGLPSVGSIRPPHGLLKSPSAAAAAPLGGGGGGSGASGGFQHWGGMPCPCSMCQV
+            PPPHHHVSAMGAGSLPRLTSDAK
+NTSEQ       972
+            atggactcggacgccagcctggtgtccagccgcccgtcgtcgccagagcccgatgacctt
+            tttctgccggcccggagtaagggcagcagcggcagcgccttcactgggggcaccgtgtcc
+            tcgtccaccccgagtgactgcccgccggagctgagcgccgagctgcgcggcgctatgggc
+            tctgcgggcgcgcatcctggggacaagctaggaggcagtggcttcaagtcatcctcgtcc
+            agcacctcgtcgtctacgtcgtcggcggctgcgtcgtccaccaagaaggacaagaagcaa
+            atgacagagccggagctgcagcagctgcgtctcaagatcaacagccgcgagcgcaagcgc
+            atgcacgacctcaacatcgccatggatggcctccgcgaggtcatgccgtacgcacacggc
+            ccttcggtgcgcaagctttccaagatcgccacgctgctgctggcgcgcaactacatcctc
+            atgctcaccaactcgctggaggagatgaagcgactggtgagcgagatctacgggggccac
+            cacgctggcttccacccgtcggcctgcggcggcctggcgcactccgcgcccctgcccgcc
+            gccaccgcgcacccggcagcagcagcgcacgccgcacatcaccccgcggtgcaccacccc
+            atcctgccgcccgccgccgcagcggctgctgccgccgctgcagccgcggctgtgtccagc
+            gcctctctgcccggatccgggctgccgtcggtcggctccatccgtccaccgcacggccta
+            ctcaagtctccgtctgctgccgcggccgccccgctggggggcgggggcggcggcagtggg
+            gcgagcgggggcttccagcactggggcggcatgccctgcccctgcagcatgtgccaggtg
+            ccgccgccgcaccaccacgtgtcggctatgggcgccggcagcctgccgcgcctcacctcc
+            gacgccaagtga
+///

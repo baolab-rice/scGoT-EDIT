@@ -1,0 +1,50 @@
+ENTRY       7008              CDS       T01001
+SYMBOL      TEF
+NAME        (RefSeq) TEF transcription factor, PAR bZIP family member
+ORTHOLOGY   K09058  thyrotrophic embryonic factor
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                7008 (TEF)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Basic leucine zipper (bZIP)
+               bZIP/PAR
+                7008 (TEF)
+POSITION    22:41367455..41399326
+MOTIF       Pfam: bZIP_2 bZIP_1 Cnn_1N bZIP_Maf Macoilin
+DBLINKS     NCBI-GeneID: 7008
+            NCBI-ProteinID: NP_003207
+            OMIM: 188595
+            HGNC: 11722
+            Ensembl: ENSG00000167074
+            Pharos: Q10587(Tbio)
+            UniProt: Q10587
+STRUCTURE   PDB
+AASEQ       303
+            MSDAGGGKKPPVDPQAGPGPGPGRAAGERGLSGSFPLVLKKLMENPPREARLDKEKGKEK
+            LEEDEAAAASTMAVSASLMPPIWDKTIPYDGESFHLEYMDLDEFLLENGIPASPTHLAHN
+            LLLPVAELEGKESASSSTASPPSSSTAIFQPSETVSSTESSLEKERETPSPIDPNCVEVD
+            VNFNPDPADLVLSSVPGGELFNPRKHKFAEEDLKPQPMIKKAKKVFVPDEQKDEKYWTRR
+            KKNNVAAKRSRDARRLKENQITIRAAFLEKENTALRTEVAELRKEVGKCKTIVSKYETKY
+            GPL
+NTSEQ       912
+            atgtccgacgcgggcggcggaaagaagccgcctgtggacccgcaggcaggacccggtccg
+            gggccggggcgcgcagctggggaaaggggcctgtcggggtccttccccctggtcctgaag
+            aagctgatggagaaccccccgcgcgaggcgcgcctcgataaggaaaaggggaaggaaaag
+            ctggaggaggacgaggccgcagccgccagcaccatggctgtctcagcctccctcatgcca
+            cccatctgggacaagaccatcccatatgatggcgaatctttccacctggagtacatggac
+            ctggatgagttcctgctggagaatggcatccccgccagccccacccacctggcccacaac
+            ctgctgctgcctgtagcagagctagaagggaaggagtctgccagctcttccacagcatcc
+            ccaccatcctcctccactgccatctttcagccctctgaaaccgtgtccagcacagaatct
+            tccctggagaaggagagggagactcccagtcccatcgaccccaattgtgtggaagtggat
+            gtgaacttcaatccggaccccgccgacctggtgctctccagtgtgccaggcggggagctc
+            ttcaaccctcggaagcacaagtttgctgaggaggacctgaagccccagcctatgatcaaa
+            aaggccaagaaggtctttgtccccgacgagcagaaggatgaaaagtactggacaagacgc
+            aagaagaacaacgtggcagctaaacggtcacgggatgcccggcgcctgaaagagaatcag
+            atcaccatccgggcagccttcctggagaaggagaacacagccctgcggacggaggtggcc
+            gagctacgcaaggaggtgggcaagtgcaagaccatcgtgtccaagtatgagaccaaatac
+            gggcccttgtaa
+///

@@ -1,0 +1,1760 @@
+hsa:23 ABCF1, ABC27, ABC50; ATP binding cassette subfamily F member 1
+hsa:135 ADORA2A, A2aR, ADORA2, RDC8; adenosine A2a receptor
+hsa:51529 ANAPC11, APC11, Apc11p, HSPC214; anaphase promoting complex subunit 11
+hsa:259266 ASPM, ASP, Calmbp1, MCPH5; assembly factor for spindle microtubules
+hsa:285973 ATG9B, APG9L2, NOS3AS, SONE; autophagy related 9B
+hsa:4146 MATN1, CMP, CRTM; matrilin 1
+hsa:1822 ATN1, B37, CHEDDA, D12S755E, DRPLA, HRS, NOD; atrophin 1
+hsa:473 RERE, ARG, ARP, ATN1L, DNB1, NEDBEH; arginine-glutamic acid dipeptide repeats
+hsa:518 ATP5MC3, ATP5G3, DYTSPG, P3; ATP synthase membrane subunit c locus 3
+hsa:267020 ATP5MGL, ATP5K2, ATP5L2; ATP synthase membrane subunit g like
+hsa:10632 ATP5MG, ATP5JG, ATP5L; ATP synthase membrane subunit g
+hsa:51374 ATRAID, APR--3, APR-3, APR3, C2orf28, HSPC013, PRO240, p18; all-trans retinoic acid induced differentiation factor
+hsa:80115 BAIAP2L2; BAR/IMD domain containing adaptor protein 2 like 2
+BAIAP2L2 BAIAP2L2; BAR/IMD domain containing adaptor protein 2 like 2
+hsa:24 ABCA4, ABC10, ABCR, ARMD2, CORD3, FFM, RMP, RP19, STGD, STGD1; ATP binding cassette subfamily A member 4
+hsa:25 ABL1, ABL, BCR-ABL, CHDSKM, JTK7, bcr/abl, c-ABL, c-ABL1, p150, v-abl; ABL proto-oncogene 1, non-receptor tyrosine kinase
+hsa:8816 DCAF5, BCRG2, BCRP2, D14S1461E, WDR22; DDB1 and CUL4 associated factor 5
+hsa:119559 SFXN4, BCRM1, COXPD18, SLC56A4; sideroflexin 4
+hsa:613 BCR, ALL, BCR1, CML, D22S11, D22S662, PHL; BCR activator of RhoGEF and GTPase
+hsa:8815 BANF1, BAF, BCRP1, D14S1460, NGPS; BAF nuclear assembly factor 1
+hsa:9429 ABCG2, ABC15, ABCP, BCRP, BCRP1, BMDP, CD338, CDw338, CDw388, EST157481, GOUT1, MRX, MXR, MXR-1, MXR1, UAQTL1; ATP binding cassette subfamily G member 2 (Junior blood group)
+hsa:284680 SPATA46, C1orf111, HSD20, TEKT2BP2; spermatogenesis associated 46
+hsa:79074 C2orf49, asw; chromosome 2 open reading frame 49
+hsa:57828 CATSPERG, C19orf15; cation channel sperm associated auxiliary subunit gamma
+hsa:387707 CC2D2B, C10orf130, C10orf131; coiled-coil and C2 domain containing 2B
+hsa:90060 CCDC120, JM11; coiled-coil domain containing 120
+hsa:115948 ODAD3, CCDC151, CILD30, ODA10; outer dynein arm docking complex subunit 3
+hsa:643669 CCER2; coiled-coil glutamate rich protein 2
+CCER2 CCER2; coiled-coil glutamate rich protein 2
+hsa:8812 CCNK, CPR4, IDDHDF; cyclin K
+hsa:729230 CCR2, CC-CKR-2, CCR-2, CCR2A, CCR2B, CD192, CKR2, CKR2A, CKR2B, CMKBR2, MCP-1-R; C-C motif chemokine receptor 2
+hsa:1230 CCR1, CD191, CKR-1, CKR1, CMKBR1, HM145, MIP1aR, SCYAR1; C-C motif chemokine receptor 1
+hsa:930 CD19, B4, CVID3; CD19 molecule
+hsa:1232 CCR3, C_C_CKR3, CC-CKR-3, CD193, CKR_3, CKR3, CMKBR3; C-C motif chemokine receptor 3
+hsa:1235 CCR6, BN-1, C-C_CKR-6, CC-CKR-6, CCR-6, CD196, CKR-L3, CKRL3, CMKBR6, DCR2, DRY6, GPR29, GPRCY4, STRL22; C-C motif chemokine receptor 6
+hsa:1234 CCR5, CC-CKR-5, CCCKR5, CCR-5, CD195, CKR-5, CKR5, CMKBR5, IDDM22; C-C motif chemokine receptor 5
+hsa:1233 CCR4, CC-CKR-4, CD194, CKR4, CMKBR4, ChemR13, HGCN:14099, K5-5; C-C motif chemokine receptor 4
+hsa:1236 CCR7, BLR2, CC-CKR-7, CCR-7, CD197, CDw197, CMKBR7, EBI1; C-C motif chemokine receptor 7
+hsa:10849 POLR1G, ASE-1, ASE1, CAST, CD3EAP, PAF49, RPA34; RNA polymerase I subunit G
+hsa:968 CD68, GP110, LAMP4, SCARD1; CD68 molecule
+hsa:1114 CHGB, SCG1; chromogranin B
+hsa:4261 CIITA, C2TA, CIITAIV, MHC2TA, NLRA; class II major histocompatibility complex transactivator
+hsa:28991 COMMD5, HCARG, HT002; COMM domain containing 5
+hsa:1376 CPT2, CPT1, CPTASE, IIAE4; carnitine palmitoyltransferase 2
+hsa:79174 CRELD2; cysteine rich with EGF like domains 2
+CRELD2 CRELD2; cysteine rich with EGF like domains 2
+hsa:57708 MIER1, ER1, MI-ER1; MIER1 transcriptional regulator
+hsa:340205 TREML1, GLTL1825, PRO3438, TLT-1, TLT1, dJ238O23.3; triggering receptor expressed on myeloid cells like 1
+hsa:129685 TAF8, II, NEDMLHB, TAF, TAF(II)43, TAFII-43, TAFII43, TBN; TATA-box binding protein associated factor 8
+hsa:256223 CDRT15L2; CMT1A duplicated region transcript 15 like 2
+hsa:126626 GABPB2, GABPB-2; GA binding protein transcription factor subunit beta 2
+hsa:6874 TAF4, TAF(II)130, TAF(II)135, TAF2C, TAF2C1, TAF4A, TAFII-130, TAFII-135, TAFII130, TAFII135; TATA-box binding protein associated factor 4
+hsa:10474 TADA3, ADA3, NGG1, STAF54, TADA3L, hADA3; transcriptional adaptor 3
+hsa:6882 TAF11, MGC:15243, PRO2134, TAF2I, TAFII28; TATA-box binding protein associated factor 11
+hsa:91408 BTF3L4; basic transcription factor 3 like 4
+hsa:9580 SOX13, ICA12, Sox-13; SRY-box transcription factor 13
+hsa:7490 WT1, AWT1, GUD, NPHS4, WAGR, WIT-2, WT-1, WT33; WT1 transcription factor
+hsa:83741 TFAP2D, AP-2delta, TFAP2BL1; transcription factor AP-2 delta
+hsa:5814 PURB, PURBETA; purine rich element binding protein B
+hsa:51586 MED15, ARC105, CAG7A, CTG7A, PCQAP, TIG-1, TIG1, TNRC7; mediator complex subunit 15
+hsa:60468 BACH2, BTBD25, IMD60; BTB domain and CNC homolog 2
+hsa:5456 POU3F4, BRAIN-4, BRN-4, BRN4, DFN3, DFNX2, OCT-9, OTF-9, OTF9; POU class 3 homeobox 4
+hsa:2958 GTF2A2, HsT18745, T18745, TF2A2, TFIIA, TFIIA-12, TFIIA-gamma, TFIIAS; general transcription factor IIA subunit 2
+hsa:5089 PBX2, G17, HOX12, PBX2MHC; PBX homeobox 2
+hsa:51513 ETV7, TEL-2, TEL2, TELB; ETS variant transcription factor 7
+hsa:6919 TCEA2, TFIIS; transcription elongation factor A2
+hsa:51621 KLF13, BTEB3, FKLF2, NSLP1, RFLAT-1, RFLAT1; KLF transcription factor 13
+hsa:6929 TCF3, AGM8, AGM8A, AGM8B, E2A, E47, ITF1, TCF-3, VDIR, bHLHb21, p75; transcription factor 3
+hsa:58524 DMRT3, DMRTA3; doublesex and mab-3 related transcription factor 3
+hsa:54626 HES2, bHLHb40; hes family bHLH transcription factor 2
+hsa:3280 HES1, HES-1, HHL, HRY, bHLHb39; hes family bHLH transcription factor 1
+hsa:65109 UPF3B, HUPF3B, MRX62, MRX82, MRXS14, RENT3B, UPF3BP1, UPF3BP2, UPF3BP3, UPF3X, Upf3p-X; UPF3B regulator of nonsense mediated mRNA decay
+hsa:55571 CNOT11, C2orf29, C40; CCR4-NOT transcription complex subunit 11
+hsa:2334 AFF2, FMR2, FMR2P, FRAXE, MRX2, OX19, XLID109; ALF transcription elongation factor 2
+hsa:114108587 ATF7-NPFF; ATF7-NPFF readthrough
+hsa:5017 OVOL1, HOVO1; ovo like transcriptional repressor 1
+hsa:246175 CNOT6L, CCR4b; CCR4-NOT transcription complex subunit 6 like
+hsa:80709 AKNA; AT-hook transcription factor
+hsa:6837 MED22, MED24, SRB6, SURF5, surf-5; mediator complex subunit 22
+hsa:146822 CDRT15; CMT1A duplicated region transcript 15
+hsa:9439 MED23, ARC130, CRSP130, CRSP133, CRSP3, DRIP130, MRT18, SUR-2, SUR2; mediator complex subunit 23
+hsa:159119 HSFY2, HSF2L, HSFY; heat shock transcription factor Y-linked 2
+hsa:5087 PBX1, CAKUHED; PBX homeobox 1
+hsa:11166 SOX21, SOX25; SRY-box transcription factor 21
+hsa:6657 SOX2, ANOP3, MCOPS3; SRY-box transcription factor 2
+hsa:56987 BBX, ARTC1, HBP2, HSPC339, MDS001; BBX high mobility group box domain containing
+hsa:26019 UPF2, HUPF2, RENT2, smg-3; UPF2 regulator of nonsense mediated mRNA decay
+hsa:2114 ETS2, ETS2IT1; ETS proto-oncogene 2, transcription factor
+hsa:85508 SCRT2, ZNF898B; scratch family transcriptional repressor 2
+hsa:55997 CFC1, CFC1B, CRYPTIC, DTGA2, HTX2; cripto, FRL-1, cryptic family 1
+hsa:6720 SREBF1, HMD, IFAP2, SREBP1, bHLHd1; sterol regulatory element binding transcription factor 1
+hsa:6668 SP2; Sp2 transcription factor
+hsa:10745 PHTF1, PHTF; putative homeodomain transcription factor 1
+hsa:6773 STAT2, IMD44, ISGF-3, P113, PTORCH3, STAT113; signal transducer and activator of transcription 2
+hsa:23040 MYT1L, MRD39, NZF1, ZC2H2C2, ZC2HC4B, myT1-L; myelin transcription factor 1 like
+hsa:7029 TFDP2, DP2; transcription factor Dp-2
+hsa:2967 GTF2H3, BTF2, P34, TFB4, TFIIH; general transcription factor IIH subunit 3
+hsa:6664 SOX11, CSS9, IDDMOH, MRD27; SRY-box transcription factor 11
+hsa:23013 SPEN, HIAA0929, MINT, RATARS, RBM15C, SHARP; spen family transcriptional repressor
+hsa:1875 E2F5, E2F-5; E2F transcription factor 5
+hsa:64784 CRTC3, TORC-3, TORC3; CREB regulated transcription coactivator 3
+hsa:11281 POU6F2, RPF-1, WT5, WTSL; POU class 6 homeobox 2
+hsa:9096 TBX18, CAKUT2, PUJO; T-box transcription factor 18
+hsa:404672 GTF2H5, C6orf175, TFB5, TFIIH, TGF2H5, TTD, TTD-A, TTD3, TTDA, bA120J8.2; general transcription factor IIH subunit 5
+hsa:23272 TASOR, C3orf63, FAM208A, RAP140, TASOR1, se89-1; transcription activation suppressor
+hsa:6887 TAL2; TAL bHLH transcription factor 2
+hsa:53335 BCL11A, CTIP1, DILOS, EVI9, HBFQTL5, SMARCM1, ZNF856; BCL11 transcription factor A
+hsa:9419 CRIPT, HSPC139, SSMDF; CXXC repeat containing interactor of PDZ3 domain
+hsa:340543 TCEAL5, WEX4; transcription elongation factor A like 5
+hsa:5462 POU5F1B, OCT4-PG1, OCT4PG1, OTF3C, OTF3P1, POU5F1P1, POU5F1P4, POU5FLC20, POU5FLC8; POU class 5 homeobox 1B
+hsa:653275 CFC1B; cripto, FRL-1, cryptic family 1B
+hsa:8295 TRRAP, DEDDFA, DFNA75, PAF350/400, PAF400, STAF40, TR-AP, Tra1; transformation/transcription domain associated protein
+hsa:571 BACH1, BACH-1, BTBD24; BTB domain and CNC homolog 1
+hsa:2962 GTF2F1, BTF4, RAP74, TF2F1, TFIIF; general transcription factor IIF subunit 1
+hsa:57801 HES4, bHLHb42; hes family bHLH transcription factor 4
+hsa:2140 EYA3; EYA transcriptional coactivator and phosphatase 3
+hsa:80320 SP6, AI1K, EPFN, EPIPROFIN, KLF14; Sp6 transcription factor
+hsa:64321 SOX17, VUR3; SRY-box transcription factor 17
+hsa:688 KLF5, BTEB2, CKLF, IKLF; KLF transcription factor 5
+hsa:8543 LMO4; LIM domain only 4
+hsa:10923 SUB1, P15, PC4, p14; SUB1 regulator of transcription
+hsa:7004 TEAD4, EFTR-2, RTEF1, TCF13L1, TEF-3, TEF3, TEFR-1, hRTEF-1B; TEA domain transcription factor 4
+hsa:3299 HSF4, CTM, CTRCT5; heat shock transcription factor 4
+hsa:2002 ELK1; ETS transcription factor ELK1
+hsa:9607 CARTPT, CART; CART prepropeptide
+hsa:9569 GTF2IRD1, BEN, CREAM1, GTF3, MUSTRD1, RBAP2, WBS, WBSCR11, WBSCR12, hMusTRD1alpha1; GTF2I repeat domain containing 1
+hsa:2353 FOS, AP-1, C-FOS, p55; Fos proto-oncogene, AP-1 transcription factor subunit
+hsa:140597 TCEAL2, MY0876G05, WEX1, my048; transcription elongation factor A like 2
+hsa:57822 GRHL3, SOM, TFCP2L4, VWS2; grainyhead like transcription factor 3
+hsa:56946 EMSY, C11orf30, GL002; EMSY transcriptional repressor, BRCA2 interacting
+hsa:2001 ELF5, ESE2; E74 like ETS transcription factor 5
+hsa:51250 MTRES1, C6orf203, HSPC230, PRED31; mitochondrial transcription rescue factor 1
+hsa:4009 LMX1A, DFNA7, LMX1, LMX1.1; LIM homeobox transcription factor 1 alpha
+hsa:2971 GTF3A, AP2, TFIIIA; general transcription factor IIIA
+hsa:3642 INSM1, IA-1, IA1; INSM transcriptional repressor 1
+hsa:9330 GTF3C3, TFIIIC102, TFIIICgamma, TFiiiC2-102; general transcription factor IIIC subunit 3
+hsa:284040 CDRT4; CMT1A duplicated region transcript 4
+hsa:10629 TAF6L, PAF65A; TATA-box binding protein associated factor 6 like
+hsa:9477 MED20, PRO0213, SRB2, TRFP; mediator complex subunit 20
+hsa:7343 UBTF, CONDBA, NOR-90, UBF, UBF-1, UBF1, UBF2; upstream binding transcription factor
+hsa:1628 DBP, DABP, taxREB302; D-box binding PAR bZIP transcription factor
+hsa:346389 MACC1, 7A5, SH3BP4L; MET transcriptional regulator MACC1
+hsa:6884 TAF13, MRT60, TAF(II)18, TAF2K, TAFII-18, TAFII18; TATA-box binding protein associated factor 13
+hsa:6941 TCF19, SC1, TCF-19; transcription factor 19
+hsa:2070 EYA4, CMD1J, DFNA10; EYA transcriptional coactivator and phosphatase 4
+hsa:56676 ASCL3, HASH3, SGN1, bHLHa42; achaete-scute family bHLH transcription factor 3
+hsa:79736 TEFM, C17orf42; transcription elongation factor, mitochondrial
+hsa:55290 BRF2, BRFU, TFIIIB50; BRF2 RNA polymerase III transcription initiation factor subunit
+hsa:7071 KLF10, EGR-alpha, EGRA, TIEG, TIEG1; KLF transcription factor 10
+hsa:7528 YY1, DELTA, GADEVS, INO80S, NF-E1, UCRBP, YIN-YANG-1; YY1 transcription factor
+hsa:127428 TCEANC2, C1orf83; transcription elongation factor A N-terminal and central domain containing 2
+hsa:404281 YY2, ZNF631; YY2 transcription factor
+hsa:1877 E4F1, E4F; E4F transcription factor 1
+hsa:3090 HIC1, ZBTB29, ZNF901, hic-1; HIC ZBTB transcriptional repressor 1
+hsa:400569 MED11, HSPC296; mediator complex subunit 11
+hsa:687 KLF9, BTEB, BTEB1; KLF transcription factor 9
+hsa:1388 ATF6B, CREB-RP, CREBL1, G13; activating transcription factor 6 beta
+hsa:5454 POU3F2, BRN2, N-Oct3, OCT7, OTF-7, OTF7, POUF3, brn-2, oct-7; POU class 3 homeobox 2
+hsa:347853 TBX10, TBX13, TBX7; T-box transcription factor 10
+hsa:54700 RRN3, A-270G1.2, TIFIA; RRN3 homolog, RNA polymerase I transcription factor
+hsa:51616 TAF9B, DN-7, DN7, TAF9L, TAFII31L, TFIID-31; TATA-box binding protein associated factor 9b
+hsa:9935 MAFB, DURS3, KRML, MCTO; MAF bZIP transcription factor B
+hsa:2138 EYA1, BOP, BOR, BOS1, OFC1; EYA transcriptional coactivator and phosphatase 1
+hsa:57591 MRTFA, BSAC, MAL, MKL, MKL1, MRTF-A; myocardin related transcription factor A
+hsa:79733 E2F8, E2F-8; E2F transcription factor 8
+hsa:5970 RELA, CMCU, NFKB3, p65; RELA proto-oncogene, NF-kB subunit
+hsa:221833 SP8, BTD; Sp8 transcription factor
+hsa:6997 TDGF1, CR, CR-1, CRGF, CRIPTO; teratocarcinoma-derived growth factor 1
+hsa:2975 GTF3C1, TFIIIC, TFIIIC220, TFIIICalpha; general transcription factor IIIC subunit 1
+hsa:10215 OLIG2, BHLHB1, OLIGO2, PRKCBP2, RACK17, bHLHe19; oligodendrocyte transcription factor 2
+hsa:5460 POU5F1, OCT3, OCT4, OTF-3, OTF3, OTF4, Oct-3, Oct-4, Oct3/4; POU class 5 homeobox 1
+hsa:7975 MAFK, NFE2U, P18; MAF bZIP transcription factor K
+hsa:4609 MYC, MRTL, MYCC, bHLHe39, c-Myc; MYC proto-oncogene, bHLH transcription factor
+hsa:7015 TERT, CMM9, DKCA2, DKCB4, EST2, PFBMFT1, TCS1, TP2, TRT, hEST2, hTRT; telomerase reverse transcriptase
+hsa:2966 GTF2H2, BTF2, BTF2_p44, BTF2P44, T-BTF2P44, TFIIH, p44; general transcription factor IIH subunit 2
+hsa:6862 TBXT, SAVA, T, TFT; T-box transcription factor T
+hsa:474 ATOH1, ATH1, DFNA89, HATH1, MATH-1, bHLHa14; atonal bHLH transcription factor 1
+hsa:6721 SREBF2, SREBP-2, SREBP2, bHLHd2; sterol regulatory element binding transcription factor 2
+hsa:731605 BCLAF1P2; BCL2 associated transcription factor 1 pseudogene 2
+hsa:860 RUNX2, AML3, CBF-alpha-1, CBFA1, CCD, CCD1, CLCD, OSF-2, OSF2, PEA2aA, PEBP2aA; RUNX family transcription factor 2
+hsa:7003 TEAD1, AA, NTEF-1, REF1, TCF-13, TCF13, TEAD-1, TEF-1; TEA domain transcription factor 1
+hsa:2313 FLI1, BDPLT21, EWSR2, FLI-1, SIC-1; Fli-1 proto-oncogene, ETS transcription factor
+hsa:2119 ETV5, ERM; ETS variant transcription factor 5
+hsa:5455 POU3F3, BRN1, OTF8, SNIBFIS, brain-1, oct-8; POU class 3 homeobox 3
+hsa:2965 GTF2H1, BTF2, P62, TFB1, TFIIH; general transcription factor IIH subunit 1
+hsa:57649 PHF12, PF1; PHD finger protein 12
+hsa:604 BCL6, BCL5, BCL6A, LAZ3, ZBTB27, ZNF51; BCL6 transcription repressor
+hsa:256297 PTF1A, PACA, PAGEN2, PTF1-p48, bHLHa29, p48; pancreas associated transcription factor 1a
+hsa:23152 CIC, MRD45; capicua transcriptional repressor
+hsa:25909 AHCTF1, ELYS, MST108, MSTP108, TMBS62; AT-hook containing transcription factor 1
+hsa:79865 TREML2, C6orf76, TLT-2, TLT2, dJ238O23.1; triggering receptor expressed on myeloid cells like 2
+hsa:112495 GTF3C6, C6orf51, TFIIIC35, bA397G5.3; general transcription factor IIIC subunit 6
+hsa:117581 TWIST2, AMS, BBRSAY, DERMO1, FFDD3, SETLSS, bHLHa39; twist family bHLH transcription factor 2
+hsa:429 ASCL1, ASH1, HASH1, MASH1, bHLHa46; achaete-scute family bHLH transcription factor 1
+hsa:4800 NFYA, CBF-A, CBF-B, HAP2, NF-YA; nuclear transcription factor Y subunit alpha
+hsa:10413 YAP1, COB1, YAP, YAP-1, YAP2, YAP65, YKI; Yes1 associated transcriptional regulator
+hsa:2972 BRF1, BRF, BRF-1, CFDS, GTF3B, HEL-S-76p, TAF3B2, TAF3C, TAFIII90, TF3B90, TFIIIB90, hBRF; BRF1 RNA polymerase III transcription initiation factor subunit
+hsa:6934 TCF7L2, TCF-4, TCF4; transcription factor 7 like 2
+hsa:26508 HEYL, HESR3, HEY3, HRT3, bHLHb33; hes related family bHLH transcription factor with YRPW motif like
+hsa:4863 NPAT, E14, E14/NPAT, p220; nuclear protein, coactivator of histone transcription
+hsa:7275 TUB, RDOB, rd5; TUB bipartite transcription factor
+hsa:6926 TBX3, TBX3-ISO, UMS, XHL; T-box transcription factor 3
+hsa:255877 BCL6B, BAZF, ZBTB28, ZNF62; BCL6B transcription repressor
+hsa:130497 OSR1, ODD; odd-skipped related transcription factor 1
+hsa:2005 ELK4, SAP1; ETS transcription factor ELK4
+hsa:26574 AATF, BFR2, CHE-1, CHE1, DED; apoptosis antagonizing transcription factor
+hsa:6656 SOX1; SRY-box transcription factor 1
+hsa:9383 TSIX, LINC00013, NCRNA00013, XIST-AS, XIST-AS1, XISTAS; TSIX transcript, XIST antisense RNA
+hsa:9095 TBX19, TBS19, TPIT, dJ747L4.1; T-box transcription factor 19
+hsa:4801 NFYB, CBF-A, CBF-B, HAP3, NF-YB; nuclear transcription factor Y subunit beta
+hsa:2672 GFI1, GFI-1, GFI1A, SCN2, ZNF163; growth factor independent 1 transcriptional repressor
+hsa:22980 TCF25, FKSG26, Hulp1, NULP1, PRO2620, hKIAA1049; transcription factor 25
+hsa:6591 SNAI2, SLUG, SLUGH, SLUGH1, SNAIL2, WS2D; snail family transcriptional repressor 2
+hsa:8462 KLF11, FKLF, FKLF1, MODY7, TIEG2, Tieg3; KLF transcription factor 11
+hsa:1876 E2F6, E2F-6; E2F transcription factor 6
+hsa:8721 EDF1, CFAP280, EDF-1, MBF1; endothelial differentiation related factor 1
+hsa:93624 TADA2B, ADA2(beta), ADA2B; transcriptional adaptor 2B
+hsa:647219 ASCL5, ASH-5, AmeloD, bHLHa47; achaete-scute family bHLH transcription factor 5
+hsa:6899 TBX1, CAFS, CATCH22, CTHM, DGCR, DGS, DORV, TBX1C, TGA, VCF, VCFS; T-box transcription factor 1
+hsa:6943 TCF21, POD1, bHLHa23; transcription factor 21
+hsa:6671 SP4, HF1B, SPR-1; Sp4 transcription factor
+hsa:6883 TAF12, TAF2J, TAFII20; TATA-box binding protein associated factor 12
+hsa:5933 RBL1, CP107, PRB1, p107; RB transcriptional corepressor like 1
+hsa:50945 TBX22, ABERS, CLPA, CPX, TBXX, dJ795G23.1; T-box transcription factor 22
+hsa:4094 MAF, AYGRP, CCA4, CTRCT21, c-MAF; MAF bZIP transcription factor
+hsa:6665 SOX15, SOX20, SOX26, SOX27; SRY-box transcription factor 15
+hsa:29079 MED4, ARC36, DRIP36, HSPC126, TRAP36, VDRIP; mediator complex subunit 4
+hsa:64919 BCL11B, ATL1, ATL1-alpha, ATL1-beta, ATL1-delta, ATL1-gamma, CTIP-2, CTIP2, IDDFSTA, IMD49, RIT1, SMARCM2, ZNF856B, hRIT1-alpha; BCL11 transcription factor B
+hsa:10522 DEAF1, MRD24, NEDHELS, NUDR, SPN, VSVS, ZMYND5; DEAF1 transcription factor
+hsa:116931 MED12L, NIZIDS, NOPAR, TNRC11L, TRALP, TRALPUSH; mediator complex subunit 12L
+hsa:144455 E2F7; E2F transcription factor 7
+hsa:10001 MED6, ARC33, NY-REN-28; mediator complex subunit 6
+hsa:55729 ATF7IP, AM, ATF-IP, ATF7IP1, MCAF, MCAF1, p621; activating transcription factor 7 interacting protein
+hsa:2004 ELK3, ERP, NET, SAP-2, SAP2; ETS transcription factor ELK3
+hsa:2957 GTF2A1, TF2A1, TFIIA, TFIIA-42, TFIIAL; general transcription factor IIA subunit 1
+hsa:55578 SUPT20H, C13, C13orf19, FAM48A, FP757, P38IP, SPT20; SPT20 homolog, SAGA complex component
+hsa:85012 TCEAL3, WEX8; transcription elongation factor A like 3
+hsa:4799 NFX1, NFX2, TEG-42, Tex42; nuclear transcription factor, X-box binding 1
+hsa:2959 GTF2B, TF2B, TFIIB; general transcription factor IIB
+hsa:8328 GFI1B, BDPLT17, ZNF163B; growth factor independent 1B transcriptional repressor
+hsa:63946 DMRTC2; DMRT like family C2
+hsa:51003 MED31, 3110004H13Rik, CGI-125, Soh1; mediator complex subunit 31
+hsa:7041 TGFB1I1, ARA55, HIC-5, HIC5, TSC-5; transforming growth factor beta 1 induced transcript 1
+hsa:25988 HINFP, HiNF-P, MIZF, ZNF743; histone H4 transcription factor
+hsa:150921 TCF23, OUT, TCF-23, bHLHa24; transcription factor 23
+hsa:57157 PHTF2; putative homeodomain transcription factor 2
+hsa:6774 STAT3, ADMIO, ADMIO1, APRF, HIES; signal transducer and activator of transcription 3
+hsa:6873 TAF2, CIF150, MRT40, TAF2B, TAFII150; TATA-box binding protein associated factor 2
+hsa:9988 DMTF1, DMP1, DMTF, MRUL, hDMP1; cyclin D binding myb like transcription factor 1
+hsa:5459 POU4F3, BRN3C, DFNA15, DFNA42, DFNA52; POU class 4 homeobox 3
+hsa:4335 MNT, MAD6, MXD6, ROX, bHLHd3, lncRNA-HAL; MAX network transcriptional repressor
+hsa:58487 CREBZF, SMILE, ZF; CREB/ATF bZIP transcription factor
+hsa:4205 MEF2A, ADCAD1, RSRFC4, RSRFC9, mef2; myocyte enhancer factor 2A
+hsa:10732 TCFL5, CHA, E2BP-1, Figlb, SOSF1, bHLHe82; transcription factor like 5
+hsa:84337 ELOF1, ELF1; elongation factor 1
+hsa:51106 TFB1M, CGI-75, CGI75, mtTFB, mtTFB1; transcription factor B1, mitochondrial
+hsa:5309 PITX3, ASGD1, ASMD, ASOD, CTPP4, CTRCT11, PTX3; paired like homeodomain 3
+hsa:5449 POU1F1, CPHD1, GHF-1, PIT1, POU1F1a, Pit-1; POU class 1 homeobox 1
+hsa:2077 ERF, CHYTS, CRS4, PE-2, PE2; ETS2 repressor factor
+hsa:6776 STAT5A, MGF, STAT5; signal transducer and activator of transcription 5A
+hsa:54738 FEV, HSRNAFEV, PET-1; FEV transcription factor, ETS family member
+hsa:26155 NOC2L, NET15, NET7, NIR, PPP1R112; NOC2 like nucleolar associated transcriptional repressor
+hsa:9412 MED21, SRB7, SURB7, hSrb7; mediator complex subunit 21
+hsa:4232 MEST, PEG1; mesoderm specific transcript
+hsa:55252 ASXL2, ASXH2, SHAPNS; ASXL transcriptional regulator 2
+hsa:80298 MTERF2, MTERFD3, mTERFL; mitochondrial transcription termination factor 2
+hsa:8720 MBTPS1, PCSK8, S1P, SEDKF, SKI-1; membrane bound transcription factor peptidase, site 1
+hsa:4209 MEF2D; myocyte enhancer factor 2D
+hsa:54585 LZTFL1, BBS17; leucine zipper transcription factor like 1
+hsa:148523 CIART, C1orf51, CHRONO, GM129; circadian associated repressor of transcription
+hsa:84684 INSM2, IA-6, IA6, mlt1; INSM transcriptional repressor 2
+hsa:6830 SUPT6H, SPT6, SPT6H, emb-5; SPT6 homolog, histone chaperone and transcription elongation factor
+hsa:728656 DMRTC1B; DMRT like family C1B
+hsa:128209 KLF17, ZLF393, ZNF393, Zfp393; KLF transcription factor 17
+hsa:84312 BRMS1L, BRMS1; BRMS1 like transcriptional repressor
+hsa:7025 NR2F1, BBOAS, BBSOAS, COUP-TFI, COUPTF1, EAR-3, EAR3, ERBAL3, SVP44, TCFCOUP1, TFCOUP1; nuclear receptor subfamily 2 group F member 1
+hsa:5453 POU3F1, OCT6, OTF6, SCIP; POU class 3 homeobox 1
+hsa:54797 MED18, SRB5, p28b; mediator complex subunit 18
+hsa:2961 GTF2E2, FE, TF2E2, TFIIE-B, TTD6; general transcription factor IIE subunit 2
+hsa:79921 TCEAL4, NPD017, WEX7; transcription elongation factor A like 4
+hsa:51186 TCEAL9, WBP5, WEX6; transcription elongation factor A like 9
+hsa:1998 ELF2, EU32, NERF, NERF-1A, NERF-1B, NERF-1a,b, NERF-2; E74 like ETS transcription factor 2
+hsa:1649 DDIT3, AltDDIT3, C/EBPzeta, CEBPZ, CHOP, CHOP-10, CHOP10, GADD153; DNA damage inducible transcript 3
+hsa:138474 TAF1L, TAF(II)210, TAF2A2; TATA-box binding protein associated factor 1 like
+hsa:9441 MED26, CRSP7, CRSP70; mediator complex subunit 26
+hsa:9705 ST18, NZF-3, NZF3, ZC2H2C3, ZC2HC10, ZNF387; ST18 C2H2C-type zinc finger transcription factor
+hsa:9247 GCM2, FIH2, GCMB, HRPT4, hGCMb; glial cells missing transcription factor 2
+hsa:9338 TCEAL1, NEDGFAX, SIIR, WEX9, p21, pp21; transcription elongation factor A like 1
+hsa:23119 HIC2, HRG22, ZBTB30, ZNF907; HIC ZBTB transcriptional repressor 2
+hsa:23373 CRTC1, MAML2, MECT1, Mam-2, TORC-1, TORC1, WAMTP1; CREB regulated transcription coactivator 1
+hsa:4613 MYCN, MODED, MYCNsORF, MYCNsPEP, N-myc, NMYC, ODED, bHLHe37; MYCN proto-oncogene, bHLH transcription factor
+hsa:105378952 KLF18; KLF transcription factor 18
+hsa:134701 RIPPLY2, C6orf159, SCDO6, dJ237I15.1; ripply transcriptional repressor 2
+hsa:11063 SOX30; SRY-box transcription factor 30
+hsa:55553 SOX6, HSSOX6, SOXD, TOLCAS; SRY-box transcription factor 6
+hsa:5925 RB1, OSRC, PPP1R130, RB, p105-Rb, p110-RB1, pRb, pp110; RB transcriptional corepressor 1
+hsa:9328 GTF3C5, TFIIIC63, TFIIICepsilon, TFiiiC2-63; general transcription factor IIIC subunit 5
+hsa:6917 TCEA1, GTF2S, SII, TCEA, TF2S, TFIIS; transcription elongation factor A1
+hsa:55509 BATF3, JDP1, JUNDM1, SNFT; basic leucine zipper ATF-like transcription factor 3
+hsa:6493 SIM2, HMC13F06, HMC29C01, SIM, bHLHe15; SIM bHLH transcription factor 2
+hsa:56892 TCIM, C8orf4, TC-1, TC1; transcriptional and immune response regulator
+hsa:9443 MED7, ARC34, CRSP33, CRSP9; mediator complex subunit 7
+hsa:652991 SKOR2, CH18515, CORL2, FUSSEL18; SKI family transcriptional corepressor 2
+hsa:7227 TRPS1, GC79, LGCR; transcriptional repressor GATA binding 1
+hsa:54541 DDIT4, Dig2, REDD-1, REDD1; DNA damage inducible transcript 4
+hsa:3725 JUN, AP-1, AP1, c-Jun, cJUN, p39; Jun proto-oncogene, AP-1 transcription factor subunit
+hsa:56849 TCEAL7, WEX5; transcription elongation factor A like 7
+hsa:167465 ZNF366, DC-SCRIPT, DCSCRIPT; zinc finger protein 366
+hsa:57167 SALL4, DRRS, HSAL4, IVIC, ZNF797; spalt like transcription factor 4
+hsa:154064 RAET1L, RAET1H, ULBP6; retinoic acid early transcript 1L
+hsa:607 BCL9, LGS; BCL9 transcription coactivator
+hsa:6938 TCF12, CRS3, HEB, HH26, HTF4, HsT17266, TCF-12, bHLHb20, p64; transcription factor 12
+hsa:730394 GTF2H2C_2, GTF2H2D; GTF2H2 family member C, copy 2
+hsa:54345 SOX18, HLTRS, HLTS; SRY-box transcription factor 18
+hsa:6872 TAF1, BA2R, CCG1, CCGS, DYT3, DYT3/TAF1, KAT4, MRXS33, N-TAF1, NSCL2, OF, P250, TAF(II)250, TAF2A, TAFII-250, TAFII250, XDP; TATA-box binding protein associated factor 1
+hsa:79800 CARF, ALS2CR8, NYD-SP24; calcium responsive transcription factor
+hsa:467 ATF3; activating transcription factor 3
+hsa:6829 SUPT5H, SPT5, SPT5H, Tat-CT1; SPT5 homolog, DSIF elongation factor subunit
+hsa:79811 SLTM, Met; SAFB like transcription modulator
+hsa:22926 ATF6, ACHM7, ATF6A; activating transcription factor 6
+hsa:55897 MESP1, bHLHc5; mesoderm posterior bHLH transcription factor 1
+hsa:56943 ENY2, DC6, Sus1, e(y)2; ENY2 transcription and export complex 2 subunit
+hsa:285527 FRYL, AF4p12, KIAA0826, MOR2; FRY like transcription coactivator
+hsa:220202 ATOH7, Math5, NCRNA, PHPVAR, RNANC, bHLHa13; atonal bHLH transcription factor 7
+hsa:27097 TAF5L, PAF65B; TATA-box binding protein associated factor 5 like
+hsa:4780 NFE2L2, HEBP1, IMDDHH, NRF2, Nrf-2; NFE2 like bZIP transcription factor 2
+hsa:1879 EBF1, COE1, EBF, O/E-1, OLF1; EBF transcription factor 1
+hsa:8433 UTF1; undifferentiated embryonic cell transcription factor 1
+hsa:3297 HSF1, HSTF1; heat shock transcription factor 1
+hsa:80816 ASXL3, BRPS, KIAA1713; ASXL transcriptional regulator 3
+hsa:6913 TBX15, TBX14; T-box transcription factor 15
+hsa:54741 LEPROT, LEPR, OB-RGRP, OBRGRP, VPS55; leptin receptor overlapping transcript
+hsa:2976 GTF3C2, TF3C-beta, TFIIIC-BETA, TFIIIC110; general transcription factor IIIC subunit 2
+hsa:112268241 ZNF470-DT; ZNF470 divergent transcript
+hsa:2963 GTF2F2, BTF4, RAP30, TF2F2, TFIIF; general transcription factor IIF subunit 2
+hsa:2553 GABPB1, BABPB2, E4TF1, E4TF1-47, E4TF1-53, E4TF1B, GABPB, GABPB-1, GABPB2, NRF2B1, NRF2B2; GA binding protein transcription factor subunit beta 1
+hsa:84913 ATOH8, HATH6, bHLHa21; atonal bHLH transcription factor 8
+hsa:5934 RBL2, BRUWAG, P130, Rb2; RB transcriptional corepressor like 2
+hsa:2186 BPTF, FAC1, FALZ, NEDDFL, NURF301; bromodomain PHD finger transcription factor
+hsa:6662 SOX9, CMD1, CMPD1, SRA1, SRXX2, SRXY10; SRY-box transcription factor 9
+hsa:22797 TFEC, TCFEC, TFE-C, TFEC-L, TFECL, bHLHe34, hTFEC-L; transcription factor EC
+hsa:64216 TFB2M, Hkp1, mtTFB2; transcription factor B2, mitochondrial
+hsa:7024 TFCP2, LBP1C, LSF, LSF1D, SEF, TFCP2C; transcription factor CP2
+hsa:30812 SOX8; SRY-box transcription factor 8
+hsa:25803 SPDEF, PDEF, bA375E1.3; SAM pointed domain containing ETS transcription factor
+hsa:116448 OLIG1, BHLHB6, BHLHE21; oligodendrocyte transcription factor 1
+hsa:84232 MAF1; MAF1 homolog, negative regulator of RNA polymerase III
+hsa:7942 TFEB, ALPHATFEB, BHLHE35, TCFEB; transcription factor EB
+hsa:6877 TAF5, TAF(II)100, TAF2D, TAFII-100, TAFII100; TATA-box binding protein associated factor 5
+hsa:4097 MAFG, hMAF; MAF bZIP transcription factor G
+hsa:51001 MTERF3, CGI-12, MTERFD1; mitochondrial transcription termination factor 3
+hsa:55588 MED29, IXL, MED2; mediator complex subunit 29
+hsa:4208 MEF2C, C5DELq14.3, DEL5q14.3, NEDHSIL; myocyte enhancer factor 2C
+hsa:6871 TADA2A, ADA2, ADA2A, KL04P, TADA2L, hADA2; transcriptional adaptor 2A
+hsa:728340 GTF2H2C, GTF2H2C_2; GTF2H2 family member C
+hsa:100131390 SP9, ZNF990; Sp9 transcription factor
+hsa:7392 USF2, FIP, bHLHb12; upstream transcription factor 2, c-fos interacting
+hsa:11077 HSF2BP, MEILB2, POF19; heat shock transcription factor 2 binding protein
+hsa:7088 TLE1, ESG, ESG1, GRG1, TLE-1; TLE family member 1, transcriptional corepressor
+hsa:389058 SP5; Sp5 transcription factor
+hsa:23484 LEPROTL1, HSPC112, Vps55, my047; leptin receptor overlapping transcript like 1
+hsa:10365 KLF2, LKLF; KLF transcription factor 2
+hsa:6688 SPI1, AGM10, OF, PU.1, SFPI1, SPI-1, SPI-A; Spi-1 proto-oncogene
+hsa:6942 TCF20, AR1, DDVIBA, SPBP, TCF-20; transcription factor 20
+hsa:6998 TDGF1P3, CR-3, CRIPTO, CRIPTO-3, CRIPTO3, TDGF2, TDGF3; teratocarcinoma-derived growth factor 1 pseudogene 3
+hsa:4330 MN1, CEBALID, MGCR, MGCR1, MGCR1-PEN, dJ353E16.2; MN1 proto-oncogene, transcriptional regulator
+hsa:23261 CAMTA1, CANPMR, CECBA; calmodulin binding transcription activator 1
+hsa:1316 KLF6, BCD1, CBA1, COPEB, CPBP, GBF, PAC1, ST12, ZF9; KLF transcription factor 6
+hsa:22809 ATF5, ATFX, HMFN0395; activating transcription factor 5
+hsa:109136579 TALAM1; TALAM1 transcript, MALAT1 antisense RNA
+hsa:10664 CTCF, CFAP108, FAP108, MRD21; CCCTC-binding factor
+hsa:339488 TFAP2E, AP-2epsilon, AP2E; transcription factor AP-2 epsilon
+hsa:7940 LST1, B144, D6S49E, LST-1; leukocyte specific transcript 1
+hsa:28999 KLF15, KKLF; KLF transcription factor 15
+hsa:862 RUNX1T1, AML1-MTG8, AML1T1, CBFA2T1, CDR, ETO, MTG8, ZMYND2; RUNX1 partner transcriptional co-repressor 1
+hsa:23532 PRAME, CT130, MAPE, OIP-4, OIP4; PRAME nuclear receptor transcriptional regulator
+hsa:3899 AFF3, KINS, LAF4, MLLT2-like; ALF transcription elongation factor 3
+hsa:2078 ERG, erg-3, p55; ETS transcription factor ERG
+hsa:6660 SOX5, L-SOX5, L-SOX5B, L-SOX5F, LAMSHF; SRY-box transcription factor 5
+hsa:333929 SNAI3, SMUC, SNAIL3, ZNF293, Zfp293; snail family transcriptional repressor 3
+hsa:6667 SP1; Sp1 transcription factor
+hsa:6658 SOX3, GHDX, MRGH, PHP, PHPX, SOXB; SRY-box transcription factor 3
+hsa:387332 TBPL2, TBP2, TRF3; TATA-box binding protein like 2
+hsa:2118 ETV4, E1A-F, E1AF, PEA3, PEAS3; ETS variant transcription factor 4
+hsa:51637 RTRAF, C14orf166, CGI-99, CGI99, CLE, CLE7, LCRP369, RLLM1, hCLE, hCLE1; RNA transcription, translation and transport factor
+hsa:54906 TASOR2, C10orf18, FAM208B, bA318E3.2; transcription activation suppressor family member 2
+hsa:6928 HNF1B, ADTKD3, FJHN, HNF-1-beta, HNF-1B, HNF1beta, HNF2, HPC11, LF-B3, LFB3, MODY5, RCAD, T2D, TCF-2, TCF2, VHNF1; HNF1 homeobox B
+hsa:5090 PBX3; PBX homeobox 3
+hsa:861 RUNX1, AML1, AML1-EVI-1, AMLCR1, CBF2alpha, CBFA2, EVI-1, PEBP2aB, PEBP2alpha; RUNX family transcription factor 1
+hsa:55809 TRERF1, BCAR2, HSA277276, RAPA, TREP132, TReP-132, dJ139D8.5; transcriptional regulating factor 1
+hsa:6299 SALL1, HEL-S-89, HSAL1, Sal-1, TBS, ZNF794; spalt like transcription factor 1
+hsa:6932 TCF7, TCF-1; transcription factor 7
+hsa:8216 LZTR1, BTBD29, LZTR-1, NS10, NS2, SWNTS2; leucine zipper like post translational regulator 1
+hsa:3298 HSF2, HSF_2, HSTF_2; heat shock transcription factor 2
+hsa:4010 LMX1B, FSGS10, LMX1.2, NPS1; LIM homeobox transcription factor 1 beta
+hsa:63947 DMRTC1; DMRT like family C1
+hsa:205717 USF3, KIAA2018; upstream transcription factor family member 3
+hsa:6880 TAF9, MGC:5067, STAF31/32, TAF2G, TAFII-31, TAFII-32, TAFII31, TAFII32, TAFIID32; TATA-box binding protein associated factor 9
+hsa:7030 TFE3, MRXSPF, RCCP2, RCCX1, TFEA, bHLHe33; transcription factor binding to IGHM enhancer 3
+hsa:57496 MRTFB, MKL2, MRTF-B, NPD001; myocardin related transcription factor B
+hsa:8464 SUPT3H, SPT3, SPT3L; SPT3 homolog, SAGA and STAGA complex component
+hsa:8463 TEAD2, ETF, TEAD-2, TEF-4, TEF4; TEA domain transcription factor 2
+hsa:1869 E2F1, E2F-1, RBAP1, RBBP3, RBP3; E2F transcription factor 1
+hsa:83855 KLF16, BTEB4, DRRF, NSLP2; KLF transcription factor 16
+hsa:100506164 HSFX1, LW-1; heat shock transcription factor family, X-linked 1
+hsa:170392 OIT3, LZP; oncoprotein induced transcript 3
+hsa:8458 TTF2, F2, HuF2, ZGRF6; transcription termination factor 2
+hsa:2960 GTF2E1, FE, TF2E1, TFIIE-A; general transcription factor IIE subunit 1
+hsa:25833 POU2F3, Epoc-1, OCT-11, OCT11, OTF-11, PLA-1, PLA1, Skn-1a; POU class 2 homeobox 3
+hsa:4802 NFYC, CBF-C, CBFC, H1TF2A, HAP5, HSM, NF-YC; nuclear transcription factor Y subunit gamma
+hsa:8521 GCM1, GCMA, hGCMa; glial cells missing transcription factor 1
+hsa:689 BTF3, BETA-NAC, BTF3a, BTF3b, NACB; basic transcription factor 3
+hsa:389493 NUPR2, NUPR1L, P8; nuclear protein 2, transcriptional regulator
+hsa:5458 POU4F2, BRN3.2, BRN3B, Brn-3b; POU class 4 homeobox 2
+hsa:7027 TFDP1, DILC, DP1, DRTF1, Dp-1; transcription factor Dp-1
+hsa:253738 EBF3, COE3, EBF-3, HADDS, O/E-2, OE-2; EBF transcription factor 3
+hsa:90843 TCEAL8, WEX3; transcription elongation factor A like 8
+hsa:6925 TCF4, CDG2T, E2-2, FCD2, FECD3, ITF-2, ITF2, PTHS, SEF-2, SEF2, SEF2-1, SEF2-1A, SEF2-1B, SEF2-1D, TCF-4, bHLHb19; transcription factor 4
+hsa:7026 NR2F2, ARP-1, ARP1, CHTD4, COUPTF2, COUPTFB, COUPTFII, NF-E3, SRXX5, SVP40, TFCOUP2; nuclear receptor subfamily 2 group F member 2
+hsa:86614 HSFY1, HSF2L, HSFY; heat shock transcription factor Y-linked 1
+hsa:121340 SP7, OI11, OI12, OSX, osterix; Sp7 transcription factor
+hsa:23125 CAMTA2; calmodulin binding transcription activator 2
+hsa:1761 DMRT1, CT154, DMT1; doublesex and mab-3 related transcription factor 1
+hsa:468 ATF4, CREB-2, CREB2, TAXREB67, TXREB; activating transcription factor 4
+hsa:64641 EBF2, COE2, EBF-2, O/E-3, OE-3; EBF transcription factor 2
+hsa:256536 TCERG1L; transcription elongation regulator 1 like
+hsa:51274 KLF3, BKLF; KLF transcription factor 3
+hsa:4602 MYB, Cmyb, c-myb, c-myb_CDS, efg; MYB proto-oncogene, transcription factor
+hsa:546 ATRX, JMS, MRX52, RAD54, RAD54L, XH2, XNP, ZNF-HX; ATRX chromatin remodeler
+hsa:9440 MED17, CRSP6, CRSP77, DRIP80, SRB4, TRAP80; mediator complex subunit 17
+hsa:6939 TCF15, EC2, PARAXIS, bHLHa40; transcription factor 15
+hsa:10025 MED16, DRIP92, THRAP5, TRAP95; mediator complex subunit 16
+hsa:1602 DACH1, DACH; dachshund family transcription factor 1
+hsa:7978 MTERF1, MTERF; mitochondrial transcription termination factor 1
+hsa:11036 GTF2A1L, ALF; general transcription factor IIA subunit 1 like
+hsa:6666 SOX12, SOX22; SRY-box transcription factor 12
+hsa:80063 ATF7IP2, MCAF2; activating transcription factor 7 interacting protein 2
+hsa:101927685 HSFX4; heat shock transcription factor family, X-linked member 4
+hsa:23389 MED13L, MRFACD, PROSIT240, THRAP2, TRAP240L; mediator complex subunit 13L
+hsa:4779 NFE2L1, LCR-F1, NRF-1, NRF1, TCF11; NFE2 like bZIP transcription factor 1
+hsa:7091 TLE4, BCE-1, BCE1, E(spI), E(spl), ESG, ESG4, GRG4, Grg-4; TLE family member 4, transcriptional corepressor
+hsa:6927 HNF1A, HNF-1-alpha, HNF-1A, HNF1, HNF1alpha, HNF4A, IDDM20, LFB1, MODY3, TCF-1, TCF1; HNF1 homeobox A
+hsa:51360 MBTPS2, BRESEK, IFAP, KFSD, KFSDX, OI19, OLMSX, S2P; membrane bound transcription factor peptidase, site 2
+hsa:167826 OLIG3, Bhlhb7, bHLHe20; oligodendrocyte transcription factor 3
+hsa:23462 HEY1, BHLHb31, CHF2, HERP2, HESR1, HRT-1, NERP2, OAF1, hHRT1; hes related family bHLH transcription factor with YRPW motif 1
+hsa:134187 POU5F2, SPRM-1; POU domain class 5, transcription factor 2
+hsa:2116 ETV2, ER71, ETSRP71; ETS variant transcription factor 2
+hsa:117154 DACH2; dachshund family transcription factor 2
+hsa:7342 UBP1, LBP-1B, LBP-1a, LBP1A, LBP1B; upstream binding protein 1
+hsa:51574 LARP7, ALAZS, HDCMA18P, PIP7S, hLARP7; La ribonucleoprotein 7, transcriptional regulator
+hsa:79977 GRHL2, BOM, DFNA28, ECTDS, PPCD4, TFCP2L3; grainyhead like transcription factor 2
+hsa:9774 BCLAF1, BTF, bK211L9.1; BCL2 associated transcription factor 1
+hsa:389692 MAFA, INSDM, RIPE3b1, hMafA; MAF bZIP transcription factor A
+hsa:6775 STAT4, SLEB11; signal transducer and activator of transcription 4
+hsa:92129 RIPPLY1; ripply transcriptional repressor 1
+hsa:130916 MTERF4, MTERFD2; mitochondrial transcription termination factor 4
+hsa:8609 KLF7, UKLF; KLF transcription factor 7
+hsa:29777 ABT1, Esf2, hABT1; activator of basal transcription 1
+hsa:6659 SOX4, CSS10, EVI16; SRY-box transcription factor 4
+hsa:5457 POU4F1, ATITHS, BRN3A, Oct-T1, RDC-1, brn-3A; POU class 4 homeobox 1
+hsa:3131 HLF; HLF transcription factor, PAR bZIP family member
+hsa:6908 TBP, GTF2D, GTF2D1, HDL4, SCA17, TBP1, TFIID; TATA-box binding protein
+hsa:25942 SIN3A, CHR15DELq24, DEL15Q24, WITKOS; SIN3 transcription regulator family member A
+hsa:5307 PITX1, BFT, CCF, LBNBG, POTX, PTX1; paired like homeodomain 1
+hsa:80306 MED28, 1500003D12Rik, EG1, magicin; mediator complex subunit 28
+hsa:11278 KLF12, AP-2rep, AP2REP, HSPC122; KLF transcription factor 12
+hsa:6778 STAT6, D12S1644, IL-4-STAT, STAT6B, STAT6C; signal transducer and activator of transcription 6
+hsa:112950 MED8, ARC32; mediator complex subunit 8
+hsa:7023 TFAP4, AP-4, bHLHc41; transcription factor AP-4
+hsa:9969 MED13, ARC250, DRIP250, HSPC221, MRD61, THRAP1, TRAP240; mediator complex subunit 13
+hsa:10538 BATF, B-ATF, BATF1, SFA-2, SFA2; basic leucine zipper ATF-like transcription factor
+hsa:2139 EYA2, EAB1; EYA transcriptional coactivator and phosphatase 2
+hsa:2115 ETV1, ER81; ETS variant transcription factor 1
+hsa:53820 RIPPLY3, DSCR6; ripply transcriptional repressor 3
+hsa:101928917 HSFX3; heat shock transcription factor family, X-linked member 3
+hsa:3726 JUNB, AP-1; JunB proto-oncogene, AP-1 transcription factor subunit
+hsa:170082 TCEANC; transcription elongation factor A N-terminal and central domain containing
+hsa:4848 CNOT2, CDC36, HSPC131, IDNADFS, NOT2, NOT2H; CCR4-NOT transcription complex subunit 2
+hsa:5813 PURA, MRD31, NEDRIHF, PUR-ALPHA, PUR1, PURALPHA; purine rich element binding protein A
+hsa:7021 TFAP2B, AP-2B, AP-2beta, AP2-B, PDA2; transcription factor AP-2 beta
+hsa:5463 POU6F1, BRN5, MPOU, TCFB1; POU class 6 homeobox 1
+hsa:57472 CNOT6, CCR4, Ccr4a; CCR4-NOT transcription complex subunit 6
+hsa:864 RUNX3, AML2, CBFA3, PEBP2aC; RUNX family transcription factor 3
+hsa:121549 ASCL4, ASH-4, HASH4, bHLHa44; achaete-scute family bHLH transcription factor 4
+hsa:30009 TBX21, IMD88, T-PET, T-bet, TBET, TBLYM; T-box transcription factor 21
+hsa:54815 GATAD2A, p66alpha; GATA zinc finger domain containing 2A
+hsa:200186 CRTC2, TORC-2, TORC2; CREB regulated transcription coactivator 2
+hsa:6772 STAT1, CANDF7, IMD31A, IMD31B, IMD31C, ISGF-3, STAT91; signal transducer and activator of transcription 1
+hsa:63950 DMRTA2; DMRT like family A2
+hsa:54942 ABITRAM, C9orf6, CG-8, FAM206A, Simiate; actin binding transcription modulator
+hsa:63951 DMRTA1, DMO, DMRT4; DMRT like family A1
+hsa:7291 TWIST1, ACS3, BPES2, BPES3, CRS, CRS1, CSO, SCS, SWCOS, TWIST, bHLHa38; twist family bHLH transcription factor 1
+hsa:7022 TFAP2C, AP2-GAMMA, ERF1, TFAP2G, hAP-2g; transcription factor AP-2 gamma
+hsa:6909 TBX2, VETD; T-box transcription factor 2
+hsa:5451 POU2F1, OCT1, OTF1, Oct1Z, oct-1B; POU class 2 homeobox 1
+hsa:10962 MLLT11, AF1Q; MLLT11 transcription factor 7 cofactor
+hsa:4610 MYCL, L-Myc, LMYC, MYCL1, bHLHe38; MYCL proto-oncogene, bHLH transcription factor
+hsa:602 BCL3, BCL4, D19S37; BCL3 transcription coactivator
+hsa:171023 ASXL1, BOPS, MDS; ASXL transcriptional regulator 1
+hsa:1874 E2F4, E2F-4; E2F transcription factor 4
+hsa:1997 ELF1, EFTUD1, RIA1; E74 like ETS transcription factor 1
+hsa:57459 GATAD2B, GANDS, MRD18, P66beta, p68; GATA zinc finger domain containing 2B
+hsa:6881 TAF10, TAF2A, TAF2H, TAFII30; TATA-box binding protein associated factor 10
+hsa:23493 HEY2, CHF1, GRIDLOCK, GRL, HERP1, HESR2, HRT2, bHLHb32; hes related family bHLH transcription factor with YRPW motif 2
+hsa:2968 GTF2H4, P52, TFB2, TFIIH; general transcription factor IIH subunit 4
+hsa:6492 SIM1, bHLHe14; SIM bHLH transcription factor 1
+hsa:9314 KLF4, EZF, GKLF; KLF transcription factor 4
+hsa:9519 TBPL1, MGC:8389, MGC:9620, STUD, TLF, TLP, TRF2; TATA-box binding protein like 1
+hsa:27125 AFF4, AF5Q31, CHOPS, MCEF; ALF transcription elongation factor 4
+hsa:222894 FERD3L, N-TWIST, NATO3, NTWIST, PTFB, bHLHa31; Fer3 like bHLH transcription factor
+hsa:4207 BORCS8-MEF2B, LOC729991-MEF2B, MEF2B, MEF2BNB-MEF2B, RSRFR2; BORCS8-MEF2B readthrough
+hsa:55534 MAML3, CAGH3, ERDA3, GDN, MAM-2, MAM2, TNRC3, mam-3; mastermind like transcriptional coactivator 3
+hsa:8148 TAF15, Npl3, RBP56, TAF2N, TAFII68; TATA-box binding protein associated factor 15
+hsa:2113 ETS1, ETS-1, EWSR2, c-ets-1, p54; ETS proto-oncogene 1, transcription factor
+hsa:29841 GRHL1, LBP32, MGR, NH32, TFCP2L2; grainyhead like transcription factor 1
+hsa:55814 BDP1, DFNB112, HSA238520, TAF3B1, TFC5, TFIIIB'', TFIIIB150, TFIIIB90, TFNR; B double prime 1, subunit of RNA polymerase III transcription initiation factor IIIB
+hsa:7020 TFAP2A, AP-2, AP-2alpha, AP2TF, BOFS, TFAP2; transcription factor AP-2 alpha
+hsa:7089 TLE2, ESG, ESG2, GRG2; TLE family member 2, transcriptional corepressor
+hsa:2551 GABPA, E4TF1-60, E4TF1A, NFT2, NRF2, NRF2A, RCH04A07; GA binding protein transcription factor subunit alpha
+hsa:29883 CNOT7, CAF-1, CAF1, Caf1a, hCAF-1; CCR4-NOT transcription complex subunit 7
+hsa:145873 MESP2, SCDO2, bHLHc6; mesoderm posterior bHLH transcription factor 2
+hsa:390992 HES3, bHLHb43; hes family bHLH transcription factor 3
+hsa:7270 TTF1, TTF-1, TTF-I; transcription termination factor 1
+hsa:8061 FOSL1, FRA, FRA1, fra-1; FOS like 1, AP-1 transcription factor subunit
+hsa:9337 CNOT8, CAF1, CALIF, Caf1b, POP2, hCAF1; CCR4-NOT transcription complex subunit 8
+hsa:6670 SP3, SPR2; Sp3 transcription factor
+hsa:9125 CNOT9, CAF40, CT129, RCD-1, RCD1, RQCD1; CCR4-NOT transcription complex subunit 9
+hsa:6689 SPIB, SPI-B; Spi-B transcription factor
+hsa:5978 REST, DFNA27, GINGF5, HGF5, NRSF, WT6, XBR; RE1 silencing transcription factor
+hsa:219541 MED19, DT2P1G7, LCMR1, MED19AS; mediator complex subunit 19
+hsa:4299 AFF1, AF4, FEL, MLLT2, PBM1; ALF transcription elongation factor 1
+hsa:166 TLE5, AES, AES-1, AES-2, ESP1, GRG, GRG5, Grg-5; TLE family member 5, transcriptional modulator
+hsa:25904 CNOT10; CCR4-NOT transcription complex subunit 10
+hsa:64210 MMS19, CIAO4, MET18, MMS19L, hMMS19; MMS19 homolog, cytosolic iron-sulfur assembly component
+hsa:2355 FOSL2, FRA2; FOS like 2, AP-1 transcription factor subunit
+hsa:10655 DMRT2, DSXL-2; doublesex and mab-3 related transcription factor 2
+hsa:339344 MYPOP, P42pop; Myb related transcription factor, partner of profilin
+hsa:6920 TCEA3, TFIIS, TFIIS.H; transcription elongation factor A3
+hsa:5452 POU2F2, OCT2, OTF2, Oct-2; POU class 2 homeobox 2
+hsa:642623 UBTFL1, C11orf27, HMGPI; upstream binding transcription factor like 1
+hsa:2969 GTF2I, BAP135, BTKAP1, DIWS, GTFII-I, IB291, SPIN, TFII-I, WBS, WBSCR6; general transcription factor IIi
+hsa:80714 PBX4; PBX homeobox 4
+hsa:4286 MITF, CMM8, COMMAD, MI, MITF-A, WS2, WS2A, bHLHe32; melanocyte inducing transcription factor
+hsa:9329 GTF3C4, KAT12, TF3C-delta, TFIII90, TFIIIC290, TFIIIC90, TFIIICDELTA; general transcription factor IIIC subunit 4
+hsa:3727 JUND, AP-1; JunD proto-oncogene, AP-1 transcription factor subunit
+hsa:1999 ELF3, EPR-1, ERT, ESE-1, ESX; E74 like ETS transcription factor 3
+hsa:84441 MAML2, MAM-3, MAM2, MAM3, MLL-MAML2; mastermind like transcriptional coactivator 2
+hsa:27164 SALL3, ZNF796; spalt like transcription factor 3
+hsa:4849 CNOT3, IDDSADF, LENG2, NOT3, NOT3H; CCR4-NOT transcription complex subunit 3
+hsa:25937 WWTR1, TAZ; WW domain containing transcription regulator 1
+hsa:65110 UPF3A, HUPF3A, RENT3A, UPF3; UPF3A regulator of nonsense mediated mRNA decay
+hsa:6911 TBX6, SCDO5; T-box transcription factor 6
+hsa:6777 STAT5B, GHISID2, STAT5; signal transducer and activator of transcription 5B
+hsa:11279 KLF8, BKLF3, ZNF741; KLF transcription factor 8
+hsa:284119 CAVIN1, CAVIN, CGL4, FKSG13, PTRF, cavin-1; caveolae associated protein 1
+hsa:6827 SUPT4H1, SPT4, SPT4H, SUPT4H, Supt4a; SPT4 homolog, DSIF elongation factor subunit
+hsa:5308 PITX2, ARP1, ASGD4, Brx1, IDG2, IGDS, IGDS2, IHG2, IRID2, Otlx2, PTX2, RGS, RIEG, RIEG1, RS; paired like homeodomain 2
+hsa:100271849 MEF2B, RSRFR2; myocyte enhancer factor 2B
+hsa:121599 SPIC, SPI-C; Spi-C transcription factor
+hsa:26471 NUPR1, COM1, P8; nuclear protein 1, transcriptional regulator
+hsa:466 ATF1, EWS-ATF1, FUS/ATF-1, TREB36; activating transcription factor 1
+hsa:391723 HELT, HCM1228, HESL, Mgn, bHLHb44; helt bHLH transcription factor
+hsa:6886 TAL1, SCL, TCL5, bHLHa17, tal-1; TAL bHLH transcription factor 1, erythroid differentiation factor
+hsa:6615 SNAI1, SLUGH2, SNA, SNAH, SNAIL, SNAIL1, dJ710H13.1; snail family transcriptional repressor 1
+hsa:7391 USF1, FCHL, FCHL1, HYPLIP1, MLTF, MLTFI, UEF, bHLHb11; upstream transcription factor 1
+hsa:54457 TAF7L, CT40, TAF2Q; TATA-box binding protein associated factor 7 like
+hsa:124535 HSF5, HSF_5, HSTF_5; heat shock transcription factor 5
+hsa:84667 HES7, SCDO4, bHLHb37, hHes7; hes family bHLH transcription factor 7
+hsa:1870 E2F2, E2F-2; E2F transcription factor 2
+hsa:83439 TCF7L1, TCF-3, TCF3; transcription factor 7 like 1
+hsa:5971 RELB, I-REL, IMD53, IREL, REL-B; RELB proto-oncogene, NF-kB subunit
+hsa:100129654 TCF24, TCF-24, bHLHa25; transcription factor 24
+hsa:83482 SCRT1, SCRT, ZNF898; scratch family transcriptional repressor 1
+hsa:6297 SALL2, COLB, HSAL2, Sal-2, ZNF795, p150(Sal2); spalt like transcription factor 2
+hsa:9968 MED12, ARC240, CAGH45, FGS1, HDKR, HOPA, Kto, MED12S, OHDOX, OKS, OPA1, TNRC11, TRAP230; mediator complex subunit 12
+hsa:115265 DDIT4L, REDD2, Rtp801L; DNA damage inducible transcript 4 like
+hsa:863 CBFA2T3, ETO2, MTG16, MTGR2, RUNX1T3, ZMYND4; CBFA2/RUNX1 partner transcriptional co-repressor 3
+hsa:81857 MED25, ACID1, ARC92, BVSYS, CMT2B2, P78, PTOV2, TCBAP0758; mediator complex subunit 25
+hsa:26959 HBP1; HMG-box transcription factor 1
+hsa:22823 MTF2, M96, PCL2, TDRD19A, dJ976O13.2; metal response element binding transcription factor 2
+hsa:6878 TAF6, ALYUS, MGC:8964, TAF(II)70, TAF(II)80, TAF2E, TAFII-70, TAFII-80, TAFII70, TAFII80, TAFII85; TATA-box binding protein associated factor 6
+hsa:9603 NFE2L3, NRF3; NFE2 like bZIP transcription factor 3
+hsa:9794 MAML1, Mam-1, Mam1; mastermind like transcriptional coactivator 1
+hsa:158931 TCEAL6, Tceal3, WEX2; transcription elongation factor A like 6
+hsa:11016 ATF7, ATFA; activating transcription factor 7
+hsa:55090 MED9, MED25; mediator complex subunit 9
+hsa:1810 DR1, NC2, NC2-BETA, NC2B, NCB2; down-regulator of transcription 1
+hsa:140690 CTCFL, BORIS, CT27, CTCF-T, HMGB1L1, dJ579F20.2; CCCTC-binding factor like
+hsa:6663 SOX10, DOM, PCWH, SOX-10, WS2E, WS4, WS4C; SRY-box transcription factor 10
+hsa:2120 ETV6, TEL, TEL/ABL, THC5; ETS variant transcription factor 6
+hsa:388585 HES5, bHLHb38; hes family bHLH transcription factor 5
+hsa:284358 MAMSTR, MASTR; MEF2 activating motif and SAP domain containing transcriptional regulator
+hsa:430 ASCL2, ASH2, HASH2, MASH2, bHLHa45; achaete-scute family bHLH transcription factor 2
+hsa:5976 UPF1, HUPF1, NORF1, RENT1, UTF, pNORF1, smg-2; UPF1 RNA helicase and ATPase
+hsa:4661 MYT1, C20orf36, MTF1, MYTI, NZF2, PLPB1, ZC2H2C1, ZC2HC4A; myelin transcription factor 1
+hsa:57057 TBX20, ASD4; T-box transcription factor 20
+hsa:642658 SCX, SCXA, SCXB, bHLHa48; scleraxis bHLH transcription factor
+hsa:440695 ETV3L; ETS variant transcription factor 3 like
+hsa:2117 ETV3, METS, PE-1, PE1; ETS variant transcription factor 3
+hsa:23764 MAFF, U-MAF, hMafF; MAF bZIP transcription factor F
+hsa:23019 CNOT1, AD-005, CDC39, HPE12, NOT1, NOT1H, VIBOS; CCR4-NOT transcription complex subunit 1
+hsa:6596 HLTF, HIP116, HIP116A, HLTF1, RNF80, SMARCA3, SNF2L3, ZBU1; helicase like transcription factor
+hsa:136259 KLF14, BTEB5; KLF transcription factor 14
+hsa:117143 TADA1, ADA1, HFI1, STAF42, TADA1L, hADA1; transcriptional adaptor 1
+hsa:10661 KLF1, EKLF, EKLF/KLF1; KLF transcription factor 1
+hsa:83595 SOX7; SRY-box transcription factor 7
+hsa:83860 TAF3, TAF140, TAFII-140, TAFII140; TATA-box binding protein associated factor 3
+hsa:10915 TCERG1, CA150, TAF2S, Urn1; transcription elongation regulator 1
+hsa:1871 E2F3, E2F-3; E2F transcription factor 3
+hsa:6910 TBX5, HOS; T-box transcription factor 5
+hsa:353091 RAET1G, ULBP5; retinoic acid early transcript 1G
+hsa:344018 FIGLA, BHLHC8, FIGALPHA, POF6; folliculogenesis specific bHLH transcription factor
+hsa:2000 ELF4, AIFBL2, ELFR, MEF; E74 like ETS transcription factor 4
+hsa:8403 SOX14, SOX28; SRY-box transcription factor 14
+hsa:4850 CNOT4, CLONE243, NOT4, NOT4H; CCR4-NOT transcription complex subunit 4
+hsa:4520 MTF1, MTF-1, ZRF; metal regulatory transcription factor 1
+hsa:1386 ATF2, CRE-BP1, CREB-2, CREB2, HB16, TREB7; activating transcription factor 2
+hsa:7090 TLE3, ESG, ESG3, GRG3, HsT18976; TLE family member 3, transcriptional corepressor
+hsa:84246 MED10, L6, NUT2, TRG20; mediator complex subunit 10
+hsa:23309 SIN3B; SIN3 transcription regulator family member B
+hsa:25855 BRMS1; BRMS1 transcriptional repressor and anoikis regulator
+hsa:9862 MED24, ARC100, CRSP100, CRSP4, DRIP100, MED5, THRAP4, TRAP100; mediator complex subunit 24
+hsa:29842 TFCP2L1, CRTR1, LBP-9, LBP9; transcription factor CP2 like 1
+hsa:135250 RAET1E, LETAL, N2DL-4, NKG2DL4, RAET1E2, RL-4, ULBP4, bA350J20.7; retinoic acid early transcript 1E
+hsa:63948 DMRTB1; DMRT like family B with proline rich C-terminal 1
+hsa:9496 TBX4, ICPPS, PAPPAS, SPS; T-box transcription factor 4
+hsa:10716 TBR1, AUTS5, IDDAS, TBR-1, TES-56; T-box brain transcription factor 1
+hsa:2354 FOSB, AP-1, G0S3, GOS3, GOSB; FosB proto-oncogene, AP-1 transcription factor subunit
+hsa:5469 MED1, CRSP1, CRSP200, DRIP205, DRIP230, PBP, PPARBP, PPARGBP, RB18A, TRAP220, TRIP2; mediator complex subunit 1
+hsa:51270 TFDP3, CT30, DP4, HCA661; transcription factor Dp family member 3
+hsa:9442 MED27, CRAP34, CRSP34, CRSP8, MED3, NEDSCAC, TRAP37; mediator complex subunit 27
+hsa:349633 PLET1, C11orf34; placenta expressed transcript 1
+hsa:90390 MED30, MED30S, THRAP6, TRAP25; mediator complex subunit 30
+hsa:9282 MED14, CRSP150, CRSP2, CSRP, CXorf4, DRIP150, EXLM1, RGR1, TRAP170; mediator complex subunit 14
+hsa:9139 CBFA2T2, EHT, MTGR1, ZMYND3, p85; CBFA2/RUNX1 partner transcriptional co-repressor 2
+hsa:55502 HES6, C-HAIRY1, HES-6, bHLHb41, bHLHc23; hes family bHLH transcription factor 6
+hsa:55677 IWS1; interacts with SUPT6H, CTD assembly factor 1
+hsa:6875 TAF4B, SPGF13, TAF2C2, TAFII105; TATA-box binding protein associated factor 4b
+hsa:7019 TFAM, MTDPS15, MTTF1, MTTFA, TCF6, TCF6L1, TCF6L2, TCF6L3; transcription factor A, mitochondrial
+hsa:7008 TEF; TEF transcription factor, PAR bZIP family member
+hsa:7005 TEAD3, DTEF-1, ETFR-1, TEAD-3, TEAD5, TEF-5, TEF5; TEA domain transcription factor 3
+hsa:116071 BATF2, SARI; basic leucine zipper ATF-like transcription factor 2
+hsa:390598 SKOR1, CORL1, FUSSEL15, LBXCOR1; SKI family transcriptional corepressor 1
+hsa:6879 TAF7, TAF2F, TAFII55; TATA-box binding protein associated factor 7
+hsa:152518 NFXL1, CDZFP, HOZFP, OZFP, URCC5; nuclear transcription factor, X-box binding like 1
+hsa:100130086 HSFX2; heat shock transcription factor family, X-linked 2
+hsa:26053 AUTS2, FBRSL2, MRD26; activator of transcription and developmental regulator AUTS2
+hsa:203413 CT83, CXorf61, KK-LC-1, KKLC1; cancer/testis antigen 83
+hsa:8065 CUL5, CUL-5, VACM-1, VACM1; cullin 5
+hsa:1601 DAB2, DOC-2, DOC2; DAB adaptor protein 2
+hsa:153090 DAB2IP, AF9Q34, AIP-1, AIP1, DIP1/2; DAB2 interacting protein
+hsa:1649 DDIT3, AltDDIT3, C/EBPzeta, CEBPZ, CHOP, CHOP-10, CHOP10, GADD153; DNA damage inducible transcript 3
+hsa:79139 DERL1, DER-1, DER1, derlin-1; derlin 1
+hsa:91319 DERL3, C22orf14, IZP6, LLN2, derlin-3; derlin 3
+hsa:201140 DHRS7C, SDR32C2; dehydrogenase/reductase 7C
+hsa:51635 DHRS7, CGI-86, SDR34C1, retDSR4, retSDR4; dehydrogenase/reductase 7
+hsa:25979 DHRS7B, CGI-93, SDR32C1; dehydrogenase/reductase 7B
+hsa:115752 DIS3L, DIS3L1; DIS3 like exosome 3'-5' exoribonuclease
+hsa:129563 DIS3L2, FAM6A, PRLMNS, hDIS3L2; DIS3 like 3'-5' exoribonuclease 2
+hsa:11034 DSTN, ACTDP, ADF, HEL32, bA462D18.2; destrin, actin depolymerizing factor
+hsa:729454 DSTNP4; DSTN pseudogene 4
+hsa:1840 DTX1, RNF140, hDx-1; deltex E3 ubiquitin ligase 1
+hsa:9695 EDEM1, EDEM; ER degradation enhancing alpha-mannosidase like protein 1
+hsa:493861 EID3, NS4EB, NSE4B, NSMCE4B; EP300 interacting inhibitor of differentiation 3
+hsa:163126 EID2, CRI2, EID-2; EP300 interacting inhibitor of differentiation 2
+hsa:126272 EID2B, EID-2B, EID-3; EP300 interacting inhibitor of differentiation 2B
+hsa:23741 EID1, C15orf3, CRI1, EID-1, IRO45620, PNAS-22, PTD014, RBP21; EP300 interacting inhibitor of differentiation 1
+hsa:2033 EP300, KAT3B, MKHK2, RSTS2, p300; E1A binding protein p300
+hsa:149371 EXOC8, EXO84, Exo84p, NEDMISB, SEC84; exocyst complex component 8
+hsa:10447 FAM3C, GS3786, ILEI; FAM3 metabolism regulating signaling molecule C
+hsa:10056 FARSB, FARSLB, FRSB, HSPC173, NEDBLLA, PheHB, PheRS, RILDBC, RILDBC1, RJBS; phenylalanyl-tRNA synthetase subunit beta
+hsa:26261 FBXO24, FBX24; F-box protein 24
+hsa:132158 GLYCTK, HBEBP2, HBEBP4, HBeAgBP4A; glycerate kinase
+hsa:388646 GBP7, GBP4L; guanylate binding protein 7
+hsa:115361 GBP4, Mpa2; guanylate binding protein 4
+hsa:29789 OLA1, DOC45, GBP45, GTBP9, GTPBP9, PTD004; Obg like ATPase 1
+hsa:2643 GCH1, DYT14, DYT5, DYT5a, GCH, GTP-CH-1, GTPCH1, HPABH4B; GTP cyclohydrolase 1
+hsa:79018 GID4, C17orf39, VID2, VID24; GID complex subunit 4 homolog
+hsa:55970 GNG12, HG3A; G protein subunit gamma 12
+hsa:2913 GRM3, GLUR3, GPRC1C, MGLUR3, mGlu3; glutamate metabotropic receptor 3
+hsa:81603 TRIM8, FSGSNEDS, GERP, RNF27; tripartite motif containing 8
+hsa:51557 LGSN, GLULD1, LGS; lengsin, lens protein with glutamine synthetase domain
+hsa:2934 GSN, ADF, AGEL; gelsolin
+hsa:128 ADH5, ADH-3, ADHX, AMEDS, BMFS7, FALDH, FDH, GSH-FDH, GSNOR, HEL-S-60p; alcohol dehydrogenase 5 (class III), chi polypeptide
+hsa:138050 HGSNAT, HGNAT, MPS3C, RP73, TMEM76; heparan-alpha-glucosaminide N-acetyltransferase
+hsa:9329 GTF3C4, KAT12, TF3C-delta, TFIII90, TFIIIC290, TFIIIC90, TFIIICDELTA; general transcription factor IIIC subunit 4
+hsa:124790 HEXIM2, L3; HEXIM P-TEFb complex subunit 2
+hsa:10614 HEXIM1, CLP1, EDG1, HIS1, MAQ1; HEXIM P-TEFb complex subunit 1
+hsa:8335 H2AC4, H2A/m, H2AC8, H2AFM, HIST1H2AB; H2A clustered histone 4
+hsa:6927 HNF1A, HNF-1-alpha, HNF-1A, HNF1, HNF1alpha, HNF4A, IDDM20, LFB1, MODY3, TCF-1, TCF1; HNF1 homeobox A
+hsa:3172 HNF4A, FRTS4, HNF4, HNF4a7, HNF4a8, HNF4a9, HNF4alpha, MODY, MODY1, NR2A1, NR2A21, TCF, TCF-14, TCF14; hepatocyte nuclear factor 4 alpha
+hsa:51361 HOOK1, HK1; hook microtubule tethering protein 1
+hsa:124535 HSF5, HSF_5, HSTF_5; heat shock transcription factor 5
+hsa:94086 HSPB9, CT51; heat shock protein family B (small) member 9
+hsa:9973 CCS; copper chaperone for superoxide dismutase
+hsa:26115 TANC2, IDDALDS, ROLSA, rols; tetratricopeptide repeat, ankyrin repeat and coiled-coil containing 2
+hsa:2922 GRP, BN, GRP-10, preproGRP, proGRP; gastrin releasing peptide
+hsa:51735 RAPGEF6, KIA001LB, PDZ-GEF2, PDZGEF2, RA-GEF-2, RAGEF2; Rap guanine nucleotide exchange factor 6
+hsa:6629 SNRPB2, Msl1, U2B''; small nuclear ribonucleoprotein polypeptide B2
+hsa:29098 RANGRF, HSPC165, HSPC236, MOG1, RANGNRF; RAN guanine nucleotide release factor
+hsa:124904532 nascent polypeptide-associated complex subunit alpha, muscle-specific form-like
+hsa:80864 EGFL8, C6orf8, NG3; EGF like domain multiple 8
+hsa:64111 NPVF, C7orf9, RFRP; neuropeptide VF precursor
+hsa:93659 CGB5, CGB, HCG, hCGB; chorionic gonadotropin subunit beta 5
+hsa:140832 WFDC10A, C20orf146, WAP10, dJ688G8.3; WAP four-disulfide core domain 10A
+hsa:2357 FPR1, FMLP, FPR; formyl peptide receptor 1
+hsa:221264 AK9, AK_9, AKD1, AKD2, C6orf199, C6orf224, dJ70A9.1; adenylate kinase 9
+hsa:727936 GXYLT2, GLT8D4; glucoside xylosyltransferase 2
+hsa:118788 PIK3AP1, BCAP; phosphoinositide-3-kinase adaptor protein 1
+hsa:116 ADCYAP1, PACAP; adenylate cyclase activating polypeptide 1
+hsa:9601 PDIA4, ERP70, ERP72, ERp-72; protein disulfide isomerase family A member 4
+hsa:91408 BTF3L4; basic transcription factor 3 like 4
+hsa:6637 SNRPG, SMG, Sm-G; small nuclear ribonucleoprotein polypeptide G
+hsa:113091 PTH2, TIP39; parathyroid hormone 2
+hsa:25791 NGEF, ARHGEF27, EPHEXIN; neuronal guanine nucleotide exchange factor
+hsa:2330 FMO5, hBVMO1; flavin containing dimethylaniline monoxygenase 5
+hsa:127281 PRXL2B, C1orf93, FAM213B; peroxiredoxin like 2B
+hsa:9771 RAPGEF5, GFR, MR-GEF, MRGEF, REPAC; Rap guanine nucleotide exchange factor 5
+hsa:23530 NNT, GCCD4; nicotinamide nucleotide transhydrogenase
+hsa:8869 ST3GAL5, SATI, SIAT9, SIATGM3S, SPDRS, ST3Gal_V, ST3GalV; ST3 beta-galactoside alpha-2,3-sialyltransferase 5
+hsa:10201 NME6, IPIA-ALPHA, NDK_6, NM23-H6; NME/NM23 nucleoside diphosphate kinase 6
+hsa:2590 GALNT2, CDG2T, GalNAc-T2; polypeptide N-acetylgalactosaminyltransferase 2
+hsa:10954 PDIA5, PDIR; protein disulfide isomerase family A member 5
+hsa:10978 CLP1, HEAB, hClp1; cleavage factor polyribonucleotide kinase subunit 1
+hsa:6621 SNAPC4, PTFalpha, SNAP190; small nuclear RNA activating complex polypeptide 4
+hsa:54814 QPCTL, gQC; glutaminyl-peptide cyclotransferase like
+hsa:2329 FMO4, FMO2; flavin containing dimethylaniline monoxygenase 4
+hsa:162540 SPPL2C, IMP5; signal peptide peptidase like 2C
+hsa:2591 GALNT3, GalNAc-T3, HFTC, HFTC1, HHS; polypeptide N-acetylgalactosaminyltransferase 3
+hsa:51070 NOSIP, CGI-25; nitric oxide synthase interacting protein
+hsa:253152 EPHX4, ABHD7, EH4, EPHXRP; epoxide hydrolase 4
+hsa:57624 NYAP2, KIAA1486; neuronal tyrosine-phosphorylated phosphoinositide-3-kinase adaptor 2
+hsa:24138 IFIT5, ISG58, P58, RI58; interferon induced protein with tetratricopeptide repeats 5
+hsa:58189 WFDC1, PS20; WAP four-disulfide core domain 1
+hsa:4482 MSRA, PMSR; methionine sulfoxide reductase A
+hsa:51289 RXFP3, GPCR135, RLN3R1, RXFPR3, SALPR; relaxin family peptide receptor 3
+hsa:7433 VIPR1, HVR1, II, PACAP-R-2, PACAP-R2, RDC1, V1RG, VAPC1, VIP-R-1, VIPR, VIRG, VPAC1, VPAC1R, VPCAP1R; vasoactive intestinal peptide receptor 1
+hsa:7386 UQCRFS1, MC3DN10, RIP1, RIS1, RISP, UQCR5; ubiquinol-cytochrome c reductase, Rieske iron-sulfur polypeptide 1
+hsa:118980 SFXN2, SLC56A2; sideroflexin 2
+hsa:158248 TTC16; tetratricopeptide repeat domain 16
+hsa:2832 NPBWR2, GPR8; neuropeptides B and W receptor 2
+hsa:55701 ARHGEF40, SOLO; Rho guanine nucleotide exchange factor 40
+hsa:153657 TTC23L, MC25-1; tetratricopeptide repeat domain 23 like
+hsa:2524 FUT2, B12QTL1, SE, SEC2, Se2, sej; fucosyltransferase 2
+hsa:2889 RAPGEF1, C3G, GRF2; Rap guanine nucleotide exchange factor 1
+hsa:64127 NOD2, ACUG, BLAU, BLAUS, CARD15, CD, CLR16.3, IBD1, NLRC2, NOD2B, PSORAS1, YAOS; nucleotide binding oligomerization domain containing 2
+hsa:4741 NEFM, NEF3, NF-M, NFM; neurofilament medium chain
+hsa:84466 MEGF10, CMYP10A, CMYP10B, EMARDD, SR-F3; multiple EGF like domains 10
+hsa:219743 TYSND1, NET41; trypsin like peroxisomal matrix peptidase 1
+hsa:1181 CLCN2, CIC-2, CLC2, ECA2, ECA3, EGI11, EGI3, EGMA, EJM6, EJM8, FHA2, FHII, HALD2, LKPAT, clC-2; chloride voltage-gated channel 2
+hsa:4837 NNMT; nicotinamide N-methyltransferase
+hsa:4836 NMT1, HsNMT1, NMT; N-myristoyltransferase 1
+hsa:131 ADH7, ADH4; alcohol dehydrogenase 7 (class IV), mu or sigma polypeptide
+hsa:1802 DPH2, DEDSSH2, DPH2L2; diphthamide biosynthesis 2
+hsa:1950 EGF, HOMG4, URG; epidermal growth factor
+hsa:256435 ST6GALNAC3, PRO7177, SIAT7C, ST6GALNACIII, STY; ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase 3
+hsa:200576 PIKFYVE, CFD, FAB1, HEL37, PIP5K, PIP5K3, ZFYVE29; phosphoinositide kinase, FYVE-type zinc finger containing
+hsa:6558 SLC12A2, BSC, BSC-2, BSC2, CCC1, KILQS, NKCC1, PPP1R141; solute carrier family 12 member 2
+hsa:2786 GNG4, HG3C; G protein subunit gamma 4
+hsa:2696 GIPR, PGQTL2; gastric inhibitory polypeptide receptor
+hsa:10886 NPFFR2, GPR74, HLWAR77, NPFF2, NPGPR; neuropeptide FF receptor 2
+hsa:280664 WFDC10B, WAP12; WAP four-disulfide core domain 10B
+hsa:2107 ETF1, D5S1995, ERF, ERF1, RF1, SUP45L1, TB3-1; eukaryotic translation termination factor 1
+hsa:6483 ST3GAL2, Gal-NAc6S, SIAT4B, ST3GALII, ST3GalA.2; ST3 beta-galactoside alpha-2,3-sialyltransferase 2
+hsa:64781 CERK, LK4, dA59H18.2, dA59H18.3, hCERK; ceramide kinase
+hsa:54869 EPS8L1, DRC3, EPS8R1, PP10566; EPS8 like 1
+hsa:1811 SLC26A3, CLD, DRA; solute carrier family 26 member 3
+hsa:57657 HCN3; hyperpolarization activated cyclic nucleotide gated potassium channel 3
+hsa:26301 GBGT1, A3GALNT, FS, UNQ2513; globoside alpha-1,3-N-acetylgalactosaminyltransferase 1 (FORS blood group)
+hsa:594857 NPS; neuropeptide S
+hsa:390916 NUDT19, RP2; nudix hydrolase 19
+hsa:1183 CLCN4, CLC4, ClC-4, ClC-4A, MRX15, MRX49, MRXSRC; chloride voltage-gated channel 4
+hsa:84888 SPPL2A, IMD86, IMP3, PSL2; signal peptide peptidase like 2A
+hsa:51764 GNG13, G(gamma)13, HG3J, h2-35; G protein subunit gamma 13
+hsa:23509 POFUT1, DDD2, FUT12, O-FUT, O-Fuc-T, O-FucT-1, OFUCT1; protein O-fucosyltransferase 1
+hsa:256933 NPB, L7, PPL7, PPNPB; neuropeptide B
+hsa:7485 GET1, CHD5, WRB; guided entry of tail-anchored proteins factor 1
+hsa:1535 CYBA, CGD4, p22-PHOX; cytochrome b-245 alpha chain
+hsa:1261 CNGA3, ACHM2, CCNC1, CCNCa, CCNCalpha, CNCG3, CNG3; cyclic nucleotide gated channel subunit alpha 3
+hsa:87178 PNPT1, COXPD13, DFNB70, OLD35, PNPASE, SCA25, old-35; polyribonucleotide nucleotidyltransferase 1
+hsa:23548 TTC33, OSRF; tetratricopeptide repeat domain 33
+hsa:339403 RXFP4, GPCR142, GPR100, RLN3R2, RXFPR4; relaxin family peptide/INSL5 receptor 4
+hsa:23071 ERP44, PDIA10, TXNDC4; endoplasmic reticulum protein 44
+hsa:283869 NPW, L8, L8C, PPL8, PPNPW; neuropeptide W
+hsa:6241 RRM2, C2orf48, R2, RR2, RR2M; ribonucleotide reductase regulatory subunit M2
+hsa:9607 CARTPT, CART; CART prepropeptide
+hsa:4277 MICB, PERB11.2; MHC class I polypeptide-related sequence B
+hsa:1738 DLD, DLDD, DLDH, E3, GCSL, LAD, OGDC-E3, PHE3; dihydrolipoamide dehydrogenase
+hsa:124 ADH1A, ADH1; alcohol dehydrogenase 1A (class I), alpha polypeptide
+hsa:7409 VAV1, VAV; vav guanine nucleotide exchange factor 1
+hsa:2166 FAAH, FAAH-1, PSAB; fatty acid amide hydrolase
+hsa:54557 SGTB, SGT2; small glutamine rich tetratricopeptide repeat co-chaperone beta
+hsa:4887 NPY2R, NPY2-R; neuropeptide Y receptor Y2
+hsa:4830 NME1, AWD, GAAD, NB, NBS, NDKA, NDPK-A, NDPKA, NM23, NM23-H1; NME/NM23 nucleoside diphosphate kinase 1
+hsa:1453 CSNK1D, ASPS, CKI-delta, CKId, CKIdelta, FASPS2, HCKID; casein kinase 1 delta
+hsa:23365 ARHGEF12, LARG, PRO2792; Rho guanine nucleotide exchange factor 12
+hsa:9181 ARHGEF2, GEF, GEF-H1, GEFH1, LFP40, Lfc, NEDMHM, P40; Rho/Rac guanine nucleotide exchange factor 2
+hsa:9330 GTF3C3, TFIIIC102, TFIIICgamma, TFiiiC2-102; general transcription factor IIIC subunit 3
+hsa:128488 WFDC12, C20orf122, SWAM2, WAP2, dJ211D12.4; WAP four-disulfide core domain 12
+hsa:122042 RXFP2, GPR106, GREAT, INSL3R, LGR8, LGR8.1, RXFPR2; relaxin family peptide receptor 2
+hsa:2783 GNB2, HG2C1, SSS4, NEDHYDF; G protein subunit beta 2
+hsa:53405 CLIC5, DFNB102, DFNB103, MST130, MSTP130; chloride intracellular channel 5
+hsa:9340 GLP2R; glucagon like peptide 2 receptor
+hsa:114827 FHAD1; forkhead associated phosphopeptide binding domain 1
+hsa:344752 AADACL2; arylacetamide deacetylase like 2
+hsa:54681 P4HTM, EGLN4, HIDEA, HIFPH4, P4H-TM, PH-4, PH4, PHD4; prolyl 4-hydroxylase, transmembrane
+hsa:5153 PDE1B, HEL-S-79p, PDE1B1, PDES1B; phosphodiesterase 1B
+hsa:78987 CRELD1, AVSD2, CIRRIN; cysteine rich with EGF like domains 1
+hsa:9617 MTRF1, MRF1, MTTRF1, RF1; mitochondrial translation release factor 1
+hsa:92737 DNER, UNQ26, bet; delta/notch like EGF repeat containing
+hsa:50619 DEF6, IBP, IMD87, SLAT, SWAP70L; DEF6 guanine nucleotide exchange factor
+hsa:4242 MFNG; MFNG O-fucosylpeptide 3-beta-N-acetylglucosaminyltransferase
+hsa:64714 PDIA2, PDA2, PDI, PDIP, PDIR; protein disulfide isomerase family A member 2
+hsa:55970 GNG12, HG3A; G protein subunit gamma 12
+hsa:221935 SDK1; sidekick cell adhesion molecule 1
+hsa:6633 SNRPD2, SMD2, SNRPD1, Sm-D2; small nuclear ribonucleoprotein D2 polypeptide
+hsa:124900647 nascent polypeptide-associated complex subunit alpha, muscle-specific form-like
+hsa:6654 SOS1, GF1, GGF1, GINGF, HGF, NS4, SOS-1; SOS Ras/Rac guanine nucleotide exchange factor 1
+hsa:27237 ARHGEF16, GEF16, NBR; Rho guanine nucleotide exchange factor 16
+hsa:253782 CERS6, CERS5, LASS6; ceramide synthase 6
+hsa:143941 TTC36, HBP21; tetratricopeptide repeat domain 36
+hsa:2695 GIP; gastric inhibitory polypeptide
+hsa:6632 SNRPD1, HsT2456, SMD1, SNRPD, Sm-D1; small nuclear ribonucleoprotein D1 polypeptide
+hsa:5034 P4HB, CLCRP1, DSI, ERBA2L, GIT, P4Hbeta, PDI, PDIA1, PHDB, PO4DB, PO4HB, PROHB; prolyl 4-hydroxylase subunit beta
+hsa:114336 CGB2; chorionic gonadotropin subunit beta 2
+hsa:5887 RAD23B, HHR23B, HR23B, P58; RAD23 homolog B, nucleotide excision repair protein
+hsa:6618 SNAPC2, PTFDELTA, SNAP45; small nuclear RNA activating complex polypeptide 2
+hsa:168391 GALNTL5, GALNACT19, GALNT15, GalNAc-T5L; polypeptide N-acetylgalactosaminyltransferase like 5
+hsa:2768 GNA12, HG1M1, NNX3, RMP, gep; G protein subunit alpha 12
+hsa:9138 ARHGEF1, GEF1, IMD62, LBCL2, LSC, P115-RHOGEF, SUB1.5; Rho guanine nucleotide exchange factor 1
+hsa:339221 ENPP7, ALK-SMase, E-NPP_7, NPP-7, NPP7; ectonucleotide pyrophosphatase/phosphodiesterase 7
+hsa:55001 TTC22; tetratricopeptide repeat domain 22
+hsa:94097 SFXN5, BBG-TCC, SLC56A5; sideroflexin 5
+hsa:6484 ST3GAL4, CGS23, NANTA3, SAT3, SIAT4, SIAT4C, ST-4, ST3GalA.2, ST3GalIV, STZ, gal-NAc6S; ST3 beta-galactoside alpha-2,3-sialyltransferase 4
+hsa:29956 CERS2, L3, LASS2, SP260, TMSG1; ceramide synthase 2
+hsa:79707 NOL9, Grc3, NET6; nucleolar protein 9
+hsa:10565 ARFGEF1, ARFGEP1, BIG1, DEDISB, P200; ADP ribosylation factor guanine nucleotide exchange factor 1
+hsa:80274 SCUBE1; signal peptide, CUB domain and EGF like domain containing 1
+hsa:2975 GTF3C1, TFIIIC, TFIIIC220, TFIIICalpha; general transcription factor IIIC subunit 1
+hsa:2879 GPX4, GPx-4, GSHPx-4, MCSP, PHGPx, SMDS, snGPx, snPHGPx; glutathione peroxidase 4
+hsa:91574 MTRFR, C12orf65, COXPD7, SPG55, mtRF-R; mitochondrial translation release factor in rescue
+hsa:7432 VIP, PHM27; vasoactive intestinal peptide
+hsa:2779 GNAT1, CSNB1G, CSNBAD3, GBT1, GNATR, HG1F; G protein subunit alpha transducin 1
+hsa:1258 CNGB1, CNCG2, CNCG3L, CNCG4, CNG4, CNGB1B, GAR1, GARP, GARP2, RCNC2, RCNCb, RCNCbeta, RP45; cyclic nucleotide gated channel subunit beta 1
+hsa:10411 RAPGEF3, CAMP-GEFI, EPAC, EPAC1, HSU79275, bcm910; Rap guanine nucleotide exchange factor 3
+hsa:2060 EPS15, AF-1P, AF1P, MLLT5; epidermal growth factor receptor pathway substrate 15
+hsa:6626 SNRPA, Mud1, U1-A, U1A; small nuclear ribonucleoprotein polypeptide A
+hsa:10699 CORIN, ATC2, CRN, Lrp4, PEE5, TMPRSS10; corin, serine peptidase
+hsa:201595 STT3B, CDG1X, SIMP, STT3-B; STT3 oligosaccharyltransferase complex catalytic subunit B
+hsa:377841 ENTPD8, E-NTPDase, GLSR2492, NTPDase-8, UNQ2492; ectonucleoside triphosphate diphosphohydrolase 8
+hsa:124906793 nascent polypeptide-associated complex subunit alpha, muscle-specific form-like
+hsa:1185 CLCN6, CLC-6, CONRIBA; chloride voltage-gated channel 6
+hsa:100996758 NPY4R2, CH17-360D5.1, NPY4-R, NPY4R, PP1, PPYR1; neuropeptide Y receptor Y4-2
+hsa:85569 GALP; galanin like peptide
+hsa:22929 SEPHS1, SELD, SPS, SPS1; selenophosphate synthetase 1
+hsa:204474 PDILT, PDIA7; protein disulfide isomerase like, testis expressed
+hsa:342538 NACA2, ANAC, NACAL; nascent polypeptide associated complex subunit alpha 2
+hsa:644139 PIRT; phosphoinositide interacting regulator of transient receptor potential channels
+hsa:954 ENTPD2, CD39L1, NTPDase-2; ectonucleoside triphosphate diphosphohydrolase 2
+hsa:181 AGRP, AGRT, ART, ASIP2; agouti related neuropeptide
+hsa:92014 SLC25A51, CG7943, MCART1; solute carrier family 25 member 51
+hsa:22928 SEPHS2, SPS2; selenophosphate synthetase 2
+hsa:10715 CERS1, EPM8, GDF-1, GDF1, LAG1, LASS1, UOG1; ceramide synthase 1
+hsa:50484 RRM2B, MTDPS8A, MTDPS8B, P53R2, RCDFRD; ribonucleotide reductase regulatory TP53 inducible subunit M2B
+hsa:116842 LEAP2, LEAP-2; liver enriched antimicrobial peptide 2
+hsa:115677 NOSTRIN, DaIP2; nitric oxide synthase trafficking
+hsa:2526 FUT4, CD15, ELFT, FCT3A, FUC-TIV, FUTIV, LeX, SSEA-1; fucosyltransferase 4
+hsa:54928 BPNT2, GPAPP, IMP_3, IMP-3, IMPA3, IMPAD1; 3'(2'), 5'-bisphosphate nucleotidase 2
+hsa:54584 GNB1L, DGCRK3, FKSG1, GY2, WDR14, WDVCF; G protein subunit beta 1 like
+hsa:8050 PDHX, DLDBP, E3BP, OPDX, PDHXD, PDX1, proX; pyruvate dehydrogenase complex component X
+hsa:4880 NPPC, CNP, CNP2; natriuretic peptide C
+hsa:10276 NET1, ARHGEF8, NET1A; neuroepithelial cell transforming 1
+hsa:27342 RABGEF1, RABEX5, RAP1, rabex-5; RAB guanine nucleotide exchange factor 1
+hsa:8705 B3GALT4, BETA3GALT4, GALT2, GALT4; beta-1,3-galactosyltransferase 4
+hsa:5296 PIK3R2, MPPH, MPPH1, P85B, p85, p85-BETA, p85beta; phosphoinositide-3-kinase regulatory subunit 2
+hsa:64146 PDF; peptide deformylase, mitochondrial
+hsa:3929 LBP, BPIFD2; lipopolysaccharide binding protein
+hsa:8729 GBF1, ARF1GEF, CMT2GG, CMTDI2, CMTDIA; golgi brefeldin A resistant guanine nucleotide exchange factor 1
+hsa:112495 GTF3C6, C6orf51, TFIIIC35, bA397G5.3; general transcription factor IIIC subunit 6
+hsa:5020 OXT, OT, OT-NPI, OXT-NPI; oxytocin/neurophysin I prepropeptide
+hsa:2791 GNG11, GNGT11, HG3H1; G protein subunit gamma 11
+hsa:503627 TPRX2, TPRX2P, TPRX2P1, TPRXP1; tetrapeptide repeat homeobox 2
+hsa:2935 GSPT1, 551G9.2, ETF3A, GST1, eRF3a; G1 to S phase transition 1
+hsa:23475 QPRT, HEL-S-90n, QPRTase; quinolinate phosphoribosyltransferase
+hsa:128272 ARHGEF19, WGEF; Rho guanine nucleotide exchange factor 19
+hsa:23263 MCF2L, ARHGEF14, DBS, OST; MCF.2 cell line derived transforming sequence like
+hsa:199223 TTC21A, IFT139A, SPGF37, STI2, Thm2; tetratricopeptide repeat domain 21A
+hsa:10451 VAV3; vav guanine nucleotide exchange factor 3
+hsa:9722 NOS1AP, 6330408P19Rik, CAPON, NPHS22; nitric oxide synthase 1 adaptor protein
+hsa:57139 RGL3; ral guanine nucleotide dissociation stimulator like 3
+hsa:10690 FUT9, Fuc-TIX; fucosyltransferase 9
+hsa:9896 FIG4, ALS11, BOP, BTOP, CMT4J, KIAA0274, SAC3, YVS, dJ249I4.1; FIG4 phosphoinositide 5-phosphatase
+hsa:283237 TTC9C; tetratricopeptide repeat domain 9C
+hsa:439 GET3, ARSA-I, ARSA1, ASNA-I, ASNA1, CMD2H, TRC40; guided entry of tail-anchored proteins factor 3, ATPase
+hsa:1082 CGB3, CGB, CGB5, CGB7, CGB8, LHB, hCGB; chorionic gonadotropin subunit beta 3
+hsa:10678 B3GNT2, 3-Gn-T1, 3-Gn-T2, B3GN-T2, B3GNT, B3GNT-2, B3GNT1, BETA3GNT, BGNT2, BGnT-2, beta-1, beta3Gn-T1, beta3Gn-T2; UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase 2
+hsa:64106 NPFFR1, GPR147, NPFF1, NPFF1R1, OT7T022; neuropeptide FF receptor 1
+hsa:2305 FOXM1, FKHL16, FOXM1A, FOXM1B, FOXM1C, HFH-11, HFH11, HNF-3, INS-1, MPHOSPH2, MPP-2, MPP2, PIG29, TRIDENT; forkhead box M1
+hsa:51296 SLC15A3, OCTP, PHT2, PTR3; solute carrier family 15 member 3
+hsa:10217 CTDSPL, C3orf8, HYA22, PSR1, RBSP3, SCP3; CTD small phosphatase like
+hsa:5295 PIK3R1, AGM7, GRB1, IMD36, p85, p85-ALPHA, p85alpha; phosphoinositide-3-kinase regulatory subunit 1
+hsa:10610 ST6GALNAC2, SAITL1, SIAT7, SIAT7B, SIATL1, ST6GalNAII, STHM; ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase 2
+hsa:4878 NPPA, ANF, ANP, ATFB6, ATRST2, CDD, CDD-ANF, CDP, PND; natriuretic peptide A
+hsa:5172 SLC26A4, DFNB4, EVA, PDS, TDH2B; solute carrier family 26 member 4
+hsa:6240 RRM1, R1, RIR1, RR1; ribonucleotide reductase catalytic subunit M1
+hsa:55568 GALNT10, GALNACT10, PPGALNACT10, PPGANTASE10; polypeptide N-acetylgalactosaminyltransferase 10
+hsa:123016 TTC8, BBS8, RP51; tetratricopeptide repeat domain 8
+hsa:51060 TXNDC12, AG1, AGR1, ERP16, ERP18, ERP19, PDIA16, TLP19, hAG-1, hTLP19; thioredoxin domain containing 12
+hsa:2780 GNAT2, ACHM4, GNATC, HG1D; G protein subunit alpha transducin 2
+hsa:9516 LITAF, PIG7, SIMPLE, TP53I7; lipopolysaccharide induced TNF factor
+hsa:83538 ODAD4, TTC25; outer dynein arm docking complex subunit 4
+hsa:25932 CLIC4, CLIC4L, H1, MTCLIC, huH1, p64H1; chloride intracellular channel 4
+hsa:79174 CRELD2; cysteine rich with EGF like domains 2
+hsa:6638 SNRPN, HCERN3, PWCR, RT-LI, SM-D, SMN, SNRNP-N, SNURF-SNRPN, sm-N; small nuclear ribonucleoprotein polypeptide N
+hsa:1193 CLIC2, CLCNL2, CLIC2b, MRXS32, XAP121; chloride intracellular channel 2
+hsa:2359 FPR3, FML2_HUMAN, FMLP-R-II, FMLPY, FPRH1, FPRH2, FPRL2, RMLP-R-I; formyl peptide receptor 3
+hsa:92104 IFT70A, CFAP259, FAP259, TTC30A, TTC30B; intraflagellar transport 70A
+hsa:10879 SMR3B, P-B, PBII, PRL3, PROL3, SMR1B; submaxillary gland androgen regulated protein 3B
+hsa:403314 APOBEC4, C1orf169; apolipoprotein B mRNA editing enzyme catalytic polypeptide like 4
+hsa:2030 SLC29A1, AUG, ENT1; solute carrier family 29 member 1 (Augustine blood group)
+hsa:149708 WFDC5, PRG5, WAP1, dJ211D12.5; WAP four-disulfide core domain 5
+hsa:7368 UGT8, CGT, UGT4; UDP glycosyltransferase 8
+hsa:10522 DEAF1, MRD24, NEDHELS, NUDR, SPN, VSVS, ZMYND5; DEAF1 transcription factor
+hsa:5167 ENPP1, ARHR2, COLED, M6S1, NPP1, NPPS, PC-1, PCA1, PDNP1; ectonucleotide pyrophosphatase/phosphodiesterase 1
+hsa:5986 RFNG; RFNG O-fucosylpeptide 3-beta-N-acetylglucosaminyltransferase
+hsa:168975 CNBD1; cyclic nucleotide binding domain containing 1
+hsa:56996 SLC12A9, CCC6, CIP1, WO3.3, hCCC6; solute carrier family 12 member 9
+hsa:79623 GALNT14, GALNT15, GalNac-T10, GalNac-T14; polypeptide N-acetylgalactosaminyltransferase 14
+hsa:283464 GXYLT1, GLT8D3; glucoside xylosyltransferase 1
+hsa:57468 SLC12A5, DEE34, EIEE34, EIG14, KCC2, hKCC2; solute carrier family 12 member 5
+hsa:29922 NME7, CFAP67, MN23H7, NDK_7, NDK7, nm23-H7; NME/NM23 family member 7
+hsa:2740 GLP1R, GLP-1, GLP-1-R, GLP-1R; glucagon like peptide 1 receptor
+hsa:10087 CERT1, CERT, CERTL, COL4A3BP, GPBP, MRD34, STARD11; ceramide transporter 1
+hsa:1260 CNGA2, CNCA, CNCA1, CNG2, OCNC1, OCNCALPHA, OCNCa; cyclic nucleotide gated channel subunit alpha 2
+hsa:57758 SCUBE2, CEGB1, CEGF1, CEGP1, scube/You; signal peptide, CUB domain and EGF like domain containing 2
+hsa:3416 IDE, INSULYSIN; insulin degrading enzyme
+hsa:22899 ARHGEF15, ARGEF15, E5, Ephexin5, Vsm-RhoGEF; Rho guanine nucleotide exchange factor 15
+hsa:135114 HINT3, HINT4; histidine triad nucleotide binding protein 3
+hsa:58190 CTDSP1, NIF3, NLI-IF, NLIIF, SCP1; CTD small phosphatase 1
+hsa:140894 CNBD2, C20orf152, CNMPD1; cyclic nucleotide binding domain containing 2
+hsa:84465 MEGF11; multiple EGF like domains 11
+hsa:471 ATIC, AICAR, AICARFT, HEL-S-70p, IMPCHASE, PURH; 5-aminoimidazole-4-carboxamide ribonucleotide formyltransferase/IMP cyclohydrolase
+hsa:4791 NFKB2, CVID10, H2TF1, LYT-10, LYT10, NF-kB2, p100, p49/p100, p52; nuclear factor kappa B subunit 2
+hsa:124902807 potassium/sodium hyperpolarization-activated cyclic nucleotide-gated channel 4-like
+hsa:9828 ARHGEF17, P164RHOGEF, RHOGEF17, TEM4, p164-RhoGEF; Rho guanine nucleotide exchange factor 17
+hsa:6648 SOD2, GC1, GClnc1, IPO-B, IPOB, MNSOD, MVCD6, Mn-SOD; superoxide dismutase 2
+hsa:2784 GNB3, CSNB1H, HG2D; G protein subunit beta 3
+hsa:64787 EPS8L2, DFNB106, EPS8R2; EPS8 like 2
+hsa:4905 NSF, DEE96, SEC18, SKD2; N-ethylmaleimide sensitive factor, vesicle fusing ATPase
+hsa:130502 TTC32; tetratricopeptide repeat domain 32
+hsa:50808 AK3, AK3L1, AK6, AKL3L, AKL3L1, FIX; adenylate kinase 3
+hsa:117 ADCYAP1R1, PAC1, PAC1R, PACAPR, PACAPRI; ADCYAP receptor type I
+hsa:442117 GALNTL6, GALNACT20, GALNT17, GalNAc-T6L; polypeptide N-acetylgalactosaminyltransferase like 6
+hsa:23229 ARHGEF9, COLLYBISTIN, DEE8, EIEE8, HPEM-2, PEM-2, PEM2; Cdc42 guanine nucleotide exchange factor 9
+hsa:2162 F13A1, F13A; coagulation factor XIII A chain
+hsa:79852 EPHX3, ABHD9, EH3; epoxide hydrolase 3
+hsa:10402 ST3GAL6, SIAT10, ST3GALVI; ST3 beta-galactoside alpha-2,3-sialyltransferase 6
+hsa:148014 TTC9B; tetratricopeptide repeat domain 9B
+hsa:5540 NPY4R, NPY4-R, PP1, PPYR1, Y4; neuropeptide Y receptor Y4
+hsa:6489 ST8SIA1, GD3S, SIAT8, SIAT8-A, SIAT8A, ST8SiaI; ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase 1
+hsa:100287898 TTC34; tetratricopeptide repeat domain 34
+hsa:91875 TTC5, NEDCAFD, Strap; tetratricopeptide repeat domain 5
+hsa:919 CD247, CD3-ZETA, CD3H, CD3Q, CD3Z, CD3ZETA, IMD25, T3Z, TCRZ; CD247 molecule
+hsa:9397 NMT2; N-myristoyltransferase 2
+hsa:114805 GALNT13, GalNAc-T13; polypeptide N-acetylgalactosaminyltransferase 13
+hsa:7434 VIPR2, C16DUPq36.3, DUP7q36.3, PACAP-R-3, PACAP-R3, VIP-R-2, VPAC2, VPAC2R, VPCAP2R; vasoactive intestinal peptide receptor 2
+hsa:79695 GALNT12, CRCS1, GalNAc-T12; polypeptide N-acetylgalactosaminyltransferase 12
+hsa:26024 PTCD1; pentatricopeptide repeat domain 1
+hsa:60626 RIC8A, RIC8; RIC8 guanine nucleotide exchange factor A
+hsa:2769 GNA15, GNA16, HG1L; G protein subunit alpha 15
+hsa:439996 IFIT1B, IFIT1L, bA149I23.6; interferon induced protein with tetratricopeptide repeats 1B
+hsa:10130 PDIA6, ERP5, P5, TXNDC7; protein disulfide isomerase family A member 6
+hsa:84795 PYROXD2, C10orf33, FP3420, YUEF; pyridine nucleotide-disulphide oxidoreductase domain 2
+hsa:5886 RAD23A, HHR23A, HR23A; RAD23 homolog A, nucleotide excision repair protein
+hsa:2792 GNGT1, GNG1, HG3G1; G protein subunit gamma transducin 1
+hsa:2774 GNAL, DYT25, HG1O; G protein subunit alpha L
+hsa:22875 ENPP4, NPP4; ectonucleotide pyrophosphatase/phosphodiesterase 4
+hsa:81849 ST6GALNAC5, SIAT7-E, SIAT7E, ST6GalNAcV; ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase 5
+hsa:23193 GANAB, G2AN, GIIA, GLUII, PKD3; glucosidase II alpha subunit
+hsa:54970 TTC12, CILD45, TPARM; tetratricopeptide repeat domain 12
+hsa:445328 ARHGEF35, ARHGEF5L; Rho guanine nucleotide exchange factor 35
+hsa:6634 SNRPD3, SMD3, Sm-D3; small nuclear ribonucleoprotein D3 polypeptide
+hsa:319089 TTC6, C14orf25, NCRNA00291; tetratricopeptide repeat domain 6
+hsa:2760 GM2A, GM2-AP, GM2AP, SAP-3; ganglioside GM2 activator
+hsa:10672 GNA13, G13, HG1N; G protein subunit alpha 13
+hsa:291 SLC25A4, AAC1, ANT, ANT_1, ANT1, MTDPS12, MTDPS12A, PEO2, PEO3, PEOA2, T1; solute carrier family 25 member 4
+hsa:23533 PIK3R5, F730038I15Rik, FOAP-2, P101-PI3K, p101; phosphoinositide-3-kinase regulatory subunit 5
+hsa:26084 ARHGEF26, CSGEF, HMFN1864, SGEF; Rho guanine nucleotide exchange factor 26
+hsa:140686 WFDC3, WAP14, dJ447F3.3; WAP four-disulfide core domain 3
+hsa:57221 ARFGEF3, A7322, BIG3, C6orf92, KIAA1244, PPP1R33, dJ171N11.1; ARFGEF family member 3
+hsa:54848 ARHGEF38; Rho guanine nucleotide exchange factor 38
+hsa:9328 GTF3C5, TFIIIC63, TFIIICepsilon, TFiiiC2-63; general transcription factor IIIC subunit 5
+hsa:5924 RASGRF2, GRF2, RAS-GRF2; Ras protein specific guanine nucleotide releasing factor 2
+hsa:84620 ST6GAL2, SIAT2, ST6GalII; ST6 beta-galactoside alpha-2,6-sialyltransferase 2
+hsa:6655 SOS2, NS9, SOS-2; SOS Ras/Rho guanine nucleotide exchange factor 2
+hsa:170384 FUT11, FUCTXI; fucosyltransferase 11
+hsa:158584 FAAH2, AMDD; fatty acid amide hydrolase 2
+hsa:3177 SLC29A2, DER12, ENT2, HNP36; solute carrier family 29 member 2
+hsa:387129 NPSR1, ASRT2, GPR154, GPRA, NPSR, PGR14, VRR1; neuropeptide S receptor 1
+hsa:3375 IAPP, DAP, IAP; islet amyloid polypeptide
+hsa:100526740 ATP5MF-PTCD1, ATP5J2-PTCD1; ATP5MF-PTCD1 readthrough
+hsa:22921 MSRB2, CBS-1, CBS1, CGI-131, MSRB, PILB; methionine sulfoxide reductase B2
+hsa:26952 SMR3A, P-B1, PBI, PRL5, PROL5; submaxillary gland androgen regulated protein 3A
+hsa:5539 PPY, PNP, PP; pancreatic polypeptide
+hsa:7265 TTC1, TPR1; tetratricopeptide repeat domain 1
+hsa:124905946 signal peptide, CUB and EGF-like domain-containing protein 3
+hsa:27090 ST6GALNAC4, IV, SIAT3-C, SIAT3C, SIAT7-D, SIAT7D, ST6GALNACIV, ST6GalNAc; ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase 4
+hsa:125488 TTC39C, C18orf17, HsT2697; tetratricopeptide repeat domain 39C
+hsa:151613 TTC14, DRDL5813, PRO19630; tetratricopeptide repeat domain 14
+hsa:55808 ST6GALNAC1, HSY11339, SIAT7A, ST6GalNAcI, STYI; ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase 1
+hsa:2788 GNG7, HG3B; G protein subunit gamma 7
+hsa:2775 GNAO1, DEE17, EIEE17, G-ALPHA-o, GNAO, HG1G, HLA-DQB1, NEDIM; G protein subunit alpha o1
+hsa:54331 GNG2, HG3F1; G protein subunit gamma 2
+hsa:375298 CERKL, RP26; ceramide kinase like
+hsa:121260 SLC15A4, FP12591, PHT1, PTR4; solute carrier family 15 member 4
+hsa:124903130 nitric oxide synthase-like
+hsa:7903 ST8SIA4, PST, PST1, SIAT8D, ST8SIA-IV; ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase 4
+hsa:284355 TPRX1, TPRX; tetrapeptide repeat homeobox 1
+hsa:10478 SLC25A17, PMP34; solute carrier family 25 member 17
+hsa:127 ADH4, ADH-2, HEL-S-4; alcohol dehydrogenase 4 (class II), pi polypeptide
+hsa:55020 TTC38, LL22NC03-5H6.5; tetratricopeptide repeat domain 38
+hsa:59350 RXFP1, LGR7, RXFPR1; relaxin family peptide receptor 1
+hsa:610 HCN2, BCNG-2, BCNG2, EIG17, FEB2, GEFSP11, HAC-1; hyperpolarization activated cyclic nucleotide gated potassium and sodium channel 2
+hsa:1956 EGFR, ERBB, ERBB1, ERRP, HER1, NISBD2, PIG61, mENA; epidermal growth factor receptor
+hsa:65990 ANTKMT, ANT-KMT, C16orf24, FAM173A; adenine nucleotide translocase lysine methyltransferase
+hsa:1192 CLIC1, CL1C1, CLCNL1, G6, NCC27; chloride intracellular channel 1
+hsa:55188 RIC8B, RIC8, hSyn; RIC8 guanine nucleotide exchange factor B
+hsa:57217 TTC7A, GIDID, MINAT, TTC7; tetratricopeptide repeat domain 7A
+hsa:2976 GTF3C2, TF3C-beta, TFIIIC-BETA, TFIIIC110; general transcription factor IIIC subunit 2
+hsa:9630 GNA14, HG1I; G protein subunit alpha 14
+hsa:144811 LACC1, C13orf31, FAMIN, JUVAR; laccase domain containing 1
+hsa:2529 FUT7, FucT-VII; fucosyltransferase 7
+hsa:23474 ETHE1, HSCO, YF13H12; ETHE1 persulfide dioxygenase
+hsa:2165 F13B, FXIIIB; coagulation factor XIII B chain
+hsa:57817 HAMP, HEPC, HFE2B, LEAP1, PLTR; hepcidin antimicrobial peptide
+hsa:4842 NOS1, IHPS1, N-NOS, NC-NOS, NOS, bNOS, nNOS; nitric oxide synthase 1
+hsa:2781 GNAZ, HG1H, gz-alpha; G protein subunit alpha z
+hsa:3716 JAK1, AIIDE, JAK1A, JAK1B, JTK3; Janus kinase 1
+hsa:6636 SNRPF, SMF, Sm-F, snRNP-F; small nuclear ribonucleoprotein polypeptide F
+hsa:23057 NMNAT2, C1orf15, PNAT2; nicotinamide nucleotide adenylyltransferase 2
+hsa:9154 SLC28A1, CNT1, HCNT1, URCTU; solute carrier family 28 member 1
+hsa:64746 ACBD3, GCP60, GOCAP1, GOLPH1, PAP7; acyl-CoA binding domain containing 3
+hsa:10406 WFDC2, EDDM4, HE4, WAP5, dJ461P17.6; WAP four-disulfide core domain 2
+hsa:84284 NTPCR, C1orf57, HCR-NTPase, THEP1; nucleoside-triphosphatase, cancer-related
+hsa:7809 BSND, BART, DFNB73; barttin CLCNK type accessory subunit beta
+hsa:4747 NEFL, CMT1F, CMT2E, CMTDIG, NF-L, NF68, NFL, PPP1R110; neurofilament light chain
+hsa:11227 GALNT5, GALNAC-T5, GALNACT5; polypeptide N-acetylgalactosaminyltransferase 5
+hsa:2831 NPBWR1, GPR7; neuropeptides B and W receptor 1
+hsa:53947 A4GALT, A14GALT, A4GALT1, Gb3S, P(k), P1, P1PK, PK; alpha 1,4-galactosyltransferase (P blood group)
+hsa:4879 NPPB, BNP, Iso-ANP; natriuretic peptide B
+hsa:1081 CGA, CG-ALPHA, FSHA, GPA1, GPHA1, GPHa, HCG, LHA, TSHA; glycoprotein hormones, alpha polypeptide
+hsa:6617 SNAPC1, PTFgamma, SNAP43; small nuclear RNA activating complex polypeptide 1
+hsa:5169 ENPP3, B10, CD203c, NPP3, PD-IBETA, PDNP3; ectonucleotide pyrophosphatase/phosphodiesterase 3
+hsa:3094 HINT1, HINT, NMAN, PKCI-1, PRKCNH1; histidine triad nucleotide binding protein 1
+hsa:84273 NOA1, C4orf14, MTG3, hAtNOS1, hNOA1, mAtNOS1; nitric oxide associated 1
+hsa:2651 GCNT2, CCAT, CTRCT13, GCNT2C, GCNT5, IGNT, II, NACGT1, NAGCT1, ULG3, bA360O19.2, bA421M1.1; glucosaminyl (N-acetyl) transferase 2 (I blood group)
+hsa:10606 PAICS, ADE2, ADE2H1, AIRC, PAICSD, PAIS; phosphoribosylaminoimidazole carboxylase and phosphoribosylaminoimidazolesuccinocarboxamide synthase
+hsa:158376 SPAAR, LINC00961, SPAR; small regulatory polypeptide of amino acid response
+hsa:4846 NOS3, ECNOS, eNOS; nitric oxide synthase 3
+hsa:4831 NME2, NDKB, NDPK-B, NDPKB, NM23-H2, NM23B, PUF; NME/NM23 nucleoside diphosphate kinase 2
+hsa:22802 CLCA4, CaCC, CaCC2; chloride channel accessory 4
+hsa:126 ADH1C, ADH3; alcohol dehydrogenase 1C (class I), gamma polypeptide
+hsa:11069 RAPGEF4, CAMP-GEFII, CGEF2, EPAC, EPAC_2, EPAC2, Nbla00496; Rap guanine nucleotide exchange factor 4
+hsa:54332 GDAP1, CMT4, CMT4A, CMTRIA; ganglioside induced differentiation associated protein 1
+hsa:64427 TTC31; tetratricopeptide repeat domain 31
+hsa:6338 SCNN1B, BESC1, ENaCb, ENaCbeta, LIDLS1, PHA1B2, SCNEB, beta-ENaC, beta-NaCH; sodium channel epithelial 1 subunit beta
+hsa:2782 GNB1, HG2A, MDS, MRD42; G protein subunit beta 1
+hsa:9022 CLIC3; chloride intracellular channel 3
+hsa:63924 CIDEC, CIDE-3, CIDE3, FPLD5, FSP27; cell death inducing DFFA like effector c
+hsa:2525 FUT3, CD174, FT3B, FucT-III, LE, Les; fucosyltransferase 3 (Lewis blood group)
+hsa:6565 SLC15A2, PEPT2; solute carrier family 15 member 2
+hsa:8503 PIK3R3, p55, p55-GAMMA, p55PIK; phosphoinositide-3-kinase regulatory subunit 3
+hsa:2583 B4GALNT1, GALGT, GALNACT, GalNAc-T, SPG26; beta-1,4-N-acetyl-galactosaminyltransferase 1
+hsa:158219 TTC39B, C9orf52; tetratricopeptide repeat domain 39B
+hsa:2523 FUT1, H, HH, HSC; fucosyltransferase 1 (H blood group)
+hsa:3955 LFNG, SCDO3; LFNG O-fucosylpeptide 3-beta-N-acetylglucosaminyltransferase
+hsa:10106 CTDSP2, OS4, PSR2, SCP2; CTD small phosphatase 2
+hsa:260436 FDCSP, C4orf7, FDC-SP; follicular dendritic cell secreted protein
+hsa:50650 ARHGEF3, GEF3, STA3, XPLN; Rho guanine nucleotide exchange factor 3
+hsa:84109 QRFPR, AQ27, GPR103, SP9155; pyroglutamylated RFamide peptide receptor
+hsa:2767 GNA11, FBH, FBH2, FHH2, GNA-11, HG1K, HHC2, HYPOC2; G protein subunit alpha 11
+hsa:349565 NMNAT3, FKSG76, PNAT-3, PNAT3; nicotinamide nucleotide adenylyltransferase 3
+hsa:9514 GAL3ST1, CST; galactose-3-O-sulfotransferase 1
+hsa:146850 PIK3R6, C17orf38, HsT41028, p84_PIKAP, p87(PIKAP), p87PIKAP; phosphoinositide-3-kinase regulatory subunit 6
+hsa:2787 GNG5; G protein subunit gamma 5
+hsa:1149 CIDEA, CIDE-A; cell death inducing DFFA like effector a
+hsa:2618 GART, AIRS, GARS, GARTF, PAIS, PGFT, PRGS; phosphoribosylglycinamide formyltransferase, phosphoribosylglycinamide synthetase, phosphoribosylaminoimidazole synthetase
+hsa:6557 SLC12A1, BSC, BSC-1, BSC1, CCC2, NKCC2; solute carrier family 12 member 1
+hsa:1184 CLCN5, CLC5, CLCK2, ClC-5, DENT1, DENTS, NPHL1, NPHL2, XLRH, XRN, hCIC-K2; chloride voltage-gated channel 5
+hsa:7410 VAV2, VAV-2; vav guanine nucleotide exchange factor 2
+hsa:25797 QPCT, GCT, QC, sQC; glutaminyl-peptide cyclotransferase
+hsa:10135 NAMPT, 1110035O14Rik, PBEF, PBEF1, VF, VISFATIN; nicotinamide phosphoribosyltransferase
+hsa:51052 PRLH, PRH, PRRP; prolactin releasing hormone
+hsa:51083 GAL, ETL8, GAL-GMAP, GALN, GLNN, GMAP; galanin and GMAP prepropeptide
+hsa:6635 SNRPE, HYPT11, SME, Sm-E, snRNP-E; small nuclear ribonucleoprotein polypeptide E
+hsa:10399 RACK1, GNB2L1, Gnb2-rs1, H12.3, HLC-7, PIG21; receptor for activated C kinase 1
+hsa:9709 HERPUD1, HERP, Mif1, SUP; homocysteine inducible ER protein with ubiquitin like domain 1
+hsa:9826 ARHGEF11, GTRAP48, PDZ-RHOGEF; Rho guanine nucleotide exchange factor 11
+hsa:54834 GDAP2, MACROD3, SCAR27; ganglioside induced differentiation associated protein 2
+hsa:27327 TNRC6A, CAGH26, FAME6, GW1, GW182, TNRC6; trinucleotide repeat containing adaptor 6A
+hsa:1186 CLCN7, CLC-7, CLC7, HOD, OPTA2, OPTB4, PPP1R63; chloride voltage-gated channel 7
+hsa:79603 CERS4, LASS4, Trh1; ceramide synthase 4
+hsa:91748 MIDEAS, C14orf117, C14orf43, ELMSAN1, LSR68, c14_5541; mitotic deacetylase associated SANT domain protein
+hsa:55068 ENOX1, CNOX, PIG38, bA64J21.1, cCNOX; ecto-NOX disulfide-thiol exchanger 1
+hsa:100271715 ARHGEF33; Rho guanine nucleotide exchange factor 33
+hsa:348980 HCN1, BCNG-1, BCNG1, DEE24, EIEE24, GEFSP10, HAC-2; hyperpolarization activated cyclic nucleotide gated potassium channel 1
+hsa:145567 TTC7B, TTC7L1, c14_5685; tetratricopeptide repeat domain 7B
+hsa:92715 DPH7, C9orf112, RRT2, WDR85; diphthamide biosynthesis 7
+hsa:119559 SFXN4, BCRM1, COXPD18, SLC56A4; sideroflexin 4
+hsa:10021 HCN4, BRGDA8, EIG18, SSS2; hyperpolarization activated cyclic nucleotide gated potassium channel 4
+hsa:55768 NGLY1, CDDG, CDG1V, PNG-1, PNG1, PNGase; N-glycanase 1
+hsa:140870 WFDC6, C20orf171, HEL-S-295, WAP6, dJ461P17.11; WAP four-disulfide core domain 6
+hsa:10681 GNB5, GB5, HG2E, IDDCA, LADCI, gbeta5; G protein subunit beta 5
+hsa:6487 ST3GAL3, DEE15, EIEE15, MRT12, SIAT6, ST3GALII, ST3Gal_III, ST3GalIII, ST3N; ST3 beta-galactoside alpha-2,3-sialyltransferase 3
+hsa:343066 AADACL4; arylacetamide deacetylase like 4
+hsa:2776 GNAQ, CMAL, CMC1, G-ALPHA-q, GAQ, SWS; G protein subunit alpha q
+hsa:4860 PNP, NP, PRO1837, PUNP; purine nucleoside phosphorylase
+hsa:54921 CHTF8, CTF8, DERPC; chromosome transmission fidelity factor 8
+hsa:4121 MAN1A1, HUMM3, HUMM9, MAN9; mannosidase alpha class 1A member 1
+hsa:5170 PDPK1, PDK1, PDPK2, PDPK2P, PRO0461; 3-phosphoinositide dependent protein kinase 1
+hsa:79912 PYROXD1, MFM8; pyridine nucleotide-disulphide oxidoreductase domain 1
+hsa:94235 GNG8, HG3E; G protein subunit gamma 8
+hsa:5136 PDE1A, CAM-PDE_1A, CAM-PDE-1A, HCAM-1, HCAM1, HSPDE1A; phosphodiesterase 1A
+hsa:5863 RGL2, HKE1.5, KE1.5, RAB2L; ral guanine nucleotide dissociation stimulator like 2
+hsa:9153 SLC28A2, CNT2, HCNT2, HsT17153, SPNT1; solute carrier family 28 member 2
+hsa:347148 QRFP, 26RFa, P518; pyroglutamylated RFamide peptide
+hsa:23508 TTC9, TTC9A; tetratricopeptide repeat domain 9
+hsa:10591 DNPH1, C6orf108, RCL, dJ330M21.3; 2'-deoxynucleoside 5'-phosphate N-hydrolase 1
+hsa:222950 NYAP1, C7orf51, KIAA1486L; neuronal tyrosine phosphorylated phosphoinositide-3-kinase adaptor 1
+hsa:164237 WFDC13, C20orf138, WAP13, dJ601O1.3; WAP four-disulfide core domain 13
+hsa:2053 EPHX2, ABHD20, CEH, SEH; epoxide hydrolase 2
+hsa:5137 PDE1C, DFNA74, Hcam3, cam-PDE_1C, hCam-3; phosphodiesterase 1C
+hsa:2052 EPHX1, EPHX, EPOX, HYL1, MEH; epoxide hydrolase 1
+hsa:128 ADH5, ADH-3, ADHX, AMEDS, BMFS7, FALDH, FDH, GSH-FDH, GSNOR, HEL-S-60p; alcohol dehydrogenase 5 (class III), chi polypeptide
+hsa:6649 SOD3, EC-SOD; superoxide dismutase 3
+hsa:23038 WDTC1, ADP, DCAF9; WD and tetratricopeptide repeats 1
+hsa:6560 SLC12A4, CTC-479C5.17, KCC1, hKCC1; solute carrier family 12 member 4
+hsa:5552 SRGN, PPG, PRG, PRG1; serglycin
+hsa:28962 OSTM1, GIPN, GL, HSPC019, OPTB5; osteoclastogenesis associated transmembrane protein 1
+hsa:689 BTF3, BETA-NAC, BTF3a, BTF3b, NACB; basic transcription factor 3
+hsa:51046 ST8SIA3, SIAT8C, ST8SiaIII; ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase 3
+hsa:338596 ST8SIA6, SIA8F, SIAT8-F, SIAT8F, ST8SIA-VI, ST8SiaVI; ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase 6
+hsa:94081 SFXN1, SLC56A1, TCC; sideroflexin 1
+hsa:59345 GNB4, CMTD1F, HG2B; G protein subunit beta 4
+hsa:10551 AGR2, AG-2, AG2, GOB-4, HAG-2, HEL-S-116, HPC8, PDIA17, RIFTD, XAG-2; anterior gradient 2, protein disulphide isomerase family member
+hsa:51162 EGFL7, NEU1, VE-STATIN, ZNEU1; EGF like domain multiple 7
+hsa:55315 SLC29A3, ENT3, HCLAP, HJCD, PHID; solute carrier family 29 member 3
+hsa:58513 EPS15L1, EPS15R; epidermal growth factor receptor pathway substrate 15 like 1
+hsa:51260 PBDC1, CXorf26; polysaccharide biosynthesis domain containing 1
+hsa:346562 GNAT3, GDCA, HG1E; G protein subunit alpha transducin 3
+hsa:25939 SAMHD1, CHBL2, DCIP, HDDC1, MOP-5, SBBI88, hSAMHD1; SAM and HD domain containing deoxynucleoside triphosphate triphosphohydrolase 1
+hsa:9649 RALGPS1, RALGEF2, RALGPS1A; Ral GEF with PH domain and SH3 binding motif 1
+hsa:23112 TNRC6B, GDSBA; trinucleotide repeat containing adaptor 6B
+hsa:22996 TTC39A, C1orf34, DEME-6; tetratricopeptide repeat domain 39A
+hsa:90199 WFDC8, C20orf170, HEL-S-292, WAP8, dJ461P17.1; WAP four-disulfide core domain 8
+hsa:164118 TTC24; tetratricopeptide repeat domain 24
+hsa:11284 PNKP, AOA4, CMT2B2, EIEE10, MCSZ, PNK; polynucleotide kinase 3'-phosphatase
+hsa:64927 TTC23, HCC-8; tetratricopeptide repeat domain 23
+hsa:253827 MSRB3, DFNB74; methionine sulfoxide reductase B3
+hsa:2936 GSR, GR, GSRD, HEL-75, HEL-S-122m; glutathione-disulfide reductase
+hsa:26100 WIPI2, ATG18B, Atg21, CGI-50, IDDSSA, WIPI-2; WD repeat domain, phosphoinositide interacting 2
+hsa:54714 CNGB3, ACHM1, ACHM3, RMCH; cyclic nucleotide gated channel subunit beta 3
+hsa:124900163 chloride intracellular channel protein 6-like
+hsa:5900 RALGDS, RGDS, RGF, RalGEF; ral guanine nucleotide dissociation stimulator
+hsa:222962 SLC29A4, ENT4, PMAT; solute carrier family 29 member 4
+hsa:84904 ARHGEF39, C9orf100; Rho guanine nucleotide exchange factor 39
+hsa:6619 SNAPC3, PTFbeta, SNAP50; small nuclear RNA activating complex polypeptide 3
+hsa:2528 FUT6, FCT3A, FT1A, Fuc-TVI, FucT-VI; fucosyltransferase 6
+hsa:10128 LRPPRC, CLONE-23970, GP130, LRP130, LSFC, MC4DN5; leucine rich pentatricopeptide repeat containing
+hsa:54516 MTRF1L, HMRF1L, MRF1L, mtRF1a; mitochondrial translation release factor 1 like
+hsa:6628 SNRPB, CCMS, COD, SNRPB1, Sm-B/B', SmB/B', SmB/SmB', snRNP-B; small nuclear ribonucleoprotein polypeptides B and B1
+hsa:51611 DPH5, AD-018, CGI-30, HSPC143, NEDSFF, NPD015; diphthamide biosynthesis 5
+hsa:956 ENTPD3, CD39L3, HB6, NTPDase-3; ectonucleoside triphosphate diphosphohydrolase 3
+hsa:120526 DNAJC24, DPH4, JJJ3, ZCSL3; DnaJ heat shock protein family (Hsp40) member C24
+hsa:9635 CLCA2, CACC, CACC3, CLCRG2, CaCC-3; chloride channel accessory 2
+hsa:64374 SIL1, BAP, MSS, ULG5; SIL1 nucleotide exchange factor
+hsa:820 CAMP, CAP-18, CAP18, CRAMP, FALL-39, FALL39, HSD26, LL37; cathelicidin antimicrobial peptide
+hsa:1801 DPH1, DEDSSH, DPH2L, DPH2L1, OVCA1; diphthamide biosynthesis 1
+hsa:155465 AGR3, AG-3, AG3, BCMP11, HAG3, PDIA18, hAG-3; anterior gradient 3, protein disulphide isomerase family member
+hsa:124902616 ectonucleotide pyrophosphatase/phosphodiesterase family member 7-like
+hsa:58503 OPRPN, BPLP, PRL1, PROL1, opiorphin; opiorphin prepropeptide
+hsa:79001 VKORC1, EDTP308, MST134, MST576, VKCFD2, VKOR; vitamin K epoxide reductase complex subunit 1
+hsa:2923 PDIA3, ER60, ERp57, ERp60, ERp61, GRP57, GRP58, HEL-S-269, HEL-S-93n, HsT17083, P58, PI-PLC; protein disulfide isomerase family A member 3
+hsa:204219 CERS3, ARCI9, LASS3; ceramide synthase 3
+hsa:26297 SERGEF, DELGEF, Gnefr; secretion regulating guanine nucleotide exchange factor
+hsa:3543 IGLL1, 14.1, AGM2, CD179b, IGL1, IGL5, IGLJ14.1, IGLL, IGO, IGVPB, VPREB2; immunoglobulin lambda like polypeptide 1
+hsa:4832 NME3, DR-nm23, NDPK-C, NDPKC, NM23-H3, NM23H3, c371H6.2; NME/NM23 nucleoside diphosphate kinase 3
+hsa:121665 SPPL3, IMP2, MDHV1887, PRO4332, PSH1, PSL4; signal peptide peptidase like 3
+hsa:4835 NQO2, DHQV, DIA6, NMOR2, QR2; N-ribosyldihydronicotinamide:quinone reductase 2
+hsa:63917 GALNT11, GALNAC-T11, GALNACT11; polypeptide N-acetylgalactosaminyltransferase 11
+hsa:57089 ENTPD7, LALP1; ectonucleoside triphosphate diphosphohydrolase 7
+hsa:124904333 octapeptide-repeat protein T2-like
+hsa:160622 TAMALIN, GRASP; trafficking regulator and scaffold protein tamalin
+hsa:6337 SCNN1A, BESC2, ENaCa, ENaCalpha, LIDLS3, PHA1B1, SCNEA, SCNN1; sodium channel epithelial 1 subunit alpha
+hsa:2589 GALNT1, GALNAC-T1; polypeptide N-acetylgalactosaminyltransferase 1
+hsa:7357 UGCG, GCS, GLCT1; UDP-glucose ceramide glucosyltransferase
+hsa:8620 NPFF, FMRFAL; neuropeptide FF-amide peptide precursor
+hsa:3060 HCRT, NRCLP1, OX, PPOX; hypocretin neuropeptide precursor
+hsa:100528030 POC1B-GALNT4, GALNT4, GalNAc-T4; POC1B-GALNT4 readthrough
+hsa:11169 WDHD1, AND-1, AND1, CHTF4, CTF4; WD repeat and HMG-box DNA binding protein 1
+hsa:79152 FA2H, FAAH, FAH1, FAXDC1, SCS7, SPG35; fatty acid 2-hydroxylase
+hsa:8874 ARHGEF7, BETA-PIX, COOL-1, COOL1, Nbla10314, P50, P50BP, P85, P85COOL1, P85SPR, PAK3, PIXB; Rho guanine nucleotide exchange factor 7
+hsa:55062 WIPI1, ATG18, ATG18A, WIPI49; WD repeat domain, phosphoinositide interacting 1
+hsa:50614 GALNT9, GALNAC-T9, GALNACT9; polypeptide N-acetylgalactosaminyltransferase 9
+hsa:50649 ARHGEF4, ASEF, ASEF1, GEF4, SMIM39, STM6; Rho guanine nucleotide exchange factor 4
+hsa:152002 XXYLT1, C3orf21; xyloside xylosyltransferase 1
+hsa:9990 SLC12A6, ACCPN, CMT2II, KCC3, KCC3A, KCC3B; solute carrier family 12 member 6
+hsa:5168 ENPP2, ATX, ATX-X, AUTOTAXIN, LysoPLD, NPP2, PD-IALPHA, PDNP2; ectonucleotide pyrophosphatase/phosphodiesterase 2
+hsa:3652 IPP, KLHL27; intracisternal A particle-promoted polypeptide
+hsa:4889 NPY5R, NPY5-R, NPYR5, NPYY5-R; neuropeptide Y receptor Y5
+hsa:55103 RALGPS2, dJ595C2.1; Ral GEF with PH domain and SH3 binding motif 2
+hsa:64409 GALNT17, GALNACT17, GALNT16, GALNT20, GALNTL3, GalNAc-T17, GalNAc-T19, GalNAc-T5L, WBSCR17; polypeptide N-acetylgalactosaminyltransferase 17
+hsa:1583 CYP11A1, CYP11A, CYPXIA1, P450SCC; cytochrome P450 family 11 subfamily A member 1
+hsa:1629 DBT, BCATE2, BCKAD-E2, BCKADE2, BCKDH-E2, BCOADC-E2, E2, E2B; dihydrolipoamide branched chain transacylase E2
+hsa:113791 PIK3IP1, HGFL, TrIP, hHGFL(S); phosphoinositide-3-kinase interacting protein 1
+hsa:4744 NEFH, CMT2CC, NFH; neurofilament heavy chain
+hsa:25974 MMACHC, cblC; metabolism of cobalamin associated C
+hsa:1954 MEGF8, C19orf49, CRPT2, EGFL4, SBP1; multiple EGF like domains 8
+hsa:4852 NPY, PYY4; neuropeptide Y
+hsa:84267 QNG1, C9orf64; Q-nucleotide N-glycosylase 1
+hsa:147407 SLC25A52, MCART2; solute carrier family 25 member 52
+hsa:124901373 guanine nucleotide exchange factor subunit RIC1-like
+hsa:79574 EPS8L3, EPS8R3, HYPT5; EPS8 like 3
+hsa:30815 ST6GALNAC6, SIAT7-F, SIAT7F, ST6GALNACVI; ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase 6
+hsa:1188 CLCNKB, CLCKB, ClC-K2, ClC-Kb; chloride voltage-gated channel Kb
+hsa:83447 SLC25A31, AAC4, ANT_4, ANT4, SFEC35kDa; solute carrier family 25 member 31
+hsa:2771 GNAI2, GIP, GNAI2B, HG1C, H_LUCA15.1, H_LUCA16.1; G protein subunit alpha i2
+hsa:1182 CLCN3, CLC3, ClC-3, NEDHYBA, NEDSBA; chloride voltage-gated channel 3
+hsa:80772 CPTP, GLTPD1; ceramide-1-phosphate transfer protein
+hsa:1955 MEGF9, EGFL5; multiple EGF like domains 9
+hsa:55037 PTCD3, COXPD51, MRP-S39; pentatricopeptide repeat domain 3
+hsa:150737 IFT70B, IFT70, TTC30B, fleer; intraflagellar transport 70B
+hsa:79594 MUL1, C1orf166, GIDE, MAPL, MULAN, RNF218; mitochondrial E3 ubiquitin protein ligase 1
+hsa:1180 CLCN1, CLC1; chloride voltage-gated channel 1
+hsa:100423062 IGLL5, IGL, IGLV, VL-MAR; immunoglobulin lambda like polypeptide 5
+hsa:81855 SFXN3, BA108L7.2, SFX3, SLC56A3; sideroflexin 3
+hsa:29906 ST8SIA5, SIAT8-E, SIAT8E, ST8SiaV; ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase 5
+hsa:4886 NPY1R, NPY1-R, NPYR; neuropeptide Y receptor Y1
+hsa:57679 ALS2, ALS2CR6, ALSJ, IAHSP, PLSJ; alsin Rho guanine nucleotide exchange factor ALS2
+hsa:473 RERE, ARG, ARP, ATN1L, DNB1, NEDBEH; arginine-glutamic acid dipeptide repeats
+hsa:57452 GALNT16, GALNACT16, GALNTL1, GalNAc-T16; polypeptide N-acetylgalactosaminyltransferase 16
+hsa:26290 GALNT8, GALNAC-T8; polypeptide N-acetylgalactosaminyltransferase 8
+hsa:138050 HGSNAT, HGNAT, MPS3C, RP73, TMEM76; heparan-alpha-glucosaminide N-acetyltransferase
+hsa:2358 FPR2, ALX, ALXR, FMLP-R-II, FMLPX, FPR2A, FPRH1, FPRH2, FPRL1, HM63, LXA4R; formyl peptide receptor 2
+hsa:117248 GALNT15, GALNACT15, GALNT13, GALNT7, GALNTL2, PIH5, pp-GalNAc-T15; polypeptide N-acetylgalactosaminyltransferase 15
+hsa:259240 WFDC9, WAP9, dJ688G8.2; WAP four-disulfide core domain 9
+hsa:126767 AADACL3; arylacetamide deacetylase like 3
+hsa:22908 SACM1L, SAC1; SAC1 like phosphatidylinositide phosphatase
+hsa:2770 GNAI1, Gi, HG1B, NEDHISB; G protein subunit alpha i1
+hsa:27231 NMRK2, ITGB1BP3, MIBP, NRK2; nicotinamide riboside kinase 2
+hsa:55160 ARHGEF10L, GrinchGEF; Rho guanine nucleotide exchange factor 10 like
+hsa:327 APEH, AARE, ACPH, APH, D3F15S2, D3S48E, DNF15S2, OPH; acylaminoacyl-peptide hydrolase
+hsa:55761 TTC17; tetratricopeptide repeat domain 17
+hsa:51195 RAPGEFL1, Link-GEFII; Rap guanine nucleotide exchange factor like 1
+hsa:2326 FMO1; flavin containing dimethylaniline monoxygenase 1
+hsa:6647 SOD1, ALS, ALS1, HEL-S-44, IPOA, SOD, STAHP, hSod1, homodimer; superoxide dismutase 1
+hsa:124905949 nascent polypeptide-associated complex subunit alpha, muscle-specific form-like
+hsa:1650 DDOST, AGER1, CDG1R, GATD6, OKSWcl45, OST, OST48, WBP1; dolichyl-diphosphooligosaccharide--protein glycosyltransferase non-catalytic subunit
+hsa:23155 CLCC1, MCLC, RP32; chloride channel CLIC like 1
+hsa:5742 PTGS1, COX1, COX3, PCOX1, PES-1, PGG/HS, PGHS-1, PGHS1, PHS1, PTGHS; prostaglandin-endoperoxide synthase 1
+hsa:55248 PACC1, ASOR, C1orf75, PAC, PAORAC, TMEM206, hPAC, hTMEM206; proton activated chloride channel 1
+hsa:125 ADH1B, ADH2, HEL-S-117; alcohol dehydrogenase 1B (class I), beta polypeptide
+hsa:10302 SNAPC5, SNAP19; small nuclear RNA activating complex polypeptide 5
+hsa:7267 TTC3, DCRR1, RNF105, TPRDIII; tetratricopeptide repeat domain 3
+hsa:93492 TPTE2, TPIP; transmembrane phosphoinositide 3-phosphatase and tensin homolog 2
+hsa:987 LRBA, BGL, CDC4L, CVID8, LAB300, LBA; LPS responsive beige-like anchor protein
+hsa:55622 TTC27; tetratricopeptide repeat domain 27
+hsa:80308 FLAD1, FAD1, FADS, LSMFLAD, PP591; flavin adenine dinucleotide synthetase 1
+hsa:2785 GNG3, HG3D; G protein subunit gamma 3
+hsa:7841 MOGS, CDG2B, CWH41, DER7, GCS1; mannosyl-oligosaccharide glucosidase
+hsa:84629 TNRC18, CAGL79, TNRC18A; trinucleotide repeat containing 18
+hsa:9881 TRANK1, LBA1; tetratricopeptide repeat and ankyrin repeat containing 1
+hsa:285381 DPH3, DELGIP, DELGIP1, DESR1, DPH3A, KTI11, ZCSL2; diphthamide biosynthesis 3
+hsa:10392 NOD1, CARD4, CLR7.1, NLRC1; nucleotide binding oligomerization domain containing 1
+hsa:2793 GNGT2, G-GAMMA-8, G-GAMMA-C, GNG9, GNGT8, HG3I; G protein subunit gamma transducin 2
+hsa:6480 ST6GAL1, CDw75, SIAT1, ST6GalI, ST6N; ST6 beta-galactoside alpha-2,6-sialyltransferase 1
+hsa:6482 ST3GAL1, Gal-NAc6S, SIAT4A, SIATFL, ST3GalA, ST3GalA.1, ST3GalIA, ST3GalIA,1, ST3O; ST3 beta-galactoside alpha-2,3-sialyltransferase 1
+hsa:3437 IFIT3, CIG-49, GARG-49, IFI60, IFIT4, IRG2, ISG60, P60, RIG-G, cig41; interferon induced protein with tetratricopeptide repeats 3
+hsa:1179 CLCA1, CACC, CACC1, CLCRG1, CaCC-1, GOB5, hCLCA1, hCaCC-1; chloride channel accessory 1
+hsa:10723 SLC12A7, KCC4; solute carrier family 12 member 7
+hsa:4883 NPR3, ANP-C, ANPR-C, ANPRC, BOMOS, C5orf23, GUCY2B, NPR-C, NPRC; natriuretic peptide receptor 3
+hsa:30849 PIK3R4, VPS15, p150; phosphoinositide-3-kinase regulatory subunit 4
+hsa:56928 SPPL2B, IMP-4, IMP4, PSH4, PSL1; signal peptide peptidase like 2B
+hsa:54549 SDK2; sidekick cell adhesion molecule 2
+hsa:285848 PNPLA1, ARCI10, dJ50J22.1; patatin like phospholipase domain containing 1
+hsa:7204 TRIO, ARHGEF23, MEBAS, MRD44, MRD63, tgat; trio Rho guanine nucleotide exchange factor
+hsa:6340 SCNN1G, BESC3, ENaCg, ENaCgamma, LDLS2, PHA1, PHA1B3, SCNEG; sodium channel epithelial 1 subunit gamma
+hsa:2059 EPS8, DFNB102; epidermal growth factor receptor pathway substrate 8
+hsa:8706 B3GALNT1, B3GALANT1, B3GALT3, GLCT3, GLOB, Gb4Cer, P1, beta3Gal-T3, galT3; beta-1,3-N-acetylgalactosaminyltransferase 1 (globoside blood group)
+hsa:9329 GTF3C4, KAT12, TF3C-delta, TFIII90, TFIIIC290, TFIIIC90, TFIIICDELTA; general transcription factor IIIC subunit 4
+hsa:203228 C9orf72, ALSFTD, DENND9, DENNL72, FTDALS, FTDALS1; C9orf72-SMCR8 complex subunit
+hsa:64283 ARHGEF28, RGNEF, RIP2, p190RHOGEF; Rho guanine nucleotide exchange factor 28
+hsa:953 ENTPD1, ATPDase, CD39, NTPDase-1, SPG64; ectonucleoside triphosphate diphosphohydrolase 1
+hsa:114335 CGB1; chorionic gonadotropin subunit beta 1
+hsa:6564 SLC15A1, HPECT1, HPEPT1, PEPT1; solute carrier family 15 member 1
+hsa:9693 RAPGEF2, CNrasGEF, NRAPGEP, PDZ-GEF1, PDZGEF1, RA-GEF, RA-GEF-1, RAGEF, Rap-GEP, nRap_GEP; Rap guanine nucleotide exchange factor 2
+hsa:83894 TTC29, NYD-SP14, SPGF42, TBPP2A; tetratricopeptide repeat domain 29
+hsa:1663 DDX11, CHL1, CHLR1, KRG2, WABS; DEAD/H-box helicase 11
+hsa:957 ENTPD5, CD39L4, NTPDase-5, PCPH; ectonucleoside triphosphate diphosphohydrolase 5 (inactive)
+hsa:6631 SNRPC, U1C, Yhc1; small nuclear ribonucleoprotein polypeptide C
+hsa:51608 GET4, C7orf20, CDG2Y, CEE, CGI-20, TRC35; guided entry of tail-anchored proteins factor 4
+hsa:13 AADAC, CES5A1, DAC; arylacetamide deacetylase
+hsa:8128 ST8SIA2, HsT19690, SIAT8-B, SIAT8B, ST8SIA-II, ST8SiaII, STX; ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase 2
+hsa:85461 TANC1, ROLSB, TANC; tetratricopeptide repeat, ankyrin repeat and coiled-coil containing 1
+hsa:1259 CNGA1, CNCG, CNCG1, CNG-1, CNG1, RCNC1, RCNCa, RCNCalpha, RP49; cyclic nucleotide gated channel subunit alpha 1
+hsa:8623 ASMTL, ASMTLX, ASMTLY, ASTML; acetylserotonin O-methyltransferase like
+hsa:1267 CNP, CNP1, HLD20; 2',3'-cyclic nucleotide 3' phosphodiesterase
+hsa:94115 CGB8; chorionic gonadotropin subunit beta 8
+hsa:78997 GDAP1L1, dJ881L22.1, dJ995J12.1.1; ganglioside induced differentiation associated protein 1 like 1
+hsa:6627 SNRPA1, Lea1, U2A'; small nuclear ribonucleoprotein polypeptide A'
+hsa:23275 POFUT2, C21orf80, FUT13; protein O-fucosyltransferase 2
+hsa:91869 RFT1, CDG1N; RFT1 homolog
+hsa:6339 SCNN1D, ENaCd, ENaCdelta, SCNED, dNaCh; sodium channel epithelial 1 subunit delta
+hsa:84561 SLC12A8, CCC9; solute carrier family 12 member 8
+hsa:63922 CHTF18, C16orf41, C321D2.2, C321D2.3, C321D2.4, CHL12, Ctf18, RUVBL; chromosome transmission fidelity factor 18
+hsa:4547 MTTP, ABL, MTP; microsomal triglyceride transfer protein
+hsa:7268 TTC4, CNS1; tetratricopeptide repeat domain 4
+hsa:9583 ENTPD4, LALP70, LAP70, LYSAL1, NTPDase-4, UDPase; ectonucleoside triphosphate diphosphohydrolase 4
+hsa:8693 GALNT4, GALNAC-T4, GALNACT4; polypeptide N-acetylgalactosaminyltransferase 4
+hsa:7404 UTY, KDM6AL, KDM6C, UTY1; ubiquitously transcribed tetratricopeptide repeat containing, Y-linked
+hsa:140775 SMCR8, DENND8A; SMCR8-C9orf72 complex subunit
+hsa:266747 RGL4, Rgr; ral guanine nucleotide dissociation stimulator like 4
+hsa:9538 EI24, EPG4, PIG8, TP53I8; EI24 autophagy associated transmembrane protein
+hsa:1743 DLST, DLTS, KGD2, PGL7; dihydrolipoamide S-succinyltransferase
+hsa:11343 MGLL, HU-K5, HUK5, MAGL, MGL; monoglyceride lipase
+hsa:10905 MAN1A2, MAN1B; mannosidase alpha class 1A member 2
+hsa:374378 GALNT18, GALNACT18, GALNT15, GALNTL4, GalNAc-T15, GalNAc-T18; polypeptide N-acetylgalactosaminyltransferase 18
+hsa:22861 NLRP1, AIADK, CARD7, CIDED, CLR17.1, DEFCAP, DEFCAP-L/S, JRRP, MSPC, NAC, NALP1, PP1044, SLEV1, VAMAS1; NLR family pyrin domain containing 1
+hsa:654364 NME1-NME2, NM23-LV, NMELV; NME1-NME2 readthrough
+hsa:51734 MSRB1, HSPC270, SELENOR, SELENOX, SELR, SELX, SEPX1, SepR; methionine sulfoxide reductase B1
+hsa:2327 FMO2, FMO1B1; flavin containing dimethylaniline monoxygenase 2
+hsa:79810 PTCD2; pentatricopeptide repeat domain 2
+hsa:25975 EGFL6, MAEG, W80; EGF like domain multiple 6
+hsa:91012 CERS5, LASS5, Trh4; ceramide synthase 5
+hsa:23370 ARHGEF18, P114-RhoGEF, RP78, SA-RhoGEF, p114RhoGEF; Rho/Rac guanine nucleotide exchange factor 18
+hsa:23101 MCF2L2, ARHGEF22; MCF.2 cell line derived transforming sequence-like 2
+hsa:27141 CIDEB; cell death inducing DFFA like effector b
+hsa:255809 C19orf38, HIDE1; chromosome 19 open reading frame 38
+hsa:1207 CLNS1A, CLCI, CLNS1B, ICln; chloride nucleotide-sensitive channel 1A
+hsa:2790 GNG10; G protein subunit gamma 10
+hsa:9459 ARHGEF6, COOL2, Cool-2, MRX46, PIXA, alpha-PIX, alphaPIX; Rac/Cdc42 guanine nucleotide exchange factor 6
+hsa:10564 ARFGEF2, BIG2, PVNH2, dJ1164I10.1; ADP ribosylation factor guanine nucleotide exchange factor 2
+hsa:5697 PYY, PYY-I, PYY1; peptide YY
+hsa:2171 FABP5, E-FABP, EFABP, KFABP, PA-FABP, PAFABP; fatty acid binding protein 5
+hsa:5923 RASGRF1, CDC25, CDC25L, GNRP, GRF1, GRF55, H-GRF55, PP13187, ras-GRF1; Ras protein specific guanine nucleotide releasing factor 1
+hsa:23708 GSPT2, ERF3B, GST2; G1 to S phase transition 2
+hsa:4882 NPR2, AMD1, AMDM, ANPRB, ANPb, ECDM, GC-B, GCB, GUC2B, GUCY2B, NPRB, NPRBi, SNSK; natriuretic peptide receptor 2
+hsa:124905945 signal peptide, CUB and EGF-like domain-containing protein 3
+hsa:3433 IFIT2, G10P2, GARG-39, IFI-54, IFI-54K, IFI54, IFIT-2, ISG-54, ISG-54_K, ISG-54K, ISG54, P54, cig42; interferon induced protein with tetratricopeptide repeats 2
+hsa:58472 SQOR, CGI-44, PRO1975, SQR, SQRDL; sulfide quinone oxidoreductase
+hsa:3434 IFIT1, C56, G10P1, IFI-56, IFI-56K, IFI56, IFIT-1, IFNAI1, ISG56, P56, RNM561; interferon induced protein with tetratricopeptide repeats 1
+hsa:84681 HINT2, HIT-17; histidine triad nucleotide binding protein 2
+hsa:79573 TTC13; tetratricopeptide repeat domain 13
+hsa:154807 VKORC1L1; vitamin K epoxide reductase complex subunit 1 like 1
+hsa:796 CALCA, CALC1, CGRP, CGRP-I, CGRP-alpha, CGRP1, CT, KC, PCT; calcitonin related polypeptide alpha
+hsa:4666 NACA, HSD48, NAC-alpha, NACA1, skNAC; nascent polypeptide associated complex subunit alpha
+hsa:64078 SLC28A3, CNT3; solute carrier family 28 member 3
+hsa:5877 RABIF, MSS4, RASGFR3, RASGRF3; RAB interacting factor
+hsa:79628 SH3TC2, CMT4C, MNMN; SH3 domain and tetratricopeptide repeats 2
+hsa:6528 SLC5A5, NIS, TDH1; solute carrier family 5 member 5
+hsa:259239 WFDC11, WAP11; WAP four-disulfide core domain 11
+hsa:2925 GRPR, BB2, BB2R, BRS2; gastrin releasing peptide receptor
+hsa:797 CALCB, CALC2, CGRP-II, CGRP2; calcitonin related polypeptide beta
+hsa:5743 PTGS2, COX-2, COX2, GRIPGHS, PGG/HS, PGHS-2, PHS-2, hCox-2; prostaglandin-endoperoxide synthase 2
+hsa:1737 DLAT, DLTA, E2, PBC, PDC-E2, PDCE2; dihydrolipoamide S-acetyltransferase
+hsa:54102 CLIC6, CLIC1L; chloride intracellular channel 6
+hsa:4843 NOS2, HEP-NOS, INOS, NOS, NOS2A; nitric oxide synthase 2
+hsa:23331 TTC28, TPRBK; tetratricopeptide repeat domain 28
+hsa:4168 MCF2, ARHGEF21, DBL; MCF.2 cell line derived transforming sequence
+hsa:57134 MAN1C1, HMIC, MAN1A3, MAN1C, pp6318; mannosidase alpha class 1C member 1
+hsa:115557 ARHGEF25, GEFT, p63RhoGEF; Rho guanine nucleotide exchange factor 25
+hsa:2778 GNAS, AHO, C20orf45, GNAS1, GPSA, GSA, GSP, NESP, PITA3, POH, SCG6, SgVI; GNAS complex locus
+hsa:54902 TTC19, 2010204O13Rik, MC3DN2; tetratricopeptide repeat domain 19
+hsa:2527 FUT5, FUC-TV; fucosyltransferase 5
+hsa:4833 NME4, NDPK-D, NM23H4, nm23-H4; NME/NM23 nucleoside diphosphate kinase 4
+hsa:64802 NMNAT1, LCA9, NMNAT, PNAT1, SHILCA; nicotinamide nucleotide adenylyltransferase 1
+hsa:3703 STT3A, CDG1WAD, CDG1WAR, ITM1, STT3-A, TMC; STT3 oligosaccharyltransferase complex catalytic subunit A
+hsa:1262 CNGA4, CNCA2, CNG-4, CNG4, CNG5, CNGB2, OCNC2, OCNCBETA, OCNCb; cyclic nucleotide gated channel subunit alpha 4
+hsa:292 SLC25A5, 2F1, AAC2, ANT2, T2, T3; solute carrier family 25 member 5
+hsa:389337 ARHGEF37; Rho guanine nucleotide exchange factor 37
+hsa:1187 CLCNKA, CLCK1, ClC-K1, hClC-Ka; chloride voltage-gated channel Ka
+hsa:57690 TNRC6C; trinucleotide repeat containing adaptor 6C
+hsa:10495 ENOX2, APK1, COVA1, tNOX; ecto-NOX disulfide-thiol exchanger 2
+hsa:293 SLC25A6, AAC3, ANT, ANT_2, ANT_3, ANT3, ANT3Y; solute carrier family 25 member 6
+hsa:23179 RGL1, RGL; ral guanine nucleotide dissociation stimulator like 1
+hsa:150223 YDJC; YdjC chitooligosaccharide deacetylase homolog
+hsa:221178 SPATA13, ARHGEF29, ASEF2; spermatogenesis associated 13
+hsa:51738 GHRL, MTLRP; ghrelin and obestatin prepropeptide
+hsa:6449 SGTA, SGT, SGT1, Vpu, alphaSGT, hSGT; small glutamine rich tetratricopeptide repeat co-chaperone alpha
+hsa:11226 GALNT6, GALNAC-T6, GalNAcT6; polypeptide N-acetylgalactosaminyltransferase 6
+hsa:51809 GALNT7, GALNAC-T7, GalNAcT7; polypeptide N-acetylgalactosaminyltransferase 7
+hsa:1953 MEGF6, EGFL3; multiple EGF like domains 6
+hsa:955 ENTPD6, CD39L2, IL-6SAG, IL6ST2, NTPDase-6, dJ738P15.3; ectonucleoside triphosphate diphosphohydrolase 6
+hsa:54436 SH3TC1; SH3 domain and tetratricopeptide repeats 1
+hsa:7112 TMPO, CMD1T, LAP2, LEMD4, PRO0868, TP; thymopoietin
+hsa:8382 NME5, CILD48, NM23-H5, NM23H5, RSPH23; NME/NM23 family member 5
+hsa:133121 ENPP6, NPP6; ectonucleotide pyrophosphatase/phosphodiesterase 6
+hsa:222663 SCUBE3, CEGF3, SSFSC2; signal peptide, CUB domain and EGF like domain containing 3
+hsa:94027 CGB7, CG-beta-a, CGB6; chorionic gonadotropin subunit beta 7
+hsa:9639 ARHGEF10, GEF10, SNCV; Rho guanine nucleotide exchange factor 10
+hsa:27071 DAPP1, BAM32; dual adaptor of phosphotyrosine and 3-phosphoinositides 1
+hsa:7984 ARHGEF5, GEF5, P60, TIM, TIM1; Rho guanine nucleotide exchange factor 5
+hsa:2773 GNAI3, 87U6, ARCND1, ARCODS, HG1A; G protein subunit alpha i3
+hsa:54981 NMRK1, C9orf95, NRK1, bA235O14.2; nicotinamide riboside kinase 1
+hsa:100507436 MICA, MIC-A, PERB11.1; MHC class I polypeptide-related sequence A
+hsa:6559 SLC12A3, NCC, NCCT, TSC; solute carrier family 12 member 3
+hsa:2328 FMO3, FMOII, TMAU, dJ127D3.1; flavin containing dimethylaniline monoxygenase 3
+hsa:79809 TTC21B, ATD4, CFAP60, FAP60, FLA17, IFT139, IFT139B, JBTS11, NPHP12, Nbla10696, SRTD4, THM1; tetratricopeptide repeat domain 21B
+hsa:4881 NPR1, ANPRA, ANPa, GUC2A, GUCY2A, NPRA; natriuretic peptide receptor 1
+hsa:59084 ENPP5, NPP-5, NPP5; ectonucleotide pyrophosphatase/phosphodiesterase family member 5
+hsa:11083 DIDO1, BYE1, C20orf158, DATF-1, DATF1, DIDO2, DIDO3, DIO-1, DIO1, dJ885L7.8; death inducer-obliterator 1
+hsa:169355 IDO2, INDOL1; indoleamine 2,3-dioxygenase 2
+hsa:10437 IFI30, GILT, IFI-30, IP-30, IP30; IFI30 lysosomal thiol reductase
+hsa:3445 IFNA8, IFN-alphaB; interferon alpha 8
+hsa:10788 IQGAP2; IQ motif containing GTPase activating protein 2
+IQGAP2 IQGAP2; IQ motif containing GTPase activating protein 2
+hsa:128239 IQGAP3; IQ motif containing GTPase activating protein 3
+hsa:100534599 ISY1-RAB43, ISY1; ISY1-RAB43 readthrough
+hsa:57461 ISY1, FSAP33; ISY1 splicing factor homolog
+hsa:158358 KIAA2026
+KIAA2026 KIAA2026
+hsa:3814 KISS1, HH13, KiSS-1; KiSS-1 metastasis suppressor
+hsa:84634 KISS1R, AXOR12, CPPB1, GPR54, HH8, HOT7T175, KISS-1R; KISS1 receptor
+hsa:23008 KLHDC10, PNAS-138, slim; kelch domain containing 10
+hsa:54800 KLHL24, CMH29, DRE1, EBS6, EBSSH, KRIP6; kelch like family member 24
+hsa:388633 LDLRAD1; low density lipoprotein receptor class A domain containing 1
+hsa:143458 LDLRAD3, LRAD3; low density lipoprotein receptor class A domain containing 3
+hsa:3949 LDLR, FH, FHC, FHCL1, LDLCQ2; low density lipoprotein receptor
+hsa:401944 LDLRAD2; low density lipoprotein receptor class A domain containing 2
+hsa:7436 VLDLR, CAMRQ1, CARMQ1, CHRMQ1, VLDL-R, VLDLRCH; very low density lipoprotein receptor
+hsa:26119 LDLRAP1, ARH, ARH1, ARH2, FHCB1, FHCB2, FHCL4; low density lipoprotein receptor adaptor protein 1
+hsa:753 LDLRAD4, C18orf1; low density lipoprotein receptor class A domain containing 4
+hsa:256586 LYSMD2; LysM domain containing 2
+LYSMD2 LYSMD2; LysM domain containing 2
+hsa:266740 MAGEA2B, CT1.2, MAGE2; MAGE family member A2B
+hsa:257397 TAB3, MAP3K7IP3, NAP1; TGF-beta activated kinase 1 (MAP3K7) binding protein 3
+hsa:23118 TAB2, CHTD2, MAP3K7IP2, TAB-2; TGF-beta activated kinase 1 (MAP3K7) binding protein 2
+hsa:10454 TAB1, 3'-Tab1, MAP3K7IP1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+hsa:56911 MAP3K7CL, C21orf7, HC21ORF7, TAK1L, TAKL, TAKL-1, TAKL-2, TAKL-4; MAP3K7 C-terminal like
+hsa:6885 MAP3K7, CSCF, FMD2, MEKK7, TAK1, TGF1a; mitogen-activated protein kinase kinase kinase 7
+hsa:23031 MAST3, DEE108; microtubule associated serine/threonine kinase 3
+hsa:27430 MAT2B, MAT-II, MATIIbeta, Nbla02999, SDR23E1, TGR; methionine adenosyltransferase 2 non-catalytic beta subunit
+hsa:51360 MBTPS2, BRESEK, IFAP, KFSD, KFSDX, OI19, OLMSX, S2P; membrane bound transcription factor peptidase, site 2
+hsa:2122 MECOM, AML1-EVI-1, EVI1, KMT8E, MDS1, MDS1-EVI1, PRDM3, RUSAT2; MDS1 and EVI1 complex locus
+hsa:4205 MEF2A, ADCAD1, RSRFC4, RSRFC9, mef2; myocyte enhancer factor 2A
+hsa:136227 COL26A1, EMI6, EMID2, EMU2, SH2B; collagen type XXVI alpha 1 chain
+hsa:11043 MID2, FXY2, MRX101, RNF60, TRIM1, XLID101; midline 2
+hsa:25936 NSL1, C1orf48, DC8, MIS14; NSL1 component of MIS12 kinetochore complex
+hsa:79003 MIS12, 2510025F08Rik, KNTC2AP, MTW1, hMis12; MIS12 kinetochore complex component
+hsa:10910 SUGT1, SGT1; SGT1 homolog, MIS12 kinetochore complex assembly cochaperone
+hsa:79980 DSN1, C20orf172, KNL3, MIS13, dJ469A13.2, hKNL-3; DSN1 component of MIS12 kinetochore complex
+hsa:23041 MON2; MON2 homolog, regulator of endosome-to-Golgi trafficking
+MON2 MON2; MON2 homolog, regulator of endosome-to-Golgi trafficking
+hsa:27136 MORC1, CT33, MORC, ZCW6; MORC family CW-type zinc finger 1
+hsa:6629 SNRPB2, Msl1, U2B''; small nuclear ribonucleoprotein polypeptide B2
+hsa:339287 MSL1, MSL-1; MSL complex subunit 1
+hsa:5378 PMS1, HNPCC3, MLH2, PMSL1, hPMS1; PMS1 homolog 1, mismatch repair system component
+hsa:151050 KANSL1L, C2orf67, MSL1v2; KAT8 regulatory NSL complex subunit 1 like
+hsa:284058 KANSL1, C17DELq21.31, CENP-36, DEL17Q21.31, KDVS, KIAA1267, MSL1v1, NSL1, hMSL1v1; KAT8 regulatory NSL complex subunit 1
+hsa:66036 MTMR9, C8orf9, LIP-STYX, MTMR8; myotubularin related protein 9
+hsa:4809 SNU13, 15.5K, FA-1, FA1, NHP2L1, NHPX, OTK27, SNRNP15-5, SPAG12, SSFA1; small nuclear ribonucleoprotein 13
+hsa:55651 NHP2, DKCB2, NHP2P, NOLA2; NHP2 ribonucleoprotein
+hsa:25953 PNKD, BRP17, DYT8, FKSG19, FPD1, KIPP1184, MR-1, MR-1S, MR1, PDC, PKND1, PNKD1, R1, TAHCCP2; PNKD metallo-beta-lactamase domain containing
+hsa:85407 NKD1, Naked1; NKD inhibitor of WNT signaling pathway 1
+hsa:84080 ENKD1, C16orf48, DAKV6410, FBB11; enkurin domain containing 1
+hsa:10002 NR2E3, ESCS, PNR, RNR, RP37, rd7; nuclear receptor subfamily 2 group E member 3
+hsa:9976 CLEC2B, AICL, CLECSF2, HP10085, IFNRG1; C-type lectin domain family 2 member B
+hsa:3084 NRG1, ARIA, GGF, GGF2, HGL, HRG, HRG1, HRGA, MST131, MSTP131, NDF, NRG1-IT2, SMDF; neuregulin 1
+hsa:221391 OPN5, GPR136, GRP136, PGR12, TMEM13; opsin 5
+hsa:57699 CPNE5, COPN5, CPN5; copine 5
+hsa:4991 OR1D2, OLFR1, OR17-4; olfactory receptor family 1 subfamily D member 2
+hsa:4995 OR3A2, OLFRA04, OR17-14, OR17-228, OR228; olfactory receptor family 3 subfamily A member 2
+hsa:338675 OR5AP2, OR9J1; olfactory receptor family 5 subfamily AP member 2
+hsa:5031 P2RY6, P2Y6; pyrimidinergic receptor P2Y6
+hsa:56110 PCDHGA5, CDH-GAMMA-A5, ME3, PCDH-GAMMA-A5; protocadherin gamma subfamily A, 5
+hsa:5230 PGK1, HEL-S-68p, MIG10, PGKA; phosphoglycerate kinase 1
+hsa:5333 PLCD1, NDNC3, PLC-III; phospholipase C delta 1
+hsa:57664 PLEKHA4, PEPP1; pleckstrin homology domain containing A4
+hsa:653583 PHLDB3; pleckstrin homology like domain family B member 3
+hsa:54477 PLEKHA5, PEPP-2, PEPP2; pleckstrin homology domain containing A5
+hsa:51177 PLEKHO1, CKIP-1, CKIP1, JBP, OC120; pleckstrin homology domain containing O1
+hsa:5341 PLEK, P47, PLEK1; pleckstrin
+hsa:130271 PLEKHH2, PLEKHH1L; pleckstrin homology, MyTH4 and FERM domain containing H2
+hsa:124906718 ras-associated and pleckstrin homology domains-containing protein 1-like
+hsa:59339 PLEKHA2, TAPP2; pleckstrin homology domain containing A2
+hsa:10160 FARP1, CDEP, FARP1-IT1, GLCC1, PLEKHC2, PPP1R75; FERM, ARH/RhoGEF and pleckstrin domain protein 1
+hsa:65977 PLEKHA3, FAPP1; pleckstrin homology domain containing A3
+hsa:5662 PSD, EFA6, EFA6A, PSD1, TYL; pleckstrin and Sec7 domain containing
+hsa:57449 PLEKHG5, CMTRIC, DSMA4, GEF720, Syx, Tech; pleckstrin homology and RhoGEF domain containing G5
+hsa:153478 PLEKHG4B; pleckstrin homology and RhoGEF domain containing G4B
+hsa:84069 PLEKHN1, CLPABP; pleckstrin homology domain containing N1
+hsa:84249 PSD2, EFA6C; pleckstrin and Sec7 domain containing 2
+hsa:57475 PLEKHH1; pleckstrin homology, MyTH4 and FERM domain containing H1
+hsa:58473 PLEKHB1, KPL1, PHR1, PHRET1; pleckstrin homology domain containing B1
+hsa:64857 PLEKHG2, ARHGEF42, CLG, CTB-60E11.4, LDAMD; pleckstrin homology and RhoGEF domain containing G2
+hsa:389072 PLEKHM3, DAPR, PLEKHM1L; pleckstrin homology domain containing M3
+hsa:23550 PSD4, EFA6B, TIC; pleckstrin and Sec7 domain containing 4
+hsa:144100 PLEKHA7; pleckstrin homology domain containing A7
+hsa:55200 PLEKHG6, MyoGEF; pleckstrin homology and RhoGEF domain containing G6
+hsa:22874 PLEKHA6, PEPP-3, PEPP3; pleckstrin homology domain containing A6
+hsa:9855 FARP2, FIR, FRG, PLEKHC3; FERM, ARH/RhoGEF and pleckstrin domain protein 2
+hsa:79666 PLEKHF2, EAPF, PHAFIN2, ZFYVE18; pleckstrin homology and FYVE domain containing 2
+hsa:22822 PHLDA1, DT1P1B11, PHRIP, TDAG51; pleckstrin homology like domain family A member 1
+hsa:26030 PLEKHG3, ARHGEF43, KIAA0599; pleckstrin homology and RhoGEF domain containing G3
+hsa:57480 PLEKHG1, ARHGEF41; pleckstrin homology and RhoGEF domain containing G1
+hsa:80301 PLEKHO2, PLEKHQ1, PP1628, pp9099; pleckstrin homology domain containing O2
+hsa:65059 RAPH1, ALS2CR18, ALS2CR9, LPD, PREL-2, PREL2, RMO1, RalGDS/AF-6; Ras association (RalGDS/AF-6) and pleckstrin homology domains 1
+hsa:23362 PSD3, EFA6D, EFA6R, HCA67; pleckstrin and Sec7 domain containing 3
+hsa:55111 PLEKHJ1, GNRPX; pleckstrin homology domain containing J1
+hsa:79949 PLEKHS1, C10orf81, HEL185; pleckstrin homology domain containing S1
+hsa:25894 PLEKHG4, ARHGEF44, PRTPHN1, SCA4; pleckstrin homology and RhoGEF domain containing G4
+hsa:400224 PLEKHD1, UPF0639; pleckstrin homology and coiled-coil domain containing D1
+hsa:23207 PLEKHM2, SKIP; pleckstrin homology and RUN domain containing M2
+hsa:59338 PLEKHA1, TAPP1; pleckstrin homology domain containing A1
+hsa:5339 PLEC, EBS1, EBS5A, EBS5B, EBS5C, EBS5D, EBSMD, EBSND, EBSO, EBSOG, EBSPA, HD1, LGMD2Q, LGMDR17, PCN, PLEC1, PLEC1b, PLTN; plectin
+hsa:79990 PLEKHH3; pleckstrin homology, MyTH4 and FERM domain containing H3
+hsa:79156 PLEKHF1, APPD, LAPF, PHAFIN1, ZFYVE15; pleckstrin homology and FYVE domain containing 1
+hsa:7262 PHLDA2, BRW1C, BWR1C, HLDA2, IPL, TSSC3; pleckstrin homology like domain family A member 2
+hsa:23187 PHLDB1, LL5A, LL5alpha; pleckstrin homology like domain family B member 1
+hsa:9842 PLEKHM1, AP162, B2, OPTA3, OPTB6; pleckstrin homology and RUN domain containing M1
+hsa:440107 PLEKHG7, C12orf74; pleckstrin homology and RhoGEF domain containing G7
+hsa:55023 PHIP, BRWD2, CHUJANS, DCAF14, DIDOD, WDR11, ndrp; pleckstrin homology domain interacting protein
+hsa:23612 PHLDA3, TIH1; pleckstrin homology like domain family A member 3
+hsa:90102 PHLDB2, LL5b, LL5beta; pleckstrin homology like domain family B member 2
+hsa:55041 PLEKHB2, EVT2; pleckstrin homology domain containing B2
+hsa:84725 PLEKHA8, FAPP2; pleckstrin homology domain containing A8
+hsa:26499 PLEK2; pleckstrin 2
+hsa:5356 PLRG1, Cwc1, PRL1, PRP46, PRPF46, TANGO4; pleiotropic regulator 1
+hsa:4864 NPC1, NPC, POGZ, SLC65A1; NPC intracellular cholesterol transporter 1
+hsa:23126 POGZ, MRD37, WHSUS, ZNF280E, ZNF635, ZNF635m; pogo transposable element derived with ZNF domain
+hsa:5520 PPP2R2A, B55A, B55ALPHA, PR52A, PR55A, PR55alpha; protein phosphatase 2 regulatory subunit Balpha
+hsa:116224 PABIR1, C9orf42, FAM122A; PP2A Aalpha (PPP2R1A) and B55A (PPP2R2A) interacting phosphatase regulator 1
+hsa:5534 PPP3R1, CALNB1, CNB, CNB1; protein phosphatase 3 regulatory subunit B, alpha
+hsa:22870 PPP6R1, KIAA1115, PP6R1, SAP190, SAPS1; protein phosphatase 6 regulatory subunit 1
+hsa:7001 PRDX2, HEL-S-2a, NKEF-B, NKEFB, PRP, PRX2, PRXII, PTX1, TDPX1, TPX1, TSA; peroxiredoxin 2
+hsa:26097 CHTOP, C10orf77, C1orf77, FL-SRAG, FOP, SRAG, SRAG-3, SRAG-5, pp7704; chromatin target of PRMT1
+hsa:26267 FBXO10, FBX10, PRMT11; F-box protein 10
+hsa:90826 PRMT9, PRMT10; protein arginine methyltransferase 9
+hsa:3276 PRMT1, ANM1, HCP1, HRMT1L2, IR1B4; protein arginine methyltransferase 1
+hsa:55660 PRPF40A, FBP-11, FBP11, FLAF1, FNBP3, HIP-10, HIP10, HYPA, NY-REN-6, Prp40; pre-mRNA processing factor 40 homolog A
+hsa:84262 PSMG3, C7orf48, PAC3; proteasome assembly chaperone 3
+hsa:84932 RAB2B; RAB2B, member RAS oncogene family
+RAB2B RAB2B; RAB2B, member RAS oncogene family
+hsa:153745 GARIN3, FAM71B, GARI-L3; golgi associated RAB2B interactor family member 3
+hsa:5865 RAB3B; RAB3B, member RAS oncogene family
+RAB3B RAB3B; RAB3B, member RAS oncogene family
+hsa:5912 RAP2B; RAP2B, member of RAS oncogene family
+RAP2B RAP2B; RAP2B, member of RAS oncogene family
+hsa:11069 RAPGEF4, CAMP-GEFII, CGEF2, EPAC, EPAC_2, EPAC2, Nbla00496; Rap guanine nucleotide exchange factor 4
+hsa:9875 URB1, C21orf108, NPA1; URB1 ribosome biogenesis homolog
+hsa:949 SCARB1, CD36L1, CLA-1, CLA1, HDLCQ6, HDLQTL6, SR-BI, SRB1; scavenger receptor class B member 1
+hsa:85437 ZCRB1, MADP-1, MADP1, RBM36, SNRNP31, ZCCHC19; zinc finger CCHC-type and RNA binding motif containing 1
+hsa:55607 PPP1R9A, NRB1, NRBI, Neurabin-I; protein phosphatase 1 regulatory subunit 9A
+hsa:64599 GIGYF1, GYF1, PERQ1; GRB10 interacting GYF protein 1
+hsa:104 ADARB1, ADAR2, DRABA2, DRADA2, NEDHYMS, RED1; adenosine deaminase RNA specific B1
+hsa:4277 MICB, PERB11.2; MHC class I polypeptide-related sequence B
+hsa:10221 TRIB1, C8FW, GIG-2, GIG2, SKIP1, TRB-1, TRB1; tribbles pseudokinase 1
+hsa:3123 HLA-DRB1, DRB1, HLA-DR1B, HLA-DRB, SS1; major histocompatibility complex, class II, DR beta 1
+hsa:23513 SCRIB, CRIB1, SCRB1, SCRIB1, Vartul, oSCRIB; scribble planar cell polarity protein
+hsa:2887 GRB10, GRB-IR, Grb-10, IRBP, MEG1, RSS; growth factor receptor bound protein 10
+hsa:25776 CBY1, C22orf2, CBY, Chibby1, HS508I15A, PGEA1, PIGEA-14, PIGEA14, arb1; chibby family member 1, beta catenin antagonist
+hsa:83658 DYNLRB1, BITH, BLP, DNCL2A, DNLC2A, ROBLD1; dynein light chain roadblock-type 1
+hsa:7068 THRB, C-ERBA-2, C-ERBA-BETA, ERBA2, GRTH, NR1A2, PRTH, THR1, THRB1, THRB2, THRbeta, THRbeta1, TRb, TRbeta, TRbeta1, Thrbeta2; thyroid hormone receptor beta
+hsa:623 BDKRB1, B1BKR, B1R, BKB1R, BKR1, BRADYB1; bradykinin receptor B1
+hsa:23246 BOP1; BOP1 ribosomal biogenesis factor
+hsa:408 ARRB1, ARB1, ARR1; arrestin beta 1
+hsa:3516 RBPJ, AOS3, CBF-1, CBF1, IGKJRB, IGKJRB1, KBF2, RBP-J, RBP-J_kappa, RBP-JK, RBPJK, RBPSUH, SUH, csl; recombination signal binding protein for immunoglobulin kappa J region
+hsa:283847 TERB1, CCDC79, SPGF60; telomere repeat binding bouquet formation protein 1
+hsa:5295 PIK3R1, AGM7, GRB1, IMD36, p85, p85-ALPHA, p85alpha; phosphoinositide-3-kinase regulatory subunit 1
+hsa:5933 RBL1, CP107, PRB1, p107; RB transcriptional corepressor like 1
+hsa:9821 RB1CC1, ATG17, CC1, FIP200, PPP1R131; RB1 inducible coiled-coil 1
+hsa:23418 CRB1, CRB1-A, CRB1-B, CRB1-C, LCA8, RP12; crumbs cell polarity complex component 1
+hsa:653247 PRB2, IB-9, PRPPRB1, Ps, cP7; proline rich protein BstNI subfamily 2
+hsa:5542 PRB1, PM, PMF, PMS, PRB1L, PRB1M; proline rich protein BstNI subfamily 1
+hsa:5925 RB1, OSRC, PPP1R130, RB, p105-Rb, p110-RB1, pRb, pp110; RB transcriptional corepressor 1
+hsa:129831 RBM45, DRB1, RB-1; RNA binding motif protein 45
+hsa:10859 LILRB1, CD85J, ILT-2, ILT2, LIR-1, LIR1, MIR-7, MIR7, PIR-B, PIRB; leukocyte immunoglobulin like receptor B1
+hsa:4671 NAIP, BIRC1, NLRB1, psiNAIP; NLR family apoptosis inhibitory protein
+hsa:26058 GIGYF2, GYF2, PARK11, PERQ2, PERQ3, TNRC15; GRB10 interacting GYF protein 2
+hsa:3820 KLRB1, CD161, CLEC5B, NKR, NKR-P1, NKR-P1A, NKRP1A, hNKR-P1A; killer cell lectin like receptor B1
+hsa:575 ADGRB1, BAI1, GDAIF; adhesion G protein-coupled receptor B1
+hsa:50840 TAS2R14, T2R14, TRB1; taste 2 receptor member 14
+hsa:2888 GRB14; growth factor receptor bound protein 14
+hsa:127898555 MPV17L-BMERB1; MPV17L-BMERB1 readthrough
+hsa:3594 IL12RB1, CD212, IL-12R-BETA1, IL12RB, IMD30; interleukin 12 receptor subunit beta 1
+hsa:153 ADRB1, ADRB1R, B1AR, BETA1AR, FNSS2, RHR; adrenoceptor beta 1
+hsa:892 CCNC, CycC, SRB11, hSRB11; cyclin C
+hsa:89927 BMERB1, C16orf45, MINP; bMERB domain containing 1
+hsa:1504 CTRB1, CTRB; chymotrypsinogen B1
+hsa:2560 GABRB1, DEE45, EIEE45; gamma-aminobutyric acid type A receptor subunit beta1
+hsa:51734 MSRB1, HSPC270, SELENOR, SELENOX, SELR, SELX, SEPX1, SepR; methionine sulfoxide reductase B1
+hsa:83743 GRWD1, CDW4, GRWD, RRB1, WDR28; glutamate rich WD repeat containing 1
+hsa:10580 SORBS1, CAP, FLAF2, R85FL, SH3D5, SH3P12, SORB1; sorbin and SH3 domain containing 1
+hsa:5469 MED1, CRSP1, CRSP200, DRIP205, DRIP230, PBP, PPARBP, PPARGBP, RB18A, TRAP220, TRIP2; mediator complex subunit 1
+hsa:100507436 MICA, MIC-A, PERB11.1; MHC class I polypeptide-related sequence A
+hsa:121268 RHEBL1, RHEBL1c; RHEB like 1
+hsa:6009 RHEB, RHEB2; Ras homolog, mTORC1 binding
+hsa:8780 RIOK3, SUDD; RIO kinase 3
+hsa:8732 RNGTT, CAP1A, HCE, HCE1, hCAP; RNA guanylyltransferase and 5'-phosphatase
+hsa:4736 RPL10A, CSA19, Csa-19, L10A, NEDD6, uL1; ribosomal protein L10a
+hsa:140801 RPL10L, RPL10_5_1358, SPGF63; ribosomal protein L10 like
+hsa:6138 RPL15, DBA12, EC45, L15, RPL10, RPLY10, RPYL10, eL15; ribosomal protein L15
+hsa:124995 MRPL10, L10MT, MRP-L10, MRP-L8, MRPL8, RPML8; mitochondrial ribosomal protein L10
+hsa:6134 RPL10, AUTSX5, DXS648, DXS648E, L10, MRXS35, NOV, QM, uL16; ribosomal protein L10
+hsa:51493 RTCB, C22orf28, DJ149A16.6, FAAP, HSPC117; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+hsai:HPS36_10550 RtcB family protein
+hsal:JMJ58_16020 RtcB family protein
+hsa:219790 RTKN2, PLEKHK1, bA531F24.1; rhotekin 2
+hsa:6242 RTKN; rhotekin
+RTKN RTKN; rhotekin
+hsa:389432 SAMD5, dJ875H10.1; sterile alpha motif domain containing 5
+hsa:9117 SEC22C, SEC22L3; SEC22 homolog C, vesicle trafficking protein
+hsa:26040 SETBP1, MRD29, SEB; SET binding protein 1
+hsa:9814 SFI1, PISD, PPP1R139, hSfi1p; SFI1 centrin binding protein
+hsa:6558 SLC12A2, BSC, BSC-2, BSC2, CCC1, KILQS, NKCC1, PPP1R141; solute carrier family 12 member 2
+hsa:6511 SLC1A6, EAAT4; solute carrier family 1 member 6
+hsa:55532 SLC30A10, HMDPC, HMNDYT1, ZNT10, ZNT8, ZRC1, ZnT-10; solute carrier family 30 member 10
+hsa:55032 SLC35A5; solute carrier family 35 member A5
+SLC35A5 SLC35A5; solute carrier family 35 member A5
+hsa:342527 SMTNL2; smoothelin like 2
+SMTNL2 SMTNL2; smoothelin like 2
+hsa:84519 ACRBP, CT23, OY-TES-1, SP32; acrosin binding protein
+hsa:57695 USP37; ubiquitin specific peptidase 37
+hsa:26168 SENP3, SMT3IP1, SSP3, Ulp1; SUMO specific peptidase 3
+hsa:80823 GPRASP3, BHLHB9, GASP3, p60TRP; G protein-coupled receptor associated sorting protein family member 3
+hsa:84640 USP38, HP43.8KD; ubiquitin specific peptidase 38
+hsa:643236 TMEM72, C10orf127, KSP37; transmembrane protein 72
+hsa:9439 MED23, ARC130, CRSP130, CRSP133, CRSP3, DRIP130, MRT18, SUR-2, SUR2; mediator complex subunit 23
+hsa:84669 USP32, NY-REN-60, USP10; ubiquitin specific peptidase 32
+hsa:10713 USP39, 65K, CGI-21, HSPC332, SAD1, SNRNP65; ubiquitin specific peptidase 39
+hsa:8492 PRSS12, BSSP-3, BSSP3, MRT1; serine protease 12
+hsa:83861 RSPH3, CILD32, RSHL2, RSP3, dJ111C20.1; radial spoke head 3
+hsa:3708 ITPR1, ACV, CLA4, INSP3R1, IP3R, IP3R1, PPP1R94, SCA15, SCA16, SCA29; inositol 1,4,5-trisphosphate receptor type 1
+hsa:340204 CLPSL1, C6orf127, ESP32, dJ510O8.6; colipase like 1
+hsa:113230 MISP3; MISP family member 3
+hsa:23326 USP22, USP3L; ubiquitin specific peptidase 22
+hsa:10044 SH2D3C, CHAT, NSP3, PRO34088, SHEP1; SH2 domain containing 3C
+hsa:84749 USP30; ubiquitin specific peptidase 30
+hsa:10217 CTDSPL, C3orf8, HYA22, PSR1, RBSP3, SCP3; CTD small phosphatase like
+hsa:5648 MASP1, 3MC1, CRARF, CRARF1, MAP-1, MAP1, MASP, MASP-3, MASP3, MAp44, PRSS5, RaRF; MBL associated serine protease 1
+hsa:10321 CRISP3, Aeg2, CRISP-3, CRS3, SGP28, dJ442L6.3; cysteine rich secretory protein 3
+hsa:3162 HMOX1, HMOX1D, HO-1, HSP32, bK286B10; heme oxygenase 1
+hsa:1845 DUSP3, VHR; dual specificity phosphatase 3
+hsa:7059 THBS3, TSP3; thrombospondin 3
+hsa:54587 MXRA8, ASP3; matrix remodeling associated 8
+hsa:2566 GABRG2, CAE2, DEE74, ECA2, EIEE74, FEB8, GEFSP3; gamma-aminobutyric acid type A receptor subunit gamma2
+hsa:9443 MED7, ARC34, CRSP33, CRSP9; mediator complex subunit 7
+hsa:9736 USP34; ubiquitin specific peptidase 34
+hsa:63943 FKBPL, DIR1, NG7, WISP39; FKBP prolyl isomerase like
+hsa:8838 CCN6, LIBC, PPAC, PPD, PPRD, WISP-3, WISP3; cellular communication network factor 6
+hsa:142679 DUSP19, DUSP17, LMWDSP3, SKRP1, TS-DSP1; dual specificity phosphatase 19
+hsa:57540 DISP3, PTCHD2; dispatched RND transporter family member 3
+hsa:161176 SYNE3, C14orf139, C14orf49, KASH3, LINC00341, NCRNA00341, NET53, Nesp3; spectrin repeat containing nuclear envelope family member 3
+hsa:9960 USP3, SIH003, UBP; ubiquitin specific peptidase 3
+hsa:57602 USP36, DUB1; ubiquitin specific peptidase 36
+hsa:83888 FGFBP2, HBP17RP, KSP37; fibroblast growth factor binding protein 2
+hsa:81545 FBXO38, Fbx38, HMN2D, MOKA, SP329; F-box protein 38
+hsa:836 CASP3, CPP32, CPP32B, SCA-1; caspase 3
+hsa:123606 NIPA1, FSP3, SLC57A1, SPG6; NIPA magnesium transporter 1
+hsa:57478 USP31; ubiquitin specific peptidase 31
+hsa:112577461 OOSP3; oocyte secreted protein family member 3
+hsa:6670 SP3, SPR2; Sp3 transcription factor
+hsa:84196 USP48, DFNA85, RAP1GA1, USP31; ubiquitin specific peptidase 48
+hsa:3709 ITPR2, ANHD, CFAP48, INSP3R2, IP3R2; inositol 1,4,5-trisphosphate receptor type 2
+hsa:23032 USP33, VDU1; ubiquitin specific peptidase 33
+hsa:9442 MED27, CRAP34, CRSP34, CRSP8, MED3, NEDSCAC, TRAP37; mediator complex subunit 27
+hsa:57558 USP35; ubiquitin specific peptidase 35
+hsa:100528062 ARMCX5-GPRASP2, ARMCX5-GPRASP2-BHLHB9-LINC00630, GPRASP3, bHLHb9, p60TRP; ARMCX5-GPRASP2 readthrough
+hsa:23166 STAB1, CLEVER-1, FEEL-1, FEEL1, FELE-1, FEX1, SCARH2, STAB-1; stabilin 1
+hsa:100631383 FAM47E-STBD1, FAM47E; FAM47E-STBD1 readthrough
+hsa:8987 STBD1, GENEX3414, GENX-3414; starch binding domain 1
+hsa:29091 STXBP6, HSPC156, amisyn; syntaxin binding protein 6
+hsa:6874 TAF4, TAF(II)130, TAF(II)135, TAF2C, TAF2C1, TAF4A, TAFII-130, TAFII-135, TAFII130, TAFII135; TATA-box binding protein associated factor 4
+hsa:6882 TAF11, MGC:15243, PRO2134, TAF2I, TAFII28; TATA-box binding protein associated factor 11
+hsa:6884 TAF13, MRT60, TAF(II)18, TAF2K, TAFII-18, TAFII18; TATA-box binding protein associated factor 13
+hsa:6883 TAF12, TAF2J, TAFII20; TATA-box binding protein associated factor 12
+hsa:6873 TAF2, CIF150, MRT40, TAF2B, TAFII150; TATA-box binding protein associated factor 2
+hsa:138474 TAF1L, TAF(II)210, TAF2A2; TATA-box binding protein associated factor 1 like
+hsa:6872 TAF1, BA2R, CCG1, CCGS, DYT3, DYT3/TAF1, KAT4, MRXS33, N-TAF1, NSCL2, OF, P250, TAF(II)250, TAF2A, TAFII-250, TAFII250, XDP; TATA-box binding protein associated factor 1
+hsa:6877 TAF5, TAF(II)100, TAF2D, TAFII-100, TAFII100; TATA-box binding protein associated factor 5
+hsa:6880 TAF9, MGC:5067, STAF31/32, TAF2G, TAFII-31, TAFII-32, TAFII31, TAFII32, TAFIID32; TATA-box binding protein associated factor 9
+hsa:6881 TAF10, TAF2A, TAF2H, TAFII30; TATA-box binding protein associated factor 10
+hsa:8148 TAF15, Npl3, RBP56, TAF2N, TAFII68; TATA-box binding protein associated factor 15
+hsa:54457 TAF7L, CT40, TAF2Q; TATA-box binding protein associated factor 7 like
+hsa:6878 TAF6, ALYUS, MGC:8964, TAF(II)70, TAF(II)80, TAF2E, TAFII-70, TAFII-80, TAFII70, TAFII80, TAFII85; TATA-box binding protein associated factor 6
+hsa:10915 TCERG1, CA150, TAF2S, Urn1; transcription elongation regulator 1
+hsa:6875 TAF4B, SPGF13, TAF2C2, TAFII105; TATA-box binding protein associated factor 4b
+hsa:6879 TAF7, TAF2F, TAFII55; TATA-box binding protein associated factor 7
+hsa:83940 TATDN1, CDA11; TatD DNase domain containing 1
+hsa:7004 TEAD4, EFTR-2, RTEF1, TCF13L1, TEF-3, TEF3, TEFR-1, hRTEF-1B; TEA domain transcription factor 4
+hsa:25851 TECPR1; tectonin beta-propeller repeat containing 1
+TECPR1 TECPR1; tectonin beta-propeller repeat containing 1
+hsa:7046 TGFBR1, AAT5, ACVRLK4, ALK-5, ALK5, ESS1, LDS1, LDS1A, LDS2A, MSSE, SKR4, TBR-i, TBRI, TGFR-1, tbetaR-I; transforming growth factor beta receptor 1
+hsa:7108 TM7SF2, ANG1, C14SR, DHCR14A, NET47; transmembrane 7 superfamily member 2
+hsa:283953 TMEM114; transmembrane protein 114
+TMEM114 TMEM114; transmembrane protein 114
+hsa:27346 TMEM97, MAC30, sigma2R; transmembrane protein 97
+hsa:7140 TNNT3, DA2B2, TNTF, beta-TnTF; troponin T3, fast skeletal type
+hsa:55135 WRAP53, DKCB3, TCAB1, WDR79; WD repeat containing antisense to TP53
+hsa:112858 TP53RK, BUD32, C20orf64, GAMOS4, Nori-2, Nori-2p, PRPK, TPRKB, dJ101A2; TP53 regulating kinase
+hsa:51499 TRIAP1, HSPC132, MDM35, P53CSV, WF-1; TP53 regulated inhibitor of apoptosis 1
+hsa:338440 ANO9, PIG5, TMEM16J, TP53I5; anoctamin 9
+hsa:2593 GAMT, CCDS2, HEL-S-20, PIG2, TP53I2; guanidinoacetate N-methyltransferase
+hsa:51002 TPRKB, CGI-121, CGI121, GAMOS5; TP53RK binding protein
+hsa:9537 TP53I11, PIG11; tumor protein p53 inducible protein 11
+hsa:729264 TP53TG3D, TP53TG3, TP53TG3B, TP53TG3C, TP53TG3E, TP53TG3F; TP53 target 3D
+hsa:50484 RRM2B, MTDPS8A, MTDPS8B, P53R2, RCDFRD; ribonucleotide reductase regulatory TP53 inducible subunit M2B
+hsa:9516 LITAF, PIG7, SIMPLE, TP53I7; lipopolysaccharide induced TNF factor
+hsa:7159 TP53BP2, 53BP2, ASPP2, BBP, P53BP2, PPP1R13A; tumor protein p53 binding protein 2
+hsa:729355 TP53TG3B, TP53TG3E, TP53TG3F; TP53 target 3B
+hsa:27296 TP53TG5, C20orf10, CLG01; TP53 target 5
+hsa:6288 SAA1, PIG4, SAA, SAA2, TP53I4; serum amyloid A1
+hsa:90313 TP53I13, DSCP1; tumor protein p53 inducible protein 13
+hsa:56475 RPRM, REPRIMO; reprimo, TP53 dependent G2 arrest mediator homolog
+hsa:653550 TP53TG3C, TP53TG3, TP53TG3E, TP53TG3F; TP53 target 3C
+hsa:9536 PTGES, MGST-IV, MGST1-L1, MGST1L1, MPGES, PGES, PIG12, PP102, PP1294, TP53I12, mPGES-1; prostaglandin E synthase
+hsa:58476 TP53INP2, C20orf110, DOR, PIG-U, PIGU, PINH, dJ1181N3.1; tumor protein p53 inducible nuclear protein 2
+hsa:94241 TP53INP1, SIP, TP53DINP1, TP53INP1A, TP53INP1B, Teap, p53DINP1; tumor protein p53 inducible nuclear protein 1
+hsa:63970 TP53AIP1, P53AIP1; tumor protein p53 regulated apoptosis inducing protein 1
+hsa:8626 TP63, AIS, B(p51A), B(p51B), EEC3, KET, LMS, NBP, OFC8, RHS, SHFM4, TP53CP, TP53L, TP73L, p40, p51, p53CP, p63, p73H, p73L; tumor protein p63
+hsa:7157 TP53, BCC7, BMFS5, LFS1, P53, TRP53; tumor protein p53
+hsa:8507 ENC1, CCL28, ENC-1, KLHL35, KLHL37, NRPB, PIG10, TP53I10; ectodermal-neural cortex 1
+hsa:102723655 TP53TG3, TP53TG3B, TP53TG3C, TP53TG3D, TP53TG3E, TP53TG3F; TP53-target gene 3 protein
+hsa:57103 TIGAR, C12orf5, FR2BP; TP53 induced glycolysis regulatory phosphatase
+hsa:102724101 TP53TG3E, TP53TG3, TP53TG3B, TP53TG3C, TP53TG3D, TP53TG3F; TP53 target 3 family member E
+hsa:10210 TOPORS, LUN, P53BP3, RP31, TP53BPL; TOP1 binding arginine/serine rich protein, E3 ubiquitin ligase
+hsa:9540 TP53I3, PIG3; tumor protein p53 inducible protein 3
+hsa:9538 EI24, EPG4, PIG8, TP53I8; EI24 autophagy associated transmembrane protein
+hsa:102723713 TP53TG3, TP53TG3A, TP53TG3B, TP53TG3C, TP53TG3D, TP53TG3E, TP53TG3F; TP53-target gene 3 protein
+hsa:8379 MAD1L1, MAD1, MVA7, PIG9, TP53I9, TXBP181; mitotic arrest deficient 1 like 1
+hsa:24150 TP53TG3, P53TG3, TP53TG3A, TP53TG3E, TP53TG3F; TP53 target 3
+hsa:102724127 TP53TG3F, TP53TG3, TP53TG3B, TP53TG3C, TP53TG3D, TP53TG3E; TP53 target 3 family member F
+hsa:64065 PERP, EKVP7, KCP1, KRTCAP1, OLMS2, PIGPC1, THW, dJ496H19.1; p53 apoptosis effector related to PMP22
+hsa:7158 TP53BP1, 53BP1, TDRD30, p202, p53BP1; tumor protein p53 binding protein 1
+hsa:5625 PRODH, HSPOX2, PIG6, POX, PRODH1, PRODH2, TP53I6; proline dehydrogenase 1
+hsa:7227 TRPS1, GC79, LGCR; transcriptional repressor GATA binding 1
+hsa:7248 TSC1, LAM, TSC; TSC complex subunit 1
+hsa:9897 WASHC5, KIAA0196, RTSC, RTSC1, SPG8; WASH complex subunit 5
+hsa:85378 TUBGCP6, GCP-6, GCP6, MCCRP, MCCRP1, MCPHCR; tubulin gamma complex associated protein 6
+hsa:100287478 USP17L21; ubiquitin specific peptidase 17 like family member 21
+USP17L21 USP17L21; ubiquitin specific peptidase 17 like family member 21
+hsa:7874 USP7, C16DELp13.2, DEL16P13.2, HAFOUS, HAUSP, TEF1; ubiquitin specific peptidase 7
+hsa:1849 DUSP7, MKPX, PYST2; dual specificity phosphatase 7
+hsa:284415 VSTM1, SIRL-1, SIRL1, UNQ3033; V-set and transmembrane domain containing 1
+hsa:10163 WASF2, IMD2, SCAR2, WASF4, WAVE2, dJ393P12.2; WASP family member 2
+hsa:128025 WDR64; WD repeat domain 64
+WDR64 WDR64; WD repeat domain 64
+hsa:84775 ZNF607; zinc finger protein 607
+ZNF607 ZNF607; zinc finger protein 607
+hsa:342357 ZKSCAN2, ZNF694, ZSCAN31, ZSCAN34; zinc finger with KRAB and SCAN domains 2
+hsa:146050 ZSCAN29, ZNF690, Zfp690; zinc finger and SCAN domain containing 29
+hsa:57116 ZNF695, SBZF3; zinc finger protein 695
+hsa:54897 CASZ1, CAS11, CST, SRG, ZNF693, dJ734G22.1; castor zinc finger 1
+hsa:51058 ZNF691, Zfp691; zinc finger protein 691
+hsa:346171 ZFP57, C6orf40, TNDM1, ZNF698, bA145L22, bA145L22.2; ZFP57 zinc finger protein
+hsa:374879 ZNF699, DEGCAGS, hang; zinc finger protein 699
+hsa:90874 ZNF697; zinc finger protein 697
+hsa:7620 ZNF69, Cos5, hZNF3; zinc finger protein 69
+hsa:79943 ZNF696; zinc finger protein 696
+hsa:55657 ZNF692, AREBP, Zfp692; zinc finger protein 692

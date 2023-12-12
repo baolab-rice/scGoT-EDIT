@@ -1,0 +1,42 @@
+ENTRY       29091             CDS       T01001
+SYMBOL      STXBP6, HSPC156, amisyn
+NAME        (RefSeq) syntaxin binding protein 6
+ORTHOLOGY   K08519  syntaxin-binding protein 6
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                29091 (STXBP6)
+            Membrane trafficking [BR:hsa04131]
+             SNARE
+              VAMP, Ykt6, Sec22 (R)
+               Tomosyn
+                29091 (STXBP6)
+POSITION    14:complement(24809454..25050147)
+MOTIF       Pfam: Sec3-PIP2_bind Synaptobrevin
+DBLINKS     NCBI-GeneID: 29091
+            NCBI-ProteinID: NP_001291405
+            OMIM: 607958
+            HGNC: 19666
+            Ensembl: ENSG00000168952
+            Pharos: Q8NFX7(Tdark)
+            UniProt: Q8NFX7
+AASEQ       210
+            MSAKSAISKEIFAPLDERMLGAVQVKRRTKKKIPFLATGGQGEYLTYICLSVTNKKPTQA
+            SITKVKQFEGSTSFVRRSQWMLEQLRQVNGIDPNGDSAEFDLLFENAFDQWVASTASEKC
+            TFFQILHHTCQRYLTDRKPEFINCQSKIMGGNSILHSAADSVTSAVQKASQALNERGERL
+            GRAEEKTEDLKNSAQQFAETAHKLAMKHKC
+NTSEQ       633
+            atgagtgccaaatctgctatcagcaaggaaatttttgcacctcttgatgaaaggatgctg
+            ggagctgtccaagtcaagaggaggacaaagaaaaagattcctttcttggcaactggaggt
+            caaggcgaatatttaacttatatctgcctgtcagtgacaaacaagaaacccacacaggcg
+            tccatcacaaaggtcaaacagtttgaaggctccacatcatttgttcggagatcacagtgg
+            atgctcgagcagcttcgccaggttaatggtatcgatcctaatggggattcggcagagttt
+            gatttgttgtttgaaaatgcttttgaccagtgggtagccagcacagcgtcagaaaaatgc
+            accttcttccagatcctccaccatacctgccagaggtacctcacggacaggaagccagag
+            tttattaactgccaatccaaaattatgggaggaaacagcatcctccattcagctgctgac
+            agcgtgaccagcgcagtgcagaaggcaagccaggccttgaatgagcgtggagagcgatta
+            ggccgagcagaggagaagacagaagacctgaagaacagcgcccagcagtttgcagaaact
+            gcgcacaagcttgccatgaagcacaaatgttga
+///

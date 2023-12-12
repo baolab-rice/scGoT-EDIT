@@ -1,0 +1,80 @@
+ENTRY       5230              CDS       T01001
+SYMBOL      PGK1, HEL-S-68p, MIG10, PGKA
+NAME        (RefSeq) phosphoglycerate kinase 1
+ORTHOLOGY   K00927  phosphoglycerate kinase [EC:2.7.2.3]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00010  Glycolysis / Gluconeogenesis
+            hsa01100  Metabolic pathways
+            hsa01200  Carbon metabolism
+            hsa01230  Biosynthesis of amino acids
+            hsa04066  HIF-1 signaling pathway
+MODULE      hsa_M00001  Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate
+            hsa_M00002  Glycolysis, core module involving three-carbon compounds
+            hsa_M00003  Gluconeogenesis, oxaloacetate => fructose-6P
+NETWORK     nt06017  Glycogen metabolism
+  ELEMENT   N00731  Glycolysis
+DISEASE     H00664  Anemia due to disorders of glycolytic enzymes
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09101 Carbohydrate metabolism
+               00010 Glycolysis / Gluconeogenesis
+                5230 (PGK1)
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04066 HIF-1 signaling pathway
+                5230 (PGK1)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04147 Exosome [BR:hsa04147]
+                5230 (PGK1)
+            Enzymes [BR:hsa01000]
+             2. Transferases
+              2.7  Transferring phosphorus-containing groups
+               2.7.2  Phosphotransferases with a carboxy group as acceptor
+                2.7.2.3  phosphoglycerate kinase
+                 5230 (PGK1)
+            Exosome [BR:hsa04147]
+             Exosomal proteins
+              Proteins found in most exosomes
+               5230 (PGK1)
+POSITION    X:78104248..78129295
+MOTIF       Pfam: PGK DUF3172
+DBLINKS     NCBI-GeneID: 5230
+            NCBI-ProteinID: NP_000282
+            OMIM: 311800
+            HGNC: 8896
+            Ensembl: ENSG00000102144
+            Pharos: P00558(Tbio)
+            UniProt: P00558 V9HWF4
+STRUCTURE   PDB
+AASEQ       417
+            MSLSNKLTLDKLDVKGKRVVMRVDFNVPMKNNQITNNQRIKAAVPSIKFCLDNGAKSVVL
+            MSHLGRPDGVPMPDKYSLEPVAVELKSLLGKDVLFLKDCVGPEVEKACANPAAGSVILLE
+            NLRFHVEEEGKGKDASGNKVKAEPAKIEAFRASLSKLGDVYVNDAFGTAHRAHSSMVGVN
+            LPQKAGGFLMKKELNYFAKALESPERPFLAILGGAKVADKIQLINNMLDKVNEMIIGGGM
+            AFTFLKVLNNMEIGTSLFDEEGAKIVKDLMSKAEKNGVKITLPVDFVTADKFDENAKTGQ
+            ATVASGIPAGWMGLDCGPESSKKYAEAVTRAKQIVWNGPVGVFEWEAFARGTKALMDEVV
+            KATSRGCITIIGGGDTATCCAKWNTEDKVSHVSTGGGASLELLEGKVLPGVDALSNI
+NTSEQ       1254
+            atgtcgctttctaacaagctgacgctggacaagctggacgttaaagggaagcgggtcgtt
+            atgagagtcgacttcaatgttcctatgaagaacaaccagataacaaacaaccagaggatt
+            aaggctgctgtcccaagcatcaaattctgcttggacaatggagccaagtcggtagtcctt
+            atgagccacctaggccggcctgatggtgtgcccatgcctgacaagtactccttagagcca
+            gttgctgtagaactcaaatctctgctgggcaaggatgttctgttcttgaaggactgtgta
+            ggcccagaagtggagaaagcctgtgccaacccagctgctgggtctgtcatcctgctggag
+            aacctccgctttcatgtggaggaagaagggaagggaaaagatgcttctgggaacaaggtt
+            aaagccgagccagccaaaatagaagctttccgagcttcactttccaagctaggggatgtc
+            tatgtcaatgatgcttttggcactgctcacagagcccacagctccatggtaggagtcaat
+            ctgccacagaaggctggtgggtttttgatgaagaaggagctgaactactttgcaaaggcc
+            ttggagagcccagagcgacccttcctggccatcctgggcggagctaaagttgcagacaag
+            atccagctcatcaataatatgctggacaaagtcaatgagatgattattggtggtggaatg
+            gcttttaccttccttaaggtgctcaacaacatggagattggcacttctctgtttgatgaa
+            gagggagccaagattgtcaaagacctaatgtccaaagctgagaagaatggtgtgaagatt
+            accttgcctgttgactttgtcactgctgacaagtttgatgagaatgccaagactggccaa
+            gccactgtggcttctggcatacctgctggctggatgggcttggactgtggtcctgaaagc
+            agcaagaagtatgctgaggctgtcactcgggctaagcagattgtgtggaatggtcctgtg
+            ggggtatttgaatgggaagcttttgcccggggaaccaaagctctcatggatgaggtggtg
+            aaagccacttctaggggctgcatcaccatcataggtggtggagacactgccacttgctgt
+            gccaaatggaacacggaggataaagtcagccatgtgagcactgggggtggtgccagtttg
+            gagctcctggaaggtaaagtccttcctggggtggatgctctcagcaatatttag
+///

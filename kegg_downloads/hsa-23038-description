@@ -1,0 +1,75 @@
+ENTRY       23038             CDS       T01001
+SYMBOL      WDTC1, ADP, DCAF9
+NAME        (RefSeq) WD and tetratricopeptide repeats 1
+ORTHOLOGY   K11807  WD and tetratricopeptide repeats protein 1
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04121 Ubiquitin system [BR:hsa04121]
+                23038 (WDTC1)
+            Ubiquitin system [BR:hsa04121]
+             Ubiquitin ligases (E3)
+              Multi subunit Ring-finger type E3
+               Cul4 complex
+                Target recognizing subunit (DCAF)
+                 23038 (WDTC1)
+POSITION    1:27234441..27308636
+MOTIF       Pfam: WD40 TPR_19 TPR_1 TPR_2 ANAPC4_WD40 TPR_11 TPR_14 ANAPC3 TPR_6 NBCH_WD40 TPR_16
+DBLINKS     NCBI-GeneID: 23038
+            NCBI-ProteinID: NP_001263181
+            OMIM: 619763
+            HGNC: 29175
+            Ensembl: ENSG00000142784
+            Pharos: Q8N5D0(Tbio)
+            UniProt: Q8N5D0
+STRUCTURE   PDB
+AASEQ       677
+            MAKVNITRDLIRRQIKERGALSFERRYHVTDPFIRRLGLEAELQGHSGCVNCLEWNEKGD
+            LLASGSDDQHTIVWDPLHHKKLLSMHTGHTANIFSVKFLPHAGDRILITGAADSKVHVHD
+            LTVKETIHMFGDHTNRVKRIATAPMWPNTFWSAAEDGLIRQYDLRENSKHSEVLIDLTEY
+            CGQLVEAKCLTVNPQDNNCLAVGASGPFVRLYDIRMIHNHRKSMKQSPSAGVHTFCDRQK
+            PLPDGAAQYYVAGHLPVKLPDYNNRLRVLVATYVTFSPNGTELLVNMGGEQVYLFDLTYK
+            QRPYTFLLPRKCHSSGEVQNGKMSTNGVSNGVSNGLHLHSNGFRLPESRGHVSPQVELPP
+            YLERVKQQANEAFACQQWTQAIQLYSKAVQRAPHNAMLYGNRAAAYMKRKWDGDHYDALR
+            DCLKAISLNPCHLKAHFRLARCLFELKYVAEALECLDDFKGKFPEQAHSSACDALGRDIT
+            AALFSKNDGEEKKGPGGGAPVRLRSTSRKDSISEDEMVLRERSYDYQFRYCGHCNTTTDI
+            KEANFFGSNAQYIVSGSDDGSFFIWEKETTNLVRVLQGDESIVNCLQPHPSYCFLATSGI
+            DPVVRLWNPRPESEDLTGRVVEDMEGASQANQRRMNADPLEVMLLNMGYRITGLSSGGAG
+            ASDDEDSSEGQVQCRPS
+NTSEQ       2034
+            atggcgaaagtcaacataactagagacctcatccgtaggcagatcaaggagcggggtgcc
+            ctgagctttgagcggcgctaccatgtcactgacccctttatccggcggctgggcctggaa
+            gcagagctgcagggtcactcaggatgtgtcaactgtctggagtggaatgagaaaggagac
+            ttgctggcctctggttccgatgaccagcacacgattgtgtgggacccgctgcaccacaag
+            aagctgctctccatgcacacgggacacaccgcaaatatcttctctgtcaagttcctgcct
+            cacgctggggaccgcatcttgatcacgggggcagccgactctaaggtgcatgtgcacgac
+            ctgacagtaaaggagaccatccacatgtttggagaccacacaaaccgggtgaagcgcatc
+            gccacagcgcccatgtggcccaacacattctggagtgctgctgaggatgggcttatccgc
+            cagtatgaccttcgagagaacagcaaacactcggaggtgctgattgacctgacagagtac
+            tgtggccagctggtggaggccaagtgcctcactgtcaacccccaggacaacaactgcctg
+            gcagttggggccagcgggcccttcgtgaggctctatgacatccgcatgatccataaccac
+            agaaagagcatgaagcagagcccttcagcgggtgtgcacaccttctgtgaccggcagaaa
+            ccccttccggacggtgcagcccagtattacgtagcaggtcacctgccagtgaagcttcct
+            gactacaacaaccgtttgagagtgctggttgccacctatgtgaccttcagccccaatggc
+            acagagctactagtcaacatggggggggaacaggtctatttgtttgacttgacttacaag
+            cagcggccgtacaccttcctcttgcctagaaaatgccactcctcgggggaagtccagaat
+            ggcaagatgtccaccaacggtgtgtccaacggtgtgtccaatggcctgcaccttcatagc
+            aatggcttccggctgccggagagtaggggacatgtcagcccccaagtagagctaccacca
+            tacctggagcgtgtgaaacagcaagccaatgaggcttttgcctgccagcagtggacccaa
+            gccattcagctttacagcaaggctgtgcagagggcccctcacaatgccatgctttatgga
+            aaccgagcagcagcctacatgaagcgcaagtgggatggtgaccactatgatgccctgagg
+            gactgcctcaaggccatctccctaaacccatgccacctgaaggcacactttcgcctggcc
+            cgctgcctctttgagctcaagtatgtggctgaagccctggagtgcctggacgacttcaaa
+            gggaaatttccggagcaggcccacagcagcgcttgtgatgcattgggccgcgacatcaca
+            gctgccctcttctctaaaaatgatggtgaggagaagaagggacctggtggcggcgcccca
+            gtccgcctccgcagcacgagccgcaaggactccatctcagaggatgaaatggtgctgcgg
+            gagcgaagctacgactatcagttccgctactgcggccactgcaacaccaccacggatatc
+            aaagaggccaatttctttggcagcaacgctcagtatatcgtcagtggctctgacgatggc
+            tccttcttcatctgggaaaaggagaccaccaacctggtccgtgtgctccaaggggatgag
+            tccattgtcaactgcctgcagccacaccccagctactgcttcctggccaccagtggcatc
+            gatcctgttgtgcggctctggaacccccgaccagagagtgaagacctcacaggccgagtc
+            gtggaagatatggagggtgcttcacaggccaaccagcggcgcatgaatgcagacccgttg
+            gaggtgatgctgctcaacatgggctaccggatcacgggcctgagcagtgggggtgccggg
+            gcctctgatgatgaggacagctctgagggccaggtgcagtgccggcccagctag
+///

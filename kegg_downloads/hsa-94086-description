@@ -1,0 +1,37 @@
+ENTRY       94086             CDS       T01001
+SYMBOL      HSPB9, CT51
+NAME        (RefSeq) heat shock protein family B (small) member 9
+ORTHOLOGY   K09547  heat shock protein beta-9
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03110 Chaperones and folding catalysts [BR:hsa03110]
+                94086 (HSPB9)
+            Chaperones and folding catalysts [BR:hsa03110]
+             Heat shock proteins
+              HSP20
+               94086 (HSPB9)
+POSITION    17:42122804..42123352
+MOTIF       Pfam: HSP20
+DBLINKS     NCBI-GeneID: 94086
+            NCBI-ProteinID: NP_149971
+            OMIM: 608344
+            HGNC: 30589
+            Ensembl: ENSG00000260325
+            Pharos: Q9BQS6(Tbio)
+            UniProt: Q9BQS6
+AASEQ       159
+            MQRVGNTFSNESRVASRCPSVGLAERNRVATMPVRLLRDSPAAQEDNDHARDGFQMKLDA
+            HGFAPEELVVQVDGQWLMVTGQQQLDVRDPERVSYRMSQKVHRKMLPSNLSPTAMTCCLT
+            PSGQLWVRGQCVALALPEAQTGPSPRLGSLGSKASNLTR
+NTSEQ       480
+            atgcagagagtcggtaacaccttctccaacgagagccgggtggcatcccggtgtcccagc
+            gtgggccttgctgaacggaaccgggtggccacaatgccggtgcggctgctcagggacagt
+            ccagcggctcaggaggacaatgaccatgccagagacggtttccaaatgaagctggatgcc
+            cacggcttcgccccggaggaactggtggtgcaggtggatggccaatggctgatggtgacc
+            ggacagcagcaactggacgtcagggacccggaaagggtcagttaccgcatgtcacagaag
+            gtgcaccggaaaatgctcccgtccaacctgagtcctaccgccatgacctgctgcctgacc
+            ccctccgggcagctgtgggtcagaggccagtgtgtggcgctggccctccctgaagcccaa
+            acaggaccgtccccgagactcgggagcctcggctctaaggcttccaacctgacccggtaa
+///

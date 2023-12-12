@@ -1,0 +1,64 @@
+ENTRY       5090              CDS       T01001
+SYMBOL      PBX3
+NAME        (RefSeq) PBX homeobox 3
+ORTHOLOGY   K15610  pre-B-cell leukemia transcription factor 3
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa05202  Transcriptional misregulation in cancer
+NETWORK     nt06240  Transcription
+  ELEMENT   N00119  MLL-AF4 fusion to transcriptional activation
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09161 Cancer: overview
+               05202 Transcriptional misregulation in cancer
+                5090 (PBX3)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                5090 (PBX3)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Helix-turn-helix
+               Homeo domain TALE
+                5090 (PBX3)
+POSITION    9:125747373..125967377
+MOTIF       Pfam: PBC Homeodomain Homeobox_KN TUTase YdaS_antitoxin LZ3wCH Sec15
+DBLINKS     NCBI-GeneID: 5090
+            NCBI-ProteinID: NP_006186
+            OMIM: 176312
+            HGNC: 8634
+            Ensembl: ENSG00000167081
+            Pharos: P40426(Tbio)
+            UniProt: P40426 Q96AL5
+AASEQ       434
+            MDDQSRMLQTLAGVNLAGHSVQGGMALPPPPHGHEGADGDGRKQDIGDILHQIMTITDQS
+            LDEAQAKKHALNCHRMKPALFSVLCEIKEKTGLSIRGAQEEDPPDPQLMRLDNMLLAEGV
+            SGPEKGGGSAAAAAAAAASGGSSDNSIEHSDYRAKLTQIRQIYHTELEKYEQACNEFTTH
+            VMNLLREQSRTRPISPKEIERMVGIIHRKFSSIQMQLKQSTCEAVMILRSRFLDARRKRR
+            NFSKQATEILNEYFYSHLSNPYPSEEAKEELAKKCSITVSQVSNWFGNKRIRYKKNIGKF
+            QEEANLYAAKTAVTAAHAVAAAVQNNQTNSPTTPNSGSSGSFNLPNSGDMFMNMQSLNGD
+            SYQGSQVGANVQSQVDTLRHVINQTGGYSDGLGGNSLYSPHNLNANGGWQDATTPSSVTS
+            PTEGPGSVHSDTSN
+NTSEQ       1305
+            atggacgatcaatccaggatgctgcagactctggccggggtgaacctggctggccactcg
+            gtgcaggggggcatggccctgccgcctcccccgcacggccacgaaggggcggacggcgac
+            ggcaggaagcaggacatcggcgacatcctccaccagatcatgaccatcaccgaccagagc
+            ttggacgaggcgcaagcaaagaaacatgccctgaactgtcacagaatgaaaccagcgctc
+            ttcagcgtcctgtgtgagatcaaagagaaaacaggtctcagcatcagaggagcccaggag
+            gaggaccctcccgatccccagctaatgagactggacaatatgcttttggcagaaggggtt
+            tcaggtcctgagaaaggtgggggatcggcggcagcagctgcagccgcggcagcctctgga
+            ggttcttcagataactctattgaacactcagattacagagccaaattgacccagatcaga
+            caaatctatcacacagaactggagaaatatgaacaggcatgtaatgaatttactacacat
+            gtgatgaaccttctccgagaacagagtagaacacgtcccatttctccaaaagagattgaa
+            agaatggtgggcatcatccatcgaaaatttagttccattcagatgcagctcaaacaaagc
+            acttgtgaagcagttatgattttaagatcaaggttccttgatgccagacggaaaaggcgt
+            aacttcagtaaacaggccacagaaatcttgaatgaatatttttactcacacctcagcaac
+            ccctaccccagtgaagaagccaaagaggagctggccaagaaatgcagcatcacagtgtca
+            caggtatccaattggtttggcaacaaacgaatcaggtacaagaagaacattggcaagttt
+            caggaagaagccaacctctatgctgcaaagacggccgtgacagctgcacacgcagtagca
+            gcagctgtgcagaacaaccagaccaattcgcccaccacaccaaattccggttcttctggt
+            tcttttaacctcccaaattctggggacatgttcatgaacatgcagagtctgaatggggat
+            tcttaccaagggtcccaagtcggagccaatgtgcaatcacaggtggataccctccgtcat
+            gttatcaatcagacgggaggctacagtgatggccttggaggaaattcactgtacagtcca
+            cataatttaaatgctaatggaggctggcaggacgcaacaactccatcttctgtgacttct
+            cctacagaaggcccaggaagtgtgcactcggatacctctaactaa
+///

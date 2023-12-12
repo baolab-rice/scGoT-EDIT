@@ -1,0 +1,44 @@
+ENTRY       1207              CDS       T01001
+SYMBOL      CLNS1A, CLCI, CLNS1B, ICln
+NAME        (RefSeq) chloride nucleotide-sensitive channel 1A
+ORTHOLOGY   K05019  chloride channel, nucleotide-sensitive, 1A
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03041 Spliceosome [BR:hsa03041]
+                1207 (CLNS1A)
+            Spliceosome [BR:hsa03041]
+             Other splicing related proteins
+              Proteins involved in snRNP biogenesis
+               Other proteins involved in snRNP biogenesis
+                1207 (CLNS1A)
+POSITION    11:complement(77614530..77637794)
+MOTIF       Pfam: Voldacs
+DBLINKS     NCBI-GeneID: 1207
+            NCBI-ProteinID: NP_001284
+            OMIM: 602158
+            HGNC: 2080
+            Ensembl: ENSG00000074201
+            Pharos: P54105(Tbio)
+            UniProt: P54105
+STRUCTURE   PDB
+AASEQ       237
+            MSFLKSFPPPGPAEGLLRQQPDTEAVLNGKGLGTGTLYIAESRLSWLDGSGLGFSLEYPT
+            ISLHALSRDRSDCLGEHLYVMVNAKFEEESKEPVADEEEEDSDDDVEPITEFRFVPSDKS
+            ALEAMFTAMCECQALHPDPEDEDSDDYDGEEYDVEAHEQGQGDIPTFYTYEEGLSHLTAE
+            GQATLERLEGMLSQSVSSQYNMAGVRTEDSIRDYEDGMEVDTTPTVAGQFEDADVDH
+NTSEQ       714
+            atgagcttcctcaaaagtttcccgccgcctgggccagcggaggggctcctgcggcagcag
+            ccagacactgaggctgtgctgaacgggaagggcctcggcactggtaccctttacatcgct
+            gagagccgcctgtcttggttagatggctctggattaggattctcactggaataccccacc
+            attagtttacatgcattatccagggaccgaagtgactgtctaggagagcatttgtatgtt
+            atggtgaatgccaaatttgaagaagaatcaaaagaacctgttgctgatgaagaagaggaa
+            gacagtgatgatgatgttgaacctattactgaatttagatttgtgcctagtgataaatca
+            gcgttggaggcaatgttcactgcaatgtgcgaatgccaggccttgcatccagatcctgag
+            gatgaggattcagatgactacgatggagaagaatatgatgtggaagcacatgaacaagga
+            cagggggacatccctacattttacacctatgaagaaggattatcccatctaacagcagaa
+            ggccaagccacactggagagattagaaggaatgctttctcagtctgtgagcagccagtat
+            aatatggctggggtcaggacagaagattcaataagagattatgaagatgggatggaggtg
+            gataccacaccaacagttgctggacagtttgaggatgcagatgttgatcactga
+///

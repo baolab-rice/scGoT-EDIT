@@ -1,0 +1,60 @@
+ENTRY       4801              CDS       T01001
+SYMBOL      NFYB, CBF-A, CBF-B, HAP3, NF-YB
+NAME        (RefSeq) nuclear transcription factor Y subunit beta
+ORTHOLOGY   K08065  nuclear transcription Y subunit beta
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04612  Antigen processing and presentation
+            hsa05152  Tuberculosis
+            hsa05166  Human T-cell leukemia virus 1 infection
+NETWORK     nt06140  Transcription (viruses)
+            nt06160  Human T-cell leukemia virus 1 (HTLV-1)
+  ELEMENT   N00508  HTLV-1 Tax to NFY-mediated transcription
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09150 Organismal Systems
+              09151 Immune system
+               04612 Antigen processing and presentation
+                4801 (NFYB)
+             09160 Human Diseases
+              09172 Infectious disease: viral
+               05166 Human T-cell leukemia virus 1 infection
+                4801 (NFYB)
+              09171 Infectious disease: bacterial
+               05152 Tuberculosis
+                4801 (NFYB)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                4801 (NFYB)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              beta-Scaffold factors with minor groove contacts
+               Heteromeric CCAAT factors
+                4801 (NFYB)
+POSITION    12:complement(104117086..104138210)
+MOTIF       Pfam: CBFD_NFYB_HMF Histone TFIID-18kDa CENP-T_C PAN_3 ATP-synt_F6 TFIID_20kDa
+DBLINKS     NCBI-GeneID: 4801
+            NCBI-ProteinID: NP_006157
+            OMIM: 189904
+            HGNC: 7805
+            Ensembl: ENSG00000120837
+            Pharos: P25208(Tbio)
+            UniProt: P25208 A0A024RBG7
+STRUCTURE   PDB
+AASEQ       207
+            MTMDGDSSTTDASQLGISADYIGGSHYVIQPHDDTEDSMNDHEDTNGSKESFREQDIYLP
+            IANVARIMKNAIPQTGKIAKDAKECVQECVSEFISFITSEASERCHQEKRKTINGEDILF
+            AMSTLGFDSYVEPLKLYLQKFREAMKGEKGIGGAVTATDGLSEELTEEAFTNQLPAGLIT
+            TDGQQQNVMVYTTSYQQISGVQQIQFS
+NTSEQ       624
+            atgacaatggatggtgacagttctacaacagatgcttctcaactaggaatctctgcagac
+            tatattggaggaagtcattatgttatacagcctcatgatgatactgaggacagcatgaat
+            gatcatgaagacacaaatggttcaaaagaaagtttcagagaacaagatatatatcttcca
+            atagcaaacgtggctaggataatgaaaaatgccatacctcaaacgggaaagattgcaaaa
+            gatgccaaagaatgtgttcaagaatgtgtaagtgagttcatcagttttataacatctgaa
+            gcaagtgaaaggtgccatcaagagaaacggaaaacaatcaatggagaagatattctcttt
+            gctatgtctactttaggctttgacagttatgtggaacctctgaaattataccttcagaaa
+            ttcagagaggctatgaaaggagaaaagggaattggtggagcagtcacagctacagatgga
+            ctaagtgaagagcttacagaggaggcatttactaaccagttaccagctggcttaataacc
+            acagacggtcaacaacaaaatgttatggtttacacaacatcatatcaacagatttctggt
+            gttcagcaaattcagttttcatga
+///

@@ -1,0 +1,78 @@
+ENTRY       55135             CDS       T01001
+SYMBOL      WRAP53, DKCB3, TCAB1, WDR79
+NAME        (RefSeq) WD repeat containing antisense to TP53
+ORTHOLOGY   K23314  telomerase Cajal body protein 1
+ORGANISM    hsa  Homo sapiens (human)
+NETWORK     nt06510  Telomere length regulation
+  ELEMENT   N01476  Assembly and trafficking of telomerase
+            N01477  Telomere elongation
+DISEASE     H00507  Dyskeratosis congenita
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03032 DNA replication proteins [BR:hsa03032]
+                55135 (WRAP53)
+               03400 DNA repair and recombination proteins [BR:hsa03400]
+                55135 (WRAP53)
+            DNA replication proteins [BR:hsa03032]
+             Eukaryotic type
+              DNA Replication Termination Factors
+               Other termination factors
+                55135 (WRAP53)
+            DNA repair and recombination proteins [BR:hsa03400]
+             Eukaryotic type
+              DSBR (double strand breaks repair)
+               Other DSBR factors
+                Others
+                 55135 (WRAP53)
+POSITION    17:7686071..7703502
+MOTIF       Pfam: WD40
+DBLINKS     NCBI-GeneID: 55135
+            NCBI-ProteinID: NP_001137462
+            OMIM: 612661
+            HGNC: 25522
+            Ensembl: ENSG00000141499
+            Pharos: Q9BUR4(Tbio)
+            UniProt: Q9BUR4
+STRUCTURE   PDB
+AASEQ       548
+            MKTLETQPLAPDCCPSDQDPAPAHPSPHASPMNKNADSELMPPPPERGDPPRLSPDPVAG
+            SAVSQELREGDPVSLSTPLETEFGSPSELSPRIEEQELSENTSLPAEEANGSLSEEEANG
+            PELGSGKAMEDTSGEPAAEDEGDTAWNYSFSQLPRFLSGSWSEFSTQPENFLKGCKWAPD
+            GSCILTNSADNILRIYNLPPELYHEGEQVEYAEMVPVLRMVEGDTIYDYCWYSLMSSAQP
+            DTSYVASSSRENPIHIWDAFTGELRASFRAYNHLDELTAAHSLCFSPDGSQLFCGFNRTV
+            RVFSTARPGRDCEVRATFAKKQGQSGIISCIAFSPAQPLYACGSYGRSLGLYAWDDGSPL
+            ALLGGHQGGITHLCFHPDGNRFFSGARKDAELLCWDLRQSGYPLWSLGREVTTNQRIYFD
+            LDPTGQFLVSGSTSGAVSVWDTDGPGNDGKPEPVLSFLPQKDCTNGVSLHPSLPLLATAS
+            GQRVFPEPTESGDEGEELGLPLLSTRHVHLECRLQLWWCGGAPDSSIPDDHQGEKGQGGT
+            EGGVGELI
+NTSEQ       1647
+            atgaagactttggagactcaaccgttagctccggactgctgtccttcagaccaggaccca
+            gctccagcccatccttctccccacgcttccccgatgaataaaaatgcggactctgaactg
+            atgccaccgcctcccgaaaggggggatccgccccggttgtccccagatcctgtggctggc
+            tcagctgtgtcccaggagctacgggagggggacccagtttctctctccactcccctggaa
+            acagagtttggttcccctagtgagttgagtcctcgaatcgaggagcaagaactttctgaa
+            aatacaagccttcctgcagaagaagcaaacgggagcctttctgaagaagaagcgaacggg
+            ccagagttggggtctggaaaagccatggaagatacctctggggaacccgctgcagaggac
+            gagggagacaccgcttggaactacagcttctcccagctgcctcgatttctcagtggttcc
+            tggtcagagttcagcacccaacctgagaacttcttgaaaggctgtaagtgggctcctgac
+            ggttcctgcatcttgaccaatagtgctgataacatcttgcgaatttataacctgccccca
+            gagctgtaccatgagggggagcaggtggaatatgcagaaatggtccctgtccttcgaatg
+            gtggaaggtgataccatctatgattactgctggtattctctgatgtcctcagcccagcca
+            gacacctcctacgtggccagcagcagccgggagaacccgattcatatctgggacgcattc
+            actggagagctccgggcttcctttcgcgcctacaaccacctggatgagctgacggcagcc
+            cattcgctctgcttctccccggatggctcccagctcttctgtggcttcaaccggactgtg
+            cgtgttttttccacggcccggcctggccgagactgcgaggtccgagccacatttgcaaaa
+            aagcagggccagagcggcatcatctcctgcatagccttcagcccagcccagcccctctat
+            gcctgtggctcctacggccgctccctgggtctgtatgcctgggatgatggctcccctctc
+            gccttgctgggagggcaccaagggggcatcacccacctctgctttcatcccgatggcaac
+            cgcttcttctcaggagcccgcaaggatgctgagctcctgtgctgggatctccggcagtct
+            ggttacccactgtggtccctgggtcgagaggtgaccaccaatcagcgcatctacttcgat
+            ctggacccgaccgggcagttcctagtgagtggcagcacgagcggggctgtctctgtgtgg
+            gacacggacgggcctggcaatgatgggaagccggagcccgtgttgagttttctgccccag
+            aaggactgcaccaatggcgtgagcctgcaccctagcctgcctctcctggccactgcctcc
+            ggtcagcgtgtgtttcctgagcccacagagagtggggacgaaggagaggagctgggcctt
+            cccttgctctccacgcgccacgtccaccttgaatgtcggcttcagctctggtggtgtggg
+            ggggcgccagactccagcatccctgatgatcaccagggcgagaaagggcagggaggaacg
+            gagggaggtgtgggtgagctgatataa
+///

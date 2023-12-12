@@ -1,0 +1,39 @@
+ENTRY       10923             CDS       T01001
+SYMBOL      SUB1, P15, PC4, p14
+NAME        (RefSeq) SUB1 regulator of transcription
+ORTHOLOGY   K25815  activated RNA polymerase II transcriptional coactivator p15
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                10923 (SUB1)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Coactivators
+                Others
+                 10923 (SUB1)
+POSITION    5:32585557..32604079
+MOTIF       Pfam: PC4 QLQ
+DBLINKS     NCBI-GeneID: 10923
+            NCBI-ProteinID: NP_006704
+            OMIM: 600503
+            HGNC: 19985
+            Ensembl: ENSG00000113387
+            Pharos: P53999(Tbio)
+            UniProt: P53999 Q6IBA2
+STRUCTURE   PDB
+AASEQ       127
+            MPKSKELVSSSSSGSDSDSEVDKKLKRKKQVAPEKPVKKQKTGETSRALSSSKQSSSSRD
+            DNMFQIGKMRYVSVRDFKGKVLIDIREYWMDPEGEMKPGRKGISLNPEQWSQLKEQISDI
+            DDAVRKL
+NTSEQ       384
+            atgcctaaatcaaaggaacttgtttcttcaagctcttctggcagtgattctgacagtgag
+            gttgacaaaaagttaaagaggaaaaagcaagttgctccagaaaaacctgtaaagaaacaa
+            aagacaggtgagacttcgagagccctgtcatcttctaaacagagcagcagcagcagagat
+            gataacatgtttcagattgggaaaatgaggtacgttagtgttcgcgattttaaaggcaaa
+            gtgctaattgatattagagaatattggatggatcctgaaggtgaaatgaaaccaggaaga
+            aaaggtatttctttaaatccagaacaatggagccagctgaaggaacagatttctgacatt
+            gatgatgcagtaagaaaactgtaa
+///

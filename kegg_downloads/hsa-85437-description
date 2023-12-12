@@ -1,0 +1,43 @@
+ENTRY       85437             CDS       T01001
+SYMBOL      ZCRB1, MADP-1, MADP1, RBM36, SNRNP31, ZCCHC19
+NAME        (RefSeq) zinc finger CCHC-type and RNA binding motif containing 1
+ORTHOLOGY   K13154  U11/U12 small nuclear ribonucleoprotein 31 kDa protein
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03041 Spliceosome [BR:hsa03041]
+                85437 (ZCRB1)
+            Spliceosome [BR:hsa03041]
+             Other splicing related proteins
+              Minor spliceosome components
+               Minor spliceosome specific factors
+                85437 (ZCRB1)
+POSITION    12:complement(42312086..42326094)
+MOTIF       Pfam: RRM_1 RRM_5 zf-CCHC RRM_7 BRAP2 zf-CCHC_3 SET_assoc CitX RRM_8
+DBLINKS     NCBI-GeneID: 85437
+            NCBI-ProteinID: NP_149105
+            OMIM: 610750
+            HGNC: 29620
+            Ensembl: ENSG00000139168
+            Pharos: Q8TBF4(Tdark)
+            UniProt: Q8TBF4 A0A024R106
+STRUCTURE   PDB
+AASEQ       217
+            MSGGLAPSKSTVYVSNLPFSLTNNDLYRIFSKYGKVVKVTIMKDKDTRKSKGVAFILFLD
+            KDSAQNCTRAINNKQLFGRVIKASIAIDNGRAAEFIRRRNYFDKSKCYECGESGHLSYAC
+            PKNMLGEREPPKKKEKKKKKKAPEPEEEIEEVEESEDEGEDPALDSLSQAIAFQQAKIEE
+            EQKKWKPSSGVPSTSDDSRRPRIKKSTYFSDEEELSD
+NTSEQ       654
+            atgagtggtggattggctccaagtaagagcacagtgtatgtatccaacttgcctttttcc
+            ctgacaaacaatgacttgtaccggatattttccaagtatggcaaagttgtaaaggttacc
+            atcatgaaagataaagataccaggaagagtaaaggggttgcatttattttatttttggat
+            aaagactctgcacaaaactgtaccagggcaataaacaacaaacagttatttggtagagtg
+            ataaaagcaagcattgctattgacaatggaagagcagctgagttcatccgaaggcgaaac
+            tactttgataaatctaagtgttatgaatgtggggaaagtggacacttaagttatgcctgt
+            ccgaaaaatatgctcggagaacgtgagcctccaaagaagaaagaaaaaaagaaaaaaaag
+            aaagctcctgaaccagaagaagaaattgaggaagtagaagaaagtgaagatgaaggggag
+            gatcctgctcttgacagcctcagtcaggccatagcattccagcaagccaaaattgaagaa
+            gaacaaaaaaaatggaaacccagttcaggagtcccctcaacatcagatgattcaagacgc
+            ccaaggataaagaaaagcacatatttcagtgatgaggaagaacttagtgattaa
+///

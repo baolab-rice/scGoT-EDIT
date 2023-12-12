@@ -1,0 +1,70 @@
+ENTRY       54800             CDS       T01001
+SYMBOL      KLHL24, CMH29, DRE1, EBS6, EBSSH, KRIP6
+NAME        (RefSeq) kelch like family member 24
+ORTHOLOGY   K10461  kelch-like protein 24/35
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00584  Epidermolysis bullosa simplex
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04121 Ubiquitin system [BR:hsa04121]
+                54800 (KLHL24)
+            Ubiquitin system [BR:hsa04121]
+             Ubiquitin ligases (E3)
+              Multi subunit Ring-finger type E3
+               Cul3 complex
+                Adoptor and target recognizing subunit (BTB)
+                 54800 (KLHL24)
+POSITION    3:183635623..183684519
+MOTIF       Pfam: Kelch_1 BACK Kelch_6 BTB Kelch_3 Kelch_2 Kelch_4 Kelch_5 SANBR_BTB
+DBLINKS     NCBI-GeneID: 54800
+            NCBI-ProteinID: NP_060114
+            OMIM: 611295
+            HGNC: 25947
+            Ensembl: ENSG00000114796
+            Pharos: Q6TFL4(Tbio)
+            UniProt: Q6TFL4
+AASEQ       600
+            MVLILGRRLNREDLGVRDSPATKRKVFEMDPKSLTGHEFFDFSSGSSHAENILQIFNEFR
+            DSRLFTDVIICVEGKEFPCHRAVLSACSSYFRAMFCNDHRESREMLVEINGILAEAMECF
+            LQYVYTGKVKITTENVQYLFETSSLFQISVLRDACAKFLEEQLDPCNCLGIQRFADTHSL
+            KTLFTKCKNFALQTFEDVSQHEEFLELDKDELIDYICSDELVIGKEEMVFEAVMRWVYRA
+            VDLRRPLLHELLTHVRLPLLHPNYFVQTVEVDQLIQNSPECYQLLHEARRYHILGNEMMS
+            PRTRPRRSTGYSEVIVVVGGCERVGGFNLPYTECYDPVTGEWKSLAKLPEFTKSEYAVCA
+            LRNDILVSGGRINSRDVWIYNSQLNIWIRVASLNKGRWRHKMAVLLGKVYVVGGYDGQNR
+            LSSVECYDSFSNRWTEVAPLKEAVSSPAVTSCVGKLFVIGGGPDDNTCSDKVQSYDPETN
+            SWLLRAAIPIAKRCITAVSLNNLIYVAGGLTKAIYCYDPVEDYWMHVQNTFSRQENCGMS
+            VCNGKIYILGGRRENGEATDTILCYDPATSIITGVAAMPRPVSYHGCVTIHRYNEKCFKL
+NTSEQ       1803
+            atggtactaatattgggacgcagactaaacagagaggatcttggggtgcgtgattcccca
+            gcaactaagcgaaaagtttttgaaatggaccccaaatctctgacaggtcatgagtttttt
+            gacttctcttcaggatcatcccatgccgaaaacatactccagatatttaatgaatttcgt
+            gatagccgcttattcacagatgttatcatttgtgtggaaggaaaagaatttccttgccat
+            agagctgtgctctcagcctgtagcagctacttcagagctatgttttgtaatgaccacagg
+            gaaagccgagaaatgttggttgagatcaatggtattttagctgaagctatggaatgtttt
+            ttgcagtatgtttatactggaaaggtgaagatcactacagagaatgtacagtatctcttt
+            gagacatcaagcctctttcagattagtgttctccgtgatgcatgtgccaagttcttggag
+            gagcaacttgatccttgtaattgcttaggaatccagcgctttgctgatacccattcactc
+            aaaacactcttcacaaaatgcaaaaattttgcgttacagacttttgaggatgtatcccag
+            cacgaagaatttcttgagcttgacaaagatgaacttattgattatatttgtagtgatgaa
+            cttgttattggtaaagaggagatggtttttgaagccgtcatgcgttgggtctatcgtgcc
+            gttgatctgagaagaccactgttacacgagctcctgacacatgtgagactccctctgttg
+            catcccaactactttgttcaaacagttgaagtggaccaattgatccagaattctcctgag
+            tgttatcagttgttgcatgaagcaagacggtaccacatacttgggaatgaaatgatgtcc
+            ccaaggactaggccacgcaggtccactggctattctgaggtgatagttgtcgttggagga
+            tgtgagcgagttggaggatttaatcttccatacactgagtgctacgatcctgtaacagga
+            gaatggaagtctttggctaagcttccagaatttaccaaatcagagtatgcagtctgtgct
+            ctaaggaatgacattcttgtttcaggtggaagaatcaacagccgtgatgtctggatttat
+            aactcacagttaaatatttggatcagagttgcctctctcaataaaggcagatggcgtcac
+            aaaatggctgtcctccttggtaaagtatatgttgtcggtggctatgatgggcaaaacaga
+            cttagcagcgtagaatgttatgattccttttcaaatcgatggactgaagttgctcccctt
+            aaggaagccgtgagttctcctgcagtgactagctgtgtaggcaaactgtttgtgattggt
+            ggaggacctgatgataatacttgttctgataaggttcaatcttatgatccagaaaccaat
+            tcttggctacttcgtgcagctatcccaattgccaaaaggtgtataacagctgtatcccta
+            aacaacctgatctatgttgccggtggactgaccaaggcaatatactgttacgatccagtt
+            gaagattactggatgcacgtacagaatacattcagccgtcaggaaaactgtggtatgtct
+            gtgtgtaatggtaaaatatatatcctgggcggaagacgggaaaatggagaagccacagac
+            actattctctgttatgatcctgcaacaagtatcatcacaggggtagctgcaatgcccagg
+            ccagtgtcctatcatggctgtgtgactattcatagatacaatgagaaatgctttaaactc
+            tga
+///

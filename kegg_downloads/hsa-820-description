@@ -1,0 +1,52 @@
+ENTRY       820               CDS       T01001
+SYMBOL      CAMP, CAP-18, CAP18, CRAMP, FALL-39, FALL39, HSD26, LL37
+NAME        (RefSeq) cathelicidin antimicrobial peptide
+ORTHOLOGY   K13916  cathelicidin antimicrobial peptide
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04613  Neutrophil extracellular trap formation
+            hsa04621  NOD-like receptor signaling pathway
+            hsa04970  Salivary secretion
+            hsa05150  Staphylococcus aureus infection
+            hsa05152  Tuberculosis
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09150 Organismal Systems
+              09151 Immune system
+               04613 Neutrophil extracellular trap formation
+                820 (CAMP)
+               04621 NOD-like receptor signaling pathway
+                820 (CAMP)
+              09154 Digestive system
+               04970 Salivary secretion
+                820 (CAMP)
+             09160 Human Diseases
+              09171 Infectious disease: bacterial
+               05150 Staphylococcus aureus infection
+                820 (CAMP)
+               05152 Tuberculosis
+                820 (CAMP)
+POSITION    3:48223495..48225485
+MOTIF       Pfam: Cathelicidins CAP18_C Spp-24
+DBLINKS     NCBI-GeneID: 820
+            NCBI-ProteinID: NP_004336
+            OMIM: 600474
+            HGNC: 1472
+            Ensembl: ENSG00000164047
+            Pharos: P49913(Tbio)
+            CPD: C18313
+            UniProt: P49913 J3KNB4 A0A384NPR0
+STRUCTURE   PDB
+AASEQ       170
+            MKTQRDGHSLGRWSLVLLLLGLVMPLAIIAQVLSYKEAVLRAIDGINQRSSDANLYRLLD
+            LDPRPTMDGDPDTPKPVSFTVKETVCPRTTQQSPEDCDFKKDGLVKRCMGTVTLNQARGS
+            FDISCDKDNKRFALLGDFFRKSKEKIGKEFKRIVQRIKDFLRNLVPRTES
+NTSEQ       513
+            atgaagacccaaagggatggccactccctggggcggtggtcactggtgctcctgctgctg
+            ggcctggtgatgcctctggccatcattgcccaggtcctcagctacaaggaagctgtgctt
+            cgtgctatagatggcatcaaccagcggtcctcggatgctaacctctaccgcctcctggac
+            ctggaccccaggcccacgatggatggggacccagacacgccaaagcctgtgagcttcaca
+            gtgaaggagacagtgtgccccaggacgacacagcagtcaccagaggattgtgacttcaag
+            aaggacgggctggtgaagcggtgtatggggacagtgaccctcaaccaggccaggggctcc
+            tttgacatcagttgtgataaggataacaagagatttgccctgctgggtgatttcttccgg
+            aaatctaaagagaagattggcaaagagtttaaaagaattgtccagagaatcaaggatttt
+            ttgcggaatcttgtacccaggacagagtcctag
+///

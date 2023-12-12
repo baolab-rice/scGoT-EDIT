@@ -1,0 +1,54 @@
+ENTRY       6629              CDS       T01001
+SYMBOL      SNRPB2, Msl1, U2B''
+NAME        (RefSeq) small nuclear ribonucleoprotein polypeptide B2
+ORTHOLOGY   K11094  U2 small nuclear ribonucleoprotein B''
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa03040  Spliceosome
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09121 Transcription
+               03040 Spliceosome
+                6629 (SNRPB2)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03041 Spliceosome [BR:hsa03041]
+                6629 (SNRPB2)
+            Spliceosome [BR:hsa03041]
+             Complex A
+              U2 snRNP components
+               U2 snRNP specific factors
+                6629 (SNRPB2)
+             Complex B
+                6629 (SNRPB2)
+             Complex C
+               U2 SnRNP specific factors
+                6629 (SNRPB2)
+POSITION    20:16730026..16742564
+MOTIF       Pfam: RRM_1 RRM_occluded RRM_5 xRRM
+DBLINKS     NCBI-GeneID: 6629
+            NCBI-ProteinID: NP_003083
+            OMIM: 603520
+            HGNC: 11155
+            Ensembl: ENSG00000125870
+            Pharos: P08579(Tbio)
+            UniProt: P08579
+STRUCTURE   PDB
+AASEQ       225
+            MDIRPNHTIYINNMNDKIKKEELKRSLYALFSQFGHVVDIVALKTMKMRGQAFVIFKELG
+            SSTNALRQLQGFPFYGKPMRIQYAKTDSDIISKMRGTFADKEKKKEKKKAKTVEQTATTT
+            NKKPGQGTPNSANTQGNSTPNPQVPDYPPNYILFLNNLPEETNEMMLSMLFNQFPGFKEV
+            RLVPGRHDIAFVEFENDGQAGAARDALQGFKITPSHAMKITYAKK
+NTSEQ       678
+            atggatatcagaccaaatcatacaatttatatcaacaatatgaatgacaaaattaaaaag
+            gaagaattgaagagatccctatatgccctgttttctcagtttggtcatgtggtggacatt
+            gtggctttaaagaccatgaagatgagggggcaggcctttgtcatatttaaggaactgggc
+            tcatccacaaatgccttgagacagctacaaggatttccattttatggtaaaccaatgcga
+            atacagtatgcaaaaacagattcggatataatatcaaaaatgcgtggaacttttgctgac
+            aaagaaaagaaaaaagaaaagaaaaaagccaaaactgtggaacagactgcaacaaccaca
+            aacaaaaagcctggccagggaactccaaattcagctaatacccaaggaaattcaacacca
+            aatcctcaggtccctgattaccctccaaactatattttattccttaataacttaccagaa
+            gagactaatgagatgatgttatccatgctgtttaatcagttccctggcttcaaggaagta
+            cgtctggtaccagggaggcatgacattgcttttgttgaatttgaaaatgatgggcaggct
+            ggagctgccagggatgctttacagggatttaagatcacaccgtcccatgctatgaagatc
+            acctatgccaagaaataa
+///

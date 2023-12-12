@@ -1,0 +1,55 @@
+ENTRY       4009              CDS       T01001
+SYMBOL      LMX1A, DFNA7, LMX1, LMX1.1
+NAME        (RefSeq) LIM homeobox transcription factor 1 alpha
+ORTHOLOGY   K09371  LIM homeobox transcription factor 1
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00604  Deafness, autosomal dominant
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                4009 (LMX1A)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Helix-turn-helix
+               Homeo domain LIM
+                4009 (LMX1A)
+POSITION    1:complement(165201867..165356715)
+MOTIF       Pfam: LIM Homeodomain Homeobox_KN
+DBLINKS     NCBI-GeneID: 4009
+            NCBI-ProteinID: NP_001167540
+            OMIM: 600298
+            HGNC: 6653
+            Ensembl: ENSG00000162761
+            Pharos: Q8TE12(Tbio)
+            UniProt: Q8TE12
+AASEQ       382
+            MLDGLKMEENFQSAIDTSASFSSLLGRAVSPKSVCEGCQRVILDRFLLRLNDSFWHEQCV
+            QCASCKEPLETTCFYRDKKLYCKYDYEKLFAVKCGGCFEAIAPNEFVMRAQKSVYHLSCF
+            CCCVCERQLQKGDEFVLKEGQLLCKGDYEKERELLSLVSPAASDSGKSDDEESLCKSAHG
+            AGKGTAEEGKDHKRPKRPRTILTTQQRRAFKASFEVSSKPCRKVRETLAAETGLSVRVVQ
+            VWFQNQRAKMKKLARRQQQQQQDQQNTQRLSSAQTNGGGSAGMEGIMNPYTALPTPQQLL
+            AIEQSVYSSDPFRQGLTPPQMPGDHMHPYGAEPLFHDLDSDDTSLSNLGDCFLATSEAGP
+            LQSRVGNPIDHLYSMQNSYFTS
+NTSEQ       1149
+            atgctggacggcctaaagatggaggagaacttccaaagcgcgatcgacacctcggcctcc
+            ttctcctcgctgctgggcagagcggtgagccccaagtctgtctgcgagggctgtcagcgg
+            gtcatcttggacaggtttctgctgcggctcaacgacagcttctggcatgagcagtgcgtg
+            cagtgcgcctcctgcaaagagcccctggagaccacctgcttctaccgggacaagaagctg
+            tactgcaagtatgactacgagaagctgtttgctgttaaatgtgggggctgcttcgaggcc
+            atcgctcccaatgagtttgttatgcgggcccagaagagtgtataccacctgagctgcttc
+            tgctgctgtgtctgcgagcgacagcttcagaagggtgatgagtttgtcctgaaggagggg
+            cagctgctctgcaaaggggactatgagaaggagcgggagctgctcagcctggtgagccca
+            gcagcctcagactcaggtaaaagtgatgatgaagaaagtctctgcaagtcagcccatggg
+            gcagggaaaggaactgctgaggaaggcaaggaccataagcgccccaaacgtccgagaacc
+            atcttgacaactcaacagaggcgagcattcaaggcctcatttgaagtatcctccaagccc
+            tgcaggaaggtgagagagactctggctgcagagacagggctgagtgtccgtgtcgtccag
+            gtgtggttccaaaaccagagagcgaagatgaagaagctggccaggcgacagcagcagcag
+            cagcaagatcagcagaacacccagaggctgagctctgctcagacaaacggtggtgggagt
+            gctgggatggaaggaatcatgaacccctacacggctctgcccaccccacagcagctcctg
+            gccatcgagcagagtgtctacagctcagatcccttccgacagggtctcaccccaccccag
+            atgcctggagaccacatgcacccttatggtgccgagccccttttccatgacctggatagc
+            gacgacacctccctcagtaacctgggtgattgtttcctagcaacctcagaagctgggcct
+            ctgcagtccagagtgggaaaccccattgaccatctgtactccatgcagaattcttacttc
+            acatcttga
+///

@@ -1,0 +1,27 @@
+ENTRY       158931            CDS       T01001
+SYMBOL      TCEAL6, Tceal3, WEX2
+NAME        (RefSeq) transcription elongation factor A like 6
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    X:complement(102138502..102142481)
+MOTIF       Pfam: BEX
+DBLINKS     NCBI-GeneID: 158931
+            NCBI-ProteinID: NP_001006939
+            HGNC: 24553
+            UniProt: A0A024RCH0
+AASEQ       183
+            MEKPYNKNEGNLENEGKPEDEVEPDDEGKSDEEEKPDAEGKTECEGKRKAEGEPGDEGQL
+            EDKGSQEKQGKSEGEGKPQGEGKPASQAKPEGQPRAAEKRPAGDYVPRKAKRKTDRGTDD
+            SPKDSQEDLQERHLSSEEMMRECGDVSRAQEELRKKQKMGGFHWMQRDVQDPFAQGDNGV
+            SGE
+NTSEQ       552
+            atggaaaaaccctacaataaaaatgaaggaaacctggaaaacgagggaaagccagaagat
+            gaagtagagcctgatgatgaaggaaagtcagacgaggaagaaaagccagacgcggagggg
+            aagacagaatgcgagggaaagcgaaaggctgagggagagccaggtgatgagggacaactg
+            gaagataagggaagccaggaaaagcagggcaagtccgaaggtgagggcaagccacaaggc
+            gagggcaagccagcctcccaggcaaagccagagggccagccgcgggccgccgaaaagcgc
+            ccggctggagattatgtgccccggaaagcaaaaagaaaaacagacagggggacggacgat
+            tcccccaaggactctcaggaggacttacaggaaaggcatctgagcagtgaggagatgatg
+            agagaatgtggagatgtgtcaagggctcaggaggagctaaggaaaaaacagaaaatgggt
+            ggttttcattggatgcaaagagatgtacaggatccattcgcccaaggggacaacggggtg
+            tcaggggagtga
+///

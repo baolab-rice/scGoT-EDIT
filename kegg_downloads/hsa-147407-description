@@ -1,0 +1,46 @@
+ENTRY       147407            CDS       T01001
+SYMBOL      SLC25A52, MCART2
+NAME        (RefSeq) solute carrier family 25 member 52
+ORTHOLOGY   K26152  solute carrier family 25 (mitochondrial nicotinamide adenine dinucleotide transporter), member 51/52
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               02000 Transporters [BR:hsa02000]
+                147407 (SLC25A52)
+            Transporters [BR:hsa02000]
+             Solute carrier family (SLC)
+              SLC25: Mitochondrial carrier
+               147407 (SLC25A52)
+POSITION    18:complement(31759584..31760880)
+MOTIF       Pfam: Mito_carr
+DBLINKS     NCBI-GeneID: 147407
+            NCBI-ProteinID: NP_001029344
+            OMIM: 616153
+            HGNC: 23324
+            Ensembl: ENSG00000141437
+            Pharos: Q3SY17(Tdark)
+            UniProt: Q3SY17 I3L0B8
+AASEQ       297
+            MIDSEAHEKRPPILTSSKQDISPHITNVGEMKHYLCGCCAAFNNVAITYPIQKVLFRQQL
+            YGIKTRDAVLQLRRDGFRNLYRGILPPLMQKTTTLALMFGLYEDLSCLLRKHVRAPEFAT
+            HGVAAVLAGTAEAIFTPLERVQTLLQNHKHHDKFTNTYQAFKALKCHGIGEYYRGLVPIL
+            FRNGLSNVLFFGLRGPIKEHLPTATTHSAHLVNDFIGGGLLGAMLGFLCFPINVVKTRLQ
+            SQIGGEFQSFPKVFQKIWLERDRKLINLFRGAHLNYHRSLISWGIINATYEFLLKFI
+NTSEQ       894
+            atgatagattcagaagctcatgaaaagaggccaccaatacttacatcttcaaaacaagat
+            atatcacctcatattacaaatgttggtgaaatgaagcattacttgtgtggctgctgtgca
+            gccttcaacaacgtcgcaatcacatatcccattcagaaggtcctctttcggcaacagctg
+            tatggcatcaaaacccgggatgcagtacttcagttgagaagggatggatttcgaaatttg
+            tatcgtggaatccttcccccattgatgcagaagacaactacgcttgcacttatgtttggt
+            ctgtatgaggatttatcctgccttctccggaagcatgtccgtgctccagagtttgcaacc
+            catggcgtggcggcagtgcttgcagggacagcagaagcaattttcactccactggaaaga
+            gttcagacattgcttcaaaaccacaagcatcatgacaaatttaccaacacttatcaggct
+            ttcaaggcactgaaatgtcatggaattggagagtattatcgaggcttggtgcccattctt
+            ttccggaatggactcagcaatgtcttgtttttcggccttcgaggtcccattaaggagcat
+            ctgcctaccgcaacgactcacagtgctcatttggtcaatgattttatcggtggaggtcta
+            ttgggtgccatgttgggattcttgtgttttccaattaatgttgtaaaaactcgcctacag
+            tctcagattggtggggaatttcagtctttccccaaggttttccaaaaaatctggctggaa
+            cgggacagaaaactgataaatcttttcagaggtgcccatctgaattaccatcggtccctc
+            atctcttggggcataatcaatgcaacttatgagttcttgttaaaatttatatga
+///

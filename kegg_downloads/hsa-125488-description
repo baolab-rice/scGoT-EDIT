@@ -1,0 +1,65 @@
+ENTRY       125488            CDS       T01001
+SYMBOL      TTC39C, C18orf17, HsT2697
+NAME        (RefSeq) tetratricopeptide repeat domain 39C
+ORTHOLOGY   K24943  tetratricopeptide repeat protein 39
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04990 Domain-containing proteins not elsewhere classified [BR:hsa04990]
+                125488 (TTC39C)
+            Domain-containing proteins not elsewhere classified [BR:hsa04990]
+             Other domain-containing proteins
+              Tetratricopeptide repeat-containing proteins
+               125488 (TTC39C)
+POSITION    18:23992887..24135600
+MOTIF       Pfam: Iml2-TPR_39 Cohesin_load TPR_2 TPR_1 TPR_12 TPR_7 TPR_8 VEFS-Box TPR_14
+DBLINKS     NCBI-GeneID: 125488
+            NCBI-ProteinID: NP_001129465
+            HGNC: 26595
+            Ensembl: ENSG00000168234
+            Pharos: Q8N584(Tdark)
+            UniProt: Q8N584
+AASEQ       583
+            MAGSEQQRPRRRDDGDSDAAAAAAAPLQDAELALAGINMLLNNGFRESDQLFKQYRNHSP
+            LMSFGASFVSFLNAMMTFEEEKMQLACDDLKTTEKLCESEEAGVIETIKNKIKKNVDVRK
+            SAPSMVDRLQRQIIIADCQVYLAVLSFVKQELSAYIKGGWILRKAWKIYNKCYLDINALQ
+            ELYQKKLTEESLTSDAANDNHIVAEGVSEESLNRLKGAVSFGYGLFHLCISMVPPNLLKI
+            INLLGFPGDRLQGLSSLMYASESKDMKAPLATLALLWYHTVVRPFFALDGSDNKAGLDEA
+            KEILLKKEAAYPNSSLFMFFKGRIQRLECQINSALTSFHTALELAVDQREIQHVCLYEIG
+            WCSMIELNFKDAFDSFERLKNESRWSQCYYAYLTAVCQGATGDVDGAQIVFKEVQKLFKR
+            KNNQIEQFSVKKAERFRKQTPTKALCVLASIEVLYLWKALPNCSFPNLQRMSQACHEVDD
+            SSVVGLKYLLLGAIHKCLGNSEDAVQYFQRAVKDELCRQNNLYVQPYACYELGCLLLDKP
+            ETVGRGRALLLQAKEDFSGYDFENRLHVRIHAALASLRELVPQ
+NTSEQ       1752
+            atggccggctcggagcagcagcggccgcggcggcgggacgacggagactcggacgcggca
+            gcggcggcggcggcgcccctgcaggacgcggagctggccctggccggcatcaacatgctg
+            ctcaacaacggcttcagggagtcggaccagcttttcaaacaatacagaaatcatagccca
+            ctaatgagttttggagccagctttgtcagttttttgaatgccatgatgacatttgaggaa
+            gaaaaaatgcagttggcatgtgatgacttaaaaaccacagaaaaactgtgtgaaagtgaa
+            gaggctggagtaattgaaacaatcaagaataaaattaagaagaacgttgatgtccgaaaa
+            tccgccccctctatggttgatcggcttcagaggcagataatcatagctgactgccaggtt
+            tacctggctgtgctttcatttgtaaaacaagaattgtcagcttatatcaaaggtgggtgg
+            atccttaggaaagcctggaagatttacaataaatgctatctggacatcaatgcccttcag
+            gagctgtatcagaagaagctaactgaagagtccttgacttctgatgctgcaaatgataat
+            cacattgtggctgaaggggtgtctgaggagtctctgaacagactgaaaggtgctgttagc
+            tttggatatggcctttttcacctttgcatatccatggtgcccccaaacctgctcaaaatc
+            atcaacctgctgggttttcctggagaccgcctacaggggctttcttcactgatgtatgca
+            agcgaaagtaaggacatgaaggcccctttagctacattagctctgctctggtatcatact
+            gtagtccgcccgttttttgccttggatggcagtgataacaaggcaggcctggatgaagct
+            aaggaaattctccttaaaaaagaagctgcttatccaaattcttccctctttatgtttttc
+            aagggacggatacaacgactagagtgtcaaatcaacagtgccttgacatctttccacact
+            gctttggaacttgcagtagaccagagagaaattcaacatgtctgtctgtatgaaattggt
+            tggtgcagcatgatagagctcaatttcaaggatgcatttgattcctttgagaggctaaaa
+            aatgagtccaggtggtcccagtgctattatgcctacttgactgcagtttgtcagggagcc
+            actggtgatgtggatggggcacagattgtctttaaagaagttcagaaactcttcaaaagg
+            aaaaacaatcagattgaacagttctcggtgaaaaaggcagagcgatttcggaagcaaacc
+            ccaaccaaagcgctctgtgtgttggcgtctattgaagtgttgtacttgtggaaagctctt
+            ccaaactgttccttccccaacctgcagaggatgagtcaagcttgccatgaagtggatgac
+            tcatctgttgttggattaaagtatttgcttcttggtgccatacacaaatgtctaggaaac
+            tcagaagatgctgttcagtacttccagcgagctgttaaagatgaattgtgtcgtcagaat
+            aacttatatgttcagccgtatgcctgttatgaacttggctgtcttctattagacaaacca
+            gagactgtaggaagaggcagagctctacttcttcaagcaaaggaggatttctctggctac
+            gactttgaaaacagattgcatgtccgcatccatgctgctctggcctctctgagggaattg
+            gttcctcagtga
+///

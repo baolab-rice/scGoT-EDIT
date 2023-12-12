@@ -1,0 +1,73 @@
+ENTRY       7357              CDS       T01001
+SYMBOL      UGCG, GCS, GLCT1
+NAME        (RefSeq) UDP-glucose ceramide glucosyltransferase
+ORTHOLOGY   K00720  ceramide glucosyltransferase [EC:2.4.1.80]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00600  Sphingolipid metabolism
+            hsa01100  Metabolic pathways
+MODULE      hsa_M00066  Lactosylceramide biosynthesis
+NETWORK     nt06014  Sphingolipid degradation
+  ELEMENT   N00679  Glucosylceramide synthesis in GBA deficiency
+            N10018  UGCG inhibitor for deficient GBA
+DRUG_TARGET Eliglustat (DG00148): D09893 D09894<JP/US>
+            Lucerastat: D11439
+            Miglustat: D05032<JP/US>
+            Venglustat (DG03067): D11633
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09103 Lipid metabolism
+               00600 Sphingolipid metabolism
+                7357 (UGCG)
+             09180 Brite Hierarchies
+              09181 Protein families: metabolism
+               01003 Glycosyltransferases [BR:hsa01003]
+                7357 (UGCG)
+            Enzymes [BR:hsa01000]
+             2. Transferases
+              2.4  Glycosyltransferases
+               2.4.1  Hexosyltransferases
+                2.4.1.80  ceramide glucosyltransferase
+                 7357 (UGCG)
+            Glycosyltransferases [BR:hsa01003]
+             Glycolipid biosynthesis
+              Glycosphingolipid
+               7357 (UGCG)
+POSITION    9:111896814..111935369
+MOTIF       Pfam: Glyco_transf_21 Glyco_tranf_2_3 Glyco_trans_2_3 Glycos_transf_2 Chitin_synth_2
+DBLINKS     NCBI-GeneID: 7357
+            NCBI-ProteinID: NP_003349
+            OMIM: 602874
+            HGNC: 12524
+            Ensembl: ENSG00000148154
+            Pharos: Q16739(Tclin)
+            UniProt: Q16739 A0A024R157
+AASEQ       394
+            MALLDLALEGMAVFGFVLFLVLWLMHFMAIIYTRLHLNKKATDKQPYSKLPGVSLLKPLK
+            GVDPNLINNLETFFELDYPKYEVLLCVQDHDDPAIDVCKKLLGKYPNVDARLFIGGKKVG
+            INPKINNLMPGYEVAKYDLIWICDSGIRVIPDTLTDMVNQMTEKVGLVHGLPYVADRQGF
+            AATLEQVYFGTSHPRYYISANVTGFKCVTGMSCLMRKDVLDQAGGLIAFAQYIAEDYFMA
+            KAIADRGWRFAMSTQVAMQNSGSYSISQFQSRMIRWTKLRINMLPATIICEPISECFVAS
+            LIIGWAAHHVFRWDIMVFFMCHCLAWFIFDYIQLRGVQGGTLCFSKLDYAVAWFIRESMT
+            IYIFLSALWDPTISWRTGRYRLRCGGTAEEILDV
+NTSEQ       1185
+            atggcgctgctggacctggccttggagggaatggccgtcttcgggttcgtcctcttcttg
+            gtgctgtggctgatgcatttcatggctatcatctacacccgattacacctcaacaagaag
+            gcaactgacaaacagccttatagcaagctcccaggtgtctctcttctgaaaccactgaaa
+            ggggtagatcctaacttaatcaacaacctggaaacattctttgaattggattatcccaaa
+            tatgaagtgctcctttgtgtacaagatcatgatgatccagccattgatgtatgtaagaag
+            cttcttggaaaatatccaaatgttgatgctagattgtttataggtggcaaaaaagttggc
+            attaatcctaaaattaataatttaatgccaggatatgaagttgcaaagtatgatcttata
+            tggatttgtgatagtggaataagagtaattccagatacgcttactgacatggtgaatcaa
+            atgacagaaaaagtaggcttggttcacgggctgccttacgtagcagacagacagggcttt
+            gctgccaccttagagcaggtatattttggaacttcacatccaagatactatatctctgcc
+            aatgtaactggtttcaaatgtgtgacaggaatgtcttgtttaatgagaaaagatgtgttg
+            gatcaagcaggaggacttatagcttttgctcagtacattgccgaagattactttatggcc
+            aaagcgatagctgaccgaggttggaggtttgcaatgtccactcaagttgcaatgcaaaac
+            tctggctcatattcaatttctcagtttcaatccagaatgatcaggtggaccaaactacga
+            attaacatgcttcctgctacaataatttgtgagccaatttcagaatgctttgttgccagt
+            ttaattattggatgggcagcccaccatgtgttcagatgggatattatggtatttttcatg
+            tgtcattgcctggcatggtttatatttgactacattcaactcaggggtgtccagggtggc
+            acactgtgtttttcaaaacttgattatgcagtcgcctggttcatccgcgaatccatgaca
+            atatacatttttttgtctgcattatgggacccaactataagctggagaactggtcgctac
+            agattacgctgtgggggtacagcagaggaaatcctagatgtataa
+///

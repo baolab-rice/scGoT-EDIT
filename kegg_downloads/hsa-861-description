@@ -1,0 +1,102 @@
+ENTRY       861               CDS       T01001
+SYMBOL      RUNX1, AML1, AML1-EVI-1, AMLCR1, CBF2alpha, CBFA2, EVI-1, PEBP2aB, PEBP2alpha
+NAME        (RefSeq) RUNX family transcription factor 1
+ORTHOLOGY   K08367  runt-related transcription factor 1
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04530  Tight junction
+            hsa04659  Th17 cell differentiation
+            hsa05200  Pathways in cancer
+            hsa05202  Transcriptional misregulation in cancer
+            hsa05220  Chronic myeloid leukemia
+            hsa05221  Acute myeloid leukemia
+NETWORK     nt06218  TGFB signaling
+            nt06240  Transcription
+            nt06275  Acute myeloid leukemia
+            nt06276  Chronic myeloid leukemia
+  ELEMENT   N00106  AML1-EVI1 fusion to TGF-beta signaling pathway
+            N00108  AML1-ETO fusion to transcriptional activtion
+            N00111  AML1-ETO fusion to CEBPA-mediated transcription
+            N00112  AML1-ETO fusion to PU.1-mediated transcription
+            N00116  Mutation-inactivated RUNX1 to transcription
+            N00118  TEL-AML1 fusion to transcriptional repression
+DISEASE     H00001  B-cell acute lymphoblastic leukemia
+            H00003  Acute myeloid leukemia
+            H00004  Chronic myeloid leukemia
+            H00978  Thrombocytopenia (THC)
+            H01481  Myelodysplastic syndrome
+            H02410  Myelodysplastic/myeloproliferative neoplasms
+            H02411  Chronic myelomonocytic leukemia
+            H02412  Atypical chronic myeloid leukemia
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09140 Cellular Processes
+              09144 Cellular community - eukaryotes
+               04530 Tight junction
+                861 (RUNX1)
+             09150 Organismal Systems
+              09151 Immune system
+               04659 Th17 cell differentiation
+                861 (RUNX1)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05200 Pathways in cancer
+                861 (RUNX1)
+               05202 Transcriptional misregulation in cancer
+                861 (RUNX1)
+              09162 Cancer: specific types
+               05221 Acute myeloid leukemia
+                861 (RUNX1)
+               05220 Chronic myeloid leukemia
+                861 (RUNX1)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                861 (RUNX1)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              beta-Scaffold factors with minor groove contacts
+               Runt
+                861 (RUNX1)
+POSITION    21:complement(34787801..35049302)
+MOTIF       Pfam: Runt RunxI DUF3037
+DBLINKS     NCBI-GeneID: 861
+            NCBI-ProteinID: NP_001001890
+            OMIM: 151385
+            HGNC: 10471
+            Ensembl: ENSG00000159216
+            Pharos: Q01196(Tbio)
+            UniProt: Q01196
+STRUCTURE   PDB
+AASEQ       453
+            MRIPVDASTSRRFTPPSTALSPGKMSEALPLGAPDAGAALAGKLRSGDRSMVEVLADHPG
+            ELVRTDSPNFLCSVLPTHWRCNKTLPIAFKVVALGDVPDGTLVTVMAGNDENYSAELRNA
+            TAAMKNQVARFNDLRFVGRSGRGKSFTLTITVFTNPPQVATYHRAIKITVDGPREPRRHR
+            QKLDDQTKPGSLSFSERLSELEQLRRTAMRVSPHHPAPTPNPRASLNHSTAFNPQPQSQM
+            QDTRQIQPSPPWSYDQSYQYLGSIASPSVHPATPISPGRASGMTTLSAELSSRLSTAPDL
+            TAFSDPRQFPALPSISDPRMHYPGAFTYSPTPVTSGIGIGMSAMGSATRYHTYLPPPYPG
+            SSQAQGGPFQASSPSYHLYYGASAGSYQFSMVGGERSPPRILPPCTNASTGSALLNPSLP
+            NQSDVVEAEGSHSNSPTNMAPSARLEEAVWRPY
+NTSEQ       1362
+            atgcgtatccccgtagatgccagcacgagccgccgcttcacgccgccttccaccgcgctg
+            agcccaggcaagatgagcgaggcgttgccgctgggcgccccggacgccggcgctgccctg
+            gccggcaagctgaggagcggcgaccgcagcatggtggaggtgctggccgaccacccgggc
+            gagctggtgcgcaccgacagccccaacttcctctgctccgtgctgcctacgcactggcgc
+            tgcaacaagaccctgcccatcgctttcaaggtggtggccctaggggatgttccagatggc
+            actctggtcactgtgatggctggcaatgatgaaaactactcggctgagctgagaaatgct
+            accgcagccatgaagaaccaggttgcaagatttaatgacctcaggtttgtcggtcgaagt
+            ggaagagggaaaagcttcactctgaccatcactgtcttcacaaacccaccgcaagtcgcc
+            acctaccacagagccatcaaaatcacagtggatgggccccgagaacctcgaagacatcgg
+            cagaaactagatgatcagaccaagcccgggagcttgtccttttccgagcggctcagtgaa
+            ctggagcagctgcggcgcacagccatgagggtcagcccacaccacccagcccccacgccc
+            aaccctcgtgcctccctgaaccactccactgcctttaaccctcagcctcagagtcagatg
+            caggatacaaggcagatccaaccatccccaccgtggtcctacgatcagtcctaccaatac
+            ctgggatccattgcctctccttctgtgcacccagcaacgcccatttcacctggacgtgcc
+            agcggcatgacaaccctctctgcagaactttccagtcgactctcaacggcacccgacctg
+            acagcgttcagcgacccgcgccagttccccgcgctgccctccatctccgacccccgcatg
+            cactatccaggcgccttcacctactccccgacgccggtcacctcgggcatcggcatcggc
+            atgtcggccatgggctcggccacgcgctaccacacctacctgccgccgccctaccccggc
+            tcgtcgcaagcgcagggaggcccgttccaagccagctcgccctcctaccacctgtactac
+            ggcgcctcggccggctcctaccagttctccatggtgggcggcgagcgctcgccgccgcgc
+            atcctgccgccctgcaccaacgcctccaccggctccgcgctgctcaaccccagcctcccg
+            aaccagagcgacgtggtggaggccgagggcagccacagcaactcccccaccaacatggcg
+            ccctccgcgcgcctggaggaggccgtgtggaggccctactga
+///

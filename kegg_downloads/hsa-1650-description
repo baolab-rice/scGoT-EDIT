@@ -1,0 +1,67 @@
+ENTRY       1650              CDS       T01001
+SYMBOL      DDOST, AGER1, CDG1R, GATD6, OKSWcl45, OST, OST48, WBP1
+NAME        (RefSeq) dolichyl-diphosphooligosaccharide--protein glycosyltransferase non-catalytic subunit
+ORTHOLOGY   K12670  oligosaccharyltransferase complex subunit beta
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00510  N-Glycan biosynthesis
+            hsa00513  Various types of N-glycan biosynthesis
+            hsa01100  Metabolic pathways
+            hsa04141  Protein processing in endoplasmic reticulum
+MODULE      hsa_M00072  N-glycosylation by oligosaccharyltransferase
+NETWORK     nt06015  N-Glycan biosynthesis
+  ELEMENT   N00681  N-Glycan precursor biosynthesis, ALG6 to OST
+DISEASE     H00118  Congenital disorders of glycosylation type I
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09107 Glycan biosynthesis and metabolism
+               00510 N-Glycan biosynthesis
+                1650 (DDOST)
+               00513 Various types of N-glycan biosynthesis
+                1650 (DDOST)
+             09120 Genetic Information Processing
+              09123 Folding, sorting and degradation
+               04141 Protein processing in endoplasmic reticulum
+                1650 (DDOST)
+POSITION    1:complement(20651777..20661369)
+MOTIF       Pfam: DDOST_48kD
+DBLINKS     NCBI-GeneID: 1650
+            NCBI-ProteinID: NP_005207
+            OMIM: 602202
+            HGNC: 2728
+            Ensembl: ENSG00000244038
+            Pharos: P39656(Tchem)
+            UniProt: P39656 A0A024RAD5
+STRUCTURE   PDB
+AASEQ       439
+            MEPSTAARAWALFWLLLPLLGAVCASGPRTLVLLDNLNVRETHSLFFRSLKDRGFELTFK
+            TADDPSLSLIKYGEFLYDNLIIFSPSVEDFGGNINVETISAFIDGGGSVLVAASSDIGDP
+            LRELGSECGIEFDEEKTAVIDHHNYDISDLGQHTLIVADTENLLKAPTIVGKSSLNPILF
+            RGVGMVADPDNPLVLDILTGSSTSYSFFPDKPITQYPHAVGKNTLLIAGLQARNNARVIF
+            SGSLDFFSDSFFNSAVQKAAPGSQRYSQTGNYELAVALSRWVFKEEGVLRVGPVSHHRVG
+            ETAPPNAYTVTDLVEYSIVIQQLSNGKWVPFDGDDIQLEFVRIDPFVRTFLKKKGGKYSV
+            QFKLPDVYGVFQFKVDYNRLGYTHLYSSTQVSVRPLQHTQYERFIPSAYPYYASAFSMML
+            GLFIFSIVFLHMKEKEKSD
+NTSEQ       1320
+            atggagcccagcaccgcggcccgggcttgggccctcttttggttgctgctgcccttgctt
+            ggcgcggtttgcgccagcggaccccgcaccttagtgctgctggacaacctcaacgtgcgg
+            gagactcattcgcttttcttccggagcctgaaggaccggggctttgagctcacattcaag
+            accgctgatgaccccagcctgtctctcataaagtatggggaattcctctatgacaatctc
+            atcattttctccccttcggtagaagattttggaggcaacatcaacgtggagaccatcagt
+            gcctttattgacggcggaggcagtgtgctggtagctgccagctccgacattggtgaccct
+            cttcgagagctgggcagtgagtgcgggattgagtttgacgaggagaaaacggctgtcatt
+            gaccatcacaactatgacatctcagaccttggccagcatacgctcatcgtggctgacact
+            gagaacctgctgaaggccccaaccatcgttgggaaatcatctctaaatcccatcctcttt
+            cgaggtgttgggatggtggccgatcctgataaccctttggtgctggacatcctgacgggc
+            tcttccacctcttactccttcttcccggacaagcctatcacccagtatccacatgcggtg
+            gggaagaacaccctcctcattgctgggctccaggccaggaacaatgcccgcgtcatcttc
+            agcggctccctcgacttcttcagcgactccttcttcaactcagcagtgcagaaggcggcg
+            cccggctcccagaggtattcccagacaggcaactatgaactagctgtggccctctcccgc
+            tgggtgttcaaggaggagggtgtcctccgtgtggggcctgtgtcccatcatcgggtgggc
+            gagacagccccacccaatgcctacactgtcactgacctagtggagtatagcatcgtgatc
+            cagcagctctcaaatggcaaatgggtcccctttgatggcgatgacattcagctggagttt
+            gtccgcattgatccttttgtgaggaccttcctgaagaagaaaggtggcaaatacagtgtt
+            cagttcaagttgcccgacgtgtatggtgtattccagtttaaagtggattacaaccggcta
+            ggctacacacacctgtactcttccactcaggtatccgtgcggccactccagcacacgcag
+            tatgagcgcttcatcccctcggcctacccctactacgccagcgccttctccatgatgctg
+            gggctcttcatcttcagcatcgtcttcttgcacatgaaggagaaggagaagtccgactga
+///

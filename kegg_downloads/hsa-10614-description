@@ -1,0 +1,53 @@
+ENTRY       10614             CDS       T01001
+SYMBOL      HEXIM1, CLP1, EDG1, HIS1, MAQ1
+NAME        (RefSeq) HEXIM P-TEFb complex subunit 1
+ORTHOLOGY   K15189  protein HEXIM1/2
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                10614 (HEXIM1)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Other transcription-related factors
+                7SK RNP complex
+                 10614 (HEXIM1)
+POSITION    17:45148475..45152099
+MOTIF       Pfam: HEXIM
+DBLINKS     NCBI-GeneID: 10614
+            NCBI-ProteinID: NP_006451
+            OMIM: 607328
+            HGNC: 24953
+            Ensembl: ENSG00000186834
+            Pharos: O94992(Tbio)
+            UniProt: O94992
+STRUCTURE   PDB
+AASEQ       359
+            MAEPFLSEYQHQPQTSNCTGAAAVQEELNPERPPGAEERVPEEDSRWQSRAFPQLGGRPG
+            PEGEGSLESQPPPLQTQACPESSCLREGEKGQNGDDSSAGGDFPPPAEVEPTPEAELLAQ
+            PCHDSEASKLGAPAAGGEEEWGQQQRQLGKKKHRRRPSKKKRHWKPYYKLTWEEKKKFDE
+            KQSLRASRIRAEMFAKGQPVAPYNTTQFLMDDHDQEEPDLKTGLYSKRAAAKSDDTSDDD
+            FMEEGGEEDGGSDGMGGDGSEFLQRDFSETYERYHTESLQNMSKQELIKEYLELEKCLSR
+            MEDENNRLRLESKRLGGDDARVRELELELDRLRAENLQLLTENELHRQQERAPLSKFGD
+NTSEQ       1080
+            atggccgagccattcttgtcagaatatcaacaccagcctcaaactagcaactgtacaggt
+            gctgctgctgtccaggaagagctgaaccctgagcgccccccaggcgcggaggagcgggtg
+            cccgaggaggacagtaggtggcaatcgagagcgttcccccagttgggtggccgtccgggg
+            ccggagggggaagggagcctggaatcccaaccacctcccttgcagacccaggcctgtcca
+            gaatctagctgcctgagagagggcgagaagggccagaatggggacgactcgtccgctggc
+            ggcgacttcccgccgccggcagaagtggaaccgacgcccgaggccgagctgctcgcccag
+            ccttgtcatgactccgaggccagtaagttgggggctcctgccgcagggggcgaagaggag
+            tggggacagcagcagagacagctggggaagaaaaaacataggagacgcccgtccaagaag
+            aagcggcattggaaaccgtactacaagctgacctgggaagagaagaaaaagttcgacgag
+            aaacagagccttcgagcttcaaggatccgagccgagatgttcgccaagggccagccggtc
+            gcgccctataacaccacgcagttcctcatggatgatcacgaccaggaggagccggatctc
+            aaaaccggcctgtactccaagcgggccgccgccaaatccgacgacaccagcgatgacgac
+            ttcatggaagaagggggtgaggaggatgggggcagcgatgggatgggaggggacggcagc
+            gagtttctgcagcgggacttctcggagacgtacgagcggtaccacacggagagcctgcag
+            aacatgagcaagcaggagctcatcaaggagtacctggaactggagaagtgcctctcgcgc
+            atggaggacgagaacaaccggctgcggctggagagcaagcggctgggtggcgacgacgcg
+            cgtgtgcgggagctggagctggagctggaccggctgcgcgccgagaacctccagctgctg
+            accgagaacgaactgcaccggcagcaggagcgagcgccgctttccaagtttggagactag
+///

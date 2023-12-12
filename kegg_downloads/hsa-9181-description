@@ -1,0 +1,115 @@
+ENTRY       9181              CDS       T01001
+SYMBOL      ARHGEF2, GEF, GEF-H1, GEFH1, LFP40, Lfc, NEDMHM, P40
+NAME        (RefSeq) Rho/Rac guanine nucleotide exchange factor 2
+ORTHOLOGY   K12791  Rho guanine nucleotide exchange factor 2
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04530  Tight junction
+            hsa05130  Pathogenic Escherichia coli infection
+            hsa05131  Shigellosis
+            hsa05418  Fluid shear stress and atherosclerosis
+NETWORK     nt06135  Cytoskeletal regulation (viruses and bacteria)
+  ELEMENT   N01285  Microtubule-RHOA signaling pathway
+DISEASE     H02470  Neurodevelopmental disorder with structural brain abnormalities
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09140 Cellular Processes
+              09144 Cellular community - eukaryotes
+               04530 Tight junction
+                9181 (ARHGEF2)
+             09160 Human Diseases
+              09171 Infectious disease: bacterial
+               05130 Pathogenic Escherichia coli infection
+                9181 (ARHGEF2)
+               05131 Shigellosis
+                9181 (ARHGEF2)
+              09166 Cardiovascular disease
+               05418 Fluid shear stress and atherosclerosis
+                9181 (ARHGEF2)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                9181 (ARHGEF2)
+            Membrane trafficking [BR:hsa04131]
+             Others
+              Rho GTPase associated proteins
+               Rho guanine nucleotide exchange factors (GEFs)
+                9181 (ARHGEF2)
+POSITION    1:complement(155946854..155979617)
+MOTIF       Pfam: PH_16 RhoGEF C1_1 PH C1_2 Prok-RING_1 zinc_ribbon_9 PHD
+DBLINKS     NCBI-GeneID: 9181
+            NCBI-ProteinID: NP_001155855
+            OMIM: 607560
+            HGNC: 682
+            Ensembl: ENSG00000116584
+            Pharos: Q92974(Tbio)
+            UniProt: Q92974
+STRUCTURE   PDB
+AASEQ       986
+            MSRIESLTRARIDRSRELASKTREKEKMKEAKDARYTNGHLFTTISVSGMTMCYACNKSI
+            TAKEALICPTCNVTIHNRCKDTLANCTKVKQKQQKAALLKNNTALQSVSLRSKTTIRERP
+            SSAIYPSDSFRQSLLGSRRGRSSLSLAKSVSTTNIAGHFNDESPLGLRRILSQSTDSLNM
+            RNRTLSVESLIDEAEVIYSELMSDFEMDEKDFAADSWSLAVDSSFLQQHKKEVMKQQDVI
+            YELIQTELHHVRTLKIMTRLFRTGMLEELHLEPGVVQGLFPCVDELSDIHTRFLSQLLER
+            RRQALCPGSTRNFVIHRLGDLLISQFSGPSAEQMCKTYSEFCSRHSKALKLYKELYARDK
+            RFQQFIRKVTRPAVLKRHGVQECILLVTQRITKYPLLISRILQHSHGIEEERQDLTTALG
+            LVKELLSNVDEGIYQLEKGARLQEIYNRMDPRAQTPVPGKGPFGREELLRRKLIHDGCLL
+            WKTATGRFKDVLVLLMTDVLVFLQEKDQKYIFPTLDKPSVVSLQNLIVRDIANQEKGMFL
+            ISAAPPEMYEVHTASRDDRSTWIRVIQQSVRTCPSREDFPLIETEDEAYLRRIKMELQQK
+            DRALVELLREKVGLFAEMTHFQAEEDGGSGMALPTLPRGLFRSESLESPRGERLLQDAIR
+            EVEGLKDLLVGPGVELLLTPREPALPLEPDSGGNTSPGVTANGEARTFNGSIELCRADSD
+            SSQRDRNGNQLRSPQEEALQRLVNLYGLLHGLQAAVAQQDTLMEARFPEGPERREKLCRA
+            NSRDGEAGRAGAAPVAPEKQATELALLQRQHALLQEELRRCRRLGEERATEAGSLEARLR
+            ESEQARALLEREAEEARRQLAALGQTEPLPAEAPWARRPVDPRRRSLPAGDALYLSFNPP
+            QPSRGTDRLDLPVTTRSVHRNFEDRERQELGSPEERLQDSSDPDTGSEEEGSSRLSPPHS
+            PRDFTRMQDIPEETESRDGEAVASES
+NTSEQ       2961
+            atgtctcggatcgaatccctcacgcgggcgcggatcgaccggagcagagagctggcgagc
+            aagacccgggaaaaggagaagatgaaggaagccaaggatgcccgctataccaatgggcac
+            ctcttcaccaccatttcagtttcaggcatgaccatgtgctatgcctgtaacaagagcatc
+            acagccaaggaagccctcatctgcccaacctgcaatgtgactatccacaaccgctgtaaa
+            gacaccctcgccaactgtaccaaggtcaagcagaagcaacagaaagcggccctgctgaag
+            aacaacaccgccttgcagtccgtttctcttcgaagtaagacaaccatccgggagcggcca
+            agctcggccatctacccctccgacagcttccggcagtccctcctgggctcccgccgtggc
+            cgctcctccttgtctttagccaagagtgtttctaccaccaacattgctggacatttcaat
+            gatgagtctcccctggggctgcgccggatcctctcacagtccacagactccctcaacatg
+            cggaaccgaaccctatccgtggaatccctcattgacgaagcagaggtaatctacagtgag
+            ctgatgagtgactttgagatggatgagaaggactttgcagctgactcttggagtcttgct
+            gtggacagcagcttcctgcagcagcataaaaaggaggtgatgaagcagcaagatgtcatc
+            tatgagctaatccagacagagctgcaccatgtgaggacactgaagatcatgacccgcctc
+            ttccgcacggggatgctggaagagctacacttggagccaggagtggtccagggcctgttc
+            ccctgcgtggacgagctcagtgacatccatacacgcttcctcagccagctattagaacgc
+            cgacgccaggccctgtgccctggcagcacccggaactttgtcatccatcgcttgggtgat
+            ctgctcatcagccagttctcaggtcctagtgcggagcagatgtgtaagacctactcggag
+            ttctgcagccgccacagcaaggccttaaagctctataaggagctgtacgcccgagacaaa
+            cgcttccagcaattcatccggaaagtgacccgccccgccgtgctcaagcggcacggggta
+            caggagtgcatcctgctggtgactcagcgcatcaccaagtacccgttactcatcagccgc
+            atcctgcagcattcccacgggatcgaggaggagcgccaggacctgaccacagcactgggg
+            ctagtgaaggagctgctgtccaatgtggacgagggtatttatcagctggagaaaggggcc
+            cgtctgcaggagatctacaaccgcatggaccctcgggcccaaaccccagtgcctggcaag
+            ggcccctttggccgagaggaacttctgaggcgcaaactcatccacgatggctgcctgctc
+            tggaagacagcgacggggcgcttcaaagatgtgctagtgctgctgatgacagatgtactg
+            gtgtttctccaggaaaaggaccagaagtacatctttcctaccctggacaagccttcagtg
+            gtatcgctgcagaatctaatcgtacgagacattgccaaccaggagaaagggatgtttctg
+            atcagcgcagccccacctgagatgtacgaggtgcacacagcatcccgggatgaccggagc
+            acctggatccgggtcattcagcagagcgtgcgcacatgcccatccagggaggacttcccc
+            ctgattgagacagaggatgaggcttacctgcggcgaattaagatggagttgcagcagaag
+            gaccgggcactggtggagctgctgcgagagaaggtcgggctgtttgctgagatgacccat
+            ttccaggccgaagaggatggtggcagtgggatggccctgcccaccctgcccaggggcctt
+            ttccgctctgagtcccttgagtcccctcgtggcgagcggctgctgcaggatgccatccgt
+            gaggtggagggtctgaaagacctgctggtggggccaggagtggaactgctcttgacaccc
+            cgagagccagccctgcccttggaaccagacagcggtggtaacacgagtcctggggtcact
+            gccaatggtgaggccagaaccttcaatggctccattgaactctgcagagctgactcagac
+            tctagccagagggatcgaaatggaaatcagctgagatcaccgcaagaggaggcgttacag
+            cgattggtcaatctctatggacttctacatggcctacaggcagctgtggcccagcaggac
+            actctgatggaagcccggttccctgagggccctgagcggcgggagaagctgtgccgagcc
+            aactctcgggatggggaggctggcagggctggggctgcccctgtggcccctgaaaagcag
+            gccacggaactggcattactgcagcggcaacatgcgctgctgcaggaggagctacggcgc
+            tgccggcggctaggtgaagaacgggcaaccgaagctggcagcctggaggcccggctccgg
+            gagagtgagcaggcccgggcactgctggagcgtgaggccgaagaggctcgaaggcagctg
+            gccgccctgggccagaccgagccactcccagctgaggccccctgggcccgcagacctgtg
+            gatcctcggcggcgcagcctccccgcaggcgatgccctgtacttgagtttcaacccccca
+            cagcccagccgaggcactgaccgcctggatctacctgtcactactcgctctgtccatcga
+            aactttgaggaccgagagaggcaggaactggggagccccgaagagcggctgcaagacagc
+            agtgaccctgacactggcagcgaggaggaaggtagcagccgtctgtctccgccccacagt
+            ccacgagactttaccagaatgcaggacatcccggaggagacggagagccgcgacggggag
+            gctgtagcctccgagagctaa
+///

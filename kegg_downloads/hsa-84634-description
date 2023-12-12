@@ -1,0 +1,72 @@
+ENTRY       84634             CDS       T01001
+SYMBOL      KISS1R, AXOR12, CPPB1, GPR54, HH8, HOT7T175, KISS-1R
+NAME        (RefSeq) KISS1 receptor
+ORTHOLOGY   K08374  KISS1 receptor
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04080  Neuroactive ligand-receptor interaction
+            hsa04929  GnRH secretion
+NETWORK     nt06323  KISS1-GnRH-LH/FSH-E2 signaling
+            nt06361  Hypogonadotropic hypogonadism
+  ELEMENT   N00869  KISS1-KISS1R-PLCB-PKC signaling pathway
+            N00870  Mutation-inactivated KISS1 to KISS1-KISS1R-PLCB-PKC signaling pathway
+            N00871  Mutation-inactivated KISS1R to KISS1-KISS1R-PLCB-PKC signaling pathway
+DISEASE     H00255  Hypogonadotropic hypogonadism
+            H00937  Precocious puberty
+            H02018  Central precocious puberty
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09133 Signaling molecules and interaction
+               04080 Neuroactive ligand-receptor interaction
+                84634 (KISS1R)
+             09150 Organismal Systems
+              09152 Endocrine system
+               04929 GnRH secretion
+                84634 (KISS1R)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04030 G protein-coupled receptors [BR:hsa04030]
+                84634 (KISS1R)
+            G protein-coupled receptors [BR:hsa04030]
+             Rhodopsin family
+              Peptide
+               Galanin
+                84634 (KISS1R)
+POSITION    19:917333..921005
+MOTIF       Pfam: 7tm_1 7TM_GPCR_Srsx 7tm_4 7TM_GPCR_Srx DUF6665
+DBLINKS     NCBI-GeneID: 84634
+            NCBI-ProteinID: NP_115940
+            OMIM: 604161
+            HGNC: 4510
+            Ensembl: ENSG00000116014
+            Pharos: Q969F8(Tchem)
+            UniProt: Q969F8
+AASEQ       398
+            MHTVATSGPNASWGAPANASGCPGCGANASDGPVPSPRAVDAWLVPLFFAALMLLGLVGN
+            SLVIYVICRHKPMRTVTNFYIANLAATDVTFLLCCVPFTALLYPLPGWVLGDFMCKFVNY
+            IQQVSVQATCATLTAMSVDRWYVTVFPLRALHRRTPRLALAVSLSIWVGSAAVSAPVLAL
+            HRLSPGPRAYCSEAFPSRALERAFALYNLLALYLLPLLATCACYAAMLRHLGRVAVRPAP
+            ADSALQGQVLAERAGAVRAKVSRLVAAVVLLFAACWGPIQLFLVLQALGPAGSWHPRSYA
+            AYALKTWAHCMSYSNSALNPLLYAFLGSHFRQAFRRVCPCAPRRPRRPRRPGPSDPAAPH
+            AELLRLGSHPAPARAQKPGSSGLAARGLCVLGEDNAPL
+NTSEQ       1197
+            atgcacaccgtggctacgtccggacccaacgcgtcctggggggcaccggccaacgcctcc
+            ggctgcccgggctgtggcgccaacgcctcggacggcccagtcccttcgccgcgggccgtg
+            gacgcctggctcgtgccgctcttcttcgcggcgctgatgctgctgggcctggtggggaac
+            tcgctggtcatctacgtcatctgccgccacaagccgatgcggaccgtgaccaacttctac
+            atcgccaacctggcggccacggacgtgaccttcctcctgtgctgcgtccccttcacggcc
+            ctgctgtacccgctgcccggctgggtgctgggcgacttcatgtgcaagttcgtcaactac
+            atccagcaggtctcggtgcaggccacgtgtgccactctgaccgccatgagtgtggaccgc
+            tggtacgtgacggtgttcccgttgcgcgccctgcaccgccgcacgccccgcctggcgctg
+            gctgtcagcctcagcatctgggtaggctctgcggcggtgtctgcgccggtgctcgccctg
+            caccgcctgtcacccgggccgcgcgcctactgcagtgaggccttccccagccgcgccctg
+            gagcgcgccttcgcactgtacaacctgctggcgctgtacctgctgccgctgctcgccacc
+            tgcgcctgctatgcggccatgctgcgccacctgggccgggtcgccgtgcgccccgcgccc
+            gccgatagcgccctgcaggggcaggtgctggcagagcgcgcaggcgccgtgcgggccaag
+            gtctcgcggctggtggcggccgtggtcctgctcttcgccgcctgctggggccccatccag
+            ctgttcctggtgctgcaggcgctgggccccgcgggctcctggcacccacgcagctacgcc
+            gcctacgcgcttaagacctgggctcactgcatgtcctacagcaactccgcgctgaacccg
+            ctgctctacgccttcctgggctcgcacttccgacaggccttccgccgcgtctgcccctgc
+            gcgccgcgccgcccccgccgcccccgccggcccggaccctcggaccccgcagccccacac
+            gcggagctgctccgcctggggtcccacccggcccccgccagggcgcagaagccagggagc
+            agtgggctggccgcgcgcgggctgtgcgtcctgggggaggacaacgcccctctctga
+///

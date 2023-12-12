@@ -1,0 +1,53 @@
+ENTRY       79736             CDS       T01001
+SYMBOL      TEFM, C17orf42
+NAME        (RefSeq) transcription elongation factor, mitochondrial
+ORTHOLOGY   K17658  transcription elongation factor, mitochondrial
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03029 Mitochondrial biogenesis [BR:hsa03029]
+                79736 (TEFM)
+            Mitochondrial biogenesis [BR:hsa03029]
+             Mitochondrial DNA transcription, translation, and replication factors
+              Mitochondrial transcription and translation factors
+               Other mitochondrial DNA transcription and translation factors
+                79736 (TEFM)
+POSITION    17:complement(30898986..30906238)
+MOTIF       Pfam: HHH_3
+DBLINKS     NCBI-GeneID: 79736
+            NCBI-ProteinID: NP_078959
+            OMIM: 616422
+            HGNC: 26223
+            Ensembl: ENSG00000172171
+            Pharos: Q96QE5(Tbio)
+            UniProt: Q96QE5
+STRUCTURE   PDB
+AASEQ       360
+            MSGSVLFTAGERWRCFLTPSRSSLYWALHNFCCRKKSTTPKKITPNVTFCDENAKEPENA
+            LDKLFSSEQQASILHVLNTASTKELEAFRLLRGRRSINIVEHRENFGPFQNLESLMNVPL
+            FKYKSTVQVCNSILCPKTGREKRKSPENRFLRKLLKPDIERERLKAVNSIISIVFGTRRI
+            AWAHLDRKLTVLDWQQSDRWSLMRGIYSSSVYLEEISSIISKMPKADFYVLEKTGLSIQN
+            SSLFPILLHFHIMEAMLYALLNKTFAQDGQHQVLSMNRNAVGKHFELMIGDSRTSGKELV
+            KQFLFDSILKADPRVFFPSDKIVHYRQMFLSTELQRVEELYDSLLQAIAFYELAVFDSQP
+NTSEQ       1083
+            atgagcgggtctgtcctcttcacggcgggagagaggtggagatgctttctgaccccgtcg
+            aggtcatccctgtactgggccttacataatttctgctgtcggaaaaaatccactacacct
+            aagaaaattactcccaatgttactttttgtgatgaaaatgcaaaggagcccgaaaatgca
+            cttgacaagctcttctcttcagaacagcaggcttccatcttgcatgtgttgaatacagca
+            tctactaaagaacttgaagctttccgattgcttcgtggaagaaggtccatcaatatcgta
+            gagcacagagaaaactttgggccatttcagaatttagagagtttaatgaatgtgcccttg
+            tttaagtataaaagtacagttcaagtttgtaactccatactttgtccaaagactggacgg
+            gaaaaaagaaagtcaccggaaaaccggttcctgagaaagctcctcaaaccagacatagaa
+            agagaaagacttaaggcagttaatagtatcatatctatcgtttttggtactcgaagaatt
+            gcctgggctcaccttgatcgtaagttgacagtgctggactggcagcaaagtgaccgttgg
+            agtttaatgagaggaatatactcatcatcagtctatttagaagagatttcctcgatcatt
+            tcaaagatgcctaaagcagatttctatgttctggaaaaaacaggactttccattcagaac
+            tcatctctgtttccaatactgttacattttcatatcatggaagccatgctgtatgcctta
+            ttaaataaaacttttgcccaggatgggcagcatcaggtgctgagcatgaatcgaaatgca
+            gtggggaagcattttgaactgatgattggtgactcccggactagtggaaaagagctagtg
+            aagcagtttctcttcgattctatactgaaggcggatcctcgggtgttcttcccatcagat
+            aaaatagttcactacagacagatgtttttatctactgaactacaaagagtagaagagctt
+            tatgattcattattacaagctattgccttctatgaattagcagtgtttgactctcagcct
+            tag
+///

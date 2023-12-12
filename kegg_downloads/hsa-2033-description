@@ -1,0 +1,324 @@
+ENTRY       2033              CDS       T01001
+SYMBOL      EP300, KAT3B, MKHK2, RSTS2, p300
+NAME        (RefSeq) E1A binding protein p300
+ORTHOLOGY   K04498  E1A/CREB-binding protein [EC:2.3.1.48]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa03250  Viral life cycle - HIV-1
+            hsa04024  cAMP signaling pathway
+            hsa04066  HIF-1 signaling pathway
+            hsa04068  FoxO signaling pathway
+            hsa04110  Cell cycle
+            hsa04310  Wnt signaling pathway
+            hsa04330  Notch signaling pathway
+            hsa04350  TGF-beta signaling pathway
+            hsa04520  Adherens junction
+            hsa04630  JAK-STAT signaling pathway
+            hsa04720  Long-term potentiation
+            hsa04916  Melanogenesis
+            hsa04919  Thyroid hormone signaling pathway
+            hsa04922  Glucagon signaling pathway
+            hsa04935  Growth hormone synthesis, secretion and action
+            hsa05016  Huntington disease
+            hsa05152  Tuberculosis
+            hsa05161  Hepatitis B
+            hsa05164  Influenza A
+            hsa05165  Human papillomavirus infection
+            hsa05166  Human T-cell leukemia virus 1 infection
+            hsa05167  Kaposi sarcoma-associated herpesvirus infection
+            hsa05200  Pathways in cancer
+            hsa05203  Viral carcinogenesis
+            hsa05206  MicroRNAs in cancer
+            hsa05211  Renal cell carcinoma
+            hsa05215  Prostate cancer
+NETWORK     nt06130  Cell cycle (viruses)
+            nt06140  Transcription (viruses)
+            nt06162  Hepatitis B virus (HBV)
+            nt06163  Hepatitis C virus (HCV)
+            nt06164  Kaposi sarcoma-associated herpesvirus (KSHV)
+            nt06166  Human papillomavirus (HPV)
+            nt06221  TLR signaling
+            nt06263  Hepatocellular carcinoma
+            nt06517  TLR signaling
+  ELEMENT   N00149  TLR3-IRF3 signaling pathway
+            N00347  p300-p21-Cell cycle G1/S
+            N00348  HPV E6 to p300-p21-Cell cycle G1/S
+            N00532  HBV HBx to Egr-mediated transcription
+DISEASE     H00504  Rubinstein-Taybi syndrome
+            H01613  Follicular lymphoma
+            H02434  Diffuse large B-cell lymphoma, not otherwise specified
+DRUG_TARGET Inobrodib: D12394
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09125 Information processing in viruses
+               03250 Viral life cycle - HIV-1
+                2033 (EP300)
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04310 Wnt signaling pathway
+                2033 (EP300)
+               04330 Notch signaling pathway
+                2033 (EP300)
+               04350 TGF-beta signaling pathway
+                2033 (EP300)
+               04630 JAK-STAT signaling pathway
+                2033 (EP300)
+               04066 HIF-1 signaling pathway
+                2033 (EP300)
+               04068 FoxO signaling pathway
+                2033 (EP300)
+               04024 cAMP signaling pathway
+                2033 (EP300)
+             09140 Cellular Processes
+              09143 Cell growth and death
+               04110 Cell cycle
+                2033 (EP300)
+              09144 Cellular community - eukaryotes
+               04520 Adherens junction
+                2033 (EP300)
+             09150 Organismal Systems
+              09152 Endocrine system
+               04922 Glucagon signaling pathway
+                2033 (EP300)
+               04935 Growth hormone synthesis, secretion and action
+                2033 (EP300)
+               04919 Thyroid hormone signaling pathway
+                2033 (EP300)
+               04916 Melanogenesis
+                2033 (EP300)
+              09156 Nervous system
+               04720 Long-term potentiation
+                2033 (EP300)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05200 Pathways in cancer
+                2033 (EP300)
+               05206 MicroRNAs in cancer
+                2033 (EP300)
+               05203 Viral carcinogenesis
+                2033 (EP300)
+              09162 Cancer: specific types
+               05211 Renal cell carcinoma
+                2033 (EP300)
+               05215 Prostate cancer
+                2033 (EP300)
+              09172 Infectious disease: viral
+               05166 Human T-cell leukemia virus 1 infection
+                2033 (EP300)
+               05161 Hepatitis B
+                2033 (EP300)
+               05164 Influenza A
+                2033 (EP300)
+               05167 Kaposi sarcoma-associated herpesvirus infection
+                2033 (EP300)
+               05165 Human papillomavirus infection
+                2033 (EP300)
+              09171 Infectious disease: bacterial
+               05152 Tuberculosis
+                2033 (EP300)
+              09164 Neurodegenerative disease
+               05016 Huntington disease
+                2033 (EP300)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                2033 (EP300)
+               03036 Chromosome and associated proteins [BR:hsa03036]
+                2033 (EP300)
+               03029 Mitochondrial biogenesis [BR:hsa03029]
+                2033 (EP300)
+            Enzymes [BR:hsa01000]
+             2. Transferases
+              2.3  Acyltransferases
+               2.3.1  Transferring groups other than aminoacyl groups
+                2.3.1.48  histone acetyltransferase
+                 2033 (EP300)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Other transcription factors
+               Pocket domain CBP
+                2033 (EP300)
+            Chromosome and associated proteins [BR:hsa03036]
+             Eukaryotic type
+              Histone modification proteins
+               HATs (histone acetyltransferases)
+                2033 (EP300)
+            Mitochondrial biogenesis [BR:hsa03029]
+             Mitochondrial quality control factors
+              Regulator of mitochondrial biogenesis
+               Coactivators
+                2033 (EP300)
+POSITION    22:41092592..41180077
+MOTIF       Pfam: HAT_KAT11 KIX Creb_binding zf-TAZ RING_CBP-p300 Bromodomain ZZ KIX_2 Npa1
+DBLINKS     NCBI-GeneID: 2033
+            NCBI-ProteinID: NP_001420
+            OMIM: 602700
+            HGNC: 3373
+            Ensembl: ENSG00000100393
+            Pharos: Q09472(Tchem)
+            UniProt: Q09472 Q7Z6C1
+STRUCTURE   PDB
+AASEQ       2414
+            MAENVVEPGPPSAKRPKLSSPALSASASDGTDFGSLFDLEHDLPDELINSTELGLTNGGD
+            INQLQTSLGMVQDAASKHKQLSELLRSGSSPNLNMGVGGPGQVMASQAQQSSPGLGLINS
+            MVKSPMTQAGLTSPNMGMGTSGPNQGPTQSTGMMNSPVNQPAMGMNTGMNAGMNPGMLAA
+            GNGQGIMPNQVMNGSIGAGRGRQNMQYPNPGMGSAGNLLTEPLQQGSPQMGGQTGLRGPQ
+            PLKMGMMNNPNPYGSPYTQNPGQQIGASGLGLQIQTKTVLSNNLSPFAMDKKAVPGGGMP
+            NMGQQPAPQVQQPGLVTPVAQGMGSGAHTADPEKRKLIQQQLVLLLHAHKCQRREQANGE
+            VRQCNLPHCRTMKNVLNHMTHCQSGKSCQVAHCASSRQIISHWKNCTRHDCPVCLPLKNA
+            GDKRNQQPILTGAPVGLGNPSSLGVGQQSAPNLSTVSQIDPSSIERAYAALGLPYQVNQM
+            PTQPQVQAKNQQNQQPGQSPQGMRPMSNMSASPMGVNGGVGVQTPSLLSDSMLHSAINSQ
+            NPMMSENASVPSLGPMPTAAQPSTTGIRKQWHEDITQDLRNHLVHKLVQAIFPTPDPAAL
+            KDRRMENLVAYARKVEGDMYESANNRAEYYHLLAEKIYKIQKELEEKRRTRLQKQNMLPN
+            AAGMVPVSMNPGPNMGQPQPGMTSNGPLPDPSMIRGSVPNQMMPRITPQSGLNQFGQMSM
+            AQPPIVPRQTPPLQHHGQLAQPGALNPPMGYGPRMQQPSNQGQFLPQTQFPSQGMNVTNI
+            PLAPSSGQAPVSQAQMSSSSCPVNSPIMPPGSQGSHIHCPQLPQPALHQNSPSPVPSRTP
+            TPHHTPPSIGAQQPPATTIPAPVPTPPAMPPGPQSQALHPPPRQTPTPPTTQLPQQVQPS
+            LPAAPSADQPQQQPRSQQSTAASVPTPTAPLLPPQPATPLSQPAVSIEGQVSNPPSTSST
+            EVNSQAIAEKQPSQEVKMEAKMEVDQPEPADTQPEDISESKVEDCKMESTETEERSTELK
+            TEIKEEEDQPSTSATQSSPAPGQSKKKIFKPEELRQALMPTLEALYRQDPESLPFRQPVD
+            PQLLGIPDYFDIVKSPMDLSTIKRKLDTGQYQEPWQYVDDIWLMFNNAWLYNRKTSRVYK
+            YCSKLSEVFEQEIDPVMQSLGYCCGRKLEFSPQTLCCYGKQLCTIPRDATYYSYQNRYHF
+            CEKCFNEIQGESVSLGDDPSQPQTTINKEQFSKRKNDTLDPELFVECTECGRKMHQICVL
+            HHEIIWPAGFVCDGCLKKSARTRKENKFSAKRLPSTRLGTFLENRVNDFLRRQNHPESGE
+            VTVRVVHASDKTVEVKPGMKARFVDSGEMAESFPYRTKALFAFEEIDGVDLCFFGMHVQE
+            YGSDCPPPNQRRVYISYLDSVHFFRPKCLRTAVYHEILIGYLEYVKKLGYTTGHIWACPP
+            SEGDDYIFHCHPPDQKIPKPKRLQEWYKKMLDKAVSERIVHDYKDIFKQATEDRLTSAKE
+            LPYFEGDFWPNVLEESIKELEQEEEERKREENTSNESTDVTKGDSKNAKKKNNKKTSKNK
+            SSLSRGNKKKPGMPNVSNDLSQKLYATMEKHKEVFFVIRLIAGPAANSLPPIVDPDPLIP
+            CDLMDGRDAFLTLARDKHLEFSSLRRAQWSTMCMLVELHTQSQDRFVYTCNECKHHVETR
+            WHCTVCEDYDLCITCYNTKNHDHKMEKLGLGLDDESNNQQAAATQSPGDSRRLSIQRCIQ
+            SLVHACQCRNANCSLPSCQKMKRVVQHTKGCKRKTNGGCPICKQLIALCCYHAKHCQENK
+            CPVPFCLNIKQKLRQQQLQHRLQQAQMLRRRMASMQRTGVVGQQQGLPSPTPATPTTPTG
+            QQPTTPQTPQPTSQPQPTPPNSMPPYLPRTQAAGPVSQGKAAGQVTPPTPPQTAQPPLPG
+            PPPAAVEMAMQIQRAAETQRQMAHVQIFQRPIQHQMPPMTPMAPMGMNPPPMTRGPSGHL
+            EPGMGPTGMQQQPPWSQGGLPQPQQLQSGMPRPAMMSVAQHGQPLNMAPQPGLGQVGISP
+            LKPGTVSQQALQNLLRTLRSPSSPLQQQQVLSILHANPQLLAAFIKQRAAKYANSNPQPI
+            PGQPGMPQGQPGLQPPTMPGQQGVHSNPAMQNMNPMQAGVQRAGLPQQQPQQQLQPPMGG
+            MSPQAQQMNMNHNTMPSQFRDILRRQQMMQQQQQQGAGPGIGPGMANHNQFQQPQGVGYP
+            PQQQQRMQHHMQQMQQGNMGQIGQLPQALGAEAGASLQAYQQRLLQQQMGSPVQPNPMSP
+            QQHMLPNQAQSPHLQGQQIPNSLSNQVRSPQPVPSPRPQSQPPHSSPSPRMQPQPSPHHV
+            SPQTSSPHPGLVAAQANPMEQGHFASPDQNSMLSQLASNPGMANLHGASATDLGLSTDNS
+            DLNSNLSQSTLDIH
+NTSEQ       7245
+            atggccgagaatgtggtggaaccggggccgccttcagccaagcggcctaaactctcatct
+            ccggccctctcggcgtccgccagcgatggcacagattttggctctctatttgacttggag
+            cacgacttaccagatgaattaatcaactctacagaattgggactaaccaatggtggtgat
+            attaatcagcttcagacaagtcttggcatggtacaagatgcagcttctaaacataaacag
+            ctgtcagaattgctgcgatctggtagttcccctaacctcaatatgggagttggtggccca
+            ggtcaagtcatggccagccaggcccaacagagcagtcctggattaggtttgataaatagc
+            atggtcaaaagcccaatgacacaggcaggcttgacttctcccaacatggggatgggcact
+            agtggaccaaatcagggtcctacgcagtcaacaggtatgatgaacagtccagtaaatcag
+            cctgccatgggaatgaacacagggatgaatgcgggcatgaatcctggaatgttggctgca
+            ggcaatggacaagggataatgcctaatcaagtcatgaacggttcaattggagcaggccga
+            gggcgacagaatatgcagtacccaaacccaggcatgggaagtgctggcaacttactgact
+            gagcctcttcagcagggctctccccagatgggaggacaaacaggattgagaggcccccag
+            cctcttaagatgggaatgatgaacaaccccaatccttatggttcaccatatactcagaat
+            cctggacagcagattggagccagtggccttggtctccagattcagacaaaaactgtacta
+            tcaaataacttatctccatttgctatggacaaaaaggcagttcctggtggaggaatgccc
+            aacatgggtcaacagccagccccgcaggtccagcagccaggcctggtgactccagttgcc
+            caagggatgggttctggagcacatacagctgatccagagaagcgcaagctcatccagcag
+            cagcttgttctccttttgcatgctcacaagtgccagcgccgggaacaggccaatggggaa
+            gtgaggcagtgcaaccttccccactgtcgcacaatgaagaatgtcctaaaccacatgaca
+            cactgccagtcaggcaagtcttgccaagtggcacactgtgcatcttctcgacaaatcatt
+            tcacactggaagaattgtacaagacatgattgtcctgtgtgtctccccctcaaaaatgct
+            ggtgataagagaaatcaacagccaattttgactggagcacccgttggacttggaaatcct
+            agctctctaggggtgggtcaacagtctgcccccaacctaagcactgttagtcagattgat
+            cccagctccatagaaagagcctatgcagctcttggactaccctatcaagtaaatcagatg
+            ccgacacaaccccaggtgcaagcaaagaaccagcagaatcagcagcctgggcagtctccc
+            caaggcatgcggcccatgagcaacatgagtgctagtcctatgggagtaaatggaggtgta
+            ggagttcaaacgccgagtcttctttctgactcaatgttgcattcagccataaattctcaa
+            aacccaatgatgagtgaaaatgccagtgtgccctccctgggtcctatgccaacagcagct
+            caaccatccactactggaattcggaaacagtggcacgaagatattactcaggatcttcga
+            aatcatcttgttcacaaactcgtccaagccatatttcctacgccggatcctgctgcttta
+            aaagacagacggatggaaaacctagttgcatatgctcggaaagttgaaggggacatgtat
+            gaatctgcaaacaatcgagcggaatactaccaccttctagctgagaaaatctataagatc
+            cagaaagaactagaagaaaaacgaaggaccagactacagaagcagaacatgctaccaaat
+            gctgcaggcatggttccagtttccatgaatccagggcctaacatgggacagccgcaacca
+            ggaatgacttctaatggccctctacctgacccaagtatgatccgtggcagtgtgccaaac
+            cagatgatgcctcgaataactccacaatctggtttgaatcaatttggccagatgagcatg
+            gcccagccccctattgtaccccggcaaacccctcctcttcagcaccatggacagttggct
+            caacctggagctctcaacccgcctatgggctatgggcctcgtatgcaacagccttccaac
+            cagggccagttccttcctcagactcagttcccatcacagggaatgaatgtaacaaatatc
+            cctttggctccgtccagcggtcaagctccagtgtctcaagcacaaatgtctagttcttcc
+            tgcccggtgaactctcctataatgcctccagggtctcaggggagccacattcactgtccc
+            cagcttcctcaaccagctcttcatcagaattcaccctcgcctgtacctagtcgtaccccc
+            acccctcaccatactcccccaagcataggggctcagcagccaccagcaacaacaattcca
+            gcccctgttcctacacctcctgccatgccacctgggccacagtcccaggctctacatccc
+            cctccaaggcagacacctacaccaccaacaacacaacttccccaacaagtgcagccttca
+            cttcctgctgcaccttctgctgaccagccccagcagcagcctcgctcacagcagagcaca
+            gcagcgtctgttcctaccccaacagcaccgctgcttcctccgcagcctgcaactccactt
+            tcccagccagctgtaagcattgaaggacaggtatcaaatcctccatctactagtagcaca
+            gaagtgaattctcaggccattgctgagaagcagccttcccaggaagtgaagatggaggcc
+            aaaatggaagtggatcaaccagaaccagcagatactcagccggaggatatttcagagtct
+            aaagtggaagactgtaaaatggaatctaccgaaacagaagagagaagcactgagttaaaa
+            actgaaataaaagaggaggaagaccagccaagtacttcagctacccagtcatctccggct
+            ccaggacagtcaaagaaaaagattttcaaaccagaagaactacgacaggcactgatgcca
+            actttggaggcactttaccgtcaggatccagaatcccttccctttcgtcaacctgtggac
+            cctcagcttttaggaatccctgattactttgatattgtgaagagccccatggatctttct
+            accattaagaggaagttagacactggacagtatcaggagccctggcagtatgtcgatgat
+            atttggcttatgttcaataatgcctggttatataaccggaaaacatcacgggtatacaaa
+            tactgctccaagctctctgaggtctttgaacaagaaattgacccagtgatgcaaagcctt
+            ggatactgttgtggcagaaagttggagttctctccacagacactgtgttgctacggcaaa
+            cagttgtgcacaatacctcgtgatgccacttattacagttaccagaacaggtatcatttc
+            tgtgagaagtgtttcaatgagatccaaggggagagcgtttctttgggggatgacccttcc
+            cagcctcaaactacaataaataaagaacaattttccaagagaaaaaatgacacactggat
+            cctgaactgtttgttgaatgtacagagtgcggaagaaagatgcatcagatctgtgtcctt
+            caccatgagatcatctggcctgctggattcgtctgtgatggctgtttaaagaaaagtgca
+            cgaactaggaaagaaaataagttttctgctaaaaggttgccatctaccagacttggcacc
+            tttctagagaatcgtgtgaatgactttctgaggcgacagaatcaccctgagtcaggagag
+            gtcactgttagagtagttcatgcttctgacaaaaccgtggaagtaaaaccaggcatgaaa
+            gcaaggtttgtggacagtggagagatggcagaatcctttccataccgaaccaaagccctc
+            tttgcctttgaagaaattgatggtgttgacctgtgcttctttggcatgcatgttcaagag
+            tatggctctgactgccctccacccaaccagaggagagtatacatatcttacctcgatagt
+            gttcatttcttccgtcctaaatgcttgaggactgcagtctatcatgaaatcctaattgga
+            tatttagaatatgtcaagaaattaggttacacaacagggcatatttgggcatgtccacca
+            agtgagggagatgattatatcttccattgccatcctcctgaccagaagatacccaagccc
+            aagcgactgcaggaatggtacaaaaaaatgcttgacaaggctgtatcagagcgtattgtc
+            catgactacaaggatatttttaaacaagctactgaagatagattaacaagtgcaaaggaa
+            ttgccttatttcgagggtgatttctggcccaatgttctggaagaaagcattaaggaactg
+            gaacaggaggaagaagagagaaaacgagaggaaaacaccagcaatgaaagcacagatgtg
+            accaagggagacagcaaaaatgctaaaaagaagaataataagaaaaccagcaaaaataag
+            agcagcctgagtaggggcaacaagaagaaacccgggatgcccaatgtatctaacgacctc
+            tcacagaaactatatgccaccatggagaagcataaagaggtcttctttgtgatccgcctc
+            attgctggccctgctgccaactccctgcctcccattgttgatcctgatcctctcatcccc
+            tgcgatctgatggatggtcgggatgcgtttctcacgctggcaagggacaagcacctggag
+            ttctcttcactccgaagagcccagtggtccaccatgtgcatgctggtggagctgcacacg
+            cagagccaggaccgctttgtctacacctgcaatgaatgcaagcaccatgtggagacacgc
+            tggcactgtactgtctgtgaggattatgacttgtgtatcacctgctataacactaaaaac
+            catgaccacaaaatggagaaactaggccttggcttagatgatgagagcaacaaccagcag
+            gctgcagccacccagagcccaggcgattctcgccgcctgagtatccagcgctgcatccag
+            tctctggtccatgcttgccagtgtcggaatgccaattgctcactgccatcctgccagaag
+            atgaagcgggttgtgcagcataccaagggttgcaaacggaaaaccaatggcgggtgcccc
+            atctgcaagcagctcattgccctctgctgctaccatgccaagcactgccaggagaacaaa
+            tgcccggtgccgttctgcctaaacatcaagcagaagctccggcagcaacagctgcagcac
+            cgactacagcaggcccaaatgcttcgcaggaggatggccagcatgcagcggactggtgtg
+            gttgggcagcaacagggcctcccttcccccactcctgccactccaacgacaccaactggc
+            caacagccaaccaccccgcagacgccccagcccacttctcagcctcagcctacccctccc
+            aatagcatgccaccctacttgcccaggactcaagctgctggccctgtgtcccagggtaag
+            gcagcaggccaggtgacccctccaacccctcctcagactgctcagccaccccttccaggg
+            cccccacctgcagcagtggaaatggcaatgcagattcagagagcagcggagacgcagcgc
+            cagatggcccacgtgcaaatttttcaaaggccaatccaacaccagatgcccccgatgact
+            cccatggcccccatgggtatgaacccacctcccatgaccagaggtcccagtgggcatttg
+            gagccagggatgggaccgacagggatgcagcaacagccaccctggagccaaggaggattg
+            cctcagccccagcaactacagtctgggatgccaaggccagccatgatgtcagtggcccag
+            catggtcaacctttgaacatggctccacaaccaggattgggccaggtaggtatcagccca
+            ctcaaaccaggcactgtgtctcaacaagccttacaaaaccttttgcggactctcaggtct
+            cccagctctcccctgcagcagcaacaggtgcttagtatccttcacgccaacccccagctg
+            ttggctgcattcatcaagcagcgggctgccaagtatgccaactctaatccacaacccatc
+            cctgggcagcctggcatgccccaggggcagccagggctacagccacctaccatgccaggt
+            cagcagggggtccactccaatccagccatgcagaacatgaatccaatgcaggcgggcgtt
+            cagagggctggcctgccccagcagcaaccacagcagcaactccagccacccatgggaggg
+            atgagcccccaggctcagcagatgaacatgaaccacaacaccatgccttcacaattccga
+            gacatcttgagacgacagcaaatgatgcaacagcagcagcaacagggagcagggccagga
+            ataggccctggaatggccaaccataaccagttccagcaaccccaaggagttggctaccca
+            ccacagcagcagcagcggatgcagcatcacatgcaacagatgcaacaaggaaatatggga
+            cagataggccagcttccccaggccttgggagcagaggcaggtgccagtctacaggcctat
+            cagcagcgactccttcagcaacagatggggtcccctgttcagcccaaccccatgagcccc
+            cagcagcatatgctcccaaatcaggcccagtccccacacctacaaggccagcagatccct
+            aattctctctccaatcaagtgcgctctccccagcctgtcccttctccacggccacagtcc
+            cagcccccccactccagtccttccccaaggatgcagcctcagccttctccacaccacgtt
+            tccccacagacaagttccccacatcctggactggtagctgcccaggccaaccccatggaa
+            caagggcattttgccagcccggaccagaattcaatgctttctcagcttgctagcaatcca
+            ggcatggcaaacctccatggtgcaagcgccacggacctgggactcagcaccgataactca
+            gacttgaattcaaacctctcacagagtacactagacatacactag
+///

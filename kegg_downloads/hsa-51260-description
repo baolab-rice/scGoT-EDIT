@@ -1,0 +1,31 @@
+ENTRY       51260             CDS       T01001
+SYMBOL      PBDC1, CXorf26
+NAME        (RefSeq) polysaccharide biosynthesis domain containing 1
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    X:76173062..76178314
+MOTIF       Pfam: Polysacc_synt_4
+DBLINKS     NCBI-GeneID: 51260
+            NCBI-ProteinID: NP_057584
+            HGNC: 28790
+            Ensembl: ENSG00000102390
+            Pharos: Q9BVG4(Tdark)
+            UniProt: Q9BVG4
+AASEQ       233
+            MAATSGTDEPVSGELVSVAHALSLPAESYGNDPDIEMAWAMRAMQHAEVYYKLISSVDPQ
+            FLKLTKVDDQIYSEFRKNFETLRIDVLDPEELKSESAKEKWRPFCLKFNGIVEDFNYGTL
+            LRLDCSQGYTEENTIFAPRIQFFAIEIARNREGYNKAVYISVQDKEGEKGVNNGGEKRAD
+            SGEEENTKNGGEKGADSGEEKEEGINREDKTDKGGEKGKEADKEINKSGEKAM
+NTSEQ       702
+            atggcggccaccagtggaactgatgagccggtttccggggagttggtgtctgtggcacat
+            gcgctttctctcccagcagagtcgtatggcaacgatcctgacattgagatggcttgggcc
+            atgagagcaatgcagcatgctgaagtctattacaagctgatttcatcagttgacccacag
+            ttcctgaaactcaccaaagtagatgaccaaatttactctgagttccggaaaaattttgag
+            acccttaggatagatgtgttggacccagaagaactcaagtcagaatcagccaaagagaag
+            tggaggccattctgcttgaagtttaatgggattgttgaagacttcaactatggtactttg
+            ctgcgactagattgttctcagggctacactgaggaaaacaccatctttgcccccaggata
+            caattctttgccattgaaattgctcggaaccgggaaggctataacaaagctgtttatatc
+            agtgttcaggacaaagaaggagagaaaggagtcaacaatggaggagaaaaaagagctgac
+            agtggagaagaagagaacaccaagaatggaggagagaaaggagctgatagtggagaagaa
+            aaagaggaaggaatcaacagagaagacaaaactgacaaaggaggagaaaaagggaaagaa
+            gctgacaaagaaatcaacaaaagtggtgaaaaagctatgtaa
+///

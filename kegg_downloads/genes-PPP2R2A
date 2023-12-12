@@ -1,0 +1,429 @@
+hsa:5520	PPP2R2A, B55A, B55ALPHA, PR52A, PR55A, PR55alpha; protein phosphatase 2 regulatory subunit Balpha
+hsa:116224	PABIR1, C9orf42, FAM122A; PP2A Aalpha (PPP2R1A) and B55A (PPP2R2A) interacting phosphatase regulator 1
+ptr:464068	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pps:100991998	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+ggo:101129571	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pon:100443527	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+nle:100583311	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+hmh:116462147	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+mcc:711920	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+mcf:101926197	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X2
+mcf:101926650	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+mthb:126937648	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+mni:105482032	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+csab:103215510	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+caty:105579187	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+tge:112630424	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+mleu:105542334	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+rro:104673955	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+rbb:108537733	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+tfn:117093681	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pteh:111545723	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+cang:105526564	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+cjc:100407485	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+sbq:101054317	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+cimi:108312452	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X3
+csyr:103263175	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+mmur:105877116	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+lcat:123626639	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+lcat:123628563	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+lcat:123645884	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+oga:100963434	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+mmu:71978	Ppp2r2a, 2410004D02Rik, mKIAA1541; protein phosphatase 2, regulatory subunit B, alpha
+mmu:68034	Pabir1, 2410124L17Rik, 2900009I07Rik, Fam122a, Gm9849; PP2A A alpha (PPP2R1A) and B55A (PPP2R2A) interacting phosphatase regulator 1
+mcal:110309355	Ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+mpah:110325313	Ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+rno:117104	Ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+mcoc:116085366	Ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+anu:117705373	Ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+mun:110559335	Ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+cge:100758873	Ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X2
+maua:101837376	Pabir1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+maua:101830872	Ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+maua:121139870	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+prob:127230233	Ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+prob:127233600	Pabir1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+pleu:114707321	Ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+morg:121437505	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+morg:121453834	Pabir1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+morg:121457440	Ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+mfot:126511456	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+aamp:119799986	Ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+aamp:119820248	Pabir1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+ngi:103732390	Ppp2r2a; protein phosphatase 2 regulatory subunit Balpha
+hgl:101708645	Ppp2r2a; protein phosphatase 2 regulatory subunit Balpha
+cpoc:100733570	Ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+ccan:109694061	Ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+dord:105999392	Ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+dsp:122118492	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+dsp:122123494	Ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+dsp:122124656	Pabir1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+plop:125339250	Ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+plop:125340960	Pabir1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+ncar:124964294	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+ncar:124972303	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+ocu:100328616	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+ocu:100340805	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+ocu:103351975	PABIR3; P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+opi:101533552	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+tup:102488546	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+gvr:103592750	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+cfa:477374	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X6
+clud:112644760	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+clud:112649252	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X6
+clud:112669708	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+vvp:112926797	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+vlg:121484552	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+vlg:121496949	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+aml:100480910	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X10
+umr:103673291	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+uah:113269966	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+uar:123776491	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+uar:123777464	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+uar:123787081	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+llv:125084048	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+llv:125092103	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+llv:125103744	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+mpuf:101685731	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X2
+nvs:122889741	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+nvs:122897590	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+nvs:122917724	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+oro:101382084	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+eju:114217424	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+zca:113924526	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+mlx:118022103	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+nsu:110584284	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+nsu:110588530	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X2
+lww:102732583	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+fca:101099546	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pyu:121013666	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+pyu:121025565	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+pyu:121039831	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pcoo:112869818	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+pbg:122472031	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pbg:122474909	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+pbg:122477833	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+lruf:124513836	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+lruf:124528261	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+ptg:102952971	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+ppad:109277309	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+puc:125924753	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+puc:125932294	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+aju:106968163	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+aju:106988539	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X2
+hhv:120244090	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+bta:539712	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+bta:508045	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+bom:102287455	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+biu:109563149	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+bbub:102399081	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+bbub:102390645	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X3
+bbub:102403165	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+bbis:104988728	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+chx:102181952	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+oas:101108108	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+oas:101110299	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X2
+btax:128052002	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+btax:128052383	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+btax:128069412	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+oda:120865981	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+oda:120869856	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+oda:120881547	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+ccad:122453226	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+ccad:122431987	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+ssc:397090	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+cfr:102514622	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X3
+cbai:105063763	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+cdk:105102343	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X2
+vpc:102538057	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X2
+bacu:103020854	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+lve:103085298	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+oor:101279135	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+dle:111185417	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pcad:102993492	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+psiu:116755706	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+nasi:112414997	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+ecb:100059955	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X2
+epz:103559125	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+eai:106834013	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+eai:106834850	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+myb:102238990	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+myd:102756870	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+mmyo:118659262	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+mlf:102431175	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+mna:107529884	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pkl:118725910	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+hai:109391741	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+dro:112305238	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+shon:118981873	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+ajm:119065166	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pdic:114502259	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+phas:123819723	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+phas:123828358	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+mmf:118643480	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+rfq:117038009	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+pale:102882824	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pgig:120581858	PABIR1; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+pgig:120613401	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pvp:105292175	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+ray:107515450	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+mjv:108393544	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+tod:119234435	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+sara:101542532	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+lav:100668825	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X2
+etf:101659001	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+etf:123521491	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+dnm:101416613	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X3
+mdo:100018121	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+gas:123236652	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+gas:123253513	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+gas:123253578	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+gas:123254638	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+shr:100931978	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+afz:127542942	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+pcw:110222633	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+oaa:100089094	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X2
+oaa:100083856	PABIR3; P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+gga:419523	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+pcoc:116238391	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+mgp:100539113	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+cjo:107323661	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+tpai:128076037	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+tpai:128090015	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+nmel:110387073	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+acyg:106037459	PABIR2; PPP2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+acyg:106046261	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+acyg:106037426	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+aful:116499368	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+tgu:100232829	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+lsr:110479193	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+scan:103822705	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pmoa:120497166	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+otc:121331812	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+otc:121346744	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+pruf:121363111	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+pruf:121365978	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+gfr:102043663	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+fab:101812324	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+phi:102107324	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pmaj:107213948	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+ccae:111938800	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+ccw:104694825	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+cbrc:103614831	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+etl:114070639	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+zab:102069016	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+achl:103798754	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+svg:106858483	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+fpg:101924330	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+fch:102050344	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+clv:102094079	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X4
+egz:104123525	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+nni:104019519	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+plet:104619726	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pcri:104036387	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+pcao:104047120	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+acun:113488072	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+tala:104356432	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+tala:104358361	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+padl:103913101	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+afor:103893799	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X2
+achc:115333492	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+achc:115350071	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+hle:104828857	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+agen:126050204	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+gcl:127019515	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+gcl:127019563	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+ccri:104156396	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+csti:104551365	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+ehs:104511010	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+cmac:104486899	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+mui:104535111	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+gste:104259814	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+mnb:103772242	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+oha:104335155	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+nnt:104403342	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+shab:115618536	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+dpub:104301239	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pguu:104460116	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+acar:104525802	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+cpea:104386399	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+avit:104268744	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+cvf:104285658	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+cuca:104065646	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+teo:104379079	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+brhi:104493031	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+aam:106494284	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+arow:112973704	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+npd:112950678	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+tgt:104569436	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+dne:112996707	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+scam:104138191	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+asn:102385445	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+amj:102572311	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+cpoo:109324543	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+ggn:109288467	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pss:102449014	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+cmy:102931325	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+cmy:102937554	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+cpic:101941493	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+cpic:101941219	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+cpic:101953574	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+tst:117872944	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+cabi:116833686	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+mrv:120396945	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+acs:100555366	ppp2r2a; protein phosphatase 2 regulatory subunit Balpha
+pvt:110090513	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+sund:121935054	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pbi:103049560	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+pmur:107295004	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+ctig:120312883	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+tsr:106555957	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+pgut:117676986	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+vko:123027085	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+pmua:114585512	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+zvi:118096714	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+hcg:128333540	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+gja:107126265	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+stow:125442296	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+xla:399328	ppp2r2a.S, pp2a, ppp2r2a, ppp2r2a.L; protein phosphatase 2 regulatory subunit B, alpha S homeolog
+xla:108698489	pabir2.L; P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X2
+xla:108700179	pabir2,L; P2R1A-PPP2R2A-interacting phosphatase regulator 1
+xla:108700180	pabir3.S; P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+xtr:496486	ppp2r2a; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+npr:108795054	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+rtem:120913631	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+rtem:120913632	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+rtem:120933110	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+bbuf:120986345	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+bgar:122919765	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+bgar:122927251	PPP2R2A; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+dre:558752	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+dre:327263	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+cgib:127966018	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+cgib:128021247	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+cgib:128027261	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+ptet:122350756	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+ptet:122352606	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+ptet:122352958	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+pprm:120481342	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+pprm:120482699	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+mamb:125257040	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+mamb:125260122	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+mamb:125280382	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+cide:127520343	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+masi:127418274	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+masi:127433036	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+masi:127433547	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+ipu:108277076	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+ipu:108277296	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+smeo:124393468	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+smeo:124393592	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+tfd:113645082	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+tfd:113652933	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+ely:117252664	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+ely:117269535	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+efo:125890985	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+efo:125898781	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+efo:125905517	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+plep:121944059	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+plep:121959792	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+sluc:116034709	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+ecra:117959902	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+gat:120822451	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+gat:120830999	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+ppug:119224572	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+ppug:119226232	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+msam:119891775	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+schu:122865184	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+schu:122876653	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+schu:122887764	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+cud:121509332	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+cud:121518849	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+cud:121525055	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+alat:119019321	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+alat:119029583	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+oau:116323884	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+oau:116319637	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+oml:112148067	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+oml:112163244	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+gaf:122819340	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+gaf:122827870	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+gaf:122845462	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+ctul:119783921	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+gmu:124872517	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+gmu:124876211	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+gmu:124877687	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+kmr:108236503	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+kmr:108241377	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+nwh:119413490	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+mcep:124996820	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+mcep:125011876	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+mcep:125021536	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+ssen:122779855	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+hsp:118114866	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+hsp:118125795	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+hsp:124854913	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+lcf:108877241	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+lcf:108878312	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+xgl:120802514	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+xgl:120804856	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+xgl:120806891	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+bspl:114861993	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+bspl:114867218	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+bspl:114868942	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+otw:112219377	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+otw:112228611	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+otw:112234705	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+otw:112257790	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+omy:110523658	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+ogo:123998778	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+ogo:124010014	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+ogo:124043738	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+ogo:124048880	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform isoform X1
+cclu:121545122	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+cclu:121573613	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+cclu:121579811	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+cclu:121582436	ppp2r2ab; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+cclu:121587248	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+aang:118206419	ppp2r2aa; serine/threonine-protein phosphatase 2A 55 kDa regulatory subunit B alpha isoform
+pspa:121305704	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+pspa:121306575	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+pspa:121309205	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+pspa:121309212	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+lcm:102362122	PPP2R2A; protein phosphatase 2 regulatory subunit Balpha
+cpla:122544304	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+alab:122715963	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+bpyo:122570744	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+cgig:122399546	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+pfuc:122513446	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+vps:122635436	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+lht:122507956	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+lbd:127280184	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+cglo:123273014	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+agif:122847707	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+dsm:124405483	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+npt:124211508	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+nfb:124175164	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+dpa:109542548	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+agrg:126743730	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+niq:126781246	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+foc:113214956	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+sgre:126333482	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+dmk:116916706	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1
+dpz:124328335	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+pcla:123761059	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+ptru:123507233	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+esn:126983021	PPP2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+dsv:119442182	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+rsan:119387806	P2R1A-PPP2R2A-interacting phosphatase regulator 1 isoform X1
+ptep:107442490	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+gae:121370575	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+hrf:124122521	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+hrj:124267301	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+mcaf:127737235	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+mmer:123554263	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+dpol:127838218	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like isoform X1
+dpol:127839748	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+obi:106877416	P2R1A-PPP2R2A-interacting phosphatase regulator 1
+xen:124447484	P2R1A-PPP2R2A-interacting phosphatase regulator 1-like
+sre:PTSG_10929	Ppp2r2a protein

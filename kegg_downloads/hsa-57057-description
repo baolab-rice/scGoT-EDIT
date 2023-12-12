@@ -1,0 +1,59 @@
+ENTRY       57057             CDS       T01001
+SYMBOL      TBX20, ASD4
+NAME        (RefSeq) T-box transcription factor 20
+ORTHOLOGY   K10185  T-box protein 20
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00546  Atrial septal defect
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                57057 (TBX20)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Other transcription factors
+               T-box
+                57057 (TBX20)
+POSITION    7:complement(35202430..35254100)
+MOTIF       Pfam: T-box Patatin
+DBLINKS     NCBI-GeneID: 57057
+            NCBI-ProteinID: NP_001071121
+            OMIM: 606061
+            HGNC: 11598
+            Ensembl: ENSG00000164532
+            Pharos: Q9UMR3(Tbio)
+            UniProt: Q9UMR3
+AASEQ       447
+            MEFTASPKPQLSSRANAFSIAALMSSGGSKEKEATENTIKPLEQFVEKSSCAQPLGELTS
+            LDAHGEFGGGSGSSPSSSSLCTEPLIPTTPIIPSEEMAKIACSLETKELWDKFHELGTEM
+            IITKSGRRMFPTIRVSFSGVDPEAKYIVLMDIVPVDNKRYRYAYHRSSWLVAGKADPPLP
+            ARLYVHPDSPFTGEQLLKQMVSFEKVKLTNNELDQHGHIILNSMHKYQPRVHIIKKKDHT
+            ASLLNLKSEEFRTFIFPETVFTAVTAYQNQLITKLKIDSNPFAKGFRDSSRLTDIERESV
+            ESLIQKHSYARSPIRTYGGEEDVLGDESQTTPNRGSAFTTSDNLSLSSWVSSSSSFPGFQ
+            HPQSLTALGTSTASIATPIPHPIQGSLPPYSRLGMPLTPSAIASSMQGSGPTFPSFHMPR
+            YHHYFQQGPYAAIQGLRHSSAVMTPFV
+NTSEQ       1344
+            atggagttcacggcgtcccccaagccccaactctcctctcgggccaacgccttctccatt
+            gccgcgctcatgtcgagcggcggctctaaggagaaggaggcgacggagaacacaatcaaa
+            cccctggagcaatttgtggagaagtcgtcctgtgcccagcccctgggtgagctgaccagc
+            ctggatgctcatggggagtttggtggaggcagtggcagcagcccgtcctcctcctctctg
+            tgcactgagccactgatccccaccacccccatcatccccagtgaggaaatggccaaaatt
+            gcctgcagcctggagaccaaggagctttgggacaaattccatgagctgggcaccgagatg
+            atcatcaccaagtcgggcaggaggatgtttccaaccatccgggtgtccttttcgggggtg
+            gatcctgaggccaagtacatagtcctgatggacatcgtccctgtggacaacaagaggtac
+            cgctacgcctaccaccggtcctcctggctggtggctggcaaggccgacccgccgttgcca
+            gccaggctctatgtgcatccagattctccttttaccggtgagcaactactcaaacagatg
+            gtgtcttttgaaaaggtgaaactcaccaacaatgaactggatcaacatggccatataatt
+            ttgaactcaatgcataagtaccagccaagggtgcacatcattaagaagaaagaccacaca
+            gcctcattgctcaacctgaagtctgaagaatttagaactttcatctttccagaaacagtt
+            tttacggcagtcactgcctaccagaatcaactgataacgaagctgaaaatagatagcaat
+            ccttttgccaaaggattccgggattcctccaggctcactgacattgagagggaaagtgtg
+            gagagcctgattcaaaagcattcctatgcacgctcacccatccgtacctacggaggagaa
+            gaagatgtcttgggggatgagagtcagacaaccccaaatcgagggtcagcctttacaaca
+            tctgataatttgtctctcagctcctgggtatcatcttcttccagttttcctgggtttcag
+            cacccacagtccctgactgctcttggcaccagcacagcatccatagcaacacccattcct
+            caccccatccagggttctctgccaccatatagccgactgggaatgcctctgacaccatcg
+            gccattgccagctccatgcaagggagtggccccacattcccttcattccacatgccgcga
+            taccatcactattttcagcaggggccctatgctgccattcaaggactacgccattcctct
+            gctgtgatgacgccatttgtatga
+///

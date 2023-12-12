@@ -1,0 +1,52 @@
+ENTRY       124900163         CDS       T01001
+NAME        (RefSeq) chloride intracellular channel protein 6-like
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    4:complement(748087..781848)
+DBLINKS     NCBI-GeneID: 124900163
+            NCBI-ProteinID: XP_047272428
+AASEQ       627
+            MERGRLQASQERDNVSGKKIRESGERTRERGRGEKDPESGRRRTRERGRAGRKTRSPEGE
+            QLGRGAARGERPGVRKENNSGEGPRGEKDPESGRRRTRERGRAGRKTQSPEGEELGRGAA
+            RGERPGVRKEKNSGEGPRGEKDPESGRRRTRERGRAGRKTRSPEGEQLGRGAARGERPGV
+            RKEKNSGEGPRGEKDPESGRRRTRERGRAGRKTRSPEGEQLGRGAARGERPGVRKENNSG
+            EGPRGEKDPESGARRARERGRAGRKTRSPEGEQLGRGAARGERPGVRKEKNSGEGPRGEK
+            DPESGRRRTRERGRAGRKTRSPEGEQLGRGAARGERPGVRKENNSGEGPRGEKDPESGAR
+            RARERGRAGRKTRSPEGEQLGRGAARGERPGVRKEKNSGEGPRGEKDPESGARRARERGR
+            AGRKTRSPEQEELGRGAARGERPGVRKEKNSGEGPRGEKDLESGRRRTRERGRAGRKNWS
+            RDGEELGGGAVRGKTRSLEGELGRGAAWGERPRVRSEKSSGEGPHGKKDPESGRRRTRER
+            GRAGRKTRSPEGEELRRGASRGERPGVRSEKNSGEGPRGEKDLEFGGRSEKQGERGCPVR
+            AAVGVLVQGGAQTYSDFGLFFFFFFFF
+NTSEQ       1884
+            atggagcgaggccgcctgcaagcatcacaggagagggacaatgtgagcgggaagaagatc
+            cgggagtctggagagagaactcgggagagaggccgtggggagaaagacccggagtccgga
+            aggagaagaactcgggagaggggccgcgcggggagaaagacccggagtccggaaggagaa
+            caactcgggagaggggccgcgcggggagaaagacccggagtccggaaggagaacaactcg
+            ggagaggggccgcgcggggagaaagacccggagtccggaaggagaagaactcgggagagg
+            ggccgcgcggggagaaagacccagagtccggaaggagaagaactcgggagaggggccgcg
+            cggggagaaagacccggagtccggaaggagaagaactcgggagaggggccgcgcggggag
+            aaagacccggagtccggaaggagaagaactcgggagaggggccgcgcggggagaaagacc
+            cggagtccggaaggagaacaactcgggagaggggccgcgcggggagaaagacccggagtc
+            cggaaggagaagaactcgggagaggggccgcgcggggagaaagacccggagtccggaagg
+            agaagaactcgggagaggggccgcgcggggagaaagacccggagtccggaaggagaacaa
+            ctcgggagaggggccgcgcggggagaaagacccggagtccggaaggagaacaactcggga
+            gaggggccgcgcggggagaaagacccggagtccggagcgagaagagctcgggagaggggc
+            cgcgcggggagaaagacccggagtccggaaggagaacaactcgggagaggggccgcgcgg
+            ggagaaagacccggagtccggaaggagaagaactcgggagaggggccgcgcggggagaaa
+            gacccggagtccggaaggagaagaactcgggagaggggccgcgcggggagaaagacccgg
+            agtccggaaggagaacaactcgggagaggggccgcgcggggagaaagacccggagtccgg
+            aaggagaacaactcgggagaggggccgcgcggggagaaagacccggagtccggagcgaga
+            agagctcgggagaggggccgcgcggggagaaagacccggagtccggaaggagaacaactc
+            gggagaggggccgcgcggggagaaagacccggagtccggaaggagaagaactcgggagag
+            gggccgcgcggggagaaagacccggagtccggagcaagaagagctcgggagaggggccgc
+            gcggggagaaagacccggagtccggagcaagaagagctcgggagaggggccgcgagggga
+            gaaagacccggagtccggaaggagaagaactcgggagaggggccgcgcggggagaaagac
+            ctggagtccggaaggagaagaactcgggagaggggccgcgcggggagaaagaactggagt
+            cgggatggagaagaactcgggggaggggccgtgcggggaaagacccggagtctggaggga
+            gaactcgggagaggggccgcgtggggagaaagacccagagtccggagcgagaagagctcg
+            ggagaggggccgcacgggaagaaagacccggagtccggaaggagaagaactcgggagagg
+            ggccgcgcggggagaaagacccggagtccggaaggagaagaactccggagaggggcctcg
+            aggggagaaagacctggagtccggagcgagaagaactcgggagaggggccgcgcggggag
+            aaagacctggagtttggcggaagaagtgagaagcagggagaaagggggtgcccggtgaga
+            gccgcggtgggggtgcttgtgcagggaggggcacagacttacagtgactttggacttttt
+            ttttttttttttttttttttttga
+///

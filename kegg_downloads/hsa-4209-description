@@ -1,0 +1,83 @@
+ENTRY       4209              CDS       T01001
+SYMBOL      MEF2D
+NAME        (RefSeq) myocyte enhancer factor 2D
+ORTHOLOGY   K09262  MADS-box transcription enhancer factor 2D
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04022  cGMP-PKG signaling pathway
+            hsa04371  Apelin signaling pathway
+            hsa04928  Parathyroid hormone synthesis, secretion and action
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04371 Apelin signaling pathway
+                4209 (MEF2D)
+               04022 cGMP-PKG signaling pathway
+                4209 (MEF2D)
+             09150 Organismal Systems
+              09152 Endocrine system
+               04928 Parathyroid hormone synthesis, secretion and action
+                4209 (MEF2D)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                4209 (MEF2D)
+               04131 Membrane trafficking [BR:hsa04131]
+                4209 (MEF2D)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              beta-Scaffold factors with minor groove contacts
+               MADS-box regulators of differentiation, MEF-2
+                4209 (MEF2D)
+            Membrane trafficking [BR:hsa04131]
+             Autophagy
+              Chaperone mediated autophagy (CMA)
+               Selective cargos
+                4209 (MEF2D)
+POSITION    1:complement(156463727..156500775)
+MOTIF       Pfam: SRF-TF HJURP_C CCDC53 TFIIA
+DBLINKS     NCBI-GeneID: 4209
+            NCBI-ProteinID: NP_005911
+            OMIM: 600663
+            HGNC: 6997
+            Ensembl: ENSG00000116604
+            Pharos: Q14814(Tbio)
+            UniProt: Q14814
+AASEQ       521
+            MGRKKIQIQRITDERNRQVTFTKRKFGLMKKAYELSVLCDCEIALIIFNHSNKLFQYAST
+            DMDKVLLKYTEYNEPHESRTNADIIETLRKKGFNGCDSPEPDGEDSLEQSPLLEDKYRRA
+            SEELDGLFRRYGSTVPAPNFAMPVTVPVSNQSSLQFSNPSGSLVTPSLVTSSLTDPRLLS
+            PQQPALQRNSVSPGLPQRPASAGAMLGGDLNSANGACPSPVGNGYVSARASPGLLPVANG
+            NSLNKVIPAKSPPPPTHSTQLGAPSRKPDLRVITSQAGKGLMHHLTEDHLDLNNAQRLGV
+            SQSTHSLTTPVVSVATPSLLSQGLPFSSMPTAYNTDYQLTSAELSSLPAFSSPGGLSLGN
+            VTAWQQPQQPQQPQQPQPPQQQPPQPQQPQPQQPQQPQQPPQQQSHLVPVSLSNLIPGSP
+            LPHVGAALTVTTHPHISIKSEPVSPSRERSPAPPPPAVFPAARPEPGDGLSSPAGGSYET
+            GDRDDGRGDFGPTLGLLRPAPEPEAEGSAVKRMRLDTWTLK
+NTSEQ       1566
+            atggggaggaaaaagattcagatccagcgaatcaccgacgagcggaaccgacaggtgact
+            ttcaccaagcggaagtttggcctgatgaagaaggcgtatgagctgagcgtgctatgtgac
+            tgcgagatcgcactcatcatcttcaaccactccaacaagctgttccagtacgccagcacc
+            gacatggacaaggtgctgctcaagtacacggagtacaatgagccacacgagagccgcacc
+            aacgccgacatcatcgagaccctgaggaagaagggcttcaacggctgcgacagccccgag
+            cccgacggggaggactcgctggaacagagccccctgctggaggacaagtaccgacgcgcc
+            agcgaggagctcgacgggctcttccggcgctatgggtcaactgtcccggcccccaacttt
+            gccatgcctgtcacggtgcccgtgtccaatcagagctcactgcagttcagcaatcccagc
+            ggctccctggtcaccccttccctggtgacatcatccctcacggacccgcggctcctgtcc
+            ccccagcagccagcactacagaggaacagtgtgtctcctggcctgccccagcggccagct
+            agtgcgggggccatgctggggggtgacctgaacagtgctaacggagcctgccccagccct
+            gttgggaatggctacgtcagtgctcgggcttcccctggcctcctccctgtggccaatggc
+            aacagcctaaacaaggtcatccctgccaagtctccacccccacctacccacagcacccag
+            cttggagcccccagccgcaagcccgacctgcgagtcatcacttcccaggcaggaaagggg
+            ttaatgcatcacttgactgaggaccatttagatctgaacaatgcccagcgccttggggtc
+            tcccagtctactcattcgctcaccaccccagtggtttctgtggcaacgccgagtttactc
+            agccagggcctccccttctcttccatgcccactgcctacaacacagattaccagttgacc
+            agtgcagagctctcctccttaccagcctttagttcacctggggggctgtcgctaggcaat
+            gtcactgcctggcaacagccacagcagccccagcagccgcagcagccacagcctccacag
+            cagcagccaccgcagccacagcagccacagccacagcagcctcagcagccgcaacagcca
+            cctcagcaacagtcccacctggtccctgtatctctcagcaacctcatcccgggcagcccc
+            ctgccccacgtgggtgctgccctcacagtcaccacccacccccacatcagcatcaagtca
+            gaaccggtgtccccaagccgtgagcgcagccctgcgcctccccctccagctgtgttccca
+            gctgcccgccctgagcctggcgatggtctcagcagcccagccgggggatcctatgagacg
+            ggagaccgggatgacggacggggggacttcgggcccacactgggcctgctgcgcccagcc
+            ccagagcctgaggctgagggctcagctgtgaagaggatgcggcttgatacctggacatta
+            aagtga
+///

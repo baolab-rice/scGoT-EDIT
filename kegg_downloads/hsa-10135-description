@@ -1,0 +1,71 @@
+ENTRY       10135             CDS       T01001
+SYMBOL      NAMPT, 1110035O14Rik, PBEF, PBEF1, VF, VISFATIN
+NAME        (RefSeq) nicotinamide phosphoribosyltransferase
+ORTHOLOGY   K03462  nicotinamide phosphoribosyltransferase [EC:2.4.2.12]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00760  Nicotinate and nicotinamide metabolism
+            hsa01100  Metabolic pathways
+            hsa04621  NOD-like receptor signaling pathway
+DRUG_TARGET Teglarinad chloride: D09678
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09108 Metabolism of cofactors and vitamins
+               00760 Nicotinate and nicotinamide metabolism
+                10135 (NAMPT)
+             09150 Organismal Systems
+              09151 Immune system
+               04621 NOD-like receptor signaling pathway
+                10135 (NAMPT)
+            Enzymes [BR:hsa01000]
+             2. Transferases
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.12  nicotinamide phosphoribosyltransferase
+                 10135 (NAMPT)
+POSITION    7:complement(106248298..106285888)
+MOTIF       Pfam: NAPRTase NAMPT_N NAPRTase_C
+DBLINKS     NCBI-GeneID: 10135
+            NCBI-ProteinID: NP_005737
+            OMIM: 608764
+            HGNC: 30092
+            Ensembl: ENSG00000105835
+            Pharos: P43490(Tchem)
+            UniProt: P43490 A0A024R718
+STRUCTURE   PDB
+AASEQ       491
+            MNPAAEAEFNILLATDSYKVTHYKQYPPNTSKVYSYFECREKKTENSKLRKVKYEETVFY
+            GLQYILNKYLKGKVVTKEKIQEAKDVYKEHFQDDVFNEKGWNYILEKYDGHLPIEIKAVP
+            EGFVIPRGNVLFTVENTDPECYWLTNWIETILVQSWYPITVATNSREQKKILAKYLLETS
+            GNLDGLEYKLHDFGYRGVSSQETAGIGASAHLVNFKGTDTVAGLALIKKYYGTKDPVPGY
+            SVPAAEHSTITAWGKDHEKDAFEHIVTQFSSVPVSVVSDSYDIYNACEKIWGEDLRHLIV
+            SRSTQAPLIIRPDSGNPLDTVLKVLEILGKKFPVTENSKGYKLLPPYLRVIQGDGVDINT
+            LQEIVEGMKQKMWSIENIAFGSGGGLLQKLTRDLLNCSFKCSYVVTNGLGINVFKDPVAD
+            PNKRSKKGRLSLHRTPAGNFVTLEEGKGDLEEYGQDLLHTVFKNGKVTKSYSFDEIRKNA
+            QLNIELEAAHH
+NTSEQ       1476
+            atgaatcctgcggcagaagccgagttcaacatcctcctggccaccgactcctacaaggtt
+            actcactataaacaatatccacccaacacaagcaaagtttattcctactttgaatgccgt
+            gaaaagaagacagaaaactccaaattaaggaaggtgaaatatgaggaaacagtattttat
+            gggttgcagtacattcttaataagtacttaaaaggtaaagtagtaaccaaagagaaaatc
+            caggaagccaaagatgtctacaaagaacatttccaagatgatgtctttaatgaaaaggga
+            tggaactacattcttgagaagtatgatgggcatcttccaatagaaataaaagctgttcct
+            gagggctttgtcattcccagaggaaatgttctcttcacggtggaaaacacagatccagag
+            tgttactggcttacaaattggattgagactattcttgttcagtcctggtatccaatcaca
+            gtggccacaaattctagagagcagaagaaaatattggccaaatatttgttagaaacttct
+            ggtaacttagatggtctggaatacaagttacatgattttggctacagaggagtctcttcc
+            caagagactgctggcataggagcatctgctcacttggttaacttcaaaggaacagataca
+            gtagcaggacttgctctaattaaaaaatattatggaacgaaagatcctgttccaggctat
+            tctgttccagcagcagaacacagtaccataacagcttgggggaaagaccatgaaaaagat
+            gcttttgaacatattgtaacacagttttcatcagtgcctgtatctgtggtcagcgatagc
+            tatgacatttataatgcgtgtgagaaaatatggggtgaagatctaagacatttaatagta
+            tcaagaagtacacaggcaccactaataatcagacctgattctggaaaccctcttgacact
+            gtgttaaaggttttggagattttaggtaagaagtttcctgttactgagaactcaaagggt
+            tacaagttgctgccaccttatcttagagttattcaaggggatggagtagatattaatacc
+            ttacaagagattgtagaaggcatgaaacaaaaaatgtggagtattgaaaatattgccttc
+            ggttctggtggaggtttgctacagaagttgacaagagatctcttgaattgttccttcaag
+            tgtagctatgttgtaactaatggccttgggattaacgtcttcaaggacccagttgctgat
+            cccaacaaaaggtccaaaaagggccgattatctttacataggacgccagcagggaatttt
+            gttacactggaggaaggaaaaggagaccttgaggaatatggtcaggatcttctccatact
+            gtcttcaagaatggcaaggtgacaaaaagctattcatttgatgaaataagaaaaaatgca
+            cagctgaatattgaactggaagcagcacatcattag
+///

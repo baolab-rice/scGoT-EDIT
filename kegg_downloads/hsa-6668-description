@@ -1,0 +1,69 @@
+ENTRY       6668              CDS       T01001
+SYMBOL      SP2
+NAME        (RefSeq) Sp2 transcription factor
+ORTHOLOGY   K09192  transcription factor Sp2
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                6668 (SP2)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Zinc finger
+               Cys2His2 SP/KLF family and related proteins
+                6668 (SP2)
+POSITION    17:47896236..47931731
+MOTIF       Pfam: zf-C2H2 zf-H2C2_2 zf-C2H2_4 zf-C2H2_8 zf-C2H2_6
+DBLINKS     NCBI-GeneID: 6668
+            NCBI-ProteinID: NP_003101
+            OMIM: 601801
+            HGNC: 11207
+            Ensembl: ENSG00000167182
+            Pharos: Q02086(Tbio)
+            UniProt: Q02086
+AASEQ       613
+            MSDPQTSMAATAAVSPSDYLQPAASTTQDSQPSPLALLAATCSKIGPPAVEAAVTPPAPP
+            QPTPRKLVPIKPAPLPLSPGKNSFGILSSKGNILQIQGSQLSASYPGGQLVFAIQNPTMI
+            NKGTRSNANIQYQAVPQIQASNSQTIQVQPNLTNQIQIIPGTNQAIITPSPSSHKPVPIK
+            PAPIQKSSTTTTPVQSGANVVKLTGGGGNVTLTLPVNNLVNASDTGAPTQLLTESPPTPL
+            SKTNKKARKKSLPASQPPVAVAEQVETVLIETTADNIIQAGNNLLIVQSPGGGQPAVVQQ
+            VQVVPPKAEQQQVVQIPQQALRVVQAASATLPTVPQKPSQNFQIQAAEPTPTQVYIRTPS
+            GEVQTVLVQDSPPATAAATSNTTCSSPASRAPHLSGTSKKHSAAILRKERPLPKIAPAGS
+            IISLNAAQLAAAAQAMQTININGVQVQGVPVTITNTGGQQQLTVQNVSGNNLTISGLSPT
+            QIQLQMEQALAGETQPGEKRRRMACTCPNCKDGEKRSGEQGKKKHVCHIPDCGKTFRKTS
+            LLRAHVRLHTGERPFVCNWFFCGKRFTRSDELQRHARTHTGDKRFECAQCQKRFMRSDHL
+            TKHYKTHLVTKNL
+NTSEQ       1842
+            atgagcgatccacagaccagcatggctgccactgctgctgtgagtcccagtgactacctg
+            cagcctgccgcctccaccacccaggactcccagccatctcccttagccctgcttgctgca
+            acatgtagcaaaattggccctccagcagttgaagctgctgtgacacctcctgctccccca
+            cagcccacaccgcggaaacttgtccctatcaaacctgcccctctccctctcagccccggc
+            aagaatagctttggaatcttgtcctccaaaggaaatatacttcagattcaggggtcacaa
+            ctgagcgcctcctatcctggagggcagctggtgttcgctatccagaatcccaccatgatc
+            aacaaagggacccgatcaaatgccaatatccagtaccaggcggtccctcagattcaggca
+            agcaattcccaaaccatccaagtacagcccaatctcaccaaccagatccagatcatccct
+            ggcaccaaccaagccatcatcaccccctcaccgtccagtcacaagcctgtccccatcaag
+            ccagcccccatccagaagtcgagtacgaccaccacccccgtgcagagcggggccaatgtg
+            gtgaagctgacaggtgggggcggcaatgtgacgctcactctgcccgtcaacaaccttgtg
+            aacgccagtgacaccggggcccctactcagctcctcactgaaagccccccaaccccgctg
+            tctaagactaacaagaaagcaaggaagaagagccttcctgcctcccagccccctgtggct
+            gtggctgagcaggtggagacggtgctgatcgagaccaccgcggacaacatcatccaggca
+            ggaaataacctgctcattgttcagagccctggtgggggccagccagctgtggtccagcag
+            gtccaggtggtgccccccaaggccgagcagcagcaggtggtacagatcccccagcaggct
+            ctgcgggtggtgcaggcggcatctgccaccctccccactgtaccccagaagccctcccag
+            aactttcagatccaggcagctgagccgacacctactcaggtctacatccgcacgccttcc
+            ggtgaggtgcagacagtccttgtccaggacagccccccagcaacagctgcagccacctct
+            aacaccacctgtagcagccctgcatcccgtgctccccatctgagtgggaccagcaaaaag
+            cactcagctgcaattctccgaaaagagcgtcccctgccaaagattgccccagccgggagc
+            atcatcagcctgaatgcagcccagttggcggcagctgcccaggcaatgcagaccatcaac
+            atcaatggtgtccaggtccagggcgtgcctgtcaccatcaccaacacaggcgggcagcag
+            cagctgacagtgcagaatgtttctgggaacaacctgaccatcagtgggctgagccccacc
+            cagatccagctgcaaatggaacaagccctggccggagagacccagcccggggagaagcgg
+            cgccgcatggcctgcacgtgtcccaactgcaaggatggggagaagaggtctggagagcag
+            ggcaagaagaagcacgtgtgccacatccccgactgtggcaagacgttccgtaagacgtcc
+            ttgctgcgtgcccatgtgcgcctgcacactggcgagcggccctttgtctgcaactggttc
+            ttctgtgggaagaggttcacacggagtgacgagctccaacggcatgctcgcacccacaca
+            ggggacaaacgcttcgagtgcgcccagtgtcagaagcgcttcatgaggagtgaccacctc
+            accaagcattacaagacccacctggtcacgaagaacttgtaa
+///

@@ -1,0 +1,56 @@
+ENTRY       79980             CDS       T01001
+SYMBOL      DSN1, C20orf172, KNL3, MIS13, dJ469A13.2, hKNL-3
+NAME        (RefSeq) DSN1 component of MIS12 kinetochore complex
+ORTHOLOGY   K11544  kinetochore-associated protein DSN1
+ORGANISM    hsa  Homo sapiens (human)
+NETWORK     nt06515  Regulation of kinetochore-microtubule interactions
+  ELEMENT   N01526  Organization of the outer kinetochore
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03036 Chromosome and associated proteins [BR:hsa03036]
+                79980 (DSN1)
+            Chromosome and associated proteins [BR:hsa03036]
+             Eukaryotic type
+              Centromeric chromatin formation proteins
+               Kinetochore proteins
+                KMN network proteins
+                 MIS12 complex
+                  79980 (DSN1)
+POSITION    20:complement(36751795..36773763)
+MOTIF       Pfam: MIS13 CK2S
+DBLINKS     NCBI-GeneID: 79980
+            NCBI-ProteinID: NP_001138787
+            OMIM: 609175
+            HGNC: 16165
+            Ensembl: ENSG00000149636
+            Pharos: Q9H410(Tdark)
+            UniProt: Q9H410
+STRUCTURE   PDB
+AASEQ       356
+            MTSVTRSEIIDEKGPVMSKTHDHQLESSLSPVEVFAKTSASLEMNQGVSEERIHLGSSPK
+            KGGNCDLSHQERLQSKSLHLSPQEQSASYQDRRQSWRRASMKETNRRKSLHPIHQGITEL
+            SRSISVDLAESKRLGCLLLSSFQFSIQKLEPFLRDTKGFSLESFRAKASSLSEELKHFAD
+            GLETDGTLQKCFEDSNGKASDFSLEASVAEMKEYITKFSLERQTWDQLLLHYQQEAKEIL
+            SRGSTEAKITEVKVEPMTYLGSSQNEVLNTKPDYQKILQNQSKVFDCMELVMDELQGSVK
+            QLQAFMDESTQCFQKVSVQLGKRSMQQLDPSPARKLLKLQLQNPPAIHGSGSGSCQ
+NTSEQ       1071
+            atgacttcagtgactagatcagagatcatagatgaaaaaggaccagtgatgtctaagact
+            catgatcatcaattggaatcaagtctcagtcctgtggaagtgtttgctaaaacatctgcc
+            tccctggagatgaatcaaggcgtttcagaggaaagaattcaccttggctctagccctaaa
+            aaagggggaaattgtgatctcagccaccaggaaagacttcagtcgaagtcccttcatttg
+            tctcctcaagaacaatctgccagttatcaagacaggaggcaatcctggcggcgagcaagt
+            atgaaagaaacgaaccggcggaagtcgctgcatcccattcaccagggcatcacagagctc
+            agccggtctatcagtgtcgatttagcagaaagcaaacggcttggctgtctcctgctttcc
+            agtttccagttctctattcagaaacttgaacctttcctaagggacactaagggcttcagt
+            cttgaaagttttagagccaaagcatcttctctttctgaagaattgaaacattttgcagac
+            ggactggaaactgatggaactctacaaaaatgttttgaagattcaaatggaaaagcatca
+            gatttttctttggaagcatctgtggctgagatgaaggaatacataacaaagttttcttta
+            gaacgtcagacttgggatcagctcttgcttcactaccagcaggaggctaaagagatattg
+            tccagaggatcaactgaggccaaaattactgaggtcaaagtggaacctatgacatatctt
+            gggtcttctcagaatgaagttcttaatacaaaacctgactaccagaaaatattacagaac
+            cagagcaaagtctttgactgtatggagttggtgatggatgaactgcaaggatcagtgaaa
+            cagctgcaggcctttatggatgaaagtacccagtgcttccagaaggtgtcagtacagctc
+            ggaaagagaagcatgcaacaattagatccctcaccagctcgaaaactgttgaagcttcag
+            ctacagaacccacctgccatacatggatctggatctggatcttgtcagtga
+///

@@ -1,0 +1,58 @@
+ENTRY       2879              CDS       T01001
+SYMBOL      GPX4, GPx-4, GSHPx-4, MCSP, PHGPx, SMDS, snGPx, snPHGPx
+NAME        (RefSeq) glutathione peroxidase 4
+ORTHOLOGY   K05361  phospholipid-hydroperoxide glutathione peroxidase [EC:1.11.1.12]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00480  Glutathione metabolism
+            hsa00590  Arachidonic acid metabolism
+            hsa01100  Metabolic pathways
+            hsa04216  Ferroptosis
+NETWORK     nt06026  Glutathione biosynthesis
+            nt06525  Ferroptosis
+  ELEMENT   N01589  Glutathione biosynthesis
+DISEASE     H01825  Spondylometaphyseal dysplasia, Sedaghatian type
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09103 Lipid metabolism
+               00590 Arachidonic acid metabolism
+                2879 (GPX4)
+              09106 Metabolism of other amino acids
+               00480 Glutathione metabolism
+                2879 (GPX4)
+             09140 Cellular Processes
+              09143 Cell growth and death
+               04216 Ferroptosis
+                2879 (GPX4)
+            Enzymes [BR:hsa01000]
+             1. Oxidoreductases
+              1.11  Acting on a peroxide as acceptor
+               1.11.1  Peroxidases
+                1.11.1.12  phospholipid-hydroperoxide glutathione peroxidase
+                 2879 (GPX4)
+POSITION    19:1103994..1106779
+MOTIF       Pfam: GSHPx AhpC-TSA
+DBLINKS     NCBI-GeneID: 2879
+            NCBI-ProteinID: NP_002076
+            OMIM: 138322
+            HGNC: 4556
+            Ensembl: ENSG00000167468
+            Pharos: P36969(Tbio)
+            UniProt: P36969
+STRUCTURE   PDB
+AASEQ       197
+            MSLGRLCRLLKPALLCGALAAPGLAGTMCASRDDWRCARSMHEFSAKDIDGHMVNLDKYR
+            GFVCIVTNVASQUGKTEVNYTQLVDLHARYAECGLRILAFPCNQFGKQEPGSNEEIKEFA
+            AGYNVKFDMFSKICVNGDDAHPLWKWMKIQPKGKGILGNAIKWNFTKFLIDKNGCVVKRY
+            GPMEEPLVIEKDLPHYF
+NTSEQ       594
+            atgagcctcggccgcctttgccgcctactgaagccggcgctgctctgtggggctctggcc
+            gcgcctggcctggccgggaccatgtgcgcgtcccgggacgactggcgctgtgcgcgctcc
+            atgcacgagttttccgccaaggacatcgacgggcacatggttaacctggacaagtaccgg
+            ggcttcgtgtgcatcgtcaccaacgtggcctcccagtgaggcaagaccgaagtaaactac
+            actcagctcgtcgacctgcacgcccgatacgctgagtgtggtttgcggatcctggccttc
+            ccgtgtaaccagttcgggaagcaggagccagggagtaacgaagagatcaaagagttcgcc
+            gcgggctacaacgtcaaattcgatatgttcagcaagatctgcgtgaacggggacgacgcc
+            cacccgctgtggaagtggatgaagatccaacccaagggcaagggcatcctgggaaatgcc
+            atcaagtggaacttcaccaagttcctcatcgacaagaacggctgcgtggtgaagcgctac
+            ggacccatggaggagcccctggtgatagagaaggacctgccccactatttctag
+///

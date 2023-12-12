@@ -1,0 +1,61 @@
+ENTRY       221833            CDS       T01001
+SYMBOL      SP8, BTD
+NAME        (RefSeq) Sp8 transcription factor
+ORTHOLOGY   K09198  transcription factor Sp8
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                221833 (SP8)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Zinc finger
+               Cys2His2 SP/KLF family and related proteins
+                221833 (SP8)
+POSITION    7:complement(20782279..20786886)
+MOTIF       Pfam: zf-H2C2_2 zf-C2H2 zf-C2H2_4 zf-met zf-Di19 zf-C2H2_8 zf-C2H2_6 zf-H2C2_5 DUF5810
+DBLINKS     NCBI-GeneID: 221833
+            NCBI-ProteinID: NP_945194
+            OMIM: 608306
+            HGNC: 19196
+            Ensembl: ENSG00000164651
+            Pharos: Q8IXZ3(Tdark)
+            UniProt: Q8IXZ3 A8K350
+AASEQ       490
+            MLAATCNKIGSPSPSPSSLSDSSSSFGKGFHPWKRSSSSSSASCNVVGSSLSSFGVSGAS
+            RNGGSSSAAAAAAAAAAAAAALVSDSFSCGGSPGSSAFSLTSSSAAAAAAAAAAAASSSP
+            FANDYSVFQAPGVSGGSGGGGGGGGGGSSAHSQDGSHQPVFISKVHTSVDGLQGIYPRVG
+            MAHPYESWFKPSHPGLGAAGEVGSAGASSWWDVGAGWIDVQNPNSAAALPGSLHPAAGGL
+            QTSLHSPLGGYNSDYSGLSHSAFSSGASSHLLSPAGQHLMDGFKPVLPGSYPDSAPSPLA
+            GAGGSMLSAGPSAPLGGSPRSSARRYSGRATCDCPNCQEAERLGPAGASLRRKGLHSCHI
+            PGCGKVYGKTSHLKAHLRWHTGERPFVCNWLFCGKRFTRSDELQRHLRTHTGEKRFACPV
+            CNKRFMRSDHLSKHVKTHSGGGGGGGSAGSGSGGKKGSDTDSEHSAAGSPPCHSPELLQP
+            PEPGHRNGLE
+NTSEQ       1473
+            atgcttgccgctacctgtaataagataggcagccccagcccgtctccctcctccctctcg
+            gacagctcttcttccttcggcaaaggcttccacccctggaaacgctcctcgtcctcttct
+            tccgccagctgcaacgtagtgggttccagtctctcaagcttcggcgtgtccggggcctcc
+            aggaacggcggctcgtcctcggcggctgcggcggccgcggcagcagccgcggctgccgcg
+            gccctggtgtccgactcgttcagctgcggcggctcgcctggctccagcgccttctccctc
+            acctccagcagcgccgcagccgccgccgccgccgccgcagccgccgcctccagctcgccc
+            ttcgccaacgactactctgttttccaggcccccggagtttccgggggcagcggcggcggc
+            ggcgggggcggcggcggcggctcctccgcgcactcgcaggacggctcccaccagccggtg
+            ttcatctccaaggtgcacacctctgtggacgggctgcagggcatctacccgcgggtgggc
+            atggcgcacccgtacgagtcgtggtttaagccctcgcacccgggcctgggtgctgcgggc
+            gaggtgggctcggccggcgcctccagctggtgggacgtgggggccggctggatcgacgtg
+            cagaacccgaacagcgcggctgcgctgcccggctcgctgcaccctgccgccggggggctc
+            caaacctcgctgcactcgccgctcggaggctacaactcggattactcgggcctgagtcac
+            tcggccttcagcagcggcgcctcctcgcacctgctcagccccgccgggcagcacctcatg
+            gacggcttcaagccagtgctacccggctcctacccggactcggccccgtcgccgctggcc
+            ggcgcggggggctccatgttgagcgctgggccttcggcgccgctggggggctccccgcgc
+            tcctcagctcgccgctactccggccgcgccacctgcgactgccccaactgccaggaggca
+            gagcggctgggccctgccggggcgagcttgcggcgcaagggcctgcacagctgccacatc
+            ccgggctgcggcaaggtgtacggcaagacttcgcacctcaaggcgcacctgcgctggcac
+            acgggcgagcggcccttcgtgtgcaactggcttttctgcggcaagcgcttcacgcgctcc
+            gacgagctgcagcggcacctgcggacccacaccggcgagaagcgcttcgcctgtccagtt
+            tgcaacaagcgcttcatgcgcagcgaccacctcagcaagcacgtgaagacgcacagtggc
+            ggcggcggcggcggcggctcggcgggctcgggcagcggcggcaagaagggcagcgacacc
+            gacagcgagcacagcgccgcgggcagcccgccctgccactccccagagctgctgcagccc
+            cccgagcccgggcaccgcaacggcctagagtga
+///

@@ -1,0 +1,55 @@
+ENTRY       57461             CDS       T01001
+SYMBOL      ISY1, FSAP33
+NAME        (RefSeq) ISY1 splicing factor homolog
+ORTHOLOGY   K12870  pre-mRNA-splicing factor ISY1
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa03040  Spliceosome
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09121 Transcription
+               03040 Spliceosome
+                57461 (ISY1)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03041 Spliceosome [BR:hsa03041]
+                57461 (ISY1)
+            Spliceosome [BR:hsa03041]
+             Complex B
+              Other components
+               Prp19-related factors
+                57461 (ISY1)
+             Complex C
+                57461 (ISY1)
+POSITION    3:complement(129127415..129161063)
+MOTIF       Pfam: Isy1 DUF6494 DUF4746 CDC45
+DBLINKS     NCBI-GeneID: 57461
+            NCBI-ProteinID: NP_065752
+            OMIM: 612764
+            HGNC: 29201
+            Ensembl: ENSG00000240682
+            Pharos: Q9ULR0(Tdark)
+            UniProt: Q9ULR0
+STRUCTURE   PDB
+AASEQ       285
+            MARNAEKAMTALARFRQAQLEEGKVKERRPFLASECTELPKAEKWRRQIIGEISKKVAQI
+            QNAGLGEFRIRDLNDEINKLLREKGHWEVRIKELGGPDYGKVGPKMLDHEGKEVPGNRGY
+            KYFGAAKDLPGVRELFEKEPLPPPRKTRAELMKAIDFEYYGYLDEDDGVIVPLEQEYEKK
+            LRAELVEKWKAEREARLARGEKEEEEEEEEEINIYAVTEEESDEEGSQEKGGDDSQQKFI
+            AHVPVPSQQEIEEALVRRKKMELLQKYASETLQAQSEEARRLLGY
+NTSEQ       858
+            atggcccgaaatgcagaaaaggccatgacggccttagcaagatttcgccaggctcagctg
+            gaagagggaaaagtgaaggaacgaagaccctttctggcctcagaatgtactgaactgcct
+            aaagctgagaagtggagacgacagatcattggagagatctctaaaaaagtggctcagatt
+            cagaatgctggtttaggtgaatttcgaattcgtgacctgaatgatgaaattaacaagctg
+            ctaagggagaaaggacactgggaggtccggataaaggagctgggaggtcctgattatgga
+            aaagttggccctaaaatgctggatcatgaaggaaaagaagtcccaggaaaccgaggttac
+            aagtactttggagcagcaaaagatttgcctggtgttagagagctgtttgaaaaagaacct
+            cttcctcctcccagaaagacacgtgctgagctcatgaaggcaatcgattttgagtactat
+            ggttacctagatgaagatgatggtgttattgtgcctttggaacaggaatatgaaaagaaa
+            ctcagagccgagttagtggaaaagtggaaagcagagagagaggctcggctggcaagagga
+            gaaaaggaagaggaggaggaagaggaggaagagatcaacatctatgcagtcaccgaggag
+            gagtcggacgaggaaggcagccaggagaaaggaggggacgacagccagcagaagttcatt
+            gctcacgtccctgttccctcgcagcaagagattgaggaggcactggtgcgaaggaagaaa
+            atggaactcctccagaagtatgcaagcgagaccctgcaggcccaaagtgaagaagccaga
+            aggctcctggggtattag
+///

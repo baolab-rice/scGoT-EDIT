@@ -1,0 +1,28 @@
+ENTRY       10879             CDS       T01001
+SYMBOL      SMR3B, P-B, PBII, PRL3, PROL3, SMR1B
+NAME        (RefSeq) submaxillary gland androgen regulated protein 3B
+ORTHOLOGY   K25462  opiorphin prepropeptide and related proteins
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09190 Not Included in Pathway or Brite
+              09193 Unclassified: signaling and cellular processes
+               99994 Others
+                10879 (SMR3B)
+POSITION    4:70383131..70390244
+MOTIF       Pfam: PROL5-SMR
+DBLINKS     NCBI-GeneID: 10879
+            NCBI-ProteinID: NP_006676
+            OMIM: 611593
+            HGNC: 17326
+            Ensembl: ENSG00000171201
+            Pharos: P02814(Tdark)
+            UniProt: P02814 Q504X8
+AASEQ       79
+            MKSLTWILGLWALAACFTPGESQRGPRGPYPPGPLAPPQPFGPGFVPPPPPPPYGPGRIP
+            PPPPAPYGPGIFPPPPPQP
+NTSEQ       240
+            atgaaatcactgacttggatcttgggcctttgggctcttgcagcgtgtttcacacctggt
+            gagagtcaaagaggccccaggggaccatatccacctggaccgctggctcctcctcaacct
+            tttggcccaggatttgttccaccacctcctcctccaccctatggtccagggagaatccca
+            cctcctcctcccgcaccctatggtccagggatatttccaccaccccctcctcaaccctaa
+///

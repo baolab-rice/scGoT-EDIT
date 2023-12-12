@@ -1,0 +1,65 @@
+ENTRY       121260            CDS       T01001
+SYMBOL      SLC15A4, FP12591, PHT1, PTR4
+NAME        (RefSeq) solute carrier family 15 member 4
+ORTHOLOGY   K14638  solute carrier family 15 (peptide/histidine transporter), member 3/4
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               02000 Transporters [BR:hsa02000]
+                121260 (SLC15A4)
+            Transporters [BR:hsa02000]
+             Solute carrier family (SLC)
+              SLC15: Proton oligopeptide cotransporter
+               121260 (SLC15A4)
+POSITION    12:complement(128793194..128823958)
+MOTIF       Pfam: PTR2 MFS_1 MFS_1_like
+DBLINKS     NCBI-GeneID: 121260
+            NCBI-ProteinID: NP_663623
+            OMIM: 615806
+            HGNC: 23090
+            Ensembl: ENSG00000139370
+            Pharos: Q8N697(Tbio)
+            UniProt: Q8N697
+AASEQ       577
+            MEGSGGGAGERAPLLGARRAAAAAAAAGAFAGRRAACGAVLLTELLERAAFYGITSNLVL
+            FLNGAPFCWEGAQASEALLLFMGLTYLGSPFGGWLADARLGRARAILLSLALYLLGMLAF
+            PLLAAPATRAALCGSARLLNCTAPGPDAAARCCSPATFAGLVLVGLGVATVKANITPFGA
+            DQVKDRGPEATRRFFNWFYWSINLGAILSLGGIAYIQQNVSFVTGYAIPTVCVGLAFVVF
+            LCGQSVFITKPPDGSAFTDMFKILTYSCCSQKRSGERQSNGEGIGVFQQSSKQSLFDSCK
+            MSHGGPFTEEKVEDVKALVKIVPVFLALIPYWTVYFQMQTTYVLQSLHLRIPEISNITTT
+            PHTLPAAWLTMFDAVLILLLIPLKDKLVDPILRRHGLLPSSLKRIAVGMFFVMCSAFAAG
+            ILESKRLNLVKEKTINQTIGNVVYHAADLSLWWQVPQYLLIGISEIFASIAGLEFAYSAA
+            PKSMQSAIMGLFFFFSGVGSFVGSGLLALVSIKAIGWMSSHTDFGNINGCYLNYYFFLLA
+            AIQGATLLLFLIISVKYDHHRDHQRSRANGVPTSRRA
+NTSEQ       1734
+            atggagggctctgggggcggtgcgggcgagcgggcgccgctgctgggcgcgcggcgggcg
+            gcggcggccgcggcggcggctggggcgttcgcgggccggcgcgcggcgtgcggggccgtg
+            ctgctgacggagctgctggagcgcgccgctttctacggcatcacgtccaacctggtgcta
+            ttcctgaacggggcgccgttctgctgggagggcgcgcaggccagcgaggcgctgctgctc
+            ttcatgggcctcacctacctgggctcgccgttcggaggctggctggccgacgcgcggctg
+            ggccgggcgcgcgccatcctgctgagcctggcgctctacctgctgggcatgctggccttc
+            ccgctgctggccgcgcccgccacgcgagccgcgctctgcggttccgcgcgcctgctcaac
+            tgcacggcgcctggtcccgacgccgccgcccgctgctgctcaccggccaccttcgcgggg
+            ctggtgctggtgggcctgggcgtggccaccgtcaaggccaacatcacgcccttcggcgcc
+            gaccaggttaaagatcgaggtccggaagccactaggagattttttaattggttttattgg
+            agcattaacctgggagcgatcctgtcgttaggtggcattgcctatattcagcagaacgtc
+            agctttgtcactggttatgcgatccccactgtctgcgtcggccttgcttttgtggtcttc
+            ctctgtggccagagcgttttcatcaccaagcctcctgatggcagtgccttcaccgacatg
+            ttcaagatactgacgtattcctgctgttcccagaagcgaagtggagagcgccagagtaat
+            ggtgaaggcattggagtctttcagcaatcttctaaacaaagtctgtttgattcatgtaag
+            atgtctcatggtgggccatttacagaagagaaagtggaagatgtgaaagctctggtcaag
+            attgtccctgttttcttggctttgataccttactggacagtgtatttccaaatgcagaca
+            acatatgttttacagagtcttcatttgaggattccagaaatttcaaatattacaaccact
+            cctcacacgctccctgcagcctggctgaccatgtttgatgctgtgctcatcctcctgctc
+            atccctctgaaggacaaactggtcgatcccattttgagaagacatggcctgctcccatcc
+            tccctgaagaggatcgccgtgggcatgttctttgtcatgtgctcggcctttgctgcagga
+            attttggagagtaaaaggctgaaccttgttaaagagaaaaccattaatcagaccatcggc
+            aacgtcgtctaccatgctgccgatctgtcgctgtggtggcaggtgccgcagtacttgctg
+            attgggatcagcgagatctttgcaagtatcgcaggcctggaatttgcatactcagctgcc
+            cccaagtccatgcagagtgccataatgggcttgttctttttcttctctggcgtcgggtcg
+            ttcgtgggttctggactgctggcactggtgtctatcaaagccatcggatggatgagcagt
+            cacacagactttggtaatattaacggctgctatttgaactattacttttttcttctggct
+            gctattcaaggagctaccctcctgcttttcctcattatttctgtgaaatatgaccatcat
+            cgagaccatcagcgatcaagagccaatggcgtgcccaccagcaggagggcctga
+///

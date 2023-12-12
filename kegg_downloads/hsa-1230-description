@@ -1,0 +1,88 @@
+ENTRY       1230              CDS       T01001
+SYMBOL      CCR1, CD191, CKR-1, CKR1, CMKBR1, HM145, MIP1aR, SCYAR1
+NAME        (RefSeq) C-C motif chemokine receptor 1
+ORTHOLOGY   K04176  C-C chemokine receptor type 1
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04060  Cytokine-cytokine receptor interaction
+            hsa04061  Viral protein interaction with cytokine and cytokine receptor
+            hsa04062  Chemokine signaling pathway
+            hsa05163  Human cytomegalovirus infection
+            hsa05167  Kaposi sarcoma-associated herpesvirus infection
+NETWORK     nt06124  Chemokine signaling (viruses)
+            nt06164  Kaposi sarcoma-associated herpesvirus (KSHV)
+  ELEMENT   N00212  KSHV vCCL2 to CCR signaling pathway
+DISEASE     H01360  Allergic rhinitis
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09133 Signaling molecules and interaction
+               04060 Cytokine-cytokine receptor interaction
+                1230 (CCR1)
+               04061 Viral protein interaction with cytokine and cytokine receptor
+                1230 (CCR1)
+             09150 Organismal Systems
+              09151 Immune system
+               04062 Chemokine signaling pathway
+                1230 (CCR1)
+             09160 Human Diseases
+              09172 Infectious disease: viral
+               05163 Human cytomegalovirus infection
+                1230 (CCR1)
+               05167 Kaposi sarcoma-associated herpesvirus infection
+                1230 (CCR1)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04030 G protein-coupled receptors [BR:hsa04030]
+                1230 (CCR1)
+               04050 Cytokine receptors [BR:hsa04050]
+                1230 (CCR1)
+               04090 CD molecules [BR:hsa04090]
+                1230 (CCR1)
+            G protein-coupled receptors [BR:hsa04030]
+             Rhodopsin family
+              Chemokine
+               CC Chemokine
+                1230 (CCR1)
+            Cytokine receptors [BR:hsa04050]
+             Chemokine receptors
+              CC Chemokine
+               1230 (CCR1)
+            CD molecules [BR:hsa04090]
+             Proteins
+              1230 (CCR1)
+POSITION    3:complement(46201711..46208313)
+MOTIF       Pfam: 7tm_1 7TM_GPCR_Srsx 7TM_GPCR_Srx DUF1240
+DBLINKS     NCBI-GeneID: 1230
+            NCBI-ProteinID: NP_001286
+            OMIM: 601159
+            HGNC: 1602
+            Ensembl: ENSG00000163823
+            Pharos: P32246(Tchem)
+            UniProt: P32246 Q5U003
+STRUCTURE   PDB
+AASEQ       355
+            METPNTTEDYDTTTEFDYGDATPCQKVNERAFGAQLLPPLYSLVFVIGLVGNILVVLVLV
+            QYKRLKNMTSIYLLNLAISDLLFLFTLPFWIDYKLKDDWVFGDAMCKILSGFYYTGLYSE
+            IFFIILLTIDRYLAIVHAVFALRARTVTFGVITSIIIWALAILASMPGLYFSKTQWEFTH
+            HTCSLHFPHESLREWKLFQALKLNLFGLVLPLLVMIICYTGIIKILLRRPNEKKSKAVRL
+            IFVIMIIFFLFWTPYNLTILISVFQDFLFTHECEQSRHLDLAVQVTEVIAYTHCCVNPVI
+            YAFVGERFRKYLRQLFHRRVAVHLVKWLPFLSVDRLERVSSTSPSTGEHELSAGF
+NTSEQ       1068
+            atggaaactccaaacaccacagaggactatgacacgaccacagagtttgactatggggat
+            gcaactccgtgccagaaggtgaacgagagggcctttggggcccaactgctgccccctctg
+            tactccttggtatttgtcattggcctggttggaaacatcctggtggtcctggtccttgtg
+            caatacaagaggctaaaaaacatgaccagcatctacctcctgaacctggccatttctgac
+            ctgctcttcctgttcacgcttcccttctggatcgactacaagttgaaggatgactgggtt
+            tttggtgatgccatgtgtaagatcctctctgggttttattacacaggcttgtacagcgag
+            atctttttcatcatcctgctgacgattgacaggtacctggccatcgtccacgccgtgttt
+            gccttgcgggcacggaccgtcacttttggtgtcatcaccagcatcatcatttgggccctg
+            gccatcttggcttccatgccaggcttatacttttccaagacccaatgggaattcactcac
+            cacacctgcagccttcactttcctcacgaaagcctacgagagtggaagctgtttcaggct
+            ctgaaactgaacctctttgggctggtattgcctttgttggtcatgatcatctgctacaca
+            gggattataaagattctgctaagacgaccaaatgagaagaaatccaaagctgtccgtttg
+            atttttgtcatcatgatcatcttttttctcttttggaccccctacaatttgactatactt
+            atttctgttttccaagacttcctgttcacccatgagtgtgagcagagcagacatttggac
+            ctggctgtgcaagtgacggaggtgatcgcctacacgcactgctgtgtcaacccagtgatc
+            tacgccttcgttggtgagaggttccggaagtacctgcggcagttgttccacaggcgtgtg
+            gctgtgcacctggttaaatggctccccttcctctccgtggacaggctggagagggtcagc
+            tccacatctccctccacaggggagcatgaactctctgctgggttctga
+///

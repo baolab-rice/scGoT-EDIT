@@ -1,0 +1,60 @@
+ENTRY       4146              CDS       T01001
+SYMBOL      MATN1, CMP, CRTM
+NAME        (RefSeq) matrilin 1
+ORTHOLOGY   K19467  matrilin
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04990 Domain-containing proteins not elsewhere classified [BR:hsa04990]
+                4146 (MATN1)
+            Domain-containing proteins not elsewhere classified [BR:hsa04990]
+             Von Willebrand domain-containing proteins
+              VWA domain-containing proteins
+               4146 (MATN1)
+POSITION    1:complement(30711277..30723585)
+MOTIF       Pfam: VWA VWA_2 Matrilin_ccoil VWA_3 FXa_inhibition cEGF EGF_CA Copine EGF_3 EGF Plasmod_Pvs28
+DBLINKS     NCBI-GeneID: 4146
+            NCBI-ProteinID: NP_002370
+            OMIM: 115437
+            HGNC: 6907
+            Ensembl: ENSG00000162510
+            Pharos: P21941(Tbio)
+            UniProt: P21941
+AASEQ       496
+            MRVLSGTSLMLCSLLLLLQALCSPGLAPQSRGHLCRTRPTDLVFVVDSSRSVRPVEFEKV
+            KVFLSQVIESLDVGPNATRVGMVNYASTVKQEFSLRAHVSKAALLQAVRRIQPLSTGTMT
+            GLAIQFAITKAFGDAEGGRSRSPDISKVVIVVTDGRPQDSVQDVSARARASGVELFAIGV
+            GSVDKATLRQIASEPQDEHVDYVESYSVIEKLSRKFQEAFCVVSDLCATGDHDCEQVCIS
+            SPGSYTCACHEGFTLNSDGKTCNVCSGGGGSSATDLVFLIDGSKSVRPENFELVKKFISQ
+            IVDTLDVSDKLAQVGLVQYSSSVRQEFPLGRFHTKKDIKAAVRNMSYMEKGTMTGAALKY
+            LIDNSFTVSSGARPGAQKVGIVFTDGRSQDYINDAAKKAKDLGFKMFAVGVGNAVEDELR
+            EIASEPVAEHYFYTADFKTINQIGKKLQKKICVEEDPCACESLVKFQAKVEGLLQALTRK
+            LEAVSKRLAILENTVV
+NTSEQ       1491
+            atgagggtcctctctggcactagcctcatgctctgcagcctgctgctgctgctccaggcc
+            ctgtgcagccctggcctcgccccccagtccagaggccatctctgccggacgcggcccaca
+            gacctggtgtttgttgtcgacagctctcgcagcgttcggcctgttgaatttgagaaagtg
+            aaggtattcctgtcccaggtcatcgagtcgctggacgtggggcccaatgccacccgggtg
+            ggcatggtcaactatgccagcaccgtgaagcaggagttctcgctgcgggctcatgtctcc
+            aaggccgcactgctgcaggctgtgcgccgtatccagccgctgtccacaggcaccatgacc
+            ggcctggccatccagttcgctatcaccaaagccttcggcgatgcagagggtggtcgttcc
+            aggtcccctgacatcagcaaggtggtcatcgtggtgacagacgggaggccccaggacagc
+            gtgcaggacgtgtctgcgcgggcccgggccagcggcgtcgagctgttcgccatcggagtg
+            ggcagcgtggacaaggccacgctgcggcagatcgccagcgagccgcaggacgaacacgtc
+            gattacgtggagagctacagcgtcatcgagaagctgtccaggaagttccaggaggccttc
+            tgcgtggtgtcagacctgtgcgccacaggggaccatgactgtgagcaggtgtgcatcagc
+            tcccccggttcctacacctgcgcctgccacgagggcttcactctgaacagcgacggcaag
+            acctgcaatgtctgcagtggtggtggtggcagctcggccactgacctggtcttcctcatt
+            gacggatccaagagtgtgaggccagagaactttgagctggtgaagaagttcatcagtcag
+            atcgtggatacgctggacgtgtcagacaagctggcccaggtggggctggtgcagtactca
+            agctctgtgcgccaggagttccccctgggtcgcttccacaccaagaaggacatcaaggcg
+            gctgtgcggaatatgtcctacatggagaagggcacaatgactggggctgctctcaagtac
+            ctcattgacaattccttcactgtgtccagtggggctaggcccggggcccagaaggtgggc
+            attgtcttcactgatggccggagccaggactacattaatgatgctgccaagaaggccaaa
+            gacctcggctttaagatgtttgctgtgggtgtgggcaatgccgtggaggatgagctgagg
+            gaaatagcctcagagcctgtggcagagcactacttctacacggctgacttcaagaccatc
+            aaccagataggcaagaagttgcagaagaagatctgtgtggaggaagacccgtgtgcctgc
+            gagtccctggtgaaattccaagccaaagtggaggggctgctgcaggccctgaccaggaaa
+            ctggaagctgtgagtaagcggctggccatcctggagaacacagttgtctaa
+///

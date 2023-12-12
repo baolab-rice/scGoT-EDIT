@@ -1,0 +1,23 @@
+ENTRY       267020            CDS       T01001
+SYMBOL      ATP5MGL, ATP5K2, ATP5L2
+NAME        (RefSeq) ATP synthase membrane subunit g like
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    22:complement(42639803..42640601)
+MOTIF       Pfam: ATP-synt_G TraE
+DBLINKS     NCBI-GeneID: 267020
+            NCBI-ProteinID: NP_001159349
+            HGNC: 13213
+            Ensembl: ENSG00000249222
+            Pharos: Q7Z4Y8(Tdark)
+            UniProt: Q7Z4Y8
+AASEQ       100
+            MAPFVRNLVEKTPALVNAAVTYLKPRLAAFWYYTTVELVPPTPAEIPRAIQSLKKIVSSA
+            QTGSFKQLTVKEALLNGLVATEVSTWFYVREITGKRGIIG
+NTSEQ       303
+            atggctccatttgtccgtaaccttgtggagaagaccccagcactggtgaatgctgctgtg
+            acttacttgaagcctcgattggccgcattttggtactacaccacggttgagctggttcct
+            cccacccctgctgagatccctagagctattcagagcctgaaaaaaatagtcagtagtgct
+            cagactggtagcttcaaacagctcacagttaaggaagctttgctgaacggtttggtggcc
+            actgaggtgtcgacgtggttttatgtcagagagatcacaggcaagcgtggcatcattggc
+            tag
+///

@@ -1,0 +1,51 @@
+ENTRY       7391              CDS       T01001
+SYMBOL      USF1, FCHL, FCHL1, HYPLIP1, MLTF, MLTFI, UEF, bHLHb11
+NAME        (RefSeq) upstream transcription factor 1
+ORTHOLOGY   K09106  upstream stimulatory factor
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00153  Familial combined hyperlipidemia
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                7391 (USF1)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Basic helix-loop-helix/leucine zipper (bHLH-ZIP)
+               Ubiquitous bHLH-ZIP factors
+                7391 (USF1)
+POSITION    1:complement(161039251..161045977)
+MOTIF       Pfam: HLH Rootletin
+DBLINKS     NCBI-GeneID: 7391
+            NCBI-ProteinID: NP_001263302
+            OMIM: 191523
+            HGNC: 12593
+            Ensembl: ENSG00000158773
+            Pharos: P22415(Tbio)
+            UniProt: P22415 A0A0S2Z4U5
+STRUCTURE   PDB
+AASEQ       310
+            MKGQQKTAETEEGTVQIQEGAVATGEDPTSVAIASIQSAATFPDPNVKYVFRTENGGQVM
+            YRVIQVSEGQLDGQTEGTGAISGYPATQSMTQAVIQGAFTSDDAVDTEGTAAETHYTYFP
+            STAVGDGAGGTTSGSTAAVVTTQGSEALLGQATPPGTGQFFVMMSPQEVLQGGSQRSIAP
+            RTHPYSPKSEAPRTTRDEKRRAQHNEVERRRRDKINNWIVQLSKIIPDCSMESTKSGQSK
+            GGILSKACDYIQELRQSNHRLSEELQGLDQLQLDNDVLRQQVEDLKNKNLLLRAQLRHHG
+            LEVVIKNDSN
+NTSEQ       933
+            atgaaggggcagcagaaaacagctgaaacggaagaggggacagtgcagattcaggaaggt
+            gcagtggctactggggaagacccaaccagtgtggctattgccagcatccagtcagctgcc
+            accttccctgaccccaacgtcaagtacgtcttccgaactgagaatgggggccaggtgatg
+            tacagggtgatccaggtgtctgaggggcagctggatggccaaactgagggaactggcgcc
+            atcagtggctaccctgccactcaatccatgacccaggcggtgatccagggtgctttcacc
+            agtgatgatgcagttgacacggaggggacagctgctgagacgcactatacttacttcccc
+            agcacggcagtgggagatggggcagggggtaccacatcggggagtacagctgctgttgtt
+            actacccagggctcagaggcactgctggggcaggcgacccctcctggcactggtcaattc
+            tttgtgatgatgtcaccacaagaagtactgcagggaggaagccagcgctcaattgcccct
+            aggactcacccttattccccgaagtcagaagctccccggacgactcgggatgagaaacgc
+            agggctcagcataatgaagtggagcgtcgccgccgagacaagatcaacaactggatcgtg
+            cagctctccaagataatcccagactgctctatggagagcaccaagtctggccagagtaaa
+            ggtgggattctatccaaagcttgtgattatatccaggagcttcggcagagtaaccaccgc
+            ttgtctgaagaactgcagggacttgaccaactgcagctggacaatgacgtgcttcgacaa
+            caggtggaagatcttaaaaacaagaatctgctgcttcgagctcagttgcggcaccacgga
+            ttagaggtcgtcatcaagaatgacagcaactaa
+///

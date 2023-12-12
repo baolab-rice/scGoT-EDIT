@@ -1,0 +1,962 @@
+hsa:121268	RHEBL1, RHEBL1c; RHEB like 1
+hsa:6009	RHEB, RHEB2; Ras homolog, mTORC1 binding
+ptr:742542	RHEBL1; GTPase RhebL1 isoform X6
+ptr:463880	RHEB; GTP-binding protein Rheb isoform X2
+pps:100982968	RHEB; GTP-binding protein Rheb isoform X2
+pps:100968306	RHEBL1; GTPase RhebL1 isoform X3
+ggo:101125222	RHEB; GTP-binding protein Rheb
+ggo:101145380	RHEBL1; GTPase RhebL1 isoform X1
+pon:100444283	RHEBL1; GTPase RhebL1 isoform X1
+pon:100447214	RHEB; GTP-binding protein Rheb
+nle:100606138	RHEBL1; GTPase RhebL1
+nle:100598486	RHEB; GTP-binding protein Rheb
+hmh:116461672	RHEBL1; GTPase RhebL1
+hmh:116814554	RHEB; GTP-binding protein Rheb
+mcc:715378	RHEB; GTP-binding protein Rheb
+mcc:709384	RHEBL1; GTPase RhebL1 isoform X3
+mcf:102127243	RHEB; GTP-binding protein Rheb
+mcf:101865083	RHEBL1; GTPase RhebL1 isoform X1
+mthb:126930842	GTPase RhebL1 isoform X1
+mthb:126951632	GTP-binding protein Rheb
+mni:105474923	RHEB; GTP-binding protein Rheb
+mni:105492886	RHEBL1; GTPase RhebL1 isoform X1
+csab:103238256	RHEBL1; Ras homolog enriched in brain like 1
+csab:103227259	RHEB; Ras homolog enriched in brain
+caty:105580391	RHEBL1; GTPase RhebL1 isoform X1
+caty:105584756	RHEB; GTP-binding protein Rheb isoform X1
+panu:101004763	RHEB; GTP-binding protein Rheb isoform X1
+panu:101015744	RHEBL1; GTPase RhebL1 isoform X2
+tge:112620291	RHEB; GTP-binding protein Rheb
+tge:112635297	RHEBL1; GTPase RhebL1
+mleu:105542689	RHEB; GTP-binding protein Rheb isoform X1
+mleu:105544906	RHEBL1; GTPase RhebL1
+rro:104679725	RHEBL1; GTPase RhebL1 isoform X1
+rro:104678707	RHEB; GTP-binding protein Rheb
+rbb:108523126	RHEB; GTP-binding protein Rheb
+rbb:108543903	RHEBL1; GTPase RhebL1 isoform X1
+tfn:117073572	RHEB; GTP-binding protein Rheb
+tfn:117090179	RHEBL1; GTPase RhebL1 isoform X1
+pteh:111541717	RHEBL1; GTPase RhebL1 isoform X1
+pteh:111551439	RHEB; GTP-binding protein Rheb
+cang:105507637	RHEBL1; GTPase RhebL1 isoform X1
+cang:105511346	RHEB; GTP-binding protein Rheb
+cjc:100410955	RHEB; Ras homolog enriched in brain
+cjc:100390899	RHEBL1; Ras homolog enriched in brain like 1
+sbq:101048860	RHEB; GTP-binding protein Rheb
+sbq:101045110	RHEBL1; GTPase RhebL1 isoform X2
+cimi:108297459	RHEB; GTP-binding protein Rheb
+cimi:108316041	RHEBL1; GTPase RhebL1 isoform X2
+csyr:103270389	LOW QUALITY PROTEIN: GTP-binding protein Rheb-like
+csyr:103272783	LOW QUALITY PROTEIN: GTP-binding protein Rheb-like
+csyr:103273451	RHEBL1; GTPase RhebL1
+csyr:103275306	RHEB; GTP-binding protein Rheb
+mmur:105871530	RHEBL1; GTPase RhebL1
+mmur:105883192	RHEB; GTP-binding protein Rheb isoform X1
+lcat:123640427	RHEBL1; GTPase RhebL1 isoform X1
+lcat:123647499	RHEB; GTP-binding protein Rheb
+pcoq:105815819	GTPase RhebL1
+pcoq:105816033	RHEBL1; GTPase RhebL1
+pcoq:105824616	RHEB; GTP-binding protein Rheb
+oga:100950216	RHEB; GTP-binding protein Rheb
+oga:100945168	RHEBL1; GTPase RhebL1
+mmu:69159	Rhebl1, 1810036J22Rik, Rheb2; Ras homolog enriched in brain like 1
+mmu:19744	Rheb, Rheb1; Ras homolog enriched in brain
+mcal:110294321	Rheb; GTP-binding protein Rheb
+mcal:110311060	Rhebl1; GTPase RhebL1 isoform X2
+mpah:110316300	Rheb; GTP-binding protein Rheb
+mpah:110335140	Rhebl1; GTPase RhebL1
+rno:26954	Rheb; GTP-binding protein Rheb
+rno:359959	Rhebl1; GTPase RhebL1
+mcoc:116082062	Rhebl1; GTPase RhebL1 isoform X1
+mcoc:116097567	Rheb; GTP-binding protein Rheb
+anu:117694570	GTP-binding protein Rheb-like
+anu:117694603	GTP-binding protein Rheb-like
+anu:117718446	Rhebl1; GTPase RhebL1 isoform X1
+anu:117720863	Rheb; GTP-binding protein Rheb
+mun:110547420	Rhebl1; GTPase RhebL1 isoform X1
+mun:110565714	Rheb; GTP-binding protein Rheb
+cge:100765176	Rhebl1; GTPase RhebL1 isoform X1
+cge:100768233	Rheb; GTP-binding protein Rheb isoform X2
+maua:101840250	Rhebl1; GTPase RhebL1 isoform X7
+maua:110339728	Rheb; GTP-binding protein Rheb isoform X1
+prob:127226042	Rhebl1; GTPase RhebL1
+prob:127235802	Rheb; GTP-binding protein Rheb
+pleu:114700070	Rheb; GTP-binding protein Rheb
+pleu:114708573	Rhebl1; GTPase RhebL1 isoform X1
+morg:121439898	Rheb; GTP-binding protein Rheb
+morg:121441478	Rhebl1; GTPase RhebL1 isoform X1
+mfot:126489429	GTP-binding protein Rheb
+mfot:126493772	GTPase RhebL1
+aamp:119807890	Rheb; GTP-binding protein Rheb
+aamp:119823272	Rhebl1; GTPase RhebL1
+ngi:103745322	Rheb; Ras homolog enriched in brain
+ngi:103750571	Rhebl1; Ras homolog enriched in brain like 1
+hgl:101701441	Rheb; Ras homolog enriched in brain
+hgl:101718077	Rhebl1; Ras homolog enriched in brain like 1
+cpoc:100734252	Rheb; GTP-binding protein Rheb
+cpoc:100727801	Rhebl1; GTPase RhebL1
+ccan:109685266	Rheb; GTP-binding protein Rheb
+ccan:109703082	Rhebl1; GTPase RhebL1
+dord:105987500	Rhebl1; GTPase RhebL1
+dord:105993854	Rheb; GTP-binding protein Rheb
+dsp:122105955	Rheb; GTP-binding protein Rheb
+dsp:122106346	Rhebl1; GTPase RhebL1
+plop:125347331	Rheb; GTP-binding protein Rheb
+plop:125354823	Rhebl1; GTPase RhebL1
+ncar:124983575	GTPase RhebL1
+ncar:124990711	GTP-binding protein Rheb
+ocu:100354770	GTPase RhebL1 isoform X1
+ocu:100348492	GTP-binding protein Rheb
+opi:101535564	RHEB; GTP-binding protein Rheb
+opi:101525643	RHEBL1; GTPase RhebL1
+tup:102502516	RHEB; Ras homolog enriched in brain
+tup:102498095	RHEBL1; Ras homolog enriched in brain like 1
+gvr:103582630	GTPase RhebL1
+gvr:103588850	RHEBL1; GTPase RhebL1
+gvr:103591559	RHEB; GTP-binding protein Rheb
+cfa:608884	RHEBL1; GTPase RhebL1 isoform X1
+cfa:475545	RHEB; GTP-binding protein Rheb isoform X2
+clud:112663472	RHEB; GTP-binding protein Rheb isoform X1
+clud:112678283	RHEBL1; GTPase RhebL1 isoform X1
+vvp:112916202	RHEB; GTP-binding protein Rheb
+vvp:112920985	RHEBL1; GTPase RhebL1
+vlg:121480259	RHEBL1; GTPase RhebL1
+vlg:121489596	RHEB; GTP-binding protein Rheb isoform X1
+aml:100474328	RHEBL1; GTPase RhebL1
+aml:100465977	RHEB; GTP-binding protein Rheb
+umr:103660943	RHEB; Ras homolog enriched in brain
+umr:103675454	RHEBL1; Ras homolog enriched in brain like 1
+uah:113241493	RHEB; GTP-binding protein Rheb isoform X1
+uah:113257660	RHEBL1; GTPase RhebL1 isoform X1
+uar:123788761	RHEB; GTP-binding protein Rheb
+uar:123794640	RHEBL1; GTPase RhebL1
+elk:111154404	GTP-binding protein Rheb
+elk:111157943	GTPase RhebL1
+llv:125080476	GTP-binding protein Rheb
+llv:125107978	GTPase RhebL1 isoform X1
+mpuf:101670442	RHEBL1; GTPase RhebL1 isoform X3
+mpuf:101677712	RHEB; GTP-binding protein Rheb
+nvs:122891327	RHEBL1; GTPase RhebL1 isoform X1
+nvs:122905217	RHEB; GTP-binding protein Rheb
+oro:101368915	RHEBL1; GTPase RhebL1 isoform X2
+oro:101363732	RHEB; GTP-binding protein Rheb isoform X1
+eju:114197985	RHEB; GTP-binding protein Rheb
+eju:114225880	RHEBL1; GTPase RhebL1
+zca:113911233	RHEB; GTP-binding protein Rheb
+zca:113922543	RHEBL1; GTPase RhebL1
+mlx:118008889	RHEBL1; GTPase RhebL1
+mlx:118026819	RHEB; GTP-binding protein Rheb
+nsu:110582977	RHEB; GTP-binding protein Rheb
+nsu:110593635	RHEBL1; GTPase RhebL1
+lww:102730403	RHEBL1; GTPase RhebL1 isoform X2
+lww:102739066	RHEB; GTP-binding protein Rheb
+fca:101095505	RHEBL1; GTPase RhebL1
+fca:101083160	RHEB; GTP-binding protein Rheb
+pyu:121022935	RHEB; GTP-binding protein Rheb
+pyu:121038635	RHEBL1; GTPase RhebL1
+pcoo:112866512	RHEB; GTP-binding protein Rheb
+pcoo:112867693	RHEBL1; LOW QUALITY PROTEIN: GTPase RhebL1
+pbg:122488549	RHEB; GTP-binding protein Rheb
+pbg:122472349	RHEBL1; GTPase RhebL1
+lruf:124502694	GTPase RhebL1
+lruf:124523066	GTP-binding protein Rheb
+ptg:102952386	RHEBL1; Ras homolog enriched in brain like 1
+ptg:102970146	RHEB; Ras homolog enriched in brain
+ppad:109249059	RHEBL1; GTPase RhebL1 isoform X1
+ppad:109252395	RHEB; GTP-binding protein Rheb isoform X1
+puc:125920408	GTPase RhebL1
+puc:125930322	GTP-binding protein Rheb
+aju:106969287	GTPase RhebL1
+aju:106969555	GTP-binding protein Rheb
+hhv:120223017	RHEBL1; GTPase RhebL1 isoform X1
+hhv:120230931	RHEB; GTP-binding protein Rheb
+bta:528204	RHEB; GTP-binding protein Rheb
+bta:353300	RHEBL1; GTPase RhebL1
+bom:102267219	GTP-binding protein Rheb
+bom:102269164	RHEBL1; Ras homolog enriched in brain like 1
+bom:102277658	RHEB; Ras homolog enriched in brain
+biu:109557810	RHEB; GTP-binding protein Rheb
+biu:109559145	RHEBL1; GTPase RhebL1 isoform X1
+bbub:102401387	RHEBL1; GTPase RhebL1
+bbub:102410817	RHEB; GTP-binding protein Rheb isoform X1
+bbis:105001181	RHEB; GTP-binding protein Rheb
+bbis:105001468	RHEBL1; GTPase RhebL1 isoform X1
+chx:100861308	RHEB; GTP-binding protein Rheb
+chx:102179450	RHEBL1; GTPase RhebL1
+oas:100302069	RHEB; GTP-binding protein Rheb
+oas:101120485	RHEBL1; GTPase RhebL1
+btax:128046520	RHEB; GTP-binding protein Rheb
+btax:128048816	RHEBL1; GTPase RhebL1
+oda:120858206	GTPase RhebL1
+oda:120861277	GTPase RhebL1
+oda:120877946	RHEB; GTP-binding protein Rheb
+ccad:122438889	RHEB; GTP-binding protein Rheb
+ccad:122427654	RHEBL1; GTPase RhebL1
+ssc:100516050	RHEB; GTP-binding protein Rheb
+ssc:100525816	RHEBL1; GTPase RhebL1 isoform X1
+cfr:102522448	RHEBL1; GTPase RhebL1
+cfr:102508479	RHEB; GTP-binding protein Rheb isoform X1
+cbai:105067026	RHEB; GTP-binding protein Rheb
+cbai:105076197	RHEBL1; GTPase RhebL1
+cdk:105103782	RHEBL1; GTPase RhebL1
+cdk:105098696	RHEB; GTP-binding protein Rheb
+vpc:102536333	RHEBL1; GTPase RhebL1
+vpc:102535181	RHEB; GTP-binding protein Rheb
+bacu:103000566	RHEB; Ras homolog enriched in brain
+bacu:103018586	RHEBL1; Ras homolog enriched in brain like 1
+lve:103069618	GTP-binding protein Rheb-like
+lve:103079842	RHEBL1; GTPase RhebL1
+lve:103080271	RHEB; GTP-binding protein Rheb
+oor:101269395	RHEBL1; GTPase RhebL1 isoform X2
+oor:101286490	RHEB; GTP-binding protein Rheb
+dle:111174064	RHEBL1; GTPase RhebL1
+dle:111176675	RHEB; GTP-binding protein Rheb
+pcad:102982117	RHEBL1; GTPase RhebL1
+pcad:102994517	RHEB; GTP-binding protein Rheb
+psiu:116759598	RHEB; GTP-binding protein Rheb
+psiu:116760724	RHEBL1; GTPase RhebL1 isoform X1
+nasi:112394285	RHEBL1; GTPase RhebL1 isoform X1
+nasi:112405904	RHEB; GTP-binding protein Rheb
+ecb:100058975	RHEBL1; GTPase RhebL1 isoform X2
+ecb:100064440	RHEB; GTP-binding protein Rheb
+epz:103552204	RHEBL1; Ras homolog enriched in brain like 1
+epz:103560520	RHEB; Ras homolog enriched in brain
+eai:106836900	RHEBL1; GTPase RhebL1 isoform X1
+eai:106823355	RHEB; GTP-binding protein Rheb isoform X1
+myb:102244668	RHEBL1; Ras homolog enriched in brain like 1
+myb:102257160	RHEB; Ras homolog enriched in brain
+myd:102762125	RHEBL1; Ras homolog enriched in brain like 1
+myd:102758475	RHEB; Ras homolog enriched in brain
+mmyo:118651031	RHEBL1; GTPase RhebL1
+mmyo:118651521	GTP-binding protein Rheb
+mmyo:118679434	RHEB; GTP-binding protein Rheb isoform X1
+mlf:102436986	RHEBL1; GTPase RhebL1
+mlf:102422024	LOW QUALITY PROTEIN: GTP-binding protein Rheb-like
+mlf:102441557	RHEB; GTP-binding protein Rheb
+mna:107524898	RHEB; GTP-binding protein Rheb
+mna:107528146	RHEBL1; GTPase RhebL1
+pkl:118704784	RHEB; GTP-binding protein Rheb isoform X1
+pkl:118730606	RHEBL1; GTPase RhebL1
+hai:109389671	RHEB; GTP-binding protein Rheb
+hai:109393202	RHEBL1; LOW QUALITY PROTEIN: GTPase RhebL1
+dro:112308268	RHEB; GTP-binding protein Rheb
+dro:112318479	RHEBL1; GTPase RhebL1
+shon:118975504	RHEB; GTP-binding protein Rheb
+shon:118976500	RHEBL1; GTPase RhebL1 isoform X1
+ajm:119039260	RHEB; GTP-binding protein Rheb isoform X1
+ajm:119042322	RHEBL1; GTPase RhebL1 isoform X1
+pdic:114507715	RHEB; GTP-binding protein Rheb
+pdic:114513255	RHEBL1; GTPase RhebL1 isoform X1
+phas:123812885	RHEBL1; GTPase RhebL1 isoform X1
+phas:123818003	RHEB; GTP-binding protein Rheb
+mmf:118619958	RHEB; GTP-binding protein Rheb isoform X1
+mmf:118624304	RHEBL1; GTPase RhebL1
+rfq:117018188	RHEB; GTP-binding protein Rheb
+rfq:117028055	RHEBL1; LOW QUALITY PROTEIN: GTPase RhebL1
+pale:102887094	RHEBL1; GTPase RhebL1 isoform X2
+pale:102889101	RHEB; GTP-binding protein Rheb
+pgig:120601454	RHEB; GTP-binding protein Rheb
+pgig:120618204	RHEBL1; GTPase RhebL1 isoform X1
+pvp:105297533	RHEBL1; GTPase RhebL1 isoform X1
+pvp:105303777	RHEB; GTP-binding protein Rheb
+ray:107514236	RHEBL1; GTPase RhebL1 isoform X1
+ray:107520305	RHEB; GTP-binding protein Rheb
+mjv:108383346	RHEBL1; GTPase RhebL1 isoform X1
+mjv:108387268	RHEB; GTP-binding protein Rheb
+tod:119248400	RHEBL1; GTPase RhebL1
+tod:119249007	RHEB; GTP-binding protein Rheb isoform X1
+sara:101549926	RHEBL1; LOW QUALITY PROTEIN: GTPase RhebL1
+sara:101549145	RHEB; GTP-binding protein Rheb
+lav:100656376	RHEBL1; GTPase RhebL1 isoform X1
+lav:100671462	RHEB; GTP-binding protein Rheb isoform X1
+tmu:101360739	GTP-binding protein Rheb isoform X2
+tmu:101353353	GTPase RhebL1
+etf:101647456	RHEBL1; GTPase RhebL1
+etf:101648247	RHEB; GTP-binding protein Rheb
+dnm:101417998	RHEB; GTP-binding protein Rheb
+mdo:100018870	RHEB; Ras homolog enriched in brain
+gas:123248452	RHEB; GTP-binding protein Rheb
+shr:100919006	RHEB; GTP-binding protein Rheb
+afz:127539348	GTP-binding protein Rheb
+pcw:110201965	RHEB; GTP-binding protein Rheb
+oaa:100079772	RHEBL1; GTPase RhebL1 isoform X1
+oaa:100082482	RHEB; GTP-binding protein Rheb
+gga:420434	RHEB; GTP-binding protein Rheb isoform X1
+pcoc:116238317	RHEB; GTP-binding protein Rheb
+mgp:100545017	RHEB; LOW QUALITY PROTEIN: GTP-binding protein Rheb
+cjo:107308769	RHEB; GTP-binding protein Rheb isoform X1
+tpai:128085563	RHEB; GTP-binding protein Rheb
+nmel:110394136	RHEB; GTP-binding protein Rheb isoform X1
+apla:101803921	RHEB; GTP-binding protein Rheb isoform X1
+acyg:106036836	RHEB; GTP-binding protein Rheb isoform X1
+aful:116485713	RHEB; GTP-binding protein Rheb
+tgu:100190126	RHEB; GTP-binding protein Rheb
+lsr:110484530	RHEB; GTP-binding protein Rheb
+scan:103813060	RHEB; GTP-binding protein Rheb isoform X1
+pmoa:120499447	RHEB; GTP-binding protein Rheb isoform X1
+otc:121337985	RHEB; GTP-binding protein Rheb isoform X1
+pruf:121363950	RHEB; GTP-binding protein Rheb isoform X1
+gfr:102045581	RHEB; Ras homolog enriched in brain
+phi:102105874	RHEB; GTP-binding protein Rheb
+phi:102100268	RHEBL1; LOW QUALITY PROTEIN: GTPase RhebL1
+pmaj:107200479	RHEB; GTP-binding protein Rheb
+ccae:111925444	RHEB; GTP-binding protein Rheb
+ccae:111940534	LOW QUALITY PROTEIN: GTPase RhebL1-like
+ccw:104686511	RHEB; GTP-binding protein Rheb isoform X1
+cbrc:103611911	RHEBL1; GTPase RhebL1
+cbrc:103623989	RHEB; GTP-binding protein Rheb isoform X1
+etl:114062390	RHEB; GTP-binding protein Rheb isoform X1
+zab:102068369	RHEB; GTP-binding protein Rheb
+achl:103804652	RHEB; GTP-binding protein Rheb
+achl:103808940	LOW QUALITY PROTEIN: GTPase RhebL1-like
+svg:106851600	RHEB; GTP-binding protein Rheb
+svg:106862665	RHEBL1; LOW QUALITY PROTEIN: GTPase RhebL1
+fpg:101921352	RHEB; Ras homolog enriched in brain
+fch:102048263	RHEB; GTP-binding protein Rheb
+clv:102091267	RHEBL1; GTPase RhebL1
+clv:102084555	RHEB; GTP-binding protein Rheb isoform X1
+egz:104130996	RHEB; GTP-binding protein Rheb
+nni:104014902	RHEB; GTP-binding protein Rheb
+nni:104017937	GTPase RhebL1-like
+plet:104620867	RHEB; GTP-binding protein Rheb
+pcri:104039103	RHEB; GTP-binding protein Rheb
+pcao:104046596	RHEBL1; GTPase RhebL1
+acun:113477285	RHEB; GTP-binding protein Rheb
+tala:104359112	RHEB; GTP-binding protein Rheb isoform X1
+padl:103915640	RHEB; GTP-binding protein Rheb
+afor:103906000	RHEB; GTP-binding protein Rheb
+achc:115339861	RHEB; GTP-binding protein Rheb isoform X1
+achc:115351262	RHEBL1; GTPase RhebL1 isoform X1
+hald:104318141	RHEB; GTP-binding protein Rheb
+hle:104829059	RHEB; GTP-binding protein Rheb
+hle:104831180	RHEBL1; GTPase RhebL1
+agen:126038044	GTP-binding protein Rheb isoform X1
+agen:126046762	GTPase RhebL1 isoform X1
+gcl:127013415	GTP-binding protein Rheb isoform X1
+ccri:104162225	RHEB; GTP-binding protein Rheb
+csti:104554826	RHEB; GTP-binding protein Rheb
+ehs:104512029	RHEB; GTP-binding protein Rheb
+cmac:104481929	RHEB; GTP-binding protein Rheb
+mui:104534551	RHEB; GTP-binding protein Rheb
+fga:104084230	RHEB; GTP-binding protein Rheb
+gste:104264449	RHEB; GTP-binding protein Rheb
+ldi:104341288	RHEB; GTP-binding protein Rheb
+mnb:103778076	RHEB; GTP-binding protein Rheb
+oha:104337197	RHEB; GTP-binding protein Rheb
+nnt:104400629	GTPase RhebL1-like
+nnt:104412900	RHEB; GTP-binding protein Rheb
+shab:115618652	RHEBL1; GTPase RhebL1
+shab:115619572	RHEB; GTP-binding protein Rheb isoform X1
+dpub:104297849	RHEB; GTP-binding protein Rheb
+dpub:104301084	RHEBL1; GTPase RhebL1
+pguu:104469270	RHEB; GTP-binding protein Rheb
+cpea:104396200	RHEB; GTP-binding protein Rheb
+avit:104274944	RHEB; GTP-binding protein Rheb
+cvf:104284813	RHEBL1; LOW QUALITY PROTEIN: GTPase RhebL1
+cvf:104288901	RHEB; GTP-binding protein Rheb
+cuca:104056991	RHEB; GTP-binding protein Rheb
+teo:104378060	RHEB; GTP-binding protein Rheb
+brhi:104493536	RHEB; GTP-binding protein Rheb
+aam:106490276	RHEB; Ras homolog enriched in brain
+aam:106491277	RHEBL1; Ras homolog enriched in brain like 1
+arow:112960843	RHEBL1; GTPase RhebL1
+arow:112978257	RHEB; GTP-binding protein Rheb isoform X1
+npd:112954239	RHEBL1; GTPase RhebL1
+npd:112958103	RHEB; GTP-binding protein Rheb
+tgt:104567706	RHEBL1; GTPase RhebL1
+tgt:104570292	RHEB; GTP-binding protein Rheb
+dne:112979132	RHEBL1; GTPase RhebL1
+dne:112981330	RHEB; GTP-binding protein Rheb isoform X1
+scam:104148866	RHEB; GTP-binding protein Rheb
+asn:102373349	RHEBL1; GTPase RhebL1
+asn:102381385	RHEB; GTP-binding protein Rheb isoform X1
+amj:102567948	RHEB; Ras homolog enriched in brain
+amj:102574739	RHEBL1; Ras homolog enriched in brain like 1
+cpoo:109306760	RHEB; LOW QUALITY PROTEIN: GTP-binding protein Rheb
+cpoo:109323561	RHEBL1; GTPase RhebL1 isoform X1
+ggn:109305439	RHEBL1; GTPase RhebL1 isoform X2
+ggn:109291220	RHEB; GTP-binding protein Rheb isoform X1
+pss:102461522	RHEB; GTP-binding protein Rheb isoform X1
+pss:102450729	RHEBL1; GTPase RhebL1
+cmy:102944627	RHEBL1; GTPase RhebL1 isoform X1
+cmy:102932877	RHEB; GTP-binding protein Rheb isoform X3
+cpic:101951075	RHEB; GTP-binding protein Rheb isoform X1
+cpic:101934844	RHEBL1; GTPase RhebL1
+tst:117872015	RHEB; GTP-binding protein Rheb isoform X1
+tst:117889233	RHEBL1; GTPase RhebL1
+cabi:116823791	RHEB; GTP-binding protein Rheb isoform X1
+cabi:116827770	RHEBL1; GTPase RhebL1 isoform X1
+mrv:120390874	RHEBL1; GTPase RhebL1
+mrv:120397739	RHEB; GTP-binding protein Rheb
+acs:100562761	rhebl1; Ras homolog enriched in brain like 1
+acs:100555861	rheb; Ras homolog enriched in brain
+pvt:110071920	RHEB; GTP-binding protein Rheb
+pvt:110073633	RHEBL1; GTPase RhebL1
+sund:121924408	RHEBL1; GTPase RhebL1
+sund:121933245	RHEB; GTP-binding protein Rheb
+pbi:103051053	RHEBL1; GTPase RhebL1
+pbi:103051580	RHEB; GTP-binding protein Rheb
+pmur:107286396	RHEBL1; GTPase RhebL1
+pmur:107303314	RHEB; GTP-binding protein Rheb
+ctig:120306150	RHEBL1; GTPase RhebL1 isoform X1
+ctig:120310218	RHEB; GTP-binding protein Rheb
+tsr:106552727	RHEBL1; GTPase RhebL1
+tsr:106556963	RHEB; GTP-binding protein Rheb isoform X1
+pgut:117654805	RHEB; GTP-binding protein Rheb isoform X1
+pgut:117662872	RHEBL1; GTPase RhebL1 isoform X1
+vko:123020678	RHEB; GTP-binding protein Rheb
+vko:123033152	RHEBL1; GTPase RhebL1 isoform X1
+pmua:114587652	RHEBL1; GTPase RhebL1 isoform X1
+pmua:114589734	GTP-binding protein Rheb-like
+pmua:114607191	RHEB; GTP-binding protein Rheb isoform X1
+zvi:118081464	RHEBL1; GTPase RhebL1
+zvi:118091792	RHEB; GTP-binding protein Rheb
+hcg:128330477	RHEB; GTP-binding protein Rheb
+hcg:128342851	RHEBL1; GTPase RhebL1 isoform X1
+gja:107105860	RHEBL1; Ras homolog enriched in brain like 1
+gja:107123159	RHEB; Ras homolog enriched in brain
+stow:125428169	RHEBL1; GTPase RhebL1
+stow:125440912	RHEB; GTP-binding protein Rheb
+xla:380186	rheb.L, rheb, rheb2; Ras homolog, mTORC1 binding L homeolog
+xla:495056	rhebl1.S, rhebl1, rhebl1c; RHEB like 1 S homeolog
+xla:108708549	rhebl1.L; GTPase RhebL1 isoform X1
+xla:108719819	GTP-binding protein Rheb
+xtr:548676	rheb; GTP-binding protein Rheb
+xtr:394534	rhebl1; GTPase RhebL1
+npr:108784341	RHEB; GTP-binding protein Rheb
+npr:108791396	RHEBL1; GTPase RhebL1
+rtem:120919570	GTPase RhebL1-like
+rtem:120929575	RHEBL1; GTPase RhebL1
+rtem:120940107	RHEB; GTP-binding protein Rheb
+bbuf:120995965	RHEBL1; GTPase RhebL1
+bbuf:121002681	RHEB; GTP-binding protein Rheb
+bgar:122930452	RHEBL1; GTPase RhebL1
+bgar:122937758	RHEB; GTP-binding protein Rheb
+dre:767781	rhebl1; Ras homolog, mTORC1 binding like 1
+dre:393702	rheb; GTP-binding protein Rheb
+srx:107710165	GTP-binding protein Rheb-like
+srx:107716896	GTP-binding protein Rheb-like
+srx:107744740	GTP-binding protein Rheb-like
+srx:107754233	GTP-binding protein Rheb
+sanh:107653878	GTP-binding protein Rheb-like isoform X1
+sanh:107676829	GTP-binding protein Rheb
+sanh:107694907	GTP-binding protein Rheb-like
+sgh:107554375	GTP-binding protein Rheb-like
+sgh:107566922	rheb; GTP-binding protein Rheb
+sgh:107569465	GTP-binding protein Rheb-like
+sgh:107586343	GTP-binding protein Rheb-like
+ccar:109057301	GTP-binding protein Rheb-like isoform X1
+ccar:109057308	rheb; GTP-binding protein Rheb
+ccar:109092060	GTP-binding protein Rheb-like
+ccar:109092063	GTP-binding protein Rheb-like
+caua:113042633	GTP-binding protein Rheb
+caua:113049903	GTP-binding protein Rheb-like
+caua:113068750	GTP-binding protein Rheb-like
+caua:113079923	GTP-binding protein Rheb
+caua:113097399	GTP-binding protein Rheb-like
+cgib:127945828	GTP-binding protein Rheb-like
+cgib:128012992	GTP-binding protein Rheb
+cgib:128015473	GTP-binding protein Rheb-like
+ptet:122329808	rheb; GTP-binding protein Rheb
+ptet:122347127	rhebl1; ras homolog, mTORC1 binding like 1
+pprm:120466957	rhebl1; ras homolog, mTORC1 binding like 1
+pprm:120488072	GTP-binding protein Rheb-like
+pprm:120488073	rheb; GTP-binding protein Rheb
+mamb:125246649	GTP-binding protein Rheb-like
+mamb:125258173	rheb; GTP-binding protein Rheb
+mamb:125278119	rhebl1; ras homolog, mTORC1 binding like 1
+cide:127505989	GTP-binding protein Rheb isoform X1
+masi:127421845	GTP-binding protein Rheb-like
+masi:127431933	GTP-binding protein Rheb isoform X1
+masi:127434629	GTP-binding protein Rheb-like
+masi:127446060	GTP-binding protein Rheb-like
+masi:127449265	GTP-binding protein Rheb-like
+ipu:100528708	rhebl1; ras homolog, mTORC1 binding like 1
+ipu:108271576	GTP-binding protein Rheb
+phyp:113526805	rheb; GTP-binding protein Rheb
+phyp:113530089	GTP-binding protein Rheb-like
+smeo:124384844	rheb; GTP-binding protein Rheb
+smeo:124391277	rhebl1; ras homolog, mTORC1 binding like 1
+tfd:113643150	rhebl1; ras homolog, mTORC1 binding like 1
+tfd:113644726	rheb; GTP-binding protein Rheb isoform X2
+amex:103035598	GTP-binding protein Rheb-like
+amex:103021747	LOW QUALITY PROTEIN: GTP-binding protein Rheb
+amex:111196194	GTP-binding protein Rheb-like isoform X1
+eee:113572666	rheb; GTP-binding protein Rheb
+eee:113574246	GTP-binding protein Rheb-like
+tru:101063973	GTP-binding protein Rheb
+tru:101075993	rheb; GTP-binding protein Rheb
+lco:104932042	rheb; GTP-binding protein Rheb
+lco:104938403	GTP-binding protein Rheb
+ncc:104941415	rhebl1; GTPase RhebL1
+ncc:104965680	rheb; GTP-binding protein Rheb
+cgob:115008795	GTP-binding protein Rheb-like
+cgob:115023076	rheb; GTP-binding protein Rheb
+ely:117257496	rhebl1; ras homolog, mTORC1 binding like 1
+ely:117272364	rheb; GTP-binding protein Rheb
+efo:125888406	rhebl1; ras homolog, mTORC1 binding like 1
+efo:125902502	rheb; GTP-binding protein Rheb
+plep:121951971	rheb; GTP-binding protein Rheb
+plep:121959834	rhebl1; ras homolog, mTORC1 binding like 1
+sluc:116041708	rhebl1; ras homolog, mTORC1 binding like 1
+sluc:116045860	rheb; GTP-binding protein Rheb
+ecra:117944078	rhebl1; ras homolog, mTORC1 binding like 1
+ecra:117954566	rheb; GTP-binding protein Rheb
+esp:116688416	GTP-binding protein Rheb-like
+esp:116698897	rheb; GTP-binding protein Rheb
+pflv:114554202	GTP-binding protein Rheb-like
+pflv:114565886	rheb; GTP-binding protein Rheb
+gat:120815884	rheb; GTP-binding protein Rheb
+gat:120835374	rhebl1; ras homolog, mTORC1 binding like 1 isoform X1
+ppug:119209615	rheb; GTP-binding protein Rheb
+ppug:119229450	rhebl1; ras homolog, mTORC1 binding like 1 isoform X1
+msam:119886334	rhebl1; ras homolog, mTORC1 binding like 1
+msam:119901826	rheb; GTP-binding protein Rheb
+schu:122866506	GTP-binding protein Rheb-like
+schu:122867099	rhebl1; ras homolog, mTORC1 binding like 1 isoform X1
+schu:122872739	GTP-binding protein Rheb-like
+schu:122886563	rheb; GTP-binding protein Rheb isoform X1
+cud:121507496	GTP-binding protein Rheb-like
+cud:121520610	GTP-binding protein Rheb
+alat:119008519	rheb; GTP-binding protein Rheb isoform X1
+alat:119011888	GTP-binding protein Rheb
+alat:119020487	rhebl1; ras homolog, mTORC1 binding like 1 isoform X1
+mze:101476391	GTP-binding protein Rheb
+mze:101464515	rheb; GTP-binding protein Rheb
+onl:100700986	GTP-binding protein Rheb
+onl:100699213	rheb; GTP-binding protein Rheb
+oau:116313383	rheb; GTP-binding protein Rheb
+oau:116333901	rhebl1; ras homolog, mTORC1 binding like 1
+ola:101156643	GTP-binding protein Rheb isoform X2
+ola:101160603	GTP-binding protein Rheb isoform X2
+ola:101161855	GTP-binding protein Rheb isoform X1
+oml:112141897	GTP-binding protein Rheb
+oml:112144822	rhebl1; ras homolog, mTORC1 binding like 1 isoform X1
+oml:112151125	rheb; GTP-binding protein Rheb
+xma:102234512	GTP-binding protein Rheb
+xma:102223809	rheb; GTP-binding protein Rheb
+xco:114135196	GTP-binding protein Rheb-like
+xco:114147079	rheb; GTP-binding protein Rheb
+xhe:116710998	GTP-binding protein Rheb-like
+xhe:116722069	rheb; GTP-binding protein Rheb
+pret:103460145	rheb; GTP-binding protein Rheb
+pret:103465263	rhebl1; GTPase RhebL1
+pret:103479739	GTP-binding protein Rheb
+pfor:103143201	rhebl1; GTPase RhebL1
+pfor:103146337	rheb; GTP-binding protein Rheb
+plai:106945317	rheb; GTP-binding protein Rheb
+plai:106954772	rhebl1; GTPase RhebL1
+pmei:106904726	GTP-binding protein Rheb-like isoform X1
+pmei:106906312	rhebl1; GTPase RhebL1
+pmei:106929365	rheb; GTP-binding protein Rheb
+gaf:122834720	rhebl1; ras homolog, mTORC1 binding like 1
+gaf:122840861	rheb; GTP-binding protein Rheb
+cvg:107082144	rhebl1; GTPase RhebL1
+cvg:107089433	rheb; GTP-binding protein Rheb
+ctul:119776679	rhebl1; ras homolog, mTORC1 binding like 1
+ctul:119787193	rheb; GTP-binding protein Rheb
+gmu:124856495	rhebl1; ras homolog, mTORC1 binding like 1
+gmu:124857988	rheb; GTP-binding protein Rheb isoform X1
+gmu:124870639	GTP-binding protein Rheb
+nfu:107383555	rheb; GTP-binding protein Rheb
+nfu:107385689	rhebl1; GTPase RhebL1
+kmr:108228641	GTP-binding protein Rheb-like
+kmr:108232948	GTP-binding protein Rheb
+kmr:108235728	rhebl1; ras homolog, mTORC1 binding like 1
+alim:106516909	GTP-binding protein Rheb
+alim:106534054	rheb; LOW QUALITY PROTEIN: GTP-binding protein Rheb isoform X1
+alim:106536650	GTP-binding protein Rheb-like
+nwh:119412556	rhebl1; ras homolog, mTORC1 binding like 1
+nwh:119414746	rheb; GTP-binding protein Rheb
+aoce:111566628	GTP-binding protein Rheb-like
+aoce:111576980	GTP-binding protein Rheb isoform X1
+aoce:111581436	GTP-binding protein Rheb-like
+mcep:125006978	rhebl1; ras homolog, mTORC1 binding like 1
+mcep:125010352	rheb; GTP-binding protein Rheb
+csem:103385951	GTP-binding protein Rheb
+csem:103396512	rheb; GTP-binding protein Rheb
+pov:109629335	GTP-binding protein Rheb-like
+pov:109637062	rheb; GTP-binding protein Rheb
+ssen:122767802	rhebl1; ras homolog, mTORC1 binding like 1
+ssen:122775636	rheb; GTP-binding protein Rheb
+hhip:117761290	rhebl1; ras homolog, mTORC1 binding like 1
+hhip:117778097	rheb; GTP-binding protein Rheb
+hsp:118105477	rhebl1; ras homolog, mTORC1 binding like 1
+hsp:118118332	rheb; GTP-binding protein Rheb
+lcf:108881470	GTP-binding protein Rheb
+lcf:108884223	GTP-binding protein Rheb
+lcf:108891448	GTP-binding protein Rheb
+lcf:108891902	GTP-binding protein Rheb
+sdu:111221638	GTP-binding protein Rheb-like
+sdu:111231088	GTP-binding protein Rheb
+sdu:111237415	GTP-binding protein Rheb-like isoform X1
+slal:111655861	rheb; GTP-binding protein Rheb
+slal:111667847	GTP-binding protein Rheb-like
+xgl:120799345	GTP-binding protein Rheb
+xgl:120807406	rhebl1; ras homolog, mTORC1 binding like 1 isoform X1
+hcq:109509409	GTP-binding protein Rheb-like
+hcq:109515109	GTP-binding protein Rheb-like
+hcq:109522461	GTP-binding protein Rheb-like
+hcq:109524187	rheb; GTP-binding protein Rheb isoform X1
+sscv:125985035	GTP-binding protein Rheb
+bpec:110153468	rheb; GTP-binding protein Rheb
+bpec:110168392	GTP-binding protein Rheb-like
+malb:109955468	GTP-binding protein Rheb
+malb:109964520	GTP-binding protein Rheb-like
+bspl:114844854	rheb; GTP-binding protein Rheb isoform X1
+bspl:114855599	rhebl1; ras homolog, mTORC1 binding like 1 isoform X1
+sasa:106596806	GTP-binding protein Rheb-like
+sasa:106579659	GTP-binding protein Rheb
+sasa:106583224	rhebl1; Ras homolog enriched in brain like 1
+sasa:106590380	GTP-binding protein Rheb-like
+sasa:106592571	GTP-binding protein Rheb-like
+sasa:100195178	rheb; ras homolog enriched in brain
+stru:115150267	GTP-binding protein Rheb isoform X1
+stru:115150574	GTP-binding protein Rheb-like
+stru:115157597	GTP-binding protein Rheb-like
+stru:115184904	GTP-binding protein Rheb-like
+stru:115195564	GTP-binding protein Rheb-like isoform X1
+stru:115207837	GTP-binding protein Rheb-like
+otw:112215328	GTP-binding protein Rheb isoform X1
+otw:112217539	GTP-binding protein Rheb
+otw:112254607	GTP-binding protein Rheb
+otw:112247671	GTP-binding protein Rheb isoform X1
+otw:112227773	GTP-binding protein Rheb isoform X1
+otw:121843888	GTP-binding protein Rheb-like
+otw:112241353	GTP-binding protein Rheb-like
+omy:110489739	GTP-binding protein Rheb isoform X1
+omy:110494318	GTP-binding protein Rheb
+omy:110528119	GTP-binding protein Rheb
+omy:110535269	GTP-binding protein Rheb isoform X1
+omy:118944870	GTP-binding protein Rheb-like
+omy:110517235	GTP-binding protein Rheb
+ogo:123991375	GTP-binding protein Rheb isoform X1
+ogo:124002993	GTP-binding protein Rheb-like
+ogo:124009872	GTP-binding protein Rheb-like isoform X1
+ogo:124019803	GTP-binding protein Rheb-like
+ogo:124039615	GTP-binding protein Rheb-like
+ogo:124041040	GTP-binding protein Rheb-like
+one:115104878	GTP-binding protein Rheb isoform X1
+one:115130194	GTP-binding protein Rheb-like isoform X1
+one:115139879	GTP-binding protein Rheb-like
+one:115143167	GTP-binding protein Rheb-like
+salp:111953960	GTP-binding protein Rheb isoform X1
+salp:111966742	GTP-binding protein Rheb
+salp:111970088	GTP-binding protein Rheb
+salp:111972164	GTP-binding protein Rheb
+salp:112068573	GTP-binding protein Rheb isoform X1
+snh:120020312	GTP-binding protein Rheb-like
+snh:120028100	GTP-binding protein Rheb
+snh:120050354	GTP-binding protein Rheb-like
+snh:120061304	GTP-binding protein Rheb-like
+snh:120065190	GTP-binding protein Rheb-like
+cclu:121535701	GTP-binding protein Rheb
+cclu:121549657	GTP-binding protein Rheb isoform X1
+cclu:121569183	GTP-binding protein Rheb isoform X1
+cclu:121575255	GTP-binding protein Rheb-like
+cclu:121577614	GTP-binding protein Rheb
+cclu:121581395	GTP-binding protein Rheb-like isoform X1
+cclu:123489680	GTP-binding protein Rheb-like
+cclu:121563118	GTP-binding protein Rheb-like
+els:105017211	rhebl1; GTPase RhebL1
+els:105025720	rheb; GTP-binding protein Rheb
+els:105030778	GTP-binding protein Rheb
+sfm:108918197	GTP-binding protein Rheb-like
+sfm:108928021	rheb; GTP-binding protein Rheb
+pki:111849730	rheb; GTP-binding protein Rheb
+pki:111854337	rhebl1; GTPase RhebL1
+aang:118210575	rhebl1; ras homolog, mTORC1 binding like 1
+aang:118225521	rheb; GTP-binding protein Rheb
+aang:118234412	GTP-binding protein Rheb isoform X1
+loc:102693805	rhebl1; GTPase RhebL1
+loc:102685538	rheb; GTP-binding protein Rheb isoform X2
+pspa:121308973	rhebl1; ras homolog, mTORC1 binding like 1 isoform X1
+pspa:121310026	GTP-binding protein Rheb isoform X1
+pspa:121314049	GTP-binding protein Rheb isoform X1
+arut:117401127	GTP-binding protein Rheb-like
+arut:117399454	GTP-binding protein Rheb-like
+arut:117966992	GTP-binding protein Rheb-like
+arut:117395069	GTP-binding protein Rheb isoform X1
+psex:120525161	rhebl1; ras homolog, mTORC1 binding like 1 isoform X1
+psex:120529861	rheb; GTP-binding protein Rheb
+lcm:102353752	RHEBL1; Ras homolog enriched in brain like 1
+lcm:102345677	RHEB; Ras homolog enriched in brain
+cmk:103187038	rheb; GTP-binding protein Rheb isoform X1
+cmk:103189260	GTP-binding protein Rheb isoform X1
+rtp:109921290	rheb; GTP-binding protein Rheb
+cpla:122543422	GTP-binding protein Rheb-like isoform X1
+cpla:122550129	rheb; GTP-binding protein Rheb isoform X1
+bfo:118422947	GTP-binding protein Rheb-like
+bbel:109481170	GTP-binding protein Rheb-like
+cin:100179217	GTP-binding protein Rheb
+sclv:120342184	GTP-binding protein Rheb-like
+spu:581717	GTP-binding protein Rheb
+spu:592590	GTP-binding protein Rheb
+aplc:110977369	GTP-binding protein Rheb-like
+ajc:117112873	GTP-binding protein Rheb-like
+sko:102804111	GTP-binding protein Rheb-like
+dme:Dmel_CG1081	Rheb; Ras homolog enriched in brain, isoform A
+der:6552685	GTP-binding protein Rheb homolog
+dse:6621850	GTP-binding protein Rheb homolog
+dan:6503459	GTP-binding protein Rheb homolog
+dsr:110177246	GTP-binding protein Rheb homolog
+dpo:4802424	GTP-binding protein Rheb homolog
+dpe:6591856	GTP-binding protein Rheb homolog
+dmn:108157339	GTP-binding protein Rheb homolog
+dwi:6649681	GTP-binding protein Rheb homolog
+dgr:6564413	Rheb; GTP-binding protein Rheb homolog
+dnv:108657625	GTP-binding protein Rheb homolog
+dhe:111603594	GTP-binding protein Rheb homolog
+dvi:6630766	GTP-binding protein Rheb homolog
+ccat:101452047	GTP-binding protein Rheb homolog
+bod:106616788	GTP-binding protein Rheb homolog
+rze:108366612	GTP-binding protein Rheb homolog
+rze:108368649	GTP-binding protein Rheb homolog
+rze:108368651	GTP-binding protein Rheb homolog
+rze:108382486	GTP-binding protein Rheb-like
+mde:101896882	GTP-binding protein Rheb homolog
+scac:106091130	GTP-binding protein Rheb homolog
+lcq:111678411	GTP-binding protein Rheb homolog
+lsq:119613718	GTP-binding protein Rheb homolog
+his:119659706	GTP-binding protein Rheb homolog
+acoz:120953448	GTP-binding protein Rheb homolog
+aara:120897659	GTP-binding protein Rheb homolog
+amer:121588797	GTP-binding protein Rheb homolog
+aste:118506618	GTP-binding protein Rheb homolog
+aali:118457263	GTP-binding protein Rheb homolog
+aag:5570234	GTP-binding protein Rheb homolog
+aalb:109407229	GTP-binding protein Rheb homolog
+aalb:115258113	GTP-binding protein Rheb homolog
+cpii:120414330	GTP-binding protein Rheb homolog
+cns:116343087	GTP-binding protein Rheb homolog
+bcoo:119078031	GTP-binding protein Rheb homolog
+ame:409036	GTP-binding protein Rheb homolog
+acer:108002025	GTP-binding protein Rheb homolog
+alab:122715829	GTP-binding protein Rheb homolog
+bim:100746263	GTP-binding protein Rheb homolog
+bbif:117210871	GTP-binding protein Rheb homolog
+bvk:117240937	GTP-binding protein Rheb homolog
+bvan:117154577	GTP-binding protein Rheb homolog
+bter:100644046	GTP-binding protein Rheb homolog
+bpyo:122569489	GTP-binding protein Rheb homolog
+ccal:108626672	GTP-binding protein Rheb homolog
+obb:114873567	GTP-binding protein Rheb homolog isoform X1
+mgen:117228493	GTP-binding protein Rheb homolog
+nmea:116431989	GTP-binding protein Rheb homolog
+cgig:122403586	GTP-binding protein Rheb homolog
+soc:105201599	GTP-binding protein Rheb homolog isoform X2
+mpha:105837142	GTP-binding protein Rheb homolog
+aec:105149880	GTP-binding protein Rheb homolog
+acep:105621587	GTP-binding protein Rheb homolog
+pbar:105432300	GTP-binding protein Rheb homolog
+vem:105566441	GTP-binding protein Rheb homolog
+hst:105184632	GTP-binding protein Rheb homolog isoform X2
+dqu:106745829	GTP-binding protein Rheb homolog
+cfo:105252603	GTP-binding protein Rheb homolog
+fex:115238868	GTP-binding protein Rheb homolog
+lhu:105668462	GTP-binding protein Rheb homolog
+pgc:109855242	GTP-binding protein Rheb homolog
+obo:105287707	GTP-binding protein Rheb homolog
+pcf:106793563	GTP-binding protein Rheb homolog
+pcf:106793564	GTP-binding protein Rheb homolog
+pfuc:122515156	GTP-binding protein Rheb homolog
+vps:122632427	GTP-binding protein Rheb homolog
+nvi:100113870	GTP-binding protein Rheb homolog
+csol:105360665	GTP-binding protein Rheb homolog
+tpre:106652490	GTP-binding protein Rheb homolog
+lht:122505708	GTP-binding protein Rheb homolog
+lbd:127291446	GTP-binding protein Rheb homolog
+mdl:103572528	GTP-binding protein Rheb homolog
+cglo:123262498	GTP-binding protein Rheb homolog
+fas:105262864	GTP-binding protein Rheb homolog
+dam:107037104	GTP-binding protein Rheb homolog
+agif:122856176	GTP-binding protein Rheb homolog
+cins:118068806	GTP-binding protein Rheb homolog
+ccin:107270456	GTP-binding protein Rheb homolog
+dsm:124413299	GTP-binding protein Rheb homolog isoform X1
+npt:124221998	GTP-binding protein Rheb homolog isoform X1
+nfb:124184568	GTP-binding protein Rheb homolog isoform X1
+tca:659244	GTP-binding protein Rheb
+tca:657265	GTP-binding protein Rheb homolog
+dpa:109537728	GTP-binding protein Rheb homolog
+soy:115886730	GTP-binding protein Rheb homolog
+agrg:126742892	GTP-binding protein Rheb homolog
+atd:109609443	GTP-binding protein Rheb homolog
+cset:123322100	GTP-binding protein Rheb homolog
+agb:108906759	GTP-binding protein Rheb homolog isoform X1
+ldc:111511029	GTP-binding protein Rheb homolog
+nvl:108561388	GTP-binding protein Rheb homolog
+nvl:108564205	GTP-binding protein Rheb homolog
+apln:108743790	GTP-binding protein Rheb homolog
+apln:112903971	GTP-binding protein Rheb homolog
+ppyr:116165883	GTP-binding protein Rheb homolog
+otu:111425408	GTP-binding protein Rheb homolog isoform X1
+bmor:100127024	Rheb; ras-related GTP binding protein
+bman:114247593	GTP-binding protein Rheb homolog isoform X1
+msex:115444882	GTP-binding protein Rheb homolog
+msex:119192947	GTP-binding protein Rheb homolog
+bany:112048571	GTP-binding protein Rheb homolog
+niq:126768774	GTP-binding protein Rheb homolog
+pmac:106714900	GTP-binding protein Rheb homolog
+ppot:106100104	GTP-binding protein Rheb homolog
+pxu:106125116	GTP-binding protein Rheb homolog
+prap:110995865	GTP-binding protein Rheb homolog
+pbx:123707526	GTP-binding protein Rheb homolog
+pnap:125055993	GTP-binding protein Rheb homolog
+zce:119831331	GTP-binding protein Rheb homolog
+ccrc:123692499	GTP-binding protein Rheb homolog
+haw:110380558	GTP-binding protein Rheb homolog
+hze:124630345	GTP-binding protein Rheb homolog
+tnl:113495052	GTP-binding protein Rheb homolog
+sliu:111363201	GTP-binding protein Rheb homolog
+ofu:114358925	GTP-binding protein Rheb homolog
+pxy:105383012	GTP-binding protein Rheb homolog
+cfel:113369277	GTP-binding protein Rheb homolog
+cfel:113382790	GTP-binding protein Rheb homolog
+api:100167864	GTP-binding protein Rheb-like
+api:100158962	GTP-binding protein Rheb homolog-like
+api:100165441	GTP-binding protein Rheb homolog
+api:100164470	GTP-binding protein Rheb homolog
+dnx:107164485	GTP-binding protein Rheb homolog
+dnx:107165464	GTP-binding protein Rheb homolog isoform X1
+ags:114125674	GTP-binding protein Rheb homolog
+ags:114125675	GTP-binding protein Rheb homolog
+ags:114125677	GTP-binding protein Rheb homolog
+rmd:113556609	GTP-binding protein Rheb homolog isoform X1
+rmd:113556879	GTP-binding protein Rheb homolog isoform X1
+btab:109033494	GTP-binding protein Rheb homolog
+dci:103524487	GTP-binding protein Rheb homolog
+clec:106673079	GTP-binding protein Rheb homolog
+hhal:106682155	GTP-binding protein Rheb homolog
+nlu:111048926	GTP-binding protein Rheb homolog
+nlu:111051335	GTP-binding protein Rheb homolog
+nlu:111043445	GTP-binding protein Rheb-like
+phu:Phum_PHUM002900	GTP-binding protein rheb, putative
+foc:113205296	GTP-binding protein Rheb homolog
+tpal:117646802	GTP-binding protein Rheb homolog isoform X1
+zne:110836908	GTP-binding protein Rheb homolog
+csec:111867395	GTP-binding protein Rheb homolog
+sgre:126269129	GTP-binding protein Rheb homolog
+sgre:126326553	GTP-binding protein Rheb homolog isoform X1
+fcd:110854323	GTP-binding protein Rheb-like
+fcd:110855572	GTP-binding protein Rheb-like
+dpx:DAPPUDRAFT_198166	Rheb; hypothetical protein
+dmk:116929831	GTP-binding protein Rheb
+dpz:124311840	GTP-binding protein Rheb-like
+pvm:113826420	GTP-binding protein Rheb homolog isoform X1
+pja:122247362	GTP-binding protein Rheb homolog
+pchn:125046407	GTP-binding protein Rheb homolog
+pmoo:119591122	GTP-binding protein Rheb homolog
+hame:121862383	GTP-binding protein Rheb homolog
+hame:121862386	GTP-binding protein Rheb homolog
+pcla:123767632	GTP-binding protein Rheb homolog
+ptru:123509671	GTP-binding protein Rheb homolog
+esn:127007844	GTP-binding protein Rheb homolog
+hazt:108671883	GTP-binding protein Rheb homolog
+eaf:111695260	GTP-binding protein Rheb homolog
+eaf:111696889	GTP-binding protein Rheb homolog isoform X1
+lsm:121117200	GTP-binding protein Rheb-like
+ppoi:119111992	GTP-binding protein Rheb homolog
+ppoi:119112922	GTP-binding protein Rheb homolog
+dsv:119456412	GTP-binding protein Rheb
+rsan:119393516	GTP-binding protein Rheb
+rmp:119171643	GTP-binding protein Rheb-like
+vde:111252396	GTP-binding protein Rheb-like isoform X1
+vja:111264403	GTP-binding protein Rheb-like
+tut:107367736	GTP-binding protein Rheb
+dpte:113790036	GTP-binding protein Rheb homolog
+dfr:124494174	GTP-binding protein Rheb-like
+cscu:111613161	GTP-binding protein Rheb homolog isoform X1
+ptep:107455436	GTP-binding protein Rheb homolog
+sdm:118194164	LOW QUALITY PROTEIN: GTP-binding protein Rheb homolog
+lpol:106459013	GTP-binding protein Rheb homolog
+lpol:106463931	GTP-binding protein Rheb homolog isoform X2
+cel:CELE_F54C8.5	rheb-1; GTP-binding protein Rheb homolog 1
+cbr:CBG_10088	Cbr-rheb-1; Protein CBR-RHEB-1
+bmy:BM_BM4347	Bma-rheb-1; Uncharacterized protein
+pcan:112556101	GTP-binding protein Rheb-like isoform X1
+gae:121385208	GTP-binding protein Rheb-like
+hrf:124119472	GTP-binding protein Rheb homolog 1-like
+hrf:124135840	GTP-binding protein Rheb-like
+hrj:124262658	GTP-binding protein Rheb-like
+hrj:124273998	GTP-binding protein Rheb homolog 1-like
+hrj:124282331	GTP-binding protein Rheb homolog 1-like
+crg:105325148	GTP-binding protein Rheb
+myi:110447426	GTP-binding protein Rheb homolog
+pmax:117322529	GTP-binding protein Rheb homolog
+mcaf:127728724	GTP-binding protein Rheb-like
+mmer:123561721	GTP-binding protein Rheb-like
+dpol:127859401	GTP-binding protein Rheb-like
+obi:106871992	GTP-binding protein Rheb homolog
+osn:115220880	GTP-binding protein Rheb homolog
+lak:106161031	GTP-binding protein Rheb
+nve:5515571	GTP-binding protein Rheb
+epa:110254731	GTP-binding protein Rheb
+aten:116301553	GTP-binding protein Rheb-like
+adf:107357711	GTP-binding protein Rheb-like
+amil:114958775	GTP-binding protein Rheb-like
+pdam:113672324	GTP-binding protein Rheb-like
+spis:111323573	GTP-binding protein Rheb-like
+dgt:114516730	GTP-binding protein Rheb-like
+xen:124439718	GTP-binding protein Rheb-like
+hmg:100205860	GTP-binding protein Rheb
+aqu:100631568	GTP-binding protein Rheb homolog
+ccp:CHC_T00010214001	Rheb1
+ncr:NCU01444	rheb small monomeric GTPase RhbA
+smp:SMAC_07014	putative_rheB; putative RheB-like protein
+tmn:UCRPA7_8364	putative rheb small monomeric gtpase protein
+tmn:UCRPA7_8365	putative rheb small monomeric gtpase protein
+trr:M419DRAFT_85748	rheb small monomeric GTPase RhbA
+maw:MAC_02391	rheb small monomeric GTPase RhbA
+cmt:CCM_03942	rheb small monomeric GTPase RhbA
+plj:VFPFJ_07702	rheb small monomeric gtpase
+val:VDBG_00010	rheb small monomeric GTPase RhbA
+chig:CH63R_04488	Rheb small monomeric gtpase
+ela:UCREL1_11143	putative rheb small monomeric gtpase protein
+mbe:MBM_08266	rheb small monomeric GTPase
+afm:AFUA_5G05480	Rheb small monomeric GTPase RhbA
+act:ACLA_000700	Rheb small monomeric GTPase RhbA
+nfi:NFIA_037580	Rheb small monomeric GTPase RhbA
+pbl:PAAG_08703	rheb small monomeric GTPase RhbA
+aalt:CC77DRAFT_1041160	rheb small monomeric GTPase RhbA
+spo:SPBC428.16c	rhb1; Rheb GTPase Rhb1
+cne:CNB03660	RHEB small monomeric GTPase, putative
+cgi:CGB_A2460W	RHEB small monomeric GTPase
+tasa:A1Q1_07002	RHEB small monomeric GTPase
+adl:AURDEDRAFT_168929	GTP-binding protein Rheb
+adl:AURDEDRAFT_77532	rheb small monomeric GTPase RhbA
+cci:CC1G_08748	RHEB
+cci:CC1G_00269	rheb small monomeric GTPase RhbA
+mrr:Moror_17474	rheb small monomeric gtpase
+mrr:Moror_13768	rheb small monomeric gtpase
+wse:WALSEDRAFT_61163	rheb small monomeric GTPase RhbA
+ddi:DDB_G0277041	rheb; Ras GTPase
+dpp:DICPUDRAFT_147775	rheb; Ras GTPase
+dfa:DFA_00988	rheb; Ras GTPase
+ngd:NGA_0641500	RHEB; Ras-like protein
+lmoe:BN418_3353	Rheb-like protein RHB1
+lla:L0340	rheB; ATP-dependent RNA helicase
+llk:LLKF_0462	rheB; ATP-dependent RNA helicase, DEAD/DEAH box family
+llt:CVCAS_0393	rheB; DEAD/DEAH box family ATP-dependent RNA helicase
+lls:lilo_0375	rheB; ATP-dependent RNA helicase
+llj:LG36_0409	rheB; ATP-dependent RNA helicase, DEAD/DEAH box family
+llm:llmg_0433	rheB; ATP-dependent RNA helicase
+spr:spr0670	rheB; ATP-dependent RNA helicase
+spw:SPCG_0711	rheB; ATP-dependent RNA helicase, DEAD/DEAH box family
+smj:SMULJ23_1529	rheB; putative ATP-dependent RNA helicase
+stc:str1699	rheB; ATP-dependent RNA helicase
+stl:stu1699	rheB; ATP-dependent RNA helicase
+stu:STH8232_1957	rheB; ATP-dependent RNA helicase
+ssa:SSA_1869	rheB; ATP-dependent RNA helicase, putative
+sdc:SDSE_1818	rheB; ATP-dependent RNA helicase DBP2
+sgg:SGGBAA2069_c04060	rheB; ATP-dependent RNA helicase
+smb:smi_1402	rheB; ATP-dependent RNA helicase
+stj:SALIVA_1756	rheB; putative ATP-dependent RNA helicase
+ssah:HSISS4_01595	rheB; ATP-dependent RNA helicase YqfR
+sie:SCIM_0347	rheB; ATP-dependent RNA helicase
+sie:SCIM_1153	rheB; ATP-dependent RNA helicase
+svb:NCTC12167_01631	rheB; ATP-dependent RNA helicase
+smen:SAMEA4412692_1433	rheB; ATP-dependent RNA helicase
+stoy:STYK_13530	rheB; DEAD-box ATP-dependent RNA helicase CshB
+lrh:LGG_00764	rheB; ATP-dependent RNA helicase
+lrl:LC705_00758	rheB; ATP-dependent RNA helicase

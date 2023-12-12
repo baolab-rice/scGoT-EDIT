@@ -1,0 +1,74 @@
+ENTRY       80063             CDS       T01001
+SYMBOL      ATF7IP2, MCAF2
+NAME        (RefSeq) activating transcription factor 7 interacting protein 2
+ORTHOLOGY   K25802  activating transcription factor 7-interacting protein
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03036 Chromosome and associated proteins [BR:hsa03036]
+                80063 (ATF7IP2)
+            Chromosome and associated proteins [BR:hsa03036]
+             Eukaryotic type
+              Heterochromatin formation proteins
+               Other heterochromatin formation proteins
+                80063 (ATF7IP2)
+POSITION    16:10386061..10483638
+MOTIF       Pfam: ATF7IP_BD fn3_4
+DBLINKS     NCBI-GeneID: 80063
+            NCBI-ProteinID: NP_079273
+            OMIM: 613645
+            HGNC: 20397
+            Ensembl: ENSG00000166669
+            Pharos: Q5U623(Tdark)
+            UniProt: Q5U623
+AASEQ       682
+            MASPDRSKRKILKAKKTMPLSCRKQVEMLNKSRNVEALKTAIGSNVPSGNQSFSPSVITR
+            TTEITKCSPSENGASSLDSNKNSISEKSKVFSQNCIKPVEEIVHSETKLEQVVCSYQKPS
+            RTTESPSRVFTEEAKDSLNTSENDSEHQTNVTRSLFEHEGACSLKSSCCPPSVLSGVVQM
+            PESTVTSTVGDKKTDQMVFHLETNSNSESHDKRQSDNILCSEDSGFVPVEKTPNLVNSVT
+            SNNCADDILKTDECSRTSISNCESADSTWQSSLDTNNNSHYQKKRMFSENEENVKRMKTS
+            EQINENICVSLERQTAFLEQVRHLIQQEIYSINYELFDKKLKELNQRIGKTECRNKHEGI
+            ADKLLAKIAKLQRRIKTVLLFQRNCLKPNMLSSNGASKVANSEAMILDKNLESVNSPIEK
+            SSVNYEPSNPSEKGSKKINLSSDQNKSVSESNNDDVMLISVESPNLTTPITSNPTDTRKI
+            TSGNSSNSPNAEVMAVQKKLDSIIDLTKEGLSNCNTESPVSPLESHSKAASNSKETTPLA
+            QNAVQVPESFEHLPPLPEPPAPLPELVDKTRDTLPPQKPELKVKRVFRPNGIALTWNITK
+            INPKCAPVESYHLFLCHENSNNKLIWKKIGEIKALPLPMACTLSQFLASNRYYFTVQSKD
+            IFGRYGPFCDIKSIPGFSENLT
+NTSEQ       2049
+            atggcaagtccagatagaagtaaacggaagatattaaaagccaaaaagacaatgccccta
+            agttgccggaagcaagtagagatgctgaataagtcaaggaatgttgaagcgctgaaaaca
+            gcaattgggagtaatgttccaagcggtaatcagagtttcagtcctagtgtcataactagg
+            acgactgaaataaccaaatgtagcccttctgaaaatggtgcatcctcattggactctaat
+            aaaaattcaatatcagagaaaagtaaagtattctctcagaattgcataaaaccagtagaa
+            gaaattgttcattcagaaacaaaattggaacaagttgtttgttcgtaccaaaagccaagt
+            agaacaacagaatcccccagcagagtcttcacagaagaggcaaaagattcactgaacact
+            tctgaaaacgattctgagcatcagacaaatgtaacaagatccctttttgagcatgagggg
+            gcttgtagtctaaagtccagttgctgtccacccagtgtattgagtggtgttgttcagatg
+            ccagagtctacagtaaccagtaccgtgggtgacaagaaaactgaccagatggttttccat
+            ttagaaacaaactccaattcagaatcacatgataaaaggcaaagtgacaacattttatgt
+            tcagaagactcaggttttgtgcctgttgagaaaacacctaatttggtgaattcagtcact
+            tctaacaactgtgctgatgacattttgaaaactgatgagtgtagtagaaccagtatttca
+            aattgtgaaagtgcagactcaacatggcagtcatcacttgacactaataacaacagccat
+            tatcaaaagaagaggatgttttcagaaaacgaggaaaatgttaaacgcatgaaaacttca
+            gagcaaattaatgaaaatatttgtgtaagtttggaaaggcaaacagcattcctggaacag
+            gtcagacatttgattcagcaggagatctatagcataaattatgaactatttgataagaaa
+            ctgaaagaattgaaccaacgcattgggaagacagagtgcagaaataagcatgaaggaata
+            gctgataaacttttggcaaaaatagcaaaacttcaaagacgtattaaaacagtattatta
+            tttcaaaggaattgtttgaaaccaaacatgttatccagtaatggagcctctaaggttgca
+            aattcagaggctatgattttggataagaatcttgagtcagttaatagtccaattgaaaag
+            tcttctgtgaattatgagccttctaacccttccgaaaaaggaagtaaaaaaattaatttg
+            tcatcagatcaaaataagtctgtttctgaaagtaacaatgatgatgttatgttgatttct
+            gtggaaagtcctaatttgacaactccaattacatcaaatccaacagataccagaaaaatt
+            acatcaggaaattctagcaattctcccaatgctgaagttatggctgtacagaagaaactt
+            gattctataattgatttgacaaaagaaggcctatccaactgcaatacagaaagtccagta
+            tcccccctggagtcacattcgaaagctgcttcaaactcaaaggaaacaaccccattggca
+            caaaatgcagtccaggttcctgagtcctttgagcacctgccacctctcccagaaccacca
+            gcaccactacctgaattagtagacaaaacccgagacacacttcctccccagaagcctgag
+            ctcaaagtgaaacgggttttcagacccaatggcattgccctgacttggaatataaccaaa
+            atcaatcccaagtgtgctcctgtagaaagctaccacctcttcctgtgtcatgagaactct
+            aataataagttgatttggaagaagattggagaaattaaagctttaccactccccatggcc
+            tgtactttatctcagtttttagcttccaacagatactattttactgtccaatcaaaagat
+            atttttggacgatatggaccattctgtgatataaaatctatccctgggttttctgaaaat
+            cttacgtaa
+///

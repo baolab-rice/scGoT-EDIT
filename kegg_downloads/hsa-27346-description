@@ -1,0 +1,35 @@
+ENTRY       27346             CDS       T01001
+SYMBOL      TMEM97, MAC30, sigma2R
+NAME        (RefSeq) transmembrane protein 97
+ORTHOLOGY   K26171  sigma intracellular receptor 2
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04080  Neuroactive ligand-receptor interaction
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09133 Signaling molecules and interaction
+               04080 Neuroactive ligand-receptor interaction
+                27346 (TMEM97)
+POSITION    17:28319200..28328685
+MOTIF       Pfam: EBP
+DBLINKS     NCBI-GeneID: 27346
+            NCBI-ProteinID: NP_055388
+            OMIM: 612912
+            HGNC: 28106
+            Ensembl: ENSG00000109084
+            Pharos: Q5BJF2(Tbio)
+            UniProt: Q5BJF2
+AASEQ       176
+            MGAPATRRCVEWLLGLYFLSHIPITLFMDLQAVLPRELYPVEFRNLLKWYAKEFKDPLLQ
+            EPPAWFKSFLFCELVFQLPFFPIATYAFLKGSCKWIRTPAIIYSVHTMTTLIPILSTFLF
+            EDFSKASGFKGQRPETLHERLTLVSVYAPYLLIPFILLIFMLRSPYYKYEEKRKKK
+NTSEQ       531
+            atgggggctccggcaaccaggcgctgcgtggagtggctgctgggcctctacttcctcagc
+            cacatccccatcaccctgttcatggacctgcaggcggtgctgccgcgcgagctctaccca
+            gtcgagtttagaaacctgctgaagtggtatgctaaggagttcaaagacccactgctacag
+            gagcccccagcctggtttaagtcctttctgttttgcgagcttgtgtttcagctgcctttc
+            tttcccattgcaacgtatgccttcctcaaaggaagctgcaagtggattcgaactcctgca
+            atcatctactctgttcacaccatgacaaccttaattccgatactctccacatttctgttt
+            gaggatttctccaaagccagtggtttcaagggacaaagacctgagactttgcatgaacgg
+            ttaacccttgtgtctgtctatgccccctacttactcatcccattcatacttttaattttc
+            atgttgcggagcccctactacaagtatgaagagaaaagaaaaaaaaaatga
+///

@@ -1,0 +1,51 @@
+ENTRY       7291              CDS       T01001
+SYMBOL      TWIST1, ACS3, BPES2, BPES3, CRS, CRS1, CSO, SCS, SWCOS, TWIST, bHLHa38
+NAME        (RefSeq) twist family bHLH transcription factor 1
+ORTHOLOGY   K09069  twist
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa05205  Proteoglycans in cancer
+DISEASE     H00458  Syndromic craniosynostoses
+            H01991  Saethre-Chotzen syndrome
+            H02160  Craniosynostoses
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09161 Cancer: overview
+               05205 Proteoglycans in cancer
+                7291 (TWIST1)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                7291 (TWIST1)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Basic helix-loop-helix (bHLH)
+               Tal/Twist/Atonal/Hen, Mesodermal Twist-like factors
+                7291 (TWIST1)
+POSITION    7:complement(19113047..19117636)
+MOTIF       Pfam: HLH HTH_51 CDK5RAP3 GDH_N
+DBLINKS     NCBI-GeneID: 7291
+            NCBI-ProteinID: NP_000465
+            OMIM: 601622
+            HGNC: 12428
+            Ensembl: ENSG00000122691
+            Pharos: Q15672(Tbio)
+            UniProt: Q15672
+STRUCTURE   PDB
+AASEQ       202
+            MMQDVSSSPVSPADDSLSNSEEEPDRQQPPSGKRGGRKRRSSRRSAGGGAGPGGAAGGGV
+            GGGDEPGSPAQGKRGKKSAGCGGGGGAGGGGGSSSGGGSPQSYEELQTQRVMANVRERQR
+            TQSLNEAFAALRKIIPTLPSDKLSKIQTLKLAARYIDFLYQVLQSDELDSKMASCSYVAH
+            ERLSYAFSVWRMEGAWSMSASH
+NTSEQ       609
+            atgatgcaggacgtgtccagctcgccagtctcgccggccgacgacagcctgagcaacagc
+            gaggaagagccagaccggcagcagccgccgagcggcaagcgcgggggacgcaagcggcgc
+            agcagcaggcgcagcgcgggcggcggcgcggggcccggcggagccgcgggtgggggcgtc
+            ggaggcggcgacgagccgggcagcccggcccagggcaagcgcggcaagaagtctgcgggc
+            tgtggcggcggcggcggcgcgggcggcggcggcggcagcagcagcggcggcgggagtccg
+            cagtcttacgaggagctgcagacgcagcgggtcatggccaacgtgcgggagcgccagcgc
+            acccagtcgctgaacgaggcgttcgccgcgctgcggaagatcatccccacgctgccctcg
+            gacaagctgagcaagattcagaccctcaagctggcggccaggtacatcgacttcctctac
+            caggtcctccagagcgacgagctggactccaagatggcaagctgcagctatgtggctcac
+            gagcggctcagctacgccttctcggtctggaggatggagggggcctggtccatgtccgcg
+            tcccactag
+///

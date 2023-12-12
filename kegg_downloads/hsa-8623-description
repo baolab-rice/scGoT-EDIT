@@ -1,0 +1,80 @@
+ENTRY       8623              CDS       T01001
+SYMBOL      ASMTL, ASMTLX, ASMTLY, ASTML
+NAME        (RefSeq) acetylserotonin O-methyltransferase like
+ORTHOLOGY   K25435  putative bifunctional nucleoside triphosphate pyrophosphatase / methyltransferase [EC:3.6.1.- 2.1.1.-]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00240  Pyrimidine metabolism
+            hsa01100  Metabolic pathways
+            hsa01232  Nucleotide metabolism
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09104 Nucleotide metabolism
+               00240 Pyrimidine metabolism
+                8623 (ASMTL)
+            Enzymes [BR:hsa01000]
+             2. Transferases
+              2.1  Transferring one-carbon groups
+               2.1.1  Methyltransferases
+                2.1.1.-
+                 8623 (ASMTL)
+             3. Hydrolases
+              3.6  Acting on acid anhydrides
+               3.6.1  In phosphorus-containing anhydrides
+                3.6.1.-
+                 8623 (ASMTL)
+POSITION    X:complement(1403139..1453756), Y:complement(1403139..1453756)
+MOTIF       Pfam: Maf Methyltransf_2 Dimerisation2 Methyltransf_23 Methyltransf_25 Methyltransf_11 Methyltransf_12 FeoC
+DBLINKS     NCBI-GeneID: 8623
+            NCBI-ProteinID: NP_004183
+            OMIM: 300162 400011
+            HGNC: 751
+            Ensembl: ENSG00000169093
+            Pharos: O95671(Tdark)
+            UniProt: O95671 B3KM43
+STRUCTURE   PDB
+AASEQ       621
+            MVLCPVIGKLLHKRVVLASASPRRQEILSNAGLRFEVVPSKFKEKLDKASFATPYGYAME
+            TAKQKALEVANRLYQKDLRAPDVVIGADTIVTVGGLILEKPVDKQDAYRMLSRLSGREHS
+            VFTGVAIVHCSSKDHQLDTRVSEFYEETKVKFSELSEELLWEYVHSGEPMDKAGGYGIQA
+            LGGMLVESVHGDFLNVVGFPLNHFCKQLVKLYYPPRPEDLRRSVKHDSIPAADTFEDLSD
+            VEGGGSEPTQRDAGSRDEKAEAGEAGQATAEAECHRTRETLPPFPTRLLELIEGFMLSKG
+            LLTACKLKVFDLLKDEAPQKAADIASKVDASACGMERLLDICAAMGLLEKTEQGYSNTET
+            ANVYLASDGEYSLHGFIMHNNDLTWNLFTYLEFAIREGTNQHHRALGKKAEDLFQDAYYQ
+            SPETRLRFMRAMHGMTKLTACQVATAFNLSRFSSACDVGGCTGALARELAREYPRMQVTV
+            FDLPDIIELAAHFQPPGPQAVQIHFAAGDFFRDPLPSAELYVLCRILHDWPDDKVHKLLS
+            RVAESCKPGAGLLLVETLLDEEKRVAQRALMQSLNMLVQTEGKERSLGEYQCLLELHGFH
+            QVQVVHLGGVLDAILATKVAP
+NTSEQ       1866
+            atggtgctgtgcccggtgattgggaagctgctgcacaagcgcgtggtgctggccagcgcc
+            tccccacgccgtcaggagatcctcagcaacgcgggtctcaggtttgaggtggtcccctcc
+            aagtttaaagagaagctggacaaagcctccttcgctactccgtatgggtacgccatggag
+            accgccaagcagaaggccctggaggtggccaaccggctgtaccagaaagacctgcgggcc
+            cccgacgtggtcattggagcggacacgatcgtgacagtcggggggctgattctggagaag
+            ccggtggacaagcaggacgcctacaggatgctgtcccggttgagtgggagagaacacagc
+            gtgttcacaggtgtcgcgatcgtccactgctccagcaaagaccatcagctggacaccagg
+            gtctcggaattctacgaggaaacgaaggtgaagttctcggagctgtccgaggagctgctc
+            tgggaatacgtccacagcggggagcccatggacaaagctggcggctacgggatccaggcc
+            ctgggcggcatgctggtggagtccgtacacggggactttctgaacgtggtgggattcccg
+            ctgaaccacttctgcaagcagctggtgaagctctactacccgccccgtccggaggacctg
+            cggcggagtgtcaagcacgactccatcccggccgcggacaccttcgaagacctcagtgac
+            gtggaggggggcggctcggagcccactcagagggacgcgggcagccgcgatgagaaggcc
+            gaggcgggagaggcgggacaggccacggcagaggctgagtgtcacaggactcgggagacc
+            ctgcctccgttcccgacacgcctcctggagctgattgagggctttatgctatccaagggc
+            ctgctcaccgcttgcaaactgaaggtgttcgatttgttaaaagatgaagcaccccagaag
+            gctgcggatattgccagcaaagtggacgcctctgcgtgtggaatggagaggcttctggac
+            atctgtgctgccatggggctcctggagaagacagagcaaggttacagtaacacagagaca
+            gcgaacgtctacctggcatcggatggcgaatactctctgcacggcttcatcatgcacaat
+            aatgacctcacatggaacctctttacatacctggagtttgccatccgagagggaacaaac
+            cagcaccacagggcgttggggaagaaggcggaagatctgttccaggatgcgtactaccag
+            agcccggagacgcggctgaggttcatgcgggccatgcacggcatgacgaagctgactgcg
+            tgccaggtggccacggccttcaatctgtcccgcttctcctccgcctgcgacgtgggaggc
+            tgcacgggtgcactggcccgagagctggcccgtgagtaccctcgtatgcaggtgactgtg
+            tttgacctcccagacattatcgagctggccgcccacttccaaccccccggaccgcaggca
+            gtgcagatccacttcgcagcaggtgactttttcagggaccccctccccagcgctgagctg
+            tacgtcctgtgccggatcctgcatgactggccagacgacaaagtccacaagttactcagc
+            agggtcgccgagagctgcaagccaggggccggcctgctgctggtggagacgctcctggat
+            gaggagaagagggtggcgcagcgcgccctgatgcagtcactgaacatgctggtgcagact
+            gaaggcaaggagcggagcctgggcgagtatcagtgcttgctggagctgcacggcttccac
+            caggtgcaggtggtgcacttggggggtgtcctggatgccatcttggccaccaaagtggcc
+            ccctga
+///

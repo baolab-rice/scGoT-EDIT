@@ -1,0 +1,37 @@
+ENTRY       3375              CDS       T01001
+SYMBOL      IAPP, DAP, IAP
+NAME        (RefSeq) islet amyloid polypeptide
+ORTHOLOGY   K08039  islet amyloid polypeptide
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04080  Neuroactive ligand-receptor interaction
+            hsa04950  Maturity onset diabetes of the young
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09133 Signaling molecules and interaction
+               04080 Neuroactive ligand-receptor interaction
+                3375 (IAPP)
+             09160 Human Diseases
+              09167 Endocrine and metabolic disease
+               04950 Maturity onset diabetes of the young
+                3375 (IAPP)
+POSITION    12:21354959..21379980
+MOTIF       Pfam: Calc_CGRP_IAPP
+DBLINKS     NCBI-GeneID: 3375
+            NCBI-ProteinID: NP_000406
+            OMIM: 147940
+            HGNC: 5329
+            Ensembl: ENSG00000121351
+            Pharos: P10997(Tbio)
+            CPD: C16130
+            UniProt: P10997 A0A024RAU1
+STRUCTURE   PDB
+AASEQ       89
+            MGILKLQVFLIVLSVALNHLKATPIESHQVEKRKCNTATCATQRLANFLVHSSNNFGAIL
+            SSTNVGSNTYGKRNAVEVLKREPLNYLPL
+NTSEQ       270
+            atgggcatcctgaagctgcaagtatttctcattgtgctctctgttgcattgaaccatctg
+            aaagctacacccattgaaagtcatcaggtggaaaagcggaaatgcaacactgccacatgt
+            gcaacgcagcgcctggcaaattttttagttcattccagcaacaactttggtgccattctc
+            tcatctaccaacgtgggatccaatacatatggcaagaggaatgcagtagaggttttaaag
+            agagagccactgaattacttgcccctttag
+///

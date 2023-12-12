@@ -1,0 +1,63 @@
+ENTRY       10413             CDS       T01001
+SYMBOL      YAP1, COB1, YAP, YAP-1, YAP2, YAP65, YKI
+NAME        (RefSeq) Yes1 associated transcriptional regulator
+ORTHOLOGY   K16687  transcriptional coactivator YAP1
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04390  Hippo signaling pathway
+            hsa04392  Hippo signaling pathway - multiple species
+DISEASE     H01114  Ocular coloboma
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04390 Hippo signaling pathway
+                10413 (YAP1)
+               04392 Hippo signaling pathway - multiple species
+                10413 (YAP1)
+POSITION    11:102110447..102233424
+MOTIF       Pfam: WW FAM181 MbtH
+DBLINKS     NCBI-GeneID: 10413
+            NCBI-ProteinID: NP_001123617
+            OMIM: 606608
+            HGNC: 16262
+            Ensembl: ENSG00000137693
+            Pharos: P46937(Tbio)
+            UniProt: P46937 Q86T74
+STRUCTURE   PDB
+AASEQ       504
+            MDPGQQPPPQPAPQGQGQPPSQPPQGQGPPSGPGQPAPAATQAAPQAPPAGHQIVHVRGD
+            SETDLEALFNAVMNPKTANVPQTVPMRLRKLPDSFFKPPEPKSHSRQASTDAGTAGALTP
+            QHVRAHSSPASLQLGAVSPGTLTPTGVVSGPAATPTAQHLRQSSFEIPDDVPLPAGWEMA
+            KTSSGQRYFLNHIDQTTTWQDPRKAMLSQMNVTAPTSPPVQQNMMNSASGPLPDGWEQAM
+            TQDGEIYYINHKNKTTSWLDPRLDPRFAMNQRISQSAPVKQPPPLAPQSPQGGVMGGSNS
+            NQQQQMRLQQLQMEKERLRLKQQELLRQAMRNINPSTANSPKCQELALRSQLPTLEQDGG
+            TQNPVSSPGMSQELRTMTTNSSDPFLNSGTYHSRDESTDSGLSMSSYSVPRTPDDFLNSV
+            DEMDTGDTINQSTLPSQQNRFPDYLEAIPGTNVDLGTLEGDGMNIEGEELMPSLQEALSS
+            DILNDMESVLAATKLDKESFLTWL
+NTSEQ       1515
+            atggatcccgggcagcagccgccgcctcaaccggccccccagggccaagggcagccgcct
+            tcgcagcccccgcaggggcagggcccgccgtccggacccgggcaaccggcacccgcggcg
+            acccaggcggcgccgcaggcaccccccgccgggcatcagatcgtgcacgtccgcggggac
+            tcggagaccgacctggaggcgctcttcaacgccgtcatgaaccccaagacggccaacgtg
+            ccccagaccgtgcccatgaggctccggaagctgcccgactccttcttcaagccgccggag
+            cccaaatcccactcccgacaggccagtactgatgcaggcactgcaggagccctgactcca
+            cagcatgttcgagctcattcctctccagcttctctgcagttgggagctgtttctcctggg
+            acactgacccccactggagtagtctctggcccagcagctacacccacagctcagcatctt
+            cgacagtcttcttttgagatacctgatgatgtacctctgccagcaggttgggagatggca
+            aagacatcttctggtcagagatacttcttaaatcacatcgatcagacaacaacatggcag
+            gaccccaggaaggccatgctgtcccagatgaacgtcacagcccccaccagtccaccagtg
+            cagcagaatatgatgaactcggcttcaggtcctcttcctgatggatgggaacaagccatg
+            actcaggatggagaaatttactatataaaccataagaacaagaccacctcttggctagac
+            ccaaggcttgaccctcgttttgccatgaaccagagaatcagtcagagtgctccagtgaaa
+            cagccaccacccctggctccccagagcccacagggaggcgtcatgggtggcagcaactcc
+            aaccagcagcaacagatgcgactgcagcaactgcagatggagaaggagaggctgcggctg
+            aaacagcaagaactgcttcggcaggcaatgcggaatatcaatcccagcacagcaaattct
+            ccaaaatgtcaggagttagccctgcgtagccagttaccaacactggagcaggatggtggg
+            actcaaaatccagtgtcttctcccgggatgtctcaggaattgagaacaatgacgaccaat
+            agctcagatcctttccttaacagtggcacctatcactctcgagatgagagtacagacagt
+            ggactaagcatgagcagctacagtgtccctcgaaccccagatgacttcctgaacagtgtg
+            gatgagatggatacaggtgatactatcaaccaaagcaccctgccctcacagcagaaccgt
+            ttcccagactaccttgaagccattcctgggacaaatgtggaccttggaacactggaagga
+            gatggaatgaacatagaaggagaggagctgatgccaagtctgcaggaagctttgagttct
+            gacatccttaatgacatggagtctgttttggctgccaccaagctagataaagaaagcttt
+            cttacatggttatag
+///

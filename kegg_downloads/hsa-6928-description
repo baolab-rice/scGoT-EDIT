@@ -1,0 +1,74 @@
+ENTRY       6928              CDS       T01001
+SYMBOL      HNF1B, ADTKD3, FJHN, HNF-1-beta, HNF-1B, HNF1beta, HNF2, HPC11, LF-B3, LFB3, MODY5, RCAD, T2D, TCF-2, TCF2, VHNF1
+NAME        (RefSeq) HNF1 homeobox B
+ORTHOLOGY   K08034  transcription factor 2, hepatocyte nuclear factor 1-beta
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04950  Maturity onset diabetes of the young
+DISEASE     H00409  Type 2 diabetes mellitus
+            H00410  Maturity onset diabetes of the young (MODY)
+            H00541  Autosomal dominant tubulointerstitial kidney disease
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09167 Endocrine and metabolic disease
+               04950 Maturity onset diabetes of the young
+                6928 (HNF1B)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                6928 (HNF1B)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Helix-turn-helix
+               Homeo domain POU
+                6928 (HNF1B)
+POSITION    17:complement(37686431..37745059)
+MOTIF       Pfam: HNF-1B_C HNF-1_N Homeodomain Homeobox_KN APP1_cat
+DBLINKS     NCBI-GeneID: 6928
+            NCBI-ProteinID: NP_000449
+            OMIM: 189907
+            HGNC: 11630
+            Ensembl: ENSG00000275410
+            Pharos: P35680(Tbio)
+            UniProt: P35680 Q6FHW6
+STRUCTURE   PDB
+AASEQ       557
+            MVSKLTSLQQELLSALLSSGVTKEVLVQALEELLPSPNFGVKLETLPLSPGSGAEPDTKP
+            VFHTLTNGHAKGRLSGDEGSEDGDDYDTPPILKELQALNTEEAAEQRAEVDRMLSEDPWR
+            AAKMIKGYMQQHNIPQREVVDVTGLNQSHLSQHLNKGTPMKTQKRAALYTWYVRKQREIL
+            RQFNQTVQSSGNMTDKSSQDQLLFLFPEFSQQSHGPGQSDDACSEPTNKKMRRNRFKWGP
+            ASQQILYQAYDRQKNPSKEEREALVEECNRAECLQRGVSPSKAHGLGSNLVTEVRVYNWF
+            ANRRKEEAFRQKLAMDAYSSNQTHSLNPLLSHGSPHHQPSSSPPNKLSGVRYSQQGNNEI
+            TSSSTISHHGNSAMVTSQSVLQQVSPASLDPGHNLLSPDGKMISVSGGGLPPVSTLTNIH
+            SLSHHNPQQSQNLIMTPLSGVMAIAQSLNTSQAQSVPVINSVAGSLAALQPVQFSQQLHS
+            PHQQPLMQQSPGSHMAQQPFMAAVTQLQNSHMYAHKQEPPQYSHTSRFPSAMVVTDTSSI
+            STLTNMSSSKQCPLQAW
+NTSEQ       1674
+            atggtgtccaagctcacgtcgctccagcaagaactcctgagcgccctgctgagctccggg
+            gtcaccaaggaggtgctggttcaggccttggaggagttgctgccatccccgaacttcggg
+            gtgaagctggagacgctgcccctgtcccctggcagcggggccgagcccgacaccaagccg
+            gtcttccatactctcaccaacggccacgccaagggccgcttgtccggcgacgagggctcc
+            gaggacggcgacgactatgacacacctcccatcctcaaggagctgcaggcgctcaacacc
+            gaggaggcggcggagcagcgggcggaggtggaccggatgctcagtgaggacccttggagg
+            gctgctaaaatgatcaagggttacatgcagcaacacaacatcccccagagggaggtggtc
+            gatgtcaccggcctgaaccagtcgcacctctcccagcatctcaacaagggcacccctatg
+            aagacccagaagcgtgccgctctgtacacctggtacgtcagaaagcaacgagagatcctc
+            cgacaattcaaccagacagtccagagttctggaaatatgacagacaaaagcagtcaggat
+            cagctgctgtttctctttccagagttcagtcaacagagccatgggcctgggcagtccgat
+            gatgcctgctctgagcccaccaacaagaagatgcgccgcaaccggttcaaatgggggccc
+            gcgtcccagcaaatcttgtaccaggcctacgatcggcaaaagaaccccagcaaggaagag
+            agagaggccttagtggaggaatgcaacagggcagaatgtttgcagcgaggggtgtccccc
+            tccaaagcccacggcctgggctccaacttggtcactgaggtccgtgtctacaactggttt
+            gcaaaccgcaggaaggaggaggcattccggcaaaagctggccatggacgcctatagctcc
+            aaccagactcacagcctgaaccctctgctctcccacggctccccccaccaccagcccagc
+            tcctctcctccaaacaagctgtcaggagtgcgctacagccagcagggaaacaatgagatc
+            acttcctcctcaacaatcagtcaccatggcaacagcgccatggtgaccagccagtcggtt
+            ttacagcaagtctccccagccagcctggacccaggccacaatctcctctcacctgatggt
+            aaaatgatctcagtctcaggaggaggtttgcccccagtcagcaccttgacgaatatccac
+            agcctctcccaccataatccccagcaatctcaaaacctcatcatgacacccctctctgga
+            gtcatggcaattgcacaaagcctcaacacctcccaagcacagagtgtccctgtcatcaac
+            agtgtggccggcagcctggcagccctgcagcccgtccagttctcccagcagctgcacagc
+            cctcaccagcagcccctcatgcagcagagcccaggcagccacatggcccagcagcccttc
+            atggcagctgtgactcagctgcagaactcacacatgtacgcacacaagcaggaacccccc
+            cagtattcccacacctcccggtttccatctgcaatggtggtcacagataccagcagcatc
+            agtacactcaccaacatgtcttcaagtaaacagtgtcctctacaagcctggtga
+///

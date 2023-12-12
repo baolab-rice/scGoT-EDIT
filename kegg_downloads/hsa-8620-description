@@ -1,0 +1,32 @@
+ENTRY       8620              CDS       T01001
+SYMBOL      NPFF, FMRFAL
+NAME        (RefSeq) neuropeptide FF-amide peptide precursor
+ORTHOLOGY   K05247  neuropeptide FF-amide peptide
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04080  Neuroactive ligand-receptor interaction
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09133 Signaling molecules and interaction
+               04080 Neuroactive ligand-receptor interaction
+                8620 (NPFF)
+POSITION    12:complement(53506688..53507484)
+MOTIF       Pfam: NPFF RBM1CTR
+DBLINKS     NCBI-GeneID: 8620
+            NCBI-ProteinID: NP_003708
+            OMIM: 604643
+            HGNC: 7901
+            Ensembl: ENSG00000139574
+            Pharos: O15130(Tbio)
+            CPD: C16111 C16112
+            UniProt: O15130
+AASEQ       113
+            MDSRQAAALLVLLLLIDGGCAEGPGGQQEDQLSAEEDSEPLPPQDAQTSGSLLHYLLQAM
+            ERPGRSQAFLFQPQRFGRNTQGSWRNEWLSPRAGEGLNSQFWSLAAPQRFGKK
+NTSEQ       342
+            atggattctaggcaggctgctgcactgctggtgctgctgctgttaatagacgggggctgt
+            gctgaagggccaggaggccagcaggaagaccagctctccgcggaggaagacagcgaaccc
+            ctcccaccacaggatgcccagacctctgggtcactgttgcactacctgctccaggcaatg
+            gagagacctggccggagccaagccttcctgtttcagccccagaggtttggcagaaatacc
+            cagggatcctggaggaatgaatggctgagtccccgggctggagaggggctgaattcccag
+            ttctggagcctggctgcccctcaacgctttgggaagaagtga
+///

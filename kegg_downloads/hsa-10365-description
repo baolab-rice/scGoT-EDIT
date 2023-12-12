@@ -1,0 +1,64 @@
+ENTRY       10365             CDS       T01001
+SYMBOL      KLF2, LKLF
+NAME        (RefSeq) KLF transcription factor 2
+ORTHOLOGY   K17845  krueppel-like factor 2
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04068  FoxO signaling pathway
+            hsa04371  Apelin signaling pathway
+            hsa05418  Fluid shear stress and atherosclerosis
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04371 Apelin signaling pathway
+                10365 (KLF2)
+               04068 FoxO signaling pathway
+                10365 (KLF2)
+             09160 Human Diseases
+              09166 Cardiovascular disease
+               05418 Fluid shear stress and atherosclerosis
+                10365 (KLF2)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                10365 (KLF2)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Zinc finger
+               Cys2His2 SP/KLF family and related proteins
+                10365 (KLF2)
+POSITION    19:16324826..16328685
+MOTIF       Pfam: zf-C2H2 zf-H2C2_2 zf-C2H2_4 zf-C2H2_8
+DBLINKS     NCBI-GeneID: 10365
+            NCBI-ProteinID: NP_057354
+            OMIM: 602016
+            HGNC: 6347
+            Ensembl: ENSG00000127528
+            Pharos: Q9Y5W3(Tbio)
+            UniProt: Q9Y5W3
+AASEQ       355
+            MALSEPILPSFSTFASPCRERGLQERWPRAEPESGGTDDDLNSVLDFILSMGLDGLGAEA
+            APEPPPPPPPPAFYYPEPGAPPPYSAPAGGLVSELLRPELDAPLGPALHGRFLLAPPGRL
+            VKAEPPEADGGGGYGCAPGLTRGPRGLKREGAPGPAASCMRGPGGRPPPPPDTPPLSPDG
+            PARLPAPGPRASFPPPFGGPGFGAPGPGLHYAPPAPPAFGLFDDAAAAAAALGLAPPAAR
+            GLLTPPASPLELLEAKPKRGRRSWPRKRTATHTCSYAGCGKTYTKSSHLKAHLRTHTGEK
+            PYHCNWDGCGWKFARSDELTRHYRKHTGHRPFQCHLCDRAFSRSDHLALHMKRHM
+NTSEQ       1068
+            atggcgctgagtgaacccatcctgccgtccttctccactttcgccagcccgtgccgcgag
+            cgcggcctgcaggagcgctggccgcgcgccgaacccgagtccggcggcaccgacgacgac
+            ctcaacagcgtgctggacttcatcctgtccatggggctggatggcctgggcgccgaggcc
+            gccccggagccgccgccgccgcccccgccgcctgcgttctattaccccgaacccggcgcg
+            cccccgccctacagcgcccccgcgggtggcctggtgtctgagctgctgcgacccgagctg
+            gatgcgccgctggggcccgcactgcacggccgctttctgctggcgccgcccggccgcctg
+            gtcaaggccgagccccctgaagcggacggcggcggcggctacggctgcgcccccgggctg
+            acccgtggaccgcgcggcctcaagcgcgagggcgccccgggcccggcggcttcgtgcatg
+            cgaggtcccgggggccgccccccgccgccgcccgacacaccgccgctcagccccgacggc
+            cccgcgcgcctgcccgcgcccggtccgcgcgcctccttcccgccgcctttcggtggccct
+            ggtttcggcgcgcccgggcccggcctgcattacgcgccgcctgcgcccccagccttcggt
+            ctcttcgacgacgcggccgccgccgcggcagccctgggcctggcgccccccgccgcccgc
+            ggtctcctcacgccgcctgcgtccccgctggagctgctggaggccaagccaaagcgcggc
+            cgccgctcttggccccgcaaacgcaccgccactcacacctgcagctacgcgggctgcggc
+            aagacctacaccaagagttcgcatctgaaggcgcatctgcgcacgcacacaggtgagaag
+            ccctaccactgcaactgggacggctgcggctggaagtttgcgcgctcagacgagctcacg
+            cgccactaccgaaagcacacgggccaccggccattccagtgccatctgtgcgatcgtgcc
+            ttctcgcgctccgatcacctggcgctgcacatgaaacggcacatgtag
+///

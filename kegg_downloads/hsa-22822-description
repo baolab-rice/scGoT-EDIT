@@ -1,0 +1,54 @@
+ENTRY       22822             CDS       T01001
+SYMBOL      PHLDA1, DT1P1B11, PHRIP, TDAG51
+NAME        (RefSeq) pleckstrin homology like domain family A member 1
+ORTHOLOGY   K23793  pleckstrin homology-like domain family A
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04990 Domain-containing proteins not elsewhere classified [BR:hsa04990]
+                22822 (PHLDA1)
+            Domain-containing proteins not elsewhere classified [BR:hsa04990]
+             Pleckstrin homology (PH) domain-containing proteins
+              Other PH domain-containing proteins
+               22822 (PHLDA1)
+POSITION    12:complement(76025447..76031776)
+MOTIF       Pfam: SUIM_assoc PH
+DBLINKS     NCBI-GeneID: 22822
+            NCBI-ProteinID: NP_031376
+            OMIM: 605335
+            HGNC: 8933
+            Ensembl: ENSG00000139289
+            Pharos: Q8WV24(Tbio)
+            UniProt: Q8WV24
+AASEQ       401
+            MRRAPAAERLLELGFPPRCGRQEPPFPLGVTRGWGRWPIQKRREGARPVPFSERSQEDGR
+            GPAARSSGTLWRIRTRLSLCRDPEPPPPLCLLRVSLLCALRAGGRGSRWGEDGARLLLLP
+            PARAAGNGEAEPSGGPSYAGRMLESSGCKALKEGVLEKRSDGLLQLWKKKCCILTEEGLL
+            LIPPKQLQHQQQQQQQQQQQQQQQPGQGPAEPSQPSGPAVASLEPPVKLKELHFSNMKTV
+            DCVERKGKYMYFTVVMAEGKEIDFRCPQDQGWNAEITLQMVQYKNRQAILAVKSTRQKQQ
+            HLVQQQPPSQPQPQPQLQPQPQPQPQPQPQPQSQPQPQPQPKPQPQQLHPYPHPHPHPHS
+            HPHSHPHPHPHPHPHQIPHPHPQPHSQPHGHRLLRSTSNSA
+NTSEQ       1206
+            atgaggcgtgcgccggctgccgagcgcctcttggagctgggctttcccccgcggtgcggg
+            cgccaggagccgccttttccgctgggtgtcactcgggggtggggaagatggcccattcaa
+            aagcgccgcgagggggcccggccagtgcccttcagtgagcgctcgcaagaggacggcaga
+            ggcccggcagctcggagctccgggaccttgtggcgcatcaggacgcggctgtccctctgc
+            cgggacccagagccgccgccgccgctctgcctcctgcgtgttagcctcctctgcgcgctc
+            cgggcaggcggccgtgggagccgctggggcgaggacggcgcgaggctgctgctgctgccc
+            ccggcccgcgcggctggaaacggagaggccgagccaagcggcggcccctcttatgctggg
+            aggatgctggagagtagcggctgcaaagcgctgaaggagggcgtgctggagaagcgcagc
+            gacgggttgttgcagctctggaagaaaaagtgttgcatcctcaccgaggaagggctgctg
+            cttatcccgcccaagcagctgcaacaccagcagcagcagcagcaacagcagcagcagcag
+            cagcaacaacagcccgggcaggggccggccgagccgtcccaacccagtggccccgctgtc
+            gccagcctcgagccgccggtcaagctcaaggaactgcacttctccaacatgaagaccgtg
+            gactgtgtggagcgcaagggcaagtacatgtacttcactgtggtgatggcagagggcaag
+            gagatcgactttcggtgcccgcaagaccagggctggaacgccgagatcacgctgcagatg
+            gtgcagtacaagaatcgtcaggccatcctggcggtcaaatccacgcggcagaagcagcag
+            cacctggtccagcagcagcccccctcgcagccgcagccgcagccgcagctccagccccaa
+            ccccagcctcagcctcagccgcaaccccagccccaatcacaaccccagcctcagccccaa
+            cccaagcctcagccccagcagctccacccgtatccgcatccacatccacatccacactct
+            catcctcactcgcacccacaccctcacccgcacccgcatccgcaccaaataccgcaccca
+            cacccacagccgcactcgcagccgcacgggcaccggcttctccgcagcacctccaactct
+            gcctga
+///

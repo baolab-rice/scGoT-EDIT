@@ -1,0 +1,59 @@
+ENTRY       28962             CDS       T01001
+SYMBOL      OSTM1, GIPN, GL, HSPC019, OPTB5
+NAME        (RefSeq) osteoclastogenesis associated transmembrane protein 1
+ORTHOLOGY   K23863  osteopetrosis-associated transmembrane protein 1 (chloride channel 7 beta subunit)
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00436  Osteopetrosis
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                28962 (OSTM1)
+              09183 Protein families: signaling and cellular processes
+               04040 Ion channels [BR:hsa04040]
+                28962 (OSTM1)
+            Membrane trafficking [BR:hsa04131]
+             Endosome - Lysosome transport
+              Others
+               Others
+                28962 (OSTM1)
+            Ion channels [BR:hsa04040]
+             Chloride channels
+              Chloride channel (CLC)
+               28962 (OSTM1)
+POSITION    6:complement(108041409..108074741)
+MOTIF       Pfam: OSTMP1 Crust_neurohorm CECR6_TMEM121
+DBLINKS     NCBI-GeneID: 28962
+            NCBI-ProteinID: NP_054747
+            OMIM: 607649
+            HGNC: 21652
+            Ensembl: ENSG00000081087
+            Pharos: Q86WC4(Tbio)
+            UniProt: Q86WC4
+STRUCTURE   PDB
+AASEQ       334
+            MEPGPTAAQRRCSLPPWLPLGLLLWSGLALGALPFGSSPHRVFHDLLSEQQLLEVEDLSL
+            SLLQGGGLGPLSLPPDLPDLDPECRELLLDFANSSAELTGCLVRSARPVRLCQTCYPLFQ
+            QVVSKMDNISRAAGNTSESQSCARSLLMADRMQIVVILSEFFNTTWQEANCANCLTNNSE
+            ELSNSTVYFLNLFNHTLTCFEHNLQGNAHSLLQTKNYSEVCKNCREAYKTLSSLYSEMQK
+            MNELENKAEPGTHLCIDVEDAMNITRKLWSRTFNCSVPCSDTVPVIAVSVFILFLPVVFY
+            LSSFLHSEQKKRKLILPKRLKSSTSFANIQENSN
+NTSEQ       1005
+            atggagccgggcccgacagccgcgcagcggaggtgttcgttgccgccgtggctgccgctg
+            gggctgctgctgtggtcggggctggccctgggcgcgctccccttcggcagcagtccgcac
+            agggtcttccacgacctcctgtcggagcagcagttgctggaggtggaggacttgtccctg
+            tccctcctgcagggtggagggctggggcctctgtcgctgcccccggacctgccggatctg
+            gatcctgagtgccgggagctcctgctggacttcgccaacagcagcgcagagctgacaggg
+            tgtctggtgcgcagcgcccggcccgtgcgcctctgtcagacctgctaccccctcttccaa
+            caggtcgtcagcaagatggacaacatcagccgagccgcggggaatacttcagagagtcag
+            agttgtgccagaagtctcttaatggcagatagaatgcaaatagttgtgattctctcagaa
+            ttttttaataccacatggcaggaggcaaattgtgcaaattgtttaacaaacaacagtgaa
+            gaattatcaaacagcacagtatatttccttaatctatttaatcacaccctgacctgcttt
+            gaacataaccttcaggggaatgcacatagtcttttacagacaaaaaattattcagaagta
+            tgcaaaaactgccgtgaagcatacaaaactctgagtagtctgtacagtgaaatgcaaaaa
+            atgaatgaacttgagaataaggctgaacctggaacacatttatgcattgatgtggaagat
+            gcaatgaacatcactcgaaaactatggagtcgaactttcaactgttcagtcccttgcagt
+            gacacagtgcctgtaattgctgtttctgtgttcattctctttctacctgttgtcttctac
+            cttagtagctttcttcactcagagcaaaagaaacgcaaactcattctgcccaaacgtctc
+            aagtccagtaccagttttgcaaatattcaggaaaattcaaactga
+///

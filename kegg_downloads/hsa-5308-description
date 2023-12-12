@@ -1,0 +1,58 @@
+ENTRY       5308              CDS       T01001
+SYMBOL      PITX2, ARP1, ASGD4, Brx1, IDG2, IGDS, IGDS2, IHG2, IRID2, Otlx2, PTX2, RGS, RIEG, RIEG1, RS
+NAME        (RefSeq) paired like homeodomain 2
+ORTHOLOGY   K04686  paired-like homeodomain transcription factor 2
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04350  TGF-beta signaling pathway
+DISEASE     H00620  Axenfeld-Rieger syndrome
+            H01149  Ring dermoid of cornea
+            H01159  Anterior segment dysgenesis
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04350 TGF-beta signaling pathway
+                5308 (PITX2)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                5308 (PITX2)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Helix-turn-helix
+               Homeo domain Paired-related
+                5308 (PITX2)
+POSITION    4:complement(110617423..110642123)
+MOTIF       Pfam: Homeodomain OAR XRCC4 Homeobox_KN
+DBLINKS     NCBI-GeneID: 5308
+            NCBI-ProteinID: NP_001191326
+            OMIM: 601542
+            HGNC: 9005
+            Ensembl: ENSG00000164093
+            Pharos: Q99697(Tbio)
+            UniProt: Q99697
+STRUCTURE   PDB
+AASEQ       317
+            METNCRKLVSACVQLGVQPAAVECLFSKDSEIKKVEFTDSPESRKEAASSKFFPRQHPGA
+            NEKDKSQQGKNEDVGAEDPSKKKRQRRQRTHFTSQQLQELEATFQRNRYPDMSTREEIAV
+            WTNLTEARVRVWFKNRRAKWRKRERNQQAELCKNGFGPQFNGLMQPYDDMYPGYSYNNWA
+            AKGLTSASLSTKSFPFFNSMNVNPLSSQSMFSPPNSISSMSMSSSMVPSAVTGVPGSSLN
+            SLNNLNNLSSPSLNSAVPTPACPYAPPTPPYVYRDTCNSSLASLRLKAKQHSSFGYASVQ
+            NPASNLSACQYAVDRPV
+NTSEQ       954
+            atggagaccaactgccgcaaactggtgtcggcgtgtgtgcaattaggcgtgcagccggcg
+            gccgttgaatgtctcttctccaaagactccgaaatcaaaaaggtcgagttcacggactct
+            cctgagagccgaaaagaggcagccagcagcaagttcttcccgcggcagcatcctggcgcc
+            aatgagaaagataaaagccagcaggggaagaatgaggacgtgggcgccgaggacccgtct
+            aagaagaagcggcaaaggcggcagcggactcactttaccagccagcagctccaggagctg
+            gaggccactttccagaggaaccgctacccggacatgtccacacgcgaagaaatcgctgtg
+            tggaccaaccttacggaagcccgagtccgggtttggttcaagaatcgtcgggccaaatgg
+            agaaagagggagcgcaaccagcaggccgagctatgcaagaatggcttcgggccgcagttc
+            aatgggctcatgcagccctacgacgacatgtacccaggctattcctacaacaactgggcc
+            gccaagggccttacatccgcctccctatccaccaagagcttccccttcttcaactctatg
+            aacgtcaaccccctgtcatcacagagcatgttttccccacccaactctatctcgtccatg
+            agcatgtcgtccagcatggtgccctcagcagtgacaggcgtcccgggctccagtctcaac
+            agcctgaataacttgaacaacctgagtagcccgtcgctgaattccgcggtgccgacgcct
+            gcctgtccttacgcgccgccgactcctccgtatgtttatagggacacgtgtaactcgagc
+            ctggccagcctgagactgaaagcaaagcagcactccagcttcggctacgccagcgtgcag
+            aacccggcctccaacctgagtgcttgccagtatgcagtggaccggcccgtgtga
+///

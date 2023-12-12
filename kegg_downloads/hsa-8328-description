@@ -1,0 +1,51 @@
+ENTRY       8328              CDS       T01001
+SYMBOL      GFI1B, BDPLT17, ZNF163B
+NAME        (RefSeq) growth factor independent 1B transcriptional repressor
+ORTHOLOGY   K09223  growth factor independent 1
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H01235  Bleeding disorder platelet-type
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                8328 (GFI1B)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Zinc finger
+               Cys2His2 others
+                8328 (GFI1B)
+POSITION    9:132945531..132993434
+MOTIF       Pfam: zf-H2C2_2 zf-C2H2 zf-C2H2_4 zf-C2H2_jaz zf-C2H2_6 zf-met zf-BED zf-Di19 zinc_ribbon_15 HypA DUF6487 DUF5830
+DBLINKS     NCBI-GeneID: 8328
+            NCBI-ProteinID: NP_004179
+            OMIM: 604383
+            HGNC: 4238
+            Ensembl: ENSG00000165702
+            Pharos: Q5VTD9(Tbio)
+            UniProt: Q5VTD9
+AASEQ       330
+            MPRSFLVKSKKAHTYHQPRVQEDEPLWPPALTPVPRDQAPSNSPVLSTLFPNQCLDWTNL
+            KREPELEQDQNLARMAPAPEGPIVLSRPQDGDSPLSDSPPFYKPSFSWDTLATTYGHSYR
+            QAPSTMQSAFLEHSVSLYGSPLVPSTEPALDFSLRYSPGMDAYHCVKCNKVFSTPHGLEV
+            HVRRSHSGTRPFACDICGKTFGHAVSLEQHTHVHSQERSFECRMCGKAFKRSSTLSTHLL
+            IHSDTRPYPCQFCGKRFHQKSDMKKHTYIHTGEKPHKCQVCGKAFSQSSNLITHSRKHTG
+            FKPFSCELCTKGFQRKVDLRRHRESQHNLK
+NTSEQ       993
+            atgccacgctccttcctggtgaagagcaagaaggctcacacctaccaccagccccgtgtg
+            caggaagatgaaccgctctggcctcctgcccttaccccggtgcccagagaccaggctcca
+            agcaacagccctgtccttagcactctattcccaaaccagtgcctggactggaccaacctc
+            aaacgagagccggagctggagcaggaccagaacttggccaggatggccccggcaccagag
+            ggccccattgtgctgtcccgaccccaggatggggactctccactgtccgactcaccccca
+            ttctacaagcctagcttctcctgggacaccttggccacaacctatggccacagctaccgg
+            caggccccctccaccatgcagtcagccttcctggagcactccgtcagcctgtacggcagt
+            cctcttgtgcccagcactgagcccgccttggacttcagcctccgctactccccaggcatg
+            gatgcgtaccactgtgtgaagtgcaacaaggtcttctccacccctcacgggctcgaagtg
+            catgtgcgacgctcccatagtgggacccggcccttcgcctgtgacatctgcggcaaaacc
+            ttcggccacgctgtgagcctggagcagcacacgcacgtccactcccaggagcgcagcttc
+            gagtgccgcatgtgcggcaaggccttcaagcgctcgtccacgctgtccacccacctgctc
+            atccactcagacacgcggccctacccctgccagttctgcggcaagcgtttccaccagaag
+            tccgacatgaagaagcacacctacatccacacaggtgagaagccgcacaagtgccaggtg
+            tgcggaaaggccttcagccagagctccaacctcatcacccacagccgcaagcacacaggc
+            ttcaagcccttcagctgtgagctgtgcaccaaaggcttccagcgcaaggtggacctgcgg
+            cggcaccgcgagagccagcacaatctcaagtga
+///

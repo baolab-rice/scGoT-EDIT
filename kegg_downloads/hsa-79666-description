@@ -1,0 +1,44 @@
+ENTRY       79666             CDS       T01001
+SYMBOL      PLEKHF2, EAPF, PHAFIN2, ZFYVE18
+NAME        (RefSeq) pleckstrin homology and FYVE domain containing 2
+ORTHOLOGY   K23858  pleckstrin homology domain-containing family F
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04990 Domain-containing proteins not elsewhere classified [BR:hsa04990]
+                79666 (PLEKHF2)
+            Domain-containing proteins not elsewhere classified [BR:hsa04990]
+             Pleckstrin homology (PH) domain-containing proteins
+              Other PH domain-containing proteins
+               79666 (PLEKHF2)
+POSITION    8:95133785..95156685
+MOTIF       Pfam: FYVE PH PH_19 FYVE_2 PH_13 IQ_SEC7_PH DUF1835
+DBLINKS     NCBI-GeneID: 79666
+            NCBI-ProteinID: NP_078889
+            OMIM: 615208
+            HGNC: 20757
+            Ensembl: ENSG00000175895
+            Pharos: Q9H8W4(Tbio)
+            UniProt: Q9H8W4
+AASEQ       249
+            MVDRLANSEANTRRISIVENCFGAAGQPLTIPGRVLIGEGVLTKLCRKKPKARQFFLFND
+            ILVYGNIVIQKKKYNKQHIIPLENVTIDSIKDEGDLRNGWLIKTPTKSFAVYAATATEKS
+            EWMNHINKCVTDLLSKSGKTPSNEHAAVWVPDSEATVCMRCQKAKFTPVNRRHHCRKCGF
+            VVCGPCSEKRFLLPSQSSKPVRICDFCYDLLSAGDMATCQPARSDSYSQSLKSPLNDMSD
+            DDDDDDSSD
+NTSEQ       750
+            atggtggatcgcttggcaaacagtgaagcaaatactagacgtataagtatagtggaaaac
+            tgttttggagcagctggtcaacctttaactatacctggacgagttcttattggagaagga
+            gtattgactaagttgtgcaggaaaaagcccaaagcaaggcagtttttcttgtttaatgat
+            attcttgtatatggcaatattgtcatccagaagaaaaaatataacaaacaacatattatt
+            cccctggaaaatgtcactattgattccatcaaagatgagggagacttaaggaatggatgg
+            ctaatcaagacaccaactaaatcttttgcagtttatgctgccactgctacggagaaatca
+            gaatggatgaatcatataaataaatgtgttactgatttactctccaaaagtgggaagaca
+            cccagtaatgaacatgctgctgtctgggttcctgactctgaggcaactgtatgtatgcgt
+            tgtcagaaagcaaaattcacacctgttaatcgtcgccaccattgccgcaaatgtggtttt
+            gttgtctgtgggccctgctctgaaaagagatttcttcttcccagccagtcctctaagcct
+            gtgcggatttgtgacttctgctatgacctgctttctgctggggacatggccacatgccag
+            cctgctagatcagactcttacagccagtcattgaagtctcctttaaatgatatgtctgat
+            gatgatgacgatgatgatagcagtgactaa
+///

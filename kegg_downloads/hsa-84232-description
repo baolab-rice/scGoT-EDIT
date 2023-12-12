@@ -1,0 +1,47 @@
+ENTRY       84232             CDS       T01001
+SYMBOL      MAF1
+NAME        (RefSeq) MAF1 homolog, negative regulator of RNA polymerase III
+ORTHOLOGY   K25817  repressor of RNA polymerase III transcription MAF1
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                84232 (MAF1)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase III system
+               Other transcription-related factors
+                Others
+                 84232 (MAF1)
+POSITION    8:144104461..144107611
+MOTIF       Pfam: Maf1
+DBLINKS     NCBI-GeneID: 84232
+            NCBI-ProteinID: NP_115648
+            OMIM: 610210
+            HGNC: 24966
+            Ensembl: ENSG00000179632
+            Pharos: Q9H063(Tbio)
+            UniProt: Q9H063
+STRUCTURE   PDB
+AASEQ       256
+            MKLLENSSFEAINSQLTVETGDAHIIGRIESYSCKMAGDDKHMFKQFCQEGQPHVLEALS
+            PPQTSGLSPSRLSKSQGGEEEGPLSDKCSRKTLFYLIATLNESFRPDYDFSTARSHEFSR
+            EPSLSWVVNAVNCSLFSAVREDFKDLKPQLWNAVDEEICLAECDIYSYNPDLDSDPFGED
+            GSLWSFNYFFYNKRLKRIVFFSCRSISGSTYTPSEAGNELDMELGEEEVEEESRSGGSGA
+            EETSTMEEDRVPVICI
+NTSEQ       771
+            atgaagctattggagaactcgagctttgaagccatcaactcacagctgactgtggagact
+            ggagatgcccacatcattggcaggattgagagctactcatgtaagatggcaggagacgac
+            aaacacatgttcaagcagttctgccaggagggccagccccacgtgctggaggcactttct
+            ccaccccagacttcaggactgagccccagcagactcagcaaaagccaaggcggtgaggag
+            gagggccccctcagtgacaagtgcagccgcaagaccctcttctacctgattgccacgctc
+            aatgagtccttcaggcctgactatgacttcagcacagcccgcagccatgagttcagccgg
+            gagcccagccttagctgggtggtgaatgcagtcaactgcagtctgttctcagctgtgcgg
+            gaggacttcaaggatctgaaaccacagctgtggaacgcggtggacgaggagatctgcctg
+            gctgaatgtgacatctacagctataacccagacttggactcagatcccttcggggaggat
+            ggtagcctctggtccttcaactacttcttctacaacaagcggctcaagcgaatcgtcttc
+            tttagctgccgttccatcagtggctccacctacacaccctcagaggcaggcaacgagctg
+            gacatggagctgggggaggaggaggtggaggaagaaagcagaagcgggggcagtggggcc
+            gaggagaccagcaccatggaggaggacagggtcccagtgatctgtatttga
+///

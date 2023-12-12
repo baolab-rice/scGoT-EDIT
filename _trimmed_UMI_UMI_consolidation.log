@@ -1,0 +1,1 @@
+b''b'vsearch v2.22.1_macos_aarch64, 32.0GB RAM, 10 cores\nhttps://github.com/torognes/vsearch\n\nReading file _trimmed_UMI.0 100%\n0 nt in 0 seqs\nMasking 100%\nSorting by abundance 100%\nCounting k-mers 100%\nClustering 100%\nSorting clusters 100%\nWriting clusters 100%\nClusters: 0\nSingletons: 0\n'

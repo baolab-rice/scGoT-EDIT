@@ -1,0 +1,42 @@
+ENTRY       25776             CDS       T01001
+SYMBOL      CBY1, C22orf2, CBY, Chibby1, HS508I15A, PGEA1, PIGEA-14, PIGEA14, arb1
+NAME        (RefSeq) chibby family member 1, beta catenin antagonist
+ORTHOLOGY   K23402  protein chibby 1
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04310  Wnt signaling pathway
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04310 Wnt signaling pathway
+                25776 (CBY1)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               03037 Cilium and associated proteins [BR:hsa03037]
+                25776 (CBY1)
+            Cilium and associated proteins [BR:hsa03037]
+             Primary cilia and associated proteins
+              Other primary cilia associated proteins
+               25776 (CBY1)
+POSITION    22:38656638..38673850
+MOTIF       Pfam: Chibby TSC22
+DBLINKS     NCBI-GeneID: 25776
+            NCBI-ProteinID: NP_001002880
+            OMIM: 607757
+            HGNC: 1307
+            Ensembl: ENSG00000100211
+            Pharos: Q9Y3M2(Tbio)
+            UniProt: Q9Y3M2
+STRUCTURE   PDB
+AASEQ       126
+            MPFFGNTFSPKKTPPRKSASLSNLHSLDRSTREVELGLEYGSPTMNLAGQSLKFENGQWI
+            AETGVSGGVDRREVQRLRRRNQQLEEENNLLRLKVDILLDMLSESTAESHLMEKELDELR
+            ISRKRK
+NTSEQ       381
+            atgcctttctttgggaatacgttcagtccgaagaagacacctcctcggaagtcggcatct
+            ctctccaacctgcattctttggatcgatcaacccgggaggtggagctgggcttggaatac
+            ggatccccgactatgaacctggcagggcaaagcctgaagtttgaaaatggccagtggata
+            gcagagacaggggttagtggcggtgtggaccggagggaggttcagcgccttcgcaggcgg
+            aaccagcagttggaggaagagaacaatctcttgcggctgaaagtggacatcttattagac
+            atgctttcagagtccactgctgaatcccacttaatggagaaggaactggatgaactgagg
+            atcagccggaagagaaaatga
+///

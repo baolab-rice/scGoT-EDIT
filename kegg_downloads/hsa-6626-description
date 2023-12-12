@@ -1,0 +1,55 @@
+ENTRY       6626              CDS       T01001
+SYMBOL      SNRPA, Mud1, U1-A, U1A
+NAME        (RefSeq) small nuclear ribonucleoprotein polypeptide A
+ORTHOLOGY   K11091  U1 small nuclear ribonucleoprotein A
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa03040  Spliceosome
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09121 Transcription
+               03040 Spliceosome
+                6626 (SNRPA)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03041 Spliceosome [BR:hsa03041]
+                6626 (SNRPA)
+            Spliceosome [BR:hsa03041]
+             Complex A
+              U1 snRNP components
+               U1 snRNP specific factors
+                6626 (SNRPA)
+             Complex B
+                6626 (SNRPA)
+POSITION    19:40751203..40765389
+MOTIF       Pfam: RRM_1 RRM_occluded RRM_5 DUF4523 xRRM
+DBLINKS     NCBI-GeneID: 6626
+            NCBI-ProteinID: NP_004587
+            OMIM: 182285
+            HGNC: 11151
+            Ensembl: ENSG00000077312
+            Pharos: P09012(Tbio)
+            UniProt: P09012
+STRUCTURE   PDB
+AASEQ       282
+            MAVPETRPNHTIYINNLNEKIKKDELKKSLYAIFSQFGQILDILVSRSLKMRGQAFVIFK
+            EVSSATNALRSMQGFPFYDKPMRIQYAKTDSDIIAKMKGTFVERDRKREKRKPKSQETPA
+            TKKAVQGGGATPVVGAVQGPVPGMPPMTQAPRIMHHMPGQPPYMPPPGMIPPPGLAPGQI
+            PPGAMPPQQLMPGQMPPAQPLSENPPNHILFLTNLPEETNELMLSMLFNQFPGFKEVRLV
+            PGRHDIAFVEFDNEVQAGAARDALQGFKITQNNAMKISFAKK
+NTSEQ       849
+            atggcagttcccgagacccgccctaaccacactatttatatcaacaacctcaatgagaag
+            atcaagaaggatgagctaaaaaagtccctgtacgccatcttctcccagtttggccagatc
+            ctggatatcctggtatcacggagcctgaagatgaggggccaggcctttgtcatcttcaag
+            gaggtcagcagcgccaccaacgccctgcgctccatgcagggtttccctttctatgacaaa
+            cctatgcgtatccagtatgccaagaccgactcagatatcattgccaagatgaaaggcacc
+            ttcgtggagcgggaccgcaagcgggagaagaggaagcccaagagccaggagaccccggcc
+            accaagaaggctgtgcaaggcgggggagccacccccgtggtgggggctgtccaggggcct
+            gtcccgggcatgccgccgatgactcaggcgccccgcattatgcaccacatgccgggccag
+            ccgccctacatgccgccccctggtatgatccccccgccaggccttgcacctggccagatc
+            ccaccaggggccatgcccccgcagcagcttatgccaggacagatgccccctgcccagcct
+            ctttctgagaatccaccgaatcacatcttgttcctcaccaacctgccagaggagaccaac
+            gagctcatgctgtccatgcttttcaatcagttccctggcttcaaggaggtccgtctggta
+            cccgggcggcatgacatcgccttcgtggagtttgacaatgaggtacaggcaggggcagct
+            cgcgatgccctgcagggctttaagatcacgcagaacaacgccatgaagatctcctttgcc
+            aagaagtag
+///

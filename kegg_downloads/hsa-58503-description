@@ -1,0 +1,40 @@
+ENTRY       58503             CDS       T01001
+SYMBOL      OPRPN, BPLP, PRL1, PROL1, opiorphin
+NAME        (RefSeq) opiorphin prepropeptide
+ORTHOLOGY   K25462  opiorphin prepropeptide and related proteins
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09190 Not Included in Pathway or Brite
+              09193 Unclassified: signaling and cellular processes
+               99994 Others
+                58503 (OPRPN)
+POSITION    4:70397940..70410195
+MOTIF       Pfam: PROL5-SMR
+DBLINKS     NCBI-GeneID: 58503
+            NCBI-ProteinID: NP_067048
+            OMIM: 608936
+            HGNC: 17279
+            Ensembl: ENSG00000171199
+            Pharos: Q99935(Tdark)
+            UniProt: Q99935
+AASEQ       248
+            MKLTFFLGLLALISCFTPSESQRFSRRPYLPGQLPPPPLYRPRWVPPSPPPPYDSRLNSP
+            LSLPFVPGRVPPSSFSRFSQAVILSQLFPLESIRQPRLFPGYPNLHFPLRPYYVGPIRIL
+            KPPFPPIPFFLAIYLPISNPEPQINITTADTTITTNPPTTATATTSTSTKPTMTISSSTV
+            PISSTPEPATSISAATPAASTENTTQILANRPHTVLLNATVQVTTSNQTILSSPAFKSFW
+            QKLFAIFG
+NTSEQ       747
+            atgaaattaactttcttcttgggcctgttggctcttatttcatgtttcacacccagtgag
+            agtcaaagattctccagaagaccatatctacctggccagctgccaccacctccactctac
+            aggccaagatgggttccaccaagtcccccacctccctatgactcaagacttaattcacca
+            ctttctcttccctttgtcccagggcgagttccaccatcttctttctctcgatttagccaa
+            gcagtcattctatctcaactctttccattggaatctattagacaacctcgactctttccg
+            ggttatccaaacctacatttcccactaagaccttactatgtaggacctattaggatatta
+            aaacccccatttcctcctattcctttttttcttgctatttaccttcctatctctaaccct
+            gagccccaaataaacatcaccaccgcagatacaacaatcaccacaaatccccccaccact
+            gcaacagcaaccaccagcacttccacaaaacccacaatgacgatcagctcctcaacagta
+            cctatctcttcaacaccagagcctgccacctccatatcagcagcaacccccgcagcatct
+            actgaaaatactactcaaattctcgccaaccgtcctcacacagtattgctcaatgccact
+            gtccaagttacgacttccaaccaaactatattaagcagcccagcctttaaaagtttttgg
+            caaaaactctttgccatttttggttga
+///

@@ -1,0 +1,94 @@
+ENTRY       5378              CDS       T01001
+SYMBOL      PMS1, HNPCC3, MLH2, PMSL1, hPMS1
+NAME        (RefSeq) PMS1 homolog 1, mismatch repair system component
+ORTHOLOGY   K10864  DNA mismatch repair protein PMS1
+ORGANISM    hsa  Homo sapiens (human)
+NETWORK     nt06503  Mismatch repair
+  ELEMENT   N01432  Mismatch repair
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03400 DNA repair and recombination proteins [BR:hsa03400]
+                5378 (PMS1)
+            DNA repair and recombination proteins [BR:hsa03400]
+             Eukaryotic type
+              SSBR (single strand breaks repair)
+               MMR (mismatch excision repair)
+                MutL homologs
+                 5378 (PMS1)
+POSITION    2:189784450..189877629
+MOTIF       Pfam: DNA_mis_repair HMG_box HMG_box_2 HATPase_c_3 HATPase_c
+DBLINKS     NCBI-GeneID: 5378
+            NCBI-ProteinID: NP_000525
+            OMIM: 600258
+            HGNC: 9121
+            Ensembl: ENSG00000064933
+            Pharos: P54277(Tbio)
+            UniProt: P54277
+STRUCTURE   PDB
+AASEQ       932
+            MKQLPAATVRLLSSSQIITSVVSVVKELIENSLDAGATSVDVKLENYGFDKIEVRDNGEG
+            IKAVDAPVMAMKYYTSKINSHEDLENLTTYGFRGEALGSICCIAEVLITTRTAADNFSTQ
+            YVLDGSGHILSQKPSHLGQGTTVTALRLFKNLPVRKQFYSTAKKCKDEIKKIQDLLMSFG
+            ILKPDLRIVFVHNKAVIWQKSRVSDHKMALMSVLGTAVMNNMESFQYHSEESQIYLSGFL
+            PKCDADHSFTSLSTPERSFIFINSRPVHQKDILKLIRHHYNLKCLKESTRLYPVFFLKID
+            VPTADVDVNLTPDKSQVLLQNKESVLIALENLMTTCYGPLPSTNSYENNKTDVSAADIVL
+            SKTAETDVLFNKVESSGKNYSNVDTSVIPFQNDMHNDESGKNTDDCLNHQISIGDFGYGH
+            CSSEISNIDKNTKNAFQDISMSNVSWENSQTEYSKTCFISSVKHTQSENGNKDHIDESGE
+            NEEEAGLENSSEISADEWSRGNILKNSVGENIEPVKILVPEKSLPCKVSNNNYPIPEQMN
+            LNEDSCNKKSNVIDNKSGKVTAYDLLSNRVIKKPMSASALFVQDHRPQFLIENPKTSLED
+            ATLQIEELWKTLSEEEKLKYEEKATKDLERYNSQMKRAIEQESQMSLKDGRKKIKPTSAW
+            NLAQKHKLKTSLSNQPKLDELLQSQIEKRRSQNIKMVQIPFSMKNLKINFKKQNKVDLEE
+            KDEPCLIHNLRFPDAWLMTSKTEVMLLNPYRVEEALLFKRLLENHKLPAEPLEKPIMLTE
+            SLFNGSHYLDVLYKMTADDQRYSGSTYLSDPRLTANGFKIKLIPGVSITENYLEIEGMAN
+            CLPFYGVADLKEILNAILNRNAKEVYECRPRKVISYLEGEAVRLSRQLPMYLSKEDIQDI
+            IYRMKHQFGNEIKECVHGRPFFHHLTYLPETT
+NTSEQ       2799
+            atgaaacaattgcctgcggcaacagttcgactcctttcaagttctcagatcatcacttcg
+            gtggtcagtgttgtaaaagagcttattgaaaactccttggatgctggtgccacaagcgta
+            gatgttaaactggagaactatggatttgataaaattgaggtgcgagataacggggagggt
+            atcaaggctgttgatgcacctgtaatggcaatgaagtactacacctcaaaaataaatagt
+            catgaagatcttgaaaatttgacaacttacggttttcgtggagaagccttggggtcaatt
+            tgttgtatagctgaggttttaattacaacaagaacggctgctgataattttagcacccag
+            tatgttttagatggcagtggccacatactttctcagaaaccttcacatcttggtcaaggt
+            acaactgtaactgctttaagattatttaagaatctacctgtaagaaagcagttttactca
+            actgcaaaaaaatgtaaagatgaaataaaaaagatccaagatctcctcatgagctttggt
+            atccttaaacctgacttaaggattgtctttgtacataacaaggcagttatttggcagaaa
+            agcagagtatcagatcacaagatggctctcatgtcagttctggggactgctgttatgaac
+            aatatggaatcctttcagtaccactctgaagaatctcagatttatctcagtggatttctt
+            ccaaagtgtgatgcagaccactctttcactagtctttcaacaccagaaagaagtttcatc
+            ttcataaacagtcgaccagtacatcaaaaagatatcttaaagttaatccgacatcattac
+            aatctgaaatgcctaaaggaatctactcgtttgtatcctgttttctttctgaaaatcgat
+            gttcctacagctgatgttgatgtaaatttaacaccagataaaagccaagtattattacaa
+            aataaggaatctgttttaattgctcttgaaaatctgatgacgacttgttatggaccatta
+            cctagtacaaattcttatgaaaataataaaacagatgtttccgcagctgacatcgttctt
+            agtaaaacagcagaaacagatgtgctttttaataaagtggaatcatctggaaagaattat
+            tcaaatgttgatacttcagtcattccattccaaaatgatatgcataatgatgaatctgga
+            aaaaacactgatgattgtttaaatcaccagataagtattggtgactttggttatggtcat
+            tgtagtagtgaaatttctaacattgataaaaacactaagaatgcatttcaggacatttca
+            atgagtaatgtatcatgggagaactctcagacggaatatagtaaaacttgttttataagt
+            tccgttaagcacacccagtcagaaaatggcaataaagaccatatagatgagagtggggaa
+            aatgaggaagaagcaggtcttgaaaactcttcggaaatttctgcagatgagtggagcagg
+            ggaaatatacttaaaaattcagtgggagagaatattgaacctgtgaaaattttagtgcct
+            gaaaaaagtttaccatgtaaagtaagtaataataattatccaatccctgaacaaatgaat
+            cttaatgaagattcatgtaacaaaaaatcaaatgtaatagataataaatctggaaaagtt
+            acagcttatgatttacttagcaatcgagtaatcaagaaacccatgtcagcaagtgctctt
+            tttgttcaagatcatcgtcctcagtttctcatagaaaatcctaagactagtttagaggat
+            gcaacactacaaattgaagaactgtggaagacattgagtgaagaggaaaaactgaaatat
+            gaagagaaggctactaaagacttggaacgatacaatagtcaaatgaagagagccattgaa
+            caggagtcacaaatgtcactaaaagatggcagaaaaaagataaaacccaccagcgcatgg
+            aatttggcccagaagcacaagttaaaaacctcattatctaatcaaccaaaacttgatgaa
+            ctccttcagtcccaaattgaaaaaagaaggagtcaaaatattaaaatggtacagatcccc
+            ttttctatgaaaaacttaaaaataaattttaagaaacaaaacaaagttgacttagaagag
+            aaggatgaaccttgcttgatccacaatctcaggtttcctgatgcatggctaatgacatcc
+            aaaacagaggtaatgttattaaatccatatagagtagaagaagccctgctatttaaaaga
+            cttcttgagaatcataaacttcctgcagagccactggaaaagccaattatgttaacagag
+            agtctttttaatggatctcattatttagacgttttatataaaatgacagcagatgaccaa
+            agatacagtggatcaacttacctgtctgatcctcgtcttacagcgaatggtttcaagata
+            aaattgataccaggagtttcaattactgaaaattacttggaaatagaaggaatggctaat
+            tgtctcccattctatggagtagcagatttaaaagaaattcttaatgctatattaaacaga
+            aatgcaaaggaagtttatgaatgtagacctcgcaaagtgataagttatttagagggagaa
+            gcagtgcgtctatccagacaattacccatgtacttatcaaaagaggacatccaagacatt
+            atctacagaatgaagcaccagtttggaaatgaaattaaagagtgtgttcatggtcgccca
+            ttttttcatcatttaacctatcttccagaaactacatga
+///

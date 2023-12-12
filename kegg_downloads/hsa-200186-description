@@ -1,0 +1,88 @@
+ENTRY       200186            CDS       T01001
+SYMBOL      CRTC2, TORC-2, TORC2
+NAME        (RefSeq) CREB regulated transcription coactivator 2
+ORTHOLOGY   K16333  CREB-regulated transcription coactivator 2
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04151  PI3K-Akt signaling pathway
+            hsa04152  AMPK signaling pathway
+            hsa04922  Glucagon signaling pathway
+            hsa04931  Insulin resistance
+            hsa05166  Human T-cell leukemia virus 1 infection
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04151 PI3K-Akt signaling pathway
+                200186 (CRTC2)
+               04152 AMPK signaling pathway
+                200186 (CRTC2)
+             09150 Organismal Systems
+              09152 Endocrine system
+               04922 Glucagon signaling pathway
+                200186 (CRTC2)
+             09160 Human Diseases
+              09172 Infectious disease: viral
+               05166 Human T-cell leukemia virus 1 infection
+                200186 (CRTC2)
+              09167 Endocrine and metabolic disease
+               04931 Insulin resistance
+                200186 (CRTC2)
+POSITION    1:complement(153947675..153958612)
+MOTIF       Pfam: TORC_M TORC_C TORC_N
+DBLINKS     NCBI-GeneID: 200186
+            NCBI-ProteinID: NP_859066
+            OMIM: 608972
+            HGNC: 27301
+            Ensembl: ENSG00000160741
+            Pharos: Q53ET0(Tbio)
+            UniProt: Q53ET0
+STRUCTURE   PDB
+AASEQ       693
+            MATSGANGPGSATASASNPRKFSEKIALQKQRQAEETAAFEEVMMDIGSTRLQAQKLRLA
+            YTRSSHYGGSLPNVNQIGSGLAEFQSPLHSPLDSSRSTRHHGLVERVQRDPRRMVSPLRR
+            YTRHIDSSPYSPAYLSPPPESSWRRTMAWGNFPAEKGQLFRLPSALNRTSSDSALHTSVM
+            NPSPQDTYPGPTPPSILPSRRGGILDGEMDPKVPAIEENLLDDKHLLKPWDAKKLSSSSS
+            RPRSCEVPGINIFPSPDQPANVPVLPPAMNTGGSLPDLTNLHFPPPLPTPLDPEETAYPS
+            LSGGNSTSNLTHTMTHLGISRGMGLGPGYDAPGLHSPLSHPSLQSSLSNPNLQASLSSPQ
+            PQLQGSHSHPSLPASSLARHVLPTTSLGHPSLSAPALSSSSSSSSTSSPVLGAPSYPAST
+            PGASPHHRRVPLSPLSLLAGPADARRSQQQLPKQFSPTMSPTLSSITQGVPLDTSKLSTD
+            QRLPPYPYSSPSLVLPTQPHTPKSLQQPGLPSQSCSVQSSGGQPPGRQSHYGTPYPPGPS
+            GHGQQSYHRPMSDFNLGNLEQFSMESPSASLVLDPPGFSEGPGFLGGEGPMGGPQDPHTF
+            NHQNLTHCSRHGSGPNIILTGDSSPGFSKEIAAALAGVPGFEVSAAGLELGLGLEDELRM
+            EPLGLEGLNMLSDPCALLPDPAVEESFRSDRLQ
+NTSEQ       2082
+            atggcgacgtcgggggcgaacgggcctggttcggccacggcctcggcttccaatccgcgc
+            aaatttagtgagaagattgcgctgcagaagcagcgtcaggccgaggagacggcggccttc
+            gaggaggtgatgatggacatcggctccacccggttacaggcccaaaaactgcgactggca
+            tacacaaggagctctcattatggtgggtctctgcccaatgttaaccagattggctctggc
+            ctggccgagttccagagccccctccactcacctttggattcatctcggagcactcggcac
+            catgggctggtggaacgggtgcagcgagatcctcgaagaatggtgtccccacttcgccga
+            tacacccgccacattgacagctctccctatagtcctgcctacttatctcctcccccagag
+            tctagctggcgaaggacgatggcctggggcaatttccctgcagagaaggggcagttgttt
+            cgactaccatctgcacttaacaggacaagctctgactctgcccttcatacaagtgtgatg
+            aaccccagtccccaggatacctacccaggccccacacctcccagcatcctgcccagccga
+            cgtgggggtattctggatggtgaaatggaccccaaagtacctgctattgaggagaacttg
+            ctagatgacaagcatttgctgaagccatgggatgctaagaagctatcctcatcctcttcc
+            cgacctcggtcctgtgaagtccctggaattaacatctttccatctcctgaccagcctgcc
+            aatgtgcctgtcctcccacctgccatgaacacggggggctccctacctgacctcaccaac
+            ctgcactttcccccaccactgcccacccccctggaccctgaagagacagcctaccctagc
+            ctgagtgggggcaacagtacctccaatttgacccacaccatgactcacctgggcatcagc
+            aggggcatgggcctgggcccaggctatgatgcaccaggacttcattcacctctcagccac
+            ccatccctgcagtcctccctaagcaatcccaacctccaggcttccctgagcagtcctcag
+            ccccagcttcagggctcccacagccacccctctctgcctgcctcctccttggcccgccat
+            gtactgcccaccacctccctgggccacccctcactcagtgctccggctctctcctcctcc
+            tcttcctcctcctccacttcatctcctgttttgggcgccccctcttaccctgcttctacc
+            cctggggcctccccccaccaccgccgtgtgcccctcagccccctgagtttgctcgcgggc
+            ccagccgacgccagaaggtcccaacagcagctgcccaaacagttttcgccaacaatgtca
+            cccaccttgtcttccatcactcagggcgtccccctggataccagtaaactgtccactgac
+            cagcggttacccccatacccatacagctccccaagtctggttctgcctacccagccccac
+            accccaaagtctctacagcagccagggctgccctctcagtcttgttcagtgcagtcctca
+            ggtgggcagcccccaggcaggcagtctcattatgggacaccgtacccacctgggcccagt
+            gggcatgggcaacagtcttaccaccggccaatgagtgacttcaacctggggaatctggag
+            cagttcagcatggagagcccatcagccagcctggtgctggatccccctggcttttctgaa
+            gggcctggatttttagggggtgaggggccaatgggtggcccccaggatccccacaccttc
+            aaccaccagaacttgacccactgttcccgccatggctcagggcctaacatcatcctcaca
+            ggggactcctctccaggtttctctaaggagattgcagcagccctggccggagtgcctggc
+            tttgaggtgtcagcagctggattggagctagggcttgggctagaagatgagctgcgcatg
+            gagccactgggcctggaagggctaaacatgctgagtgacccctgtgccctgctgcctgat
+            cctgctgtggaggagtcattccgcagtgaccggctccaatga
+///

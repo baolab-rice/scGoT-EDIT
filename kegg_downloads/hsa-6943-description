@@ -1,0 +1,28 @@
+ENTRY       6943              CDS       T01001
+SYMBOL      TCF21, POD1, bHLHa23
+NAME        (RefSeq) transcription factor 21
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    6:133889113..133895537
+MOTIF       Pfam: HLH
+DBLINKS     NCBI-GeneID: 6943
+            NCBI-ProteinID: NP_003197
+            OMIM: 603306
+            HGNC: 11632
+            Ensembl: ENSG00000118526
+            Pharos: O43680(Tbio)
+            UniProt: O43680
+AASEQ       179
+            MSTGSLSDVEDLQEVEMLECDGLKMDSNKEFVTSNESTEESSNCENGSPQKGRGGLGKRR
+            KAPTKKSPLSGVSQEGKQVQRNAANARERARMRVLSKAFSRLKTTLPWVPPDTKLSKLDT
+            LRLASSYIAHLRQILANDKYENGYIHPVNLTWPFMVAGKPESDLKEVVTASRLCGTTAS
+NTSEQ       540
+            atgtccaccggctccctcagcgatgtggaggaccttcaagaggtggagatgttggaatgt
+            gacgggttgaaaatggattcgaacaaggaatttgtgacttccaacgagagcaccgaggag
+            agctccaactgcgagaatgggtctccccagaagggccgcggcggcctgggcaagaggagg
+            aaggcgcccaccaagaagagccccctgagcggggtcagccaggaggggaagcaggtccag
+            cgcaacgccgccaacgcgcgagagcgggcccgcatgcgagtgctgagcaaggccttctcc
+            agactcaagaccaccctgccctgggtgccccccgacaccaagctctccaagctggacacg
+            ctcaggctggcgtccagctacatcgcccacttgaggcagatcctggctaacgacaaatac
+            gagaacgggtacattcacccggtcaacctgacgtggccctttatggtggccgggaaaccc
+            gagagtgacctgaaagaagtggtgaccgcgagccgcttatgtggaaccaccgcgtcctga
+///

@@ -1,0 +1,55 @@
+ENTRY       5031              CDS       T01001
+SYMBOL      P2RY6, P2Y6
+NAME        (RefSeq) pyrimidinergic receptor P2Y6
+ORTHOLOGY   K04272  P2Y purinoceptor 6
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04080  Neuroactive ligand-receptor interaction
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09133 Signaling molecules and interaction
+               04080 Neuroactive ligand-receptor interaction
+                5031 (P2RY6)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04030 G protein-coupled receptors [BR:hsa04030]
+                5031 (P2RY6)
+            G protein-coupled receptors [BR:hsa04030]
+             Rhodopsin family
+              Base and nucleoside
+               Purine / pyrimidine
+                5031 (P2RY6)
+POSITION    11:73264506..73298625
+MOTIF       Pfam: 7tm_1 7TM_GPCR_Srv
+DBLINKS     NCBI-GeneID: 5031
+            NCBI-ProteinID: NP_001264133
+            OMIM: 602451
+            HGNC: 8543
+            Ensembl: ENSG00000171631
+            Pharos: Q15077(Tchem)
+            UniProt: Q15077 A0A024R5I9
+AASEQ       328
+            MEWDNGTGQALGLPPTTCVYRENFKQLLLPPVYSAVLAAGLPLNICVITQICTSRRALTR
+            TAVYTLNLALADLLYACSLPLLIYNYAQGDHWPFGDFACRLVRFLFYANLHGSILFLTCI
+            SFQRYLGICHPLAPWHKRGGRRAAWLVCVAVWLAVTTQCLPTAIFAATGIQRNRTVCYDL
+            SPPALATHYMPYGMALTVIGFLLPFAALLACYCLLACRLCRQDGPAEPVAQERRGKAARM
+            AVVVAAAFAISFLPFHITKTAYLAVRSTPGVPCTVLEAFAAAYKGTRPFASANSVLDPIL
+            FYFTQKKFRRRPHELLQKLTAKWQRQGR
+NTSEQ       987
+            atggaatgggacaatggcacaggccaggctctgggcttgccacccaccacctgtgtctac
+            cgcgagaacttcaagcaactgctgctgccacctgtgtattcggcggtgctggcggctggc
+            ctgccgctgaacatctgtgtcattacccagatctgcacgtcccgccgggccctgacccgc
+            acggccgtgtacaccctaaaccttgctctggctgacctgctatatgcctgctccctgccc
+            ctgctcatctacaactatgcccaaggtgatcactggccctttggcgacttcgcctgccgc
+            ctggtccgcttcctcttctatgccaacctgcacggcagcatcctcttcctcacctgcatc
+            agcttccagcgctacctgggcatctgccacccgctggccccctggcacaaacgtgggggc
+            cgccgggctgcctggctagtgtgtgtagccgtgtggctggccgtgacaacccagtgcctg
+            cccacagccatcttcgctgccacaggcatccagcgtaaccgcactgtctgctatgacctc
+            agcccgcctgccctggccacccactatatgccctatggcatggctctcactgtcatcggc
+            ttcctgctgccctttgctgccctgctggcctgctactgtctcctggcctgccgcctgtgc
+            cgccaggatggcccggcagagcctgtggcccaggagcggcgtggcaaggcggcccgcatg
+            gccgtggtggtggctgctgcctttgccatcagcttcctgccttttcacatcaccaagaca
+            gcctacctggcagtgcgctcgacgccgggcgtcccctgcactgtattggaggcctttgca
+            gcggcctacaaaggcacgcggccgtttgccagtgccaacagcgtgctggaccccatcctc
+            ttctacttcacccagaagaagttccgccggcgaccacatgagctcctacagaaactcaca
+            gccaaatggcagaggcagggtcgctga
+///

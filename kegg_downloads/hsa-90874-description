@@ -1,0 +1,53 @@
+ENTRY       90874             CDS       T01001
+SYMBOL      ZNF697
+NAME        (RefSeq) zinc finger protein 697
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    1:complement(119619377..119648266)
+MOTIF       Pfam: zf-C2H2 zf-H2C2_2 zf-C2H2_4 Zn-ribbon_8 zf_UBZ Yippee-Mis18 zinc_ribbon_15 zf-C2H2_6 DUF3268 DUF2039 HVO_2753_ZBP zf-LYAR Zn_ribbon_SprT DUF2321 DUF2256 C1_4
+DBLINKS     NCBI-GeneID: 90874
+            NCBI-ProteinID: NP_001073939
+            HGNC: 32034
+            Ensembl: ENSG00000143067
+            Pharos: Q5TEC3(Tdark)
+            UniProt: Q5TEC3
+AASEQ       545
+            MKQEDNQGVCAHQDSEDKGMGSDFEDSEDREGDPEEREMGSNPHDTNKREGHPEPEMGSN
+            PQDSRHREAVPDICTEGQLSEEEGVSVRGEEDDQSGVADMAMFPGLSESDSISRSLREDD
+            DESAGENRLEEEEEQPAPPVLPWRRHLSLGSRHRGDKPAHRRFHRLHHPMAVDLGELDSL
+            VASIMDAPTICPDCGESFSPGAAFLQHQRIHRLAEAAAAASLEPFGLAGECDAMVGMMGV
+            GVAGGFGAGPPLARPPREKPFRCGECGKGFSRNTYLTNHLRLHTGERPNLCADCGKSFSW
+            RADLLKHRRLHTGEKPYPCPECGEAFSLSSHLLSHRRAHAAASGAGAAALRPFACGECGK
+            GFVRRSHLANHQRIHTGEKPHGCGECGKRFSWRSDLVKHQRVHTGEKPYMCSECGETFSV
+            SSHLFTHKRTHSGERPYVCRECGKGFGRNSHLVNHLRVHTGEKPFRCGQCEKRFSDFSTL
+            TQHQRTHTGEKPYTCIECGKSFIQSSHLIRHRRIHTGNKPHKCAGCGKGFRYKTHLAQHQ
+            KLHLC
+NTSEQ       1638
+            atgaaacaagaagataatcagggtgtctgtgcacaccaggactcagaagacaaagggatg
+            ggttctgattttgaggactctgaggacagggaaggggacccagaagaaagagaaatgggc
+            tctaatccacatgacacaaacaagagagaaggccatccggagccggagatgggctccaac
+            ccacaggactcaaggcacagggaagcagtgcccgacatctgcacagaggggcagctgagt
+            gaggaagaaggcgtttctgtccgtggggaagaggatgaccaatccggtgtagctgacatg
+            gcgatgttcccaggactgtctgagtctgacagcatatcccggagcctccgggaggacgac
+            gacgagagtgctggggagaaccggctggaggaggaagaggagcagccggcccctcccgta
+            cttccctggaggcgacatctctccctggggagtcggcaccgaggtgacaagcccgcccac
+            cgccgcttccaccggctccaccaccccatggccgtggacctcggggagctggatagcctg
+            gtggccagcatcatggacgcgcccaccatctgccccgactgcggggagagcttcagtcct
+            ggcgccgccttcctgcagcaccagcgcattcaccgcctggctgaggccgctgccgccgcc
+            agcctggagcccttcggcctggcgggcgagtgcgacgcgatggtgggcatgatgggggtg
+            ggtgtggcggggggcttcggggccgggcccccgctggcccggcccccgcgcgaaaagccc
+            ttccgctgcggggagtgcggcaagggcttcagccgcaacacctacctgaccaaccacctg
+            cgcctgcacacgggcgagcggcccaacctgtgcgccgactgcggcaagagcttcagctgg
+            cgcgccgacctgctcaagcaccggcgcctgcacacgggcgagaagccctacccgtgcccc
+            gagtgcggcgaggccttcagcctcagctcgcatctgttgagccaccggcgcgcgcacgcg
+            gcggccagcggcgcgggggcggcggcgctgcggcccttcgcctgcggggagtgcggcaag
+            ggcttcgtgcgccgttcgcacctggccaaccaccagcgcatccacacgggcgagaagccg
+            cacggctgtggcgagtgcggcaagcgcttcagctggcgctcggacttggtgaagcaccag
+            cgcgtgcacacgggcgagaagccctacatgtgctccgagtgcggcgagaccttcagcgtc
+            agctcgcacctcttcacgcacaagcgcacgcactcgggtgagcggccctacgtgtgccgc
+            gagtgcgggaagggcttcgggcgtaactcgcacctggtgaaccacctgcgcgtgcacacc
+            ggcgagaagcccttccgctgtggccagtgcgagaagcgcttcagcgacttctccacgctc
+            acgcagcaccagcgcacgcacacgggcgagaagccctacacgtgcatcgagtgcggcaag
+            agctttatccagagctcccacctgatccgccaccgccgcatccacacgggcaacaagccg
+            cacaagtgtgcgggctgcggcaaaggcttccgctataaaacgcacctcgcgcagcaccag
+            aagctgcacctgtgttag
+///

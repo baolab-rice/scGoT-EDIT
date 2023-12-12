@@ -1,0 +1,34 @@
+ENTRY       256223            CDS       T01001
+SYMBOL      CDRT15L2
+NAME        (RefSeq) CMT1A duplicated region transcript 15 like 2
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    17:20579724..20580911
+DBLINKS     NCBI-GeneID: 256223
+            NCBI-ProteinID: NP_001177719
+            HGNC: 34075
+            Ensembl: ENSG00000214819
+            Pharos: A8MXV6(Tdark)
+            UniProt: A8MXV6
+AASEQ       281
+            MFSCCFPTSRGCCFRNGGSESLFRQCRRRLIPHPRRLWPFVRRRTQVPQDSPGQALAGQA
+            TPEIPSGLPLHIVLVQEEIREPMEAQTHAPGPYADIAALAAPAVEPKPAWEEPPPERALE
+            VEGAPAKDQPSQELPEIMAPTVATGLNAGAENVAGERSGREGVTSTAPASRSHAAPSPGH
+            GGKHGGGDQGIQTGLLYLAGERLLSFAGTTALLLQGLFIVLILVGYISVKVMLKSIKTRL
+            GRRVPAAPPALRRNLLLQAWKCVCNWASRLFAPNVLPRTGS
+NTSEQ       846
+            atgttctcctgttgcttccccacttcgagaggttgctgcttcaggaatggagggagtgag
+            agccttttccgacaatgccgaagaaggctcatccctcaccccagacgcctgtggcccttt
+            gtaagaaggcgcacccaggtaccacaggacagcccggggcaggccctagctggccaggcc
+            acaccagagatcccatcggggctgcctctgcacattgtccttgtccaggaggagattcgg
+            gagcccatggaggcacagacacatgctcctggtccgtacgcagacatagcagcacttgcg
+            gcaccggctgtcgagccaaagccagcatgggaagagccccctccagagagagcgctggag
+            gtggagggagctccagccaaggaccagcccagccaggagctgcctgaaatcatggcacct
+            actgtagccactggccttaatgctggagctgaaaacgtggctggagagagaagtgggagg
+            gagggggtgacaagcacagccccagccagcagatcccatgctgcccctagtcctgggcat
+            ggtggcaaacatggaggcggagaccagggcattcagactggactcctgtacctcgctgga
+            gagaggcttctctcattcgccggaaccacagccctgctgctgcagggcctgtttattgtg
+            ctaattctggtggggtatatctctgtgaaggtgatgctcaagagcattaaaacaaggctg
+            ggaagaagagttccagcagctcctcctgctctcagacgcaatcttctcctccaggcatgg
+            aagtgtgtctgcaactgggcatccaggctgtttgcccctaatgtgctgccccgaacgggc
+            tcttaa
+///

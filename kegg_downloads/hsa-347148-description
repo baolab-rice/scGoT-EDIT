@@ -1,0 +1,33 @@
+ENTRY       347148            CDS       T01001
+SYMBOL      QRFP, 26RFa, P518
+NAME        (RefSeq) pyroglutamylated RFamide peptide
+ORTHOLOGY   K25693  orexigenic neuropeptide QRFP
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04080  Neuroactive ligand-receptor interaction
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09133 Signaling molecules and interaction
+               04080 Neuroactive ligand-receptor interaction
+                347148 (QRFP)
+POSITION    9:complement(130892707..130896812)
+MOTIF       Pfam: RFamide_26RFa
+DBLINKS     NCBI-GeneID: 347148
+            NCBI-ProteinID: NP_937823
+            OMIM: 609795
+            HGNC: 29982
+            Ensembl: ENSG00000188710
+            Pharos: P83859(Tbio)
+            UniProt: P83859
+AASEQ       136
+            MVRPYPLIYFLFLPLGACFPLLDRREPTDAMGGLGAGERWADLAMGPRPHSVWGSSRWLR
+            ASQPQALLVIARGLQTSGREHAGCRFRFGRQDEGSEATGFLPAAGEKTSGPLGNLAEELN
+            GYSRKKGGFSFRFGRR
+NTSEQ       411
+            atggtaaggccttaccccctgatctacttcctcttcctgccgctgggcgcctgcttccct
+            ctactggacagaagagagcccacagacgccatgggtggcctcggagctggagaacgctgg
+            gccgacctggccatggggccccgaccccactccgtgtggggttcctctcggtggctgaga
+            gcttcacagccacaggccctgcttgtcatagccagggggctgcagacatcgggcagagag
+            catgctggctgcagattccgcttcgggaggcaggacgaaggcagtgaggccaccggcttc
+            ctccctgctgcgggggagaagaccagcggcccgttagggaacctggctgaggagctcaat
+            ggctacagcaggaagaaaggcggcttcagcttccgcttcggtcggcggtga
+///

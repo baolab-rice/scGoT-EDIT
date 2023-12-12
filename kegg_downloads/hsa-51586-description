@@ -1,0 +1,83 @@
+ENTRY       51586             CDS       T01001
+SYMBOL      MED15, ARC105, CAG7A, CTG7A, PCQAP, TIG-1, TIG1, TNRC7
+NAME        (RefSeq) mediator complex subunit 15
+ORTHOLOGY   K15157  mediator of RNA polymerase II transcription subunit 15
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                51586 (MED15)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Mediator complex
+                Tail
+                 51586 (MED15)
+POSITION    22:20507610..20587619
+MOTIF       Pfam: Med15
+DBLINKS     NCBI-GeneID: 51586
+            NCBI-ProteinID: NP_001003891
+            OMIM: 607372
+            HGNC: 14248
+            Ensembl: ENSG00000099917
+            Pharos: Q96RN5(Tbio)
+            UniProt: Q96RN5 Q6PKB8
+STRUCTURE   PDB
+AASEQ       788
+            MDVSGQETDWRSTAFRQKLVSQIEDAMRKAGVAHSKSSKDMESHVFLKAKTRDEYLSLVA
+            RLIIHFRDIHNKKSQASVSDPMNALQSLTGGPAAGAAGIGMPPRGPGQSLGGMGSLGAMG
+            QPMSLSGQPPPGTSGMAPHSMAVVSTATPQTQLQLQQVALQQQQQQQQFQQQQQAALQQQ
+            QQQQQQQQFQAQQSAMQQQFQAVVQQQQQLQQQQQQQQHLIKLHHQNQQQIQQQQQQLQR
+            IAQLQLQQQQQQQQQQQQQQQQALQAQPPIQQPPMQQPQPPPSQALPQQLQQMHHTQHHQ
+            PPPQPQQPPVAQNQPSQLPPQSQTQPLVSQAQALPGQMLYTQPPLKFVRAPMVVQQPPVQ
+            PQVQQQQTAVQTAQAAQMVAPGVQMITEALAQGGMHIRARFPPTTAVSAIPSSSIPLGRQ
+            PMAQVSQSSLPMLSSPSPGQQVQTPQSMPPPPQPSPQPGQPSSQPNSNVSSGPAPSPSSF
+            LPSPSPQPSQSPVTARTPQNFSVPSPGPLNTPVNPSSVMSPAGSSQAEEQQYLDKLKQLS
+            KYIEPLRRMINKIDKNEDRKKDLSKMKSLLDILTDPSKRCPLKTLQKCEIALEKLKNDMA
+            VPTPPPPPVPPTKQQYLCQPLLDAVLANIRSPVFNHSLYRTFVPAMTAIHGPPITAPVVC
+            TRKRRLEDDERQSIPSVLQGEVARLDPKFLVNLDPSHCSNNGTVHLICKLDDKDLPSVPP
+            LELSVPADYPAQSPLWIDRQWQYDANPFLQSVHRCMTSRLLQLPDKHSVTALLNTWAQSV
+            HQACLSAA
+NTSEQ       2367
+            atggacgtttccgggcaagagaccgactggcggagcaccgccttccggcagaagctggtc
+            agtcaaatcgaggatgccatgaggaaagctggtgtggcacacagtaaatccagcaaggat
+            atggagagccatgttttcctgaaggccaagacccgggacgaatacctttctctcgtggcc
+            aggctcattatccattttcgagacattcataacaagaaatctcaagcttccgtcagtgat
+            cctatgaatgcactccagagcctgactggcggacctgctgcgggagccgctggaattggc
+            atgcctcctcggggcccgggacagtctctgggcgggatgggtagccttggtgccatggga
+            cagccaatgtctctctcagggcagccgcctcctgggacctcggggatggcccctcacagc
+            atggctgtcgtgtctacggcaactccacagacccagctgcagctccagcaggtggcgctg
+            cagcagcagcagcaacagcagcagttccagcagcagcagcaggcggcgctacagcagcag
+            cagcagcagcagcaacagcagcagttccaggctcagcagagtgccatgcagcagcagttc
+            caagcagtagtgcagcagcagcagcagctccagcagcagcagcagcagcagcagcatcta
+            attaaattgcatcatcaaaatcagcaacagatacagcagcagcaacagcagctgcagcga
+            atagcacagctgcagctccaacaacagcaacagcagcagcagcagcagcagcagcagcag
+            cagcaggctttgcaggcccagccaccaattcagcagccaccgatgcagcagccacagcct
+            ccgccctcccaggctctgccccagcagctgcagcagatgcatcacacacagcaccaccag
+            ccgccaccacagccccagcagcctccagttgctcagaaccaaccatcacaactcccgcca
+            cagtcgcagacccagcctttggtgtcacaggcgcaagctctccctggacaaatgttgtat
+            acccaaccaccactgaaatttgtccgagctccgatggtggtgcagcagcccccagtgcag
+            ccccaggtgcagcagcagcagacagcagtacagacagctcaggctgcccagatggtggct
+            cccggagtccagatgatcacggaagccttggcccaaggtgggatgcacataagagcccgg
+            ttcccgcctaccaccgctgtgtccgccatcccgtcaagctccatccctttgggcagacag
+            cccatggcacaggtcagccagagcagcctccccatgctgtcctcgccgtcaccgggccag
+            caggtgcagaccccgcagtcgatgccccctcccccccagccgtccccgcagcccggccag
+            cccagctcacagcccaactccaacgtcagctctggccctgccccatctcccagtagcttc
+            ctgcccagcccctcaccgcagccctcccagagcccagtgacggcgcggaccccacagaac
+            ttcagtgtcccctcacctggacctttaaacacacctgtgaaccccagctctgtcatgagc
+            ccagctggctccagccaggctgaggagcagcagtacctggacaagctgaagcagctgtcg
+            aagtacatcgagcccctgcgccgcatgatcaacaagatcgacaagaacgaagacagaaaa
+            aaggacctgagtaagatgaagagccttctggacattctgacagacccctcgaagcggtgt
+            cccctgaagaccttgcaaaagtgtgagatcgccctggagaaactcaagaatgacatggcg
+            gtgcccactcccccaccgcccccggtgccaccgaccaaacagcagtacctatgccagccg
+            ctcctggatgccgtcctggccaacatccgctcacctgtcttcaaccattccctgtaccgc
+            acattcgttccagccatgaccgccattcacggcccacccatcacggccccagtggtgtgc
+            acccggaagcgcaggcttgaggatgatgagcggcagagcatccccagtgtgctccagggt
+            gaggtggccaggctggaccccaagttcctggtaaacctggacccttctcactgcagcaac
+            aatggcactgtccacctgatctgcaagctggatgacaaggacctcccaagtgtgccacca
+            ctggagctcagtgtgcccgctgactatcctgcccaaagcccgctgtggatagaccggcag
+            tggcagtacgacgccaaccccttcctccagtcggtgcaccgctgcatgacctccaggctg
+            ctgcagctcccggacaagcactcggtcaccgccttgctcaacacctgggcccagagcgtc
+            caccaggcctgcctctcagccgcctag
+///

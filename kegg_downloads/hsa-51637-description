@@ -1,0 +1,53 @@
+ENTRY       51637             CDS       T01001
+SYMBOL      RTRAF, C14orf166, CGI-99, CGI99, CLE, CLE7, LCRP369, RLLM1, hCLE, hCLE1
+NAME        (RefSeq) RNA transcription, translation and transport factor
+ORTHOLOGY   K15433  RLL motif containing protein 1
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03016 Transfer RNA biogenesis [BR:hsa03016]
+                51637 (RTRAF)
+               03036 Chromosome and associated proteins [BR:hsa03036]
+                51637 (RTRAF)
+            Transfer RNA biogenesis [BR:hsa03016]
+             Eukaryotic type
+              tRNA spricing factors
+               tRNA splicing ligase complex
+                51637 (RTRAF)
+            Chromosome and associated proteins [BR:hsa03036]
+             Eukaryotic type
+              Centrosome formation proteins
+               Spindle formation proteins
+                51637 (RTRAF)
+POSITION    14:51989546..52010694
+MOTIF       Pfam: RLL Cactin_mid
+DBLINKS     NCBI-GeneID: 51637
+            NCBI-ProteinID: NP_057123
+            OMIM: 610858
+            HGNC: 23169
+            Ensembl: ENSG00000087302
+            Pharos: Q9Y224(Tbio)
+            UniProt: Q9Y224 Q549M8
+STRUCTURE   PDB
+AASEQ       244
+            MFRRKLTALDYHNPAGFNCKDETEFRNFIVWLEDQKIRHYKIEDRGNLRNIHSSDWPKFF
+            EKYLRDVNCPFKIQDRQEAIDWLLGLAVRLEYGDNAEKYKDLVPDNSKTADNATKNAEPL
+            INLDVNNPDFKAGVMALANLLQIQRHDDYLVMLKAIRILVQERLTQDAVAKANQTKEGLP
+            VALDKHILGFDTGDAVLNEAAQILRLLHIEELRELQTKINEAIVAVQAIIADPKTDHRLG
+            KVGR
+NTSEQ       735
+            atgttccgacgcaagttgacggctctcgactaccacaaccccgccggcttcaactgcaaa
+            gatgaaacagaatttagaaacttcatcgtttggcttgaagaccagaaaatcaggcactac
+            aagattgaagacagagggaatttaagaaacatccacagcagcgactggcccaagttcttt
+            gaaaagtatctcagagatgttaactgtcctttcaagattcaagatcgacaagaagctatt
+            gactggcttcttggtttagctgttagacttgaatatggagataatgctgaaaaatacaag
+            gatttagtacctgataattcaaaaactgctgacaatgcaactaaaaatgcagaaccattg
+            atcaatttggatgtaaataatcctgattttaaggctggtgtgatggctttggctaacctg
+            cttcagattcagcgtcatgatgattacctggtaatgcttaaggcaattcggattttggtt
+            caggagcgcctgacacaggatgcagttgctaaggcaaatcaaacaaaagagggcttacct
+            gttgctttagacaaacatattcttggttttgacacaggagatgcagttcttaatgaagct
+            gctcaaattctgcgattgctgcacatagaggagctcagagagctacagacaaaaatcaac
+            gaagccatagtagctgttcaggcaattattgctgatccaaagacagaccacagactggga
+            aaagttggaagatga
+///

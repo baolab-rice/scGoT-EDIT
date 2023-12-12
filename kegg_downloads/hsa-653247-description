@@ -1,0 +1,50 @@
+ENTRY       653247            CDS       T01001
+SYMBOL      PRB2, IB-9, PRPPRB1, Ps, cP7
+NAME        (RefSeq) proline rich protein BstNI subfamily 2
+ORTHOLOGY   K13911  basic salivary proline-rich protein 1/2
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04970  Salivary secretion
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09150 Organismal Systems
+              09154 Digestive system
+               04970 Salivary secretion
+                653247 (PRB2)
+POSITION    12:complement(11391540..11395567)
+MOTIF       Pfam: Pro-rich
+DBLINKS     NCBI-GeneID: 653247
+            NCBI-ProteinID: NP_006239
+            OMIM: 168810
+            HGNC: 9338
+            Ensembl: ENSG00000121335
+            UniProt: P02812
+AASEQ       416
+            MLLILLSVALLALSSAQNLNEDVSQEESPSLIAGNPQGAPPQGGNKPQGPPSPPGKPQGP
+            PPQGGNQPQGPPPPPGKPQGPPPQGGNKPQGPPPPGKPQGPPPQGDKSRSPRSPPGKPQG
+            PPPQGGNQPQGPPPPPGKPQGPPPQGGNKPQGPPPPGKPQGPPPQGDNKSRSSRSPPGKP
+            QGPPPQGGNQPQGPPPPPGKPQGPPPQGGNKPQGPPPPGKPQGPPPQGDNKSQSARSPPG
+            KPQGPPPQGGNQPQGPPPPPGKPQGPPPQGGNKPQGPPPPGKPQGPPPQGGSKSRSSRSP
+            PGKPQGPPPQGGNQPQGPPPPPGKPQGPPPQGGNKPQGPPPPGKPQGPPPQGGSKSRSAR
+            SPPGKPQGPPQQEGNNPQGPPPPAGGNPQQPQAPPAGQPQGPPRPPQGGRPSRPPQ
+NTSEQ       1251
+            atgctgttgattctgctgtcagtggccttgctggccctgagctcagctcagaacttaaat
+            gaagatgtcagccaggaagaatctccctccctaatagcaggaaatccacaaggagcaccc
+            ccacaaggaggcaacaaacctcaaggtcccccatctcctccaggaaagccacaaggacca
+            cccccacaaggaggcaaccagcctcaaggtcccccacctcctccaggaaagccacaagga
+            ccacccccacaaggaggcaacaaacctcaaggtcccccacctccaggaaagccacaagga
+            ccacccccacaaggagacaagtcccgaagtccccgatctcctccaggaaagccacaagga
+            ccacccccacaaggaggcaaccagcctcaaggtcctccacctcctccaggaaagccacaa
+            ggaccacccccacaaggaggcaacaaacctcaaggtcccccacctccaggaaagccacaa
+            ggaccacccccacaaggagacaacaagtcccgaagttctcgatctcctccaggaaagcca
+            caaggaccacccccacaaggaggcaaccagccccaaggtcccccacctcctccaggaaag
+            ccacaaggaccacccccacaaggaggcaacaaacctcaaggtcccccacctccaggaaag
+            ccacaaggaccacccccacaaggagacaacaagtcccaaagtgcccgatctcctccagga
+            aagccacaaggaccacccccacaaggaggcaaccagccccaaggtcccccacctcctcca
+            ggaaagccacaaggaccacccccacaaggaggcaacaaacctcaaggtcccccacctcca
+            ggaaagccacaaggaccacccccacaaggaggcagcaagtcccgaagttctcgatctcct
+            ccaggaaagccacaaggaccacccccacaaggaggcaaccagcctcaaggtcccccacct
+            cctccaggaaagccacaaggaccacccccacaaggaggcaacaaacctcaaggtccccca
+            cctccaggaaagccacaaggaccacccccacaaggaggcagcaagtcccgaagtgcccga
+            tctcctccaggaaagccacaaggaccaccccaacaagaaggcaacaatcctcaaggtccc
+            ccacctccagcaggaggcaatccccagcagcctcaggcacctcctgctggacagccccag
+            ggaccaccacgccctcctcaagggggcagaccttccagacctccccagtga
+///

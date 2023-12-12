@@ -1,0 +1,80 @@
+ENTRY       84620             CDS       T01001
+SYMBOL      ST6GAL2, SIAT2, ST6GalII
+NAME        (RefSeq) ST6 beta-galactoside alpha-2,6-sialyltransferase 2
+ORTHOLOGY   K00779  beta-galactoside alpha-2,6-sialyltransferase (sialyltransferase 2) [EC:2.4.3.1]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00510  N-Glycan biosynthesis
+            hsa00514  Other types of O-glycan biosynthesis
+            hsa01100  Metabolic pathways
+MODULE      hsa_M00075  N-glycan biosynthesis, complex type
+NETWORK     nt06015  N-Glycan biosynthesis
+  ELEMENT   N00820  N-Glycan biosynthesis
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09107 Glycan biosynthesis and metabolism
+               00510 N-Glycan biosynthesis
+                84620 (ST6GAL2)
+               00514 Other types of O-glycan biosynthesis
+                84620 (ST6GAL2)
+             09180 Brite Hierarchies
+              09181 Protein families: metabolism
+               01003 Glycosyltransferases [BR:hsa01003]
+                84620 (ST6GAL2)
+            Enzymes [BR:hsa01000]
+             2. Transferases
+              2.4  Glycosyltransferases
+               2.4.3  Sialyltransferases
+                2.4.3.1  beta-galactoside alpha-(2,6)-sialyltransferase
+                 84620 (ST6GAL2)
+            Glycosyltransferases [BR:hsa01003]
+             Terminal extension
+              Sialyltransferase
+               84620 (ST6GAL2)
+POSITION    2:complement(106801600..106887277)
+MOTIF       Pfam: Glyco_transf_29
+DBLINKS     NCBI-GeneID: 84620
+            NCBI-ProteinID: NP_001135823
+            OMIM: 608472
+            HGNC: 10861
+            Ensembl: ENSG00000144057
+            Pharos: Q96JF0(Tbio)
+            UniProt: Q96JF0
+AASEQ       529
+            MKPHLKQWRQRMLFGIFAWGLLFLLIFIYFTDSNPAEPVPSSLSFLETRRLLPVQGKQRA
+            IMGAAHEPSPPGGLDARQALPRAHPAGSFHAGPGDLQKWAQSQDGFEHKEFFSSQVGRKS
+            QSAFYPEDDDYFFAAGQPGWHSHTQGTLGFPSPGEPGPREGAFPAAQVQRRRVKKRHRRQ
+            RRSHVLEEGDDGDRLYSSMSRAFLYRLWKGNVSSKMLNPRLQKAMKDYLTANKHGVRFRG
+            KREAGLSRAQLLCQLRSRARVRTLDGTEAPFSALGWRRLVPAVPLSQLHPRGLRSCAVVM
+            SAGAILNSSLGEEIDSHDAVLRFNSAPTRGYEKDVGNKTTIRIINSQILTNPSHHFIDSS
+            LYKDVILVAWDPAPYSANLNLWYKKPDYNLFTPYIQHRQRNPNQPFYILHPKFIWQLWDI
+            IQENTKEKIQPNPPSSGFIGILIMMSMCREVHVYEYIPSVRQTELCHYHELYYDAACTLG
+            AYHPLLYEKLLVQRLNMGTQGDLHRKGKVVLPGFQAVHCPAPSPVIPHS
+NTSEQ       1590
+            atgaaaccacacttgaagcaatggagacaacgaatgcttttcggaatattcgcttggggg
+            ctcctctttttgctgattttcatctacttcaccgacagcaaccccgctgagcctgtaccc
+            agctccctctccttcctggagaccaggaggctcctgccggtgcaggggaagcagcgggcc
+            atcatgggcgccgcacatgagccctccccgcctgggggcctggacgcacgccaggcgctg
+            ccccgcgcccacccagccggttcctttcatgcggggcctggagacctgcagaaatgggcc
+            cagtcccaagatgggtttgaacataaagagtttttttcatcccaggtggggagaaaatct
+            caaagtgctttctacccggaggatgacgactacttttttgctgctggtcagccagggtgg
+            cacagccacactcaggggacattgggattcccttcccccggggagccaggcccacgggag
+            ggggcttttccggctgcacaggtccagaggaggcgggtgaagaagaggcaccggaggcag
+            agaaggagccacgtgttggaggagggcgacgacggcgacaggctgtactcctccatgtcc
+            agggccttcctgtaccggctctggaaggggaacgtctcttccaaaatgctgaacccgcgc
+            ctgcagaaggcgatgaaggattacctgaccgccaacaagcacggggtgcgcttccgcggg
+            aagcgggaggccgggctgagcagggcacagctgctgtgccagctgcggagccgcgcgcgc
+            gtgcggacgctggacggcaccgaggcgcccttttctgcgctgggctggcggcgcctggtg
+            cccgccgtgcccctgagccagctgcacccccgcggcctgcgcagctgcgctgtcgtcatg
+            tctgcaggcgcaatcctcaactcttccttgggcgaggaaatagattctcatgatgcggtt
+            ttgagatttaactctgctcctacacgtggttatgagaaagatgttgggaataaaaccacc
+            atacgcatcattaattcgcagattctgaccaaccccagccatcacttcattgacagttca
+            ctgtataaagacgtcattttggtggcctgggaccctgccccatattccgcaaatcttaac
+            ctgtggtacaaaaaaccggattacaacctgttcactccatatattcagcatcgtcagaga
+            aacccaaatcagccattttacattcttcatcctaaatttatatggcagctctgggatatt
+            atccaggagaacactaaagagaagattcaaccaaacccaccatcttctggtttcattgga
+            atcctcataatgatgtccatgtgcagagaggtgcacgtgtatgaatatatcccatccgtg
+            cggcagacggagctgtgccactaccacgagctgtactacgacgcagcctgcaccctcggg
+            gcgtaccacccactactctatgagaagctcctggtgcagcgcctgaacatgggcacgcag
+            ggggatttgcatcgcaagggcaaggtggttcttcccggcttccaggcggtgcactgccct
+            gcaccaagtccagtcattccacactcttaa
+///

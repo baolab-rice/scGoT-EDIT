@@ -1,0 +1,41 @@
+ENTRY       55997             CDS       T01001
+SYMBOL      CFC1, CFC1B, CRYPTIC, DTGA2, HTX2
+NAME        (RefSeq) cripto, FRL-1, cryptic family 1
+ORTHOLOGY   K25454  cryptic protein
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00550  Complete transposition of the great arteries
+            H00632  Heterotaxy
+            H00918  Double-outlet right ventricle
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09190 Not Included in Pathway or Brite
+              09193 Unclassified: signaling and cellular processes
+               99995 Signaling proteins
+                55997 (CFC1)
+POSITION    2:complement(130592165..130599575)
+MOTIF       Pfam: CFC EGF_2 hEGF EGF
+DBLINKS     NCBI-GeneID: 55997
+            NCBI-ProteinID: NP_115934
+            OMIM: 605194
+            HGNC: 18292
+            Ensembl: ENSG00000136698
+            Pharos: P0CG37(Tbio)
+            UniProt: P0CG37
+AASEQ       223
+            MTWRHHVRLLFTVSLALQIINLGNSYQREKHNGGREEVTKVATQKHRQSPLNWTSSHFGE
+            VTGSAEGWGPEEPLPYSRAFGEGASARPRCCRNGGTCVLGSFCVCPAHFTGRYCEHDQRR
+            SECGALEHGAWTLRACHLCRCIFGALHCLPLQTPDRCDPKDFLASHAHGPSAGGAPSLLL
+            LLPCALLHRLLRPDAPAHPRSLVPSVLQRERRPCGRPGLGHRL
+NTSEQ       672
+            atgacctggaggcaccatgtcaggcttctgtttacggtcagtttggcattacagatcatc
+            aatttgggaaacagctatcaaagagagaaacataacggcggtagagaggaagtcaccaag
+            gttgccactcagaagcaccgacagtcaccgctcaactggacctccagtcatttcggagag
+            gtgactgggagcgccgagggctgggggccggaggagccgctcccctactcccgggctttc
+            ggagagggtgcgtccgcgcggccgcgctgctgcaggaacggcggtacctgcgtgctgggc
+            agcttctgcgtgtgcccggcccacttcaccggccgctactgcgagcatgaccagaggcgc
+            agtgaatgcggcgccctggagcacggagcctggaccctccgcgcctgccacctctgcagg
+            tgcatcttcggggccctgcactgcctccccctccagacgcctgaccgctgtgacccgaaa
+            gacttcctggcctcccacgctcacgggccgagcgccgggggcgcgcccagcctgctactc
+            ttgctgccctgcgcactcctgcaccgcctcctgcgcccggatgcgcccgcgcaccctcgg
+            tccctggtcccttccgtcctccagcgggagcggcgcccctgcggaaggccgggacttggg
+            catcgcctttaa
+///

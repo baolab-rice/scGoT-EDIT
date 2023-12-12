@@ -1,0 +1,105 @@
+ENTRY       2934              CDS       T01001
+SYMBOL      GSN, ADF, AGEL
+NAME        (RefSeq) gelsolin
+ORTHOLOGY   K05768  gelsolin
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04666  Fc gamma R-mediated phagocytosis
+            hsa04810  Regulation of actin cytoskeleton
+            hsa05203  Viral carcinogenesis
+DISEASE     H02322  Amyloidosis, Finnish type
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09140 Cellular Processes
+              09142 Cell motility
+               04810 Regulation of actin cytoskeleton
+                2934 (GSN)
+             09150 Organismal Systems
+              09151 Immune system
+               04666 Fc gamma R-mediated phagocytosis
+                2934 (GSN)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05203 Viral carcinogenesis
+                2934 (GSN)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04812 Cytoskeleton proteins [BR:hsa04812]
+                2934 (GSN)
+               04147 Exosome [BR:hsa04147]
+                2934 (GSN)
+            Cytoskeleton proteins [BR:hsa04812]
+             Eukaryotic cytoskeleton proteins
+              Actin filaments / Microfilaments
+               Actin-binding proteins
+                Gelsolin / villin
+                 2934 (GSN)
+            Exosome [BR:hsa04147]
+             Exosomal proteins
+              Exosomal proteins of haemopoietic cells  (B-cell, T-cell, DC-cell, reticulocyte, and mast cell)
+               2934 (GSN)
+POSITION    9:121201483..121332842
+MOTIF       Pfam: Gelsolin
+DBLINKS     NCBI-GeneID: 2934
+            NCBI-ProteinID: NP_000168
+            OMIM: 137350
+            HGNC: 4620
+            Ensembl: ENSG00000148180
+            Pharos: P06396(Tbio)
+            UniProt: P06396 A0A384MEF1
+STRUCTURE   PDB
+AASEQ       782
+            MAPHRPAPALLCALSLALCALSLPVRAATASRGASQAGAPQGRVPEARPNSMVVEHPEFL
+            KAGKEPGLQIWRVEKFDLVPVPTNLYGDFFTGDAYVILKTVQLRNGNLQYDLHYWLGNEC
+            SQDESGAAAIFTVQLDDYLNGRAVQHREVQGFESATFLGYFKSGLKYKKGGVASGFKHVV
+            PNEVVVQRLFQVKGRRVVRATEVPVSWESFNNGDCFILDLGNNIHQWCGSNSNRYERLKA
+            TQVSKGIRDNERSGRARVHVSEEGTEPEAMLQVLGPKPALPAGTEDTAKEDAANRKLAKL
+            YKVSNGAGTMSVSLVADENPFAQGALKSEDCFILDHGKDGKIFVWKGKQANTEERKAALK
+            TASDFITKMDYPKQTQVSVLPEGGETPLFKQFFKNWRDPDQTDGLGLSYLSSHIANVERV
+            PFDAATLHTSTAMAAQHGMDDDGTGQKQIWRIEGSNKVPVDPATYGQFYGGDSYIILYNY
+            RHGGRQGQIIYNWQGAQSTQDEVAASAILTAQLDEELGGTPVQSRVVQGKEPAHLMSLFG
+            GKPMIIYKGGTSREGGQTAPASTRLFQVRANSAGATRAVEVLPKAGALNSNDAFVLKTPS
+            AAYLWVGTGASEAEKTGAQELLRVLRAQPVQVAEGSEPDGFWEALGGKAAYRTSPRLKDK
+            KMDAHPPRLFACSNKIGRFVIEEVPGELMQEDLATDDVMLLDTWDQVFVWVGKDSQEEEK
+            TEALTSAKRYIETDPANRDRRTPITVVKQGFEPPSFVGWFLGWDDDYWSVDPLDRAMAEL
+            AA
+NTSEQ       2349
+            atggctccgcaccgccccgcgcccgcgctgctttgcgcgctgtccctggcgctgtgcgcg
+            ctgtcgctgcccgtccgcgcggccactgcgtcgcggggggcgtcccaggcgggggcgccc
+            caggggcgggtgcccgaggcgcggcccaacagcatggtggtggaacaccccgagttcctc
+            aaggcagggaaggagcctggcctgcagatctggcgtgtggagaagttcgatctggtgccc
+            gtgcccaccaacctttatggagacttcttcacgggcgacgcctacgtcatcctgaagaca
+            gtgcagctgaggaacggaaatctgcagtatgacctccactactggctgggcaatgagtgc
+            agccaggatgagagcggggcggccgccatctttaccgtgcagctggatgactacctgaac
+            ggccgggccgtgcagcaccgtgaggtccagggcttcgagtcggccaccttcctaggctac
+            ttcaagtctggcctgaagtacaagaaaggaggtgtggcatcaggattcaagcacgtggta
+            cccaacgaggtggtggtgcagagactcttccaggtcaaagggcggcgtgtggtccgtgcc
+            accgaggtacctgtgtcctgggagagcttcaacaatggcgactgcttcatcctggacctg
+            ggcaacaacatccaccagtggtgtggttccaacagcaatcggtatgaaagactgaaggcc
+            acacaggtgtccaagggcatccgggacaacgagcggagtggccgggcccgagtgcacgtg
+            tctgaggagggcactgagcccgaggcgatgctccaggtgctgggccccaagccggctctg
+            cctgcaggtaccgaggacaccgccaaggaggatgcggccaaccgcaagctggccaagctc
+            tacaaggtctccaatggtgcagggaccatgtccgtctccctcgtggctgatgagaacccc
+            ttcgcccagggggccctgaagtcagaggactgcttcatcctggaccacggcaaagatggg
+            aaaatctttgtctggaaaggcaagcaggcaaacacggaggagaggaaggctgccctcaaa
+            acagcctctgacttcatcaccaagatggactaccccaagcagactcaggtctcggtcctt
+            cctgagggcggtgagaccccactgttcaagcagttcttcaagaactggcgggacccagac
+            cagacagatggcctgggcttgtcctacctttccagccatatcgccaacgtggagcgggtg
+            cccttcgacgccgccaccctgcacacctccactgccatggccgcccagcacggcatggat
+            gacgatggcacaggccagaaacagatctggagaatcgaaggttccaacaaggtgcccgtg
+            gaccctgccacatatggacagttctatggaggcgacagctacatcattctgtacaactac
+            cgccatggtggccgccaggggcagataatctataactggcagggtgcccagtctacccag
+            gatgaggtcgctgcatctgccatcctgactgctcagctggatgaggagctgggaggtacc
+            cctgtccagagccgtgtggtccaaggcaaggagcccgcccacctcatgagcctgtttggt
+            gggaagcccatgatcatctacaagggcggcacctcccgcgagggcgggcagacagcccct
+            gccagcacccgcctcttccaggtccgcgccaacagcgctggagccacccgggctgttgag
+            gtattgcctaaggctggtgcactgaactccaacgatgcctttgttctgaaaaccccctca
+            gccgcctacctgtgggtgggtacaggagccagcgaggcagagaagacgggggcccaggag
+            ctgctcagggtgctgcgggcccaacctgtgcaggtggcagaaggcagcgagccagatggc
+            ttctgggaggccctgggcgggaaggctgcctaccgcacatccccacggctgaaggacaag
+            aagatggatgcccatcctcctcgcctctttgcctgctccaacaagattggacgttttgtg
+            atcgaagaggttcctggtgagctcatgcaggaagacctggcaacggatgacgtcatgctt
+            ctggacacctgggaccaggtctttgtctgggttggaaaggattctcaagaagaagaaaag
+            acagaagccttgacttctgctaagcggtacatcgagacggacccagccaatcgggatcgg
+            cggacgcccatcaccgtggtgaagcaaggctttgagcctccctcctttgtgggctggttc
+            cttggctgggatgatgattactggtctgtggaccccttggacagggccatggctgagctg
+            gctgcctga
+///

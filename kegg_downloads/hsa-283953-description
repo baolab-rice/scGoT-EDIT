@@ -1,0 +1,32 @@
+ENTRY       283953            CDS       T01001
+SYMBOL      TMEM114
+NAME        (RefSeq) transmembrane protein 114
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    16:complement(8526552..8590511)
+MOTIF       Pfam: Claudin_2 PMP22_Claudin
+DBLINKS     NCBI-GeneID: 283953
+            NCBI-ProteinID: NP_001139808
+            OMIM: 611579
+            HGNC: 33227
+            Ensembl: ENSG00000232258
+            Pharos: B3SHH9(Tdark)
+            UniProt: B3SHH9
+AASEQ       223
+            MRVHLGGLAGAAALTGALSFVLLAAAIGTDFWYIIDTERLERTGPGAQDLLGSINRSQPE
+            PLSSHSGLWRTCRVQSPCTPLMNPFRLENVTVSESSRQLLTMHGTFVILLPLSLILMVFG
+            GMTGFLSFLLQAYLLLLLTGILFLFGAMVTLAGISVYIAYSAAAFREALCLLEEKALLDQ
+            VDISFGWSLALGWISFIAELLTGAAFLAAARELSLRRRQDQAI
+NTSEQ       672
+            atgcgggtgcacctgggcgggctggccggcgcggctgcgctgaccggggcgctcagcttt
+            gtgctcctggcggccgccatcggcacggacttctggtatatcattgacaccgagcggctg
+            gagaggactggcccgggggcgcaggacctgctggggtccatcaatcgcagccagcccgag
+            cctctgagctcccactccggcctctggcggacctgccgggtgcagagcccgtgcacaccg
+            ctgatgaaccccttcaggctggagaacgtgacagtcagcgaatcgagccggcaacttctc
+            accatgcatgggacatttgtgattctgctgccgctcagcctgatcctgatggtttttggg
+            gggatgacggggtttctgagcttcctcctccaagcctacctcctcctcctgctcactgga
+            attctcttcctctttggagccatggtgaccctcgctgggatcagcgtctacatagcgtat
+            tcagccgccgccttccgggaggcgctgtgtctcttggaggagaaggccctcctggaccag
+            gtggacatcagcttcggctggtccctggccctgggctggatcagcttcatcgccgagctg
+            ctcaccggggcagccttcctggcagcagcccgcgagctcagcctgagacggaggcaggac
+            caggccatatga
+///

@@ -1,0 +1,69 @@
+ENTRY       8050              CDS       T01001
+SYMBOL      PDHX, DLDBP, E3BP, OPDX, PDHXD, PDX1, proX
+NAME        (RefSeq) pyruvate dehydrogenase complex component X
+ORTHOLOGY   K13997  dihydrolipoamide dehydrogenase-binding protein of pyruvate dehydrogenase complex
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa01100  Metabolic pathways
+MODULE      hsa_M00307  Pyruvate oxidation, pyruvate => acetyl-CoA
+DISEASE     H00072  Pyruvate dehydrogenase complex deficiency
+            H02003  Pyruvate dehydrogenase E3-binding protein deficiency
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09101 Carbohydrate metabolism
+               00010 Glycolysis / Gluconeogenesis
+                8050 (PDHX)
+               00020 Citrate cycle (TCA cycle)
+                8050 (PDHX)
+               00620 Pyruvate metabolism
+                8050 (PDHX)
+              09112 Not included in regular maps
+               09113 Global maps only
+                8050 (PDHX)
+POSITION    11:34915920..34996128
+MOTIF       Pfam: 2-oxoacid_dh Biotin_lipoyl E3_binding Biotin_lipoyl_2
+DBLINKS     NCBI-GeneID: 8050
+            NCBI-ProteinID: NP_003468
+            OMIM: 608769
+            HGNC: 21350
+            Ensembl: ENSG00000110435
+            Pharos: O00330(Tbio)
+            UniProt: O00330
+STRUCTURE   PDB
+AASEQ       501
+            MAASWRLGCDPRLLRYLVGFPGRRSVGLVKGALGWSVSRGANWRWFHSTQWLRGDPIKIL
+            MPSLSPTMEEGNIVKWLKKEGEAVSAGDALCEIETDKAVVTLDASDDGILAKIVVEEGSK
+            NIRLGSLIGLIVEEGEDWKHVEIPKDVGPPPPVSKPSEPRPSPEPQISIPVKKEHIPGTL
+            RFRLSPAARNILEKHSLDASQGTATGPRGIFTKEDALKLVQLKQTGKITESRPTPAPTAT
+            PTAPSPLQATAGPSYPRPVIPPVSTPGQPNAVGTFTEIPASNIRRVIAKRLTESKSTVPH
+            AYATADCDLGAVLKVRQDLVKDDIKVSVNDFIIKAAAVTLKQMPDVNVSWDGEGPKQLPF
+            IDISVAVATDKGLLTPIIKDAAAKGIQEIADSVKALSKKARDGKLLPEEYQGGSFSISNL
+            GMFGIDEFTAVINPPQACILAVGRFRPVLKLTEDEEGNAKLQQRQLITVTMSSDSRVVDD
+            ELATRFLKSFKANLENPIRLA
+NTSEQ       1506
+            atggcggcctcctggaggctgggctgtgatccgcggctgctgcgttatcttgtgggcttc
+            cccggccgccgaagcgtagggctggtgaagggggctcttgggtggtctgtaagccgcgga
+            gctaattggagatggtttcacagcacgcagtggcttcggggtgatcccattaagatacta
+            atgccatcactgtctcctacaatggaagaaggaaacattgtgaaatggctgaaaaaggaa
+            ggtgaagcggtgagtgctggagatgcattatgtgaaattgagactgacaaagctgtggtt
+            accttagatgcaagtgatgatggaatcttggccaaaatcgtggttgaagaaggaagtaaa
+            aatatacggctaggttcactaattggtttgatagtagaagaaggagaagattggaaacat
+            gttgaaattcccaaagacgtaggtcctccaccaccagtttcaaaaccttcagagcctcgc
+            ccctcaccagaaccacagatttccatccctgtcaagaaggaacacatacccgggacacta
+            cggttccgtttaagtccagctgcccgcaatattctggaaaaacactcactggatgctagc
+            cagggcacagccactggccctcgggggatattcactaaagaggatgctctcaaacttgtc
+            cagttgaaacaaacgggcaagattaccgagtccagaccaactccagcccccacagccact
+            cccacagcaccttcgcccctacaggccacagctggaccatcttatccccggcctgtgatc
+            ccaccagtatcaactcctggacaacccaatgcagtgggcacattcactgaaatccccgcc
+            agcaatattcgaagagttattgccaagagattaactgaatctaaaagtactgtacctcat
+            gcatatgctactgctgactgtgaccttggagctgttttaaaagttaggcaagatctggtc
+            aaagatgacattaaagtatcagtaaatgattttatcatcaaggcagcagctgttaccctt
+            aaacaaatgccagatgttaatgtaagctgggatggagagggcccaaagcaactgccattt
+            attgacatttcagtggctgtggcaacagataaaggcttacttactccaatcataaaagat
+            gctgctgctaaaggtatccaggaaattgctgactctgtaaaggctctatcaaagaaagca
+            agagatggaaaattgttgcctgaagaataccaaggaggatcttttagtatttccaacttg
+            gggatgtttggcatcgacgaatttactgcagtgattaaccctcctcaggcctgcattttg
+            gcggttgggaggttccgacctgtgctgaagctcactgaggatgaagagggaaatgccaaa
+            ctgcagcagcgccagctcataacagtcacaatgtcaagtgacagtcgagtggttgatgac
+            gaactggcaaccaggtttcttaaaagttttaaagcaaacctagagaatcctatccgactt
+            gcctag
+///

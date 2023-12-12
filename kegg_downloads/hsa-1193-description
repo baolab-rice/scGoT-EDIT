@@ -1,0 +1,46 @@
+ENTRY       1193              CDS       T01001
+SYMBOL      CLIC2, CLCNL2, CLIC2b, MRXS32, XAP121
+NAME        (RefSeq) chloride intracellular channel 2
+ORTHOLOGY   K05022  chloride intracellular channel protein 2
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00658  X-linked syndromic intellectual developmental disorder
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04040 Ion channels [BR:hsa04040]
+                1193 (CLIC2)
+            Ion channels [BR:hsa04040]
+             Chloride channels
+              Chloride channel, intracellular (CLIC)
+               1193 (CLIC2)
+POSITION    X:complement(155276211..155334614)
+MOTIF       Pfam: GST_C_2 GST_N_2 GST_N_3 Glutaredoxin MKT1_C GST_C GST_N_4 GST_N
+DBLINKS     NCBI-GeneID: 1193
+            NCBI-ProteinID: NP_001280
+            OMIM: 300138
+            HGNC: 2063
+            Ensembl: ENSG00000155962
+            Pharos: O15247(Tbio)
+            UniProt: O15247
+STRUCTURE   PDB
+AASEQ       247
+            MSGLRPGTQVDPEIELFVKAGSDGESIGNCPFCQRLFMILWLKGVKFNVTTVDMTRKPEE
+            LKDLAPGTNPPFLVYNKELKTDFIKIEEFLEQTLAPPRYPHLSPKYKESFDVGCNLFAKF
+            SAYIKNTQKEANKNFEKSLLKEFKRLDDYLNTPLLDEIDPDSAEEPPVSRRLFLDGDQLT
+            LADCSLLPKLNIIKVAAKKYRDFDIPAEFSGVWRYLHNAYAREEFTHTCPEDKEIENTYA
+            NVAKQKS
+NTSEQ       744
+            atgtcaggcctgcggcccggcactcaagtggaccctgagattgagctttttgtaaaggct
+            ggaagtgatggagagagtattggaaactgtcccttttgccaacgccttttcatgatcctc
+            tggcttaaaggagttaaatttaatgtgacaactgttgacatgaccagaaagcctgaagaa
+            ctaaaggacttagccccaggtaccaatcctccgttcctggtgtataacaaggagttgaaa
+            acagacttcattaaaattgaggagtttttagaacaaaccctggctcctccaaggtaccct
+            cacctgagtcccaagtacaaggagtcttttgatgtgggctgtaacctctttgccaagttt
+            tctgcatacattaagaatacacaaaaggaggcaaataagaattttgaaaaatctctgctc
+            aaagaattcaagcgtctggatgactacttaaacaccccacttctggatgaaattgatcca
+            gacagtgctgaggaacccccagtttccagaagactattcttggatggggaccagctaaca
+            ctggctgattgtagcttgttacccaagctgaacattattaaagttgctgccaagaaatat
+            cgtgactttgacattccagcagaattctcaggagtctggcgttatctccacaatgcctat
+            gcccgtgaagaatttacccacacgtgtcctgaagacaaagaaattgaaaatacttacgca
+            aatgtggctaaacagaagagttag
+///

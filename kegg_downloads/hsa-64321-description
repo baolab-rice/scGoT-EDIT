@@ -1,0 +1,62 @@
+ENTRY       64321             CDS       T01001
+SYMBOL      SOX17, VUR3
+NAME        (RefSeq) SRY-box transcription factor 17
+ORTHOLOGY   K04495  transcription factor SOX17 (SOX group F)
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04310  Wnt signaling pathway
+DISEASE     H01037  Vesicoureteral reflux
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04310 Wnt signaling pathway
+                64321 (SOX17)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                64321 (SOX17)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              beta-Scaffold factors with minor groove contacts
+               HMG SOX
+                64321 (SOX17)
+POSITION    8:54457935..54460892
+MOTIF       Pfam: HMG_box Sox17_18_mid HMG_box_2 HTH_24
+DBLINKS     NCBI-GeneID: 64321
+            NCBI-ProteinID: NP_071899
+            OMIM: 610928
+            HGNC: 18122
+            Ensembl: ENSG00000164736
+            Pharos: Q9H6I2(Tbio)
+            UniProt: Q9H6I2
+STRUCTURE   PDB
+AASEQ       414
+            MSSPDAGYASDDQSQTQSALPAVMAGLGPCPWAESLSPIGDMKVKGEAPANSGAPAGAAG
+            RAKGESRIRRPMNAFMVWAKDERKRLAQQNPDLHNAELSKMLGKSWKALTLAEKRPFVEE
+            AERLRVQHMQDHPNYKYRPRRRKQVKRLKRVEGGFLHGLAEPQAAALGPEGGRVAMDGLG
+            LQFPEQGFPAGPPLLPPHMGGHYRDCQSLGAPPLDGYPLPTPDTSPLDGVDPDPAFFAAP
+            MPGDCPAAGTYSYAQVSDYAGPPEPPAGPMHPRLGPEPAGPSIPGLLAPPSALHVYYGAM
+            GSPGAGGGRGFQMQPQHQHQHQHQHHPPGPGQPSPPPEALPCRDGTDPSQPAELLGEVDR
+            TEFEQYLHFVCKPEMGLPYQGHDSGVNLPDSHGAISSVVSDASSAVYYCNYPDV
+NTSEQ       1245
+            atgagcagcccggatgcgggatacgccagtgacgaccagagccagacccagagcgcgctg
+            cccgcggtgatggccgggctgggcccctgcccctgggccgagtcgctgagccccatcggg
+            gacatgaaggtgaagggcgaggcgccggcgaacagcggagcaccggccggggccgcgggc
+            cgagccaagggcgagtcccgtatccggcggccgatgaacgctttcatggtgtgggctaag
+            gacgagcgcaagcggctggcgcagcagaatccagacctgcacaacgccgagttgagcaag
+            atgctgggcaagtcgtggaaggcgctgacgctggcggagaagcggcccttcgtggaggag
+            gcagagcggctgcgcgtgcagcacatgcaggaccaccccaactacaagtaccggccgcgg
+            cggcgcaagcaggtgaagcggctgaagcgggtggagggcggcttcctgcacggcctggct
+            gagccgcaggcggccgcgctgggccccgagggcggccgcgtggccatggacggcctgggc
+            ctccagttccccgagcagggcttccccgccggcccgccgctgctgcctccgcacatgggc
+            ggccactaccgcgactgccagagtctgggcgcgcctccgctcgacggctacccgttgccc
+            acgcccgacacgtccccgctggacggcgtggaccccgacccggctttcttcgccgccccg
+            atgcccggggactgcccggcggccggcacctacagctacgcgcaggtctcggactacgct
+            ggccccccggagcctcccgccggtcccatgcacccccgactcggcccagagcccgcgggt
+            ccctcgattccgggcctcctggcgccacccagcgcccttcacgtgtactacggcgcgatg
+            ggctcgcccggggcgggcggcgggcgcggcttccagatgcagccgcaacaccagcaccag
+            caccagcaccagcaccaccccccgggccccggacagccgtcgccccctccggaggcactg
+            ccctgccgggacggcacggaccccagtcagcccgccgagctcctcggggaggtggaccgc
+            acggaatttgaacagtatctgcacttcgtgtgcaagcctgagatgggcctcccctaccag
+            gggcatgactccggtgtgaatctccccgacagccacggggccatttcctcggtggtgtcc
+            gacgccagctccgcggtatattactgcaactatcctgacgtgtga
+///

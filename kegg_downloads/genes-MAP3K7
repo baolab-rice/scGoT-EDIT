@@ -1,0 +1,1942 @@
+hsa:257397	TAB3, MAP3K7IP3, NAP1; TGF-beta activated kinase 1 (MAP3K7) binding protein 3
+hsa:23118	TAB2, CHTD2, MAP3K7IP2, TAB-2; TGF-beta activated kinase 1 (MAP3K7) binding protein 2
+hsa:10454	TAB1, 3'-Tab1, MAP3K7IP1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+hsa:56911	MAP3K7CL, C21orf7, HC21ORF7, TAK1L, TAKL, TAKL-1, TAKL-2, TAKL-4; MAP3K7 C-terminal like
+hsa:6885	MAP3K7, CSCF, FMD2, MEKK7, TAK1, TGF1a; mitogen-activated protein kinase kinase kinase 7
+ptr:462888	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ptr:473550	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+ptr:745147	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+ptr:463057	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+ptr:458845	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+pps:100977248	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pps:100985128	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X2
+pps:100974026	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pps:100984073	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X2
+pps:100992480	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+ggo:101144707	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X2
+ggo:101138846	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X2
+ggo:101143014	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X4
+ggo:101126531	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+ggo:101130274	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pon:100171454	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+pon:100174071	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pon:100446570	MAP3K7CL; LOW QUALITY PROTEIN: MAP3K7 C-terminal-like protein
+pon:103888975	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+pon:100448892	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+nle:100596471	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+nle:100587157	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+nle:100580022	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+nle:100594935	MAP3K7CL; LOW QUALITY PROTEIN: MAP3K7 C-terminal-like protein
+nle:100597932	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+hmh:116458812	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+hmh:116463159	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+hmh:116463202	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+hmh:116469793	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+hmh:116482148	MAP3K7CL; LOW QUALITY PROTEIN: MAP3K7 C-terminal-like protein
+hmh:116811588	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+mcc:696875	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+mcc:703409	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+mcc:707630	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+mcc:713717	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+mcc:703101	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mcf:102136435	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+mcf:101865975	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+mcf:102140498	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mcf:102122493	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+mcf:102138493	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+mthb:126945273	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+mthb:126950745	MAP3K7 C-terminal-like protein isoform X1
+mthb:126952491	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+mthb:126963720	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+mni:105464421	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+mni:105472772	MAP3K7 C-terminal-like protein isoform X1
+mni:105489001	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+mni:105490353	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+mni:105496641	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+csab:103217518	MAP3K7CL; MAP3K7 C-terminal like
+csab:103240115	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+csab:103240159	TAB2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+csab:103223342	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+csab:103231769	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+caty:105571858	MAP3K7 C-terminal-like protein isoform X1
+caty:105572923	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+caty:105574577	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+caty:105588814	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+caty:105589048	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+panu:101011339	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+panu:101023277	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+panu:101024174	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+panu:100997900	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+panu:101013055	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+tge:112616616	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+tge:112620821	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+tge:112622899	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+tge:112622975	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+tge:112633811	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+mleu:105528775	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+mleu:105532514	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+mleu:105538854	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+mleu:105542756	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mleu:105553670	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+rro:104657888	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+rro:104663649	MAP3K7 C-terminal-like protein isoform X1
+rro:104676257	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+rro:104682560	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+rro:104658207	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+rro:115899261	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+rbb:108518087	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+rbb:108520466	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+rbb:108536673	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+rbb:108539169	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+rbb:108539499	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+tfn:117077212	TAB3; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+tfn:117095650	MAP3K7 C-terminal-like protein isoform X1
+tfn:117096466	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+tfn:117097099	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+tfn:117097302	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pteh:111523666	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pteh:111524882	MAP3K7 C-terminal-like protein isoform X2
+pteh:111536582	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pteh:111538092	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pteh:111548993	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+cang:105500800	MAP3K7 C-terminal-like protein isoform X1
+cang:105504665	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+cang:105511739	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cang:105515555	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+cang:105527764	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+cjc:100398947	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+cjc:100415566	MAP3K7CL, C21H21orf7; MAP3K7 C-terminal like
+cjc:100403175	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+cjc:100414129	TAB2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+cjc:100401610	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+sbq:101045636	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+sbq:101029958	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+sbq:101049774	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+sbq:101041553	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X3
+sbq:101040230	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+cimi:108287389	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+cimi:108311469	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cimi:108313517	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+cimi:108315297	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cimi:108317788	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+csyr:103254079	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+csyr:103259721	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X2
+csyr:103261330	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+csyr:103266828	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+mmur:105858508	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+mmur:105863624	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mmur:105867133	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+mmur:105868645	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+mmur:105871227	MAP3K7CL; MAP3K7 C-terminal-like protein
+lcat:123630672	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+lcat:123633076	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+lcat:123633357	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+lcat:123640344	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+pcoq:105805175	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+pcoq:105805315	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+pcoq:105805755	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pcoq:105819344	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pcoq:105820796	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+oga:100956190	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+oga:100953898	MAP3K7CL; MAP3K7 C-terminal-like protein
+oga:100949838	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+oga:100955970	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+oga:100962907	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mmu:26409	Map3k7, B430101B05, Tak1; mitogen-activated protein kinase kinase kinase 7
+mmu:68652	Tab2, 1110030N06Rik, A530078N03Rik, Map3k7ip2, mKIAA0733; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+mmu:66724	Tab3, 4921526G09Rik, Map3k7ip3, mKIAA4135; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+mmu:66513	Tab1, 2310012M03Rik, Map3k7ip1, b2b449Clo; TGF-beta activated kinase 1/MAP3K7 binding protein 1
+mmu:224419	Map3k7cl, C21orf7, ORF63, Tak1l; Map3k7 C-terminal like
+mcal:110286971	Tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X2
+mcal:110292293	Map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mcal:110303600	Tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+mcal:110310212	Tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+mcal:110311902	Map3k7cl; MAP3K7 C-terminal-like protein
+mpah:110313859	Tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+mpah:110329958	Map3k7cl; MAP3K7 C-terminal-like protein
+mpah:110334874	Tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+mpah:110338176	Tab2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+mpah:110338656	Map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+rno:308267	Tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+rno:304131	Map3k7cl; MAP3K7 C-terminal-like protein
+rno:313121	Map3k7; mitogen-activated protein kinase kinase kinase 7
+rno:315139	Tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+rno:317546	Tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+mcoc:116076094	Tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+mcoc:116086539	Map3k7cl; MAP3K7 C-terminal-like protein isoform X1
+mcoc:116086620	Tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+mcoc:116088003	Map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mcoc:116097745	Tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+anu:117694849	Tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+anu:117698575	Map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+anu:117700141	Tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+anu:117717817	Map3k7cl; MAP3K7 C-terminal-like protein isoform X1
+anu:117719404	Tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+mun:110540621	Tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+mun:110541022	Tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+mun:110555031	Map3k7cl; MAP3K7 C-terminal-like protein
+mun:110557813	Tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cge:100759882	Tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+cge:100774341	Map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X2
+cge:100771613	Tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cge:100769439	Map3k7cl; MAP3K7 C-terminal-like protein isoform X2
+cge:100752839	Tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+cge:100754048	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X2
+maua:101844616	Tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+maua:101838586	Map3k7cl; MAP3K7 C-terminal-like protein
+maua:101826555	Tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+maua:101822685	Map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+maua:101832517	Tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+prob:127218171	Tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+prob:127224461	Map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+prob:127225789	Tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+prob:127227484	Map3k7cl; MAP3K7 C-terminal-like protein
+prob:127237647	Tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pleu:114686371	Tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pleu:114694280	Tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X2
+pleu:114695419	Map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pleu:114697663	Map3k7cl; MAP3K7 C-terminal-like protein isoform X1
+pleu:114701666	Tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+morg:121438956	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like
+morg:121441613	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+morg:121458412	Map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+morg:121461507	Tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+morg:121465305	Map3k7cl; LOW QUALITY PROTEIN: MAP3K7 C-terminal-like protein
+morg:121466422	Tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+mfot:126492099	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+mfot:126499424	MAP3K7 C-terminal-like protein
+mfot:126513299	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+mfot:126515732	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+aamp:119804920	Tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+aamp:119820349	Tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+aamp:119822536	Tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+aamp:119824639	Map3k7cl; MAP3K7 C-terminal-like protein isoform X1
+aamp:119826355	Map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ngi:103736503	Map3k7cl; MAP3K7 C-terminal like
+ngi:103739547	Map3k7; mitogen-activated protein kinase kinase kinase 7
+ngi:103748567	Tab1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+ngi:103725388	Tab3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+ngi:103731917	Tab2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+hgl:101704293	Map3k7cl; MAP3K7 C-terminal like
+hgl:101696480	Tab1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+hgl:101718111	Tab3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+hgl:101698406	Tab2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+hgl:101718269	Map3k7; mitogen-activated protein kinase kinase kinase 7
+cpoc:100726447	Tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+cpoc:100713184	Map3k7cl; MAP3K7 C-terminal-like protein
+cpoc:100718100	Map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cpoc:100735373	Tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cpoc:100717911	Tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+ccan:109688505	MAP3K7 C-terminal-like protein
+ccan:109688506	MAP3K7 C-terminal-like protein
+ccan:109692528	Tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+ccan:109692995	Tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+ccan:109698497	Map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ccan:109700187	Tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+dord:105985880	Map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+dord:105991989	Tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+dord:105993309	Tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+dord:105993663	Tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+dord:105994064	Map3k7cl; MAP3K7 C-terminal-like protein
+dsp:122102982	Tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+dsp:122105628	Map3k7cl; MAP3K7 C-terminal-like protein
+dsp:122107728	Map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+dsp:122118593	Tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+dsp:122123572	Tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+plop:125343729	Tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+plop:125351226	Map3k7cl; MAP3K7 C-terminal-like protein
+plop:125357128	Map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+plop:125357392	Tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+plop:125358195	Tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+ncar:124972381	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+ncar:124983359	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ncar:124988761	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+ncar:124993063	MAP3K7 C-terminal-like protein
+ocu:100358246	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X2
+ocu:100353549	MAP3K7 C-terminal-like protein isoform X2
+ocu:100339678	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+ocu:100342249	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+opi:101533713	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+opi:101517735	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+opi:101519042	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+opi:101517001	MAP3K7CL; MAP3K7 C-terminal-like protein
+opi:101519619	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+opi:101534690	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+tup:102477062	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+tup:102479566	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+tup:102477331	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+tup:102491788	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+tup:102478674	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+tup:102487647	MAP3K7CL; MAP3K7 C-terminal-like protein
+gvr:103593058	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+gvr:103599298	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+gvr:103599396	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+gvr:103605820	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+gvr:103606365	MAP3K7 C-terminal-like protein isoform X1
+gvr:103607012	MAP3K7CL; MAP3K7 C-terminal-like protein
+cfa:484028	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X2
+cfa:481245	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+cfa:102156745	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cfa:491807	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+cfa:609129	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X2
+clud:112644286	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X2
+clud:112654742	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+clud:112658720	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+clud:112661762	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+clud:112667628	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X2
+vvp:112909486	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+vvp:112919091	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+vvp:112919509	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+vvp:112923157	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+vvp:112933980	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+vlg:121479440	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+vlg:121482257	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+vlg:121483077	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+vlg:121490803	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+vlg:121496257	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+aml:100466506	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+aml:100484077	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X3
+aml:100464172	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+aml:100464125	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+aml:100468085	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+umr:103660092	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+umr:103666926	TAB2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+umr:103668292	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+umr:103673081	MAP3K7CL; MAP3K7 C-terminal like
+umr:103676518	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+uah:113241761	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+uah:113259542	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+uah:113264818	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+uah:113265837	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+uah:113267437	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+uar:123780100	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+uar:123780921	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+uar:123784357	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+uar:123797428	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+uar:123798551	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+elk:111147521	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+elk:111150506	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+elk:111155805	MAP3K7 C-terminal-like protein
+elk:111157505	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+llv:125084906	MAP3K7 C-terminal-like protein
+llv:125091696	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+llv:125095172	MAP3K7 C-terminal-like protein isoform X1
+llv:125101867	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+llv:125106336	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+mpuf:101678308	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+mpuf:101690549	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X2
+mpuf:101686472	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+mpuf:101690019	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+mpuf:101682439	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+nvs:122891933	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+nvs:122897683	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+nvs:122904521	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+nvs:122905565	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+nvs:122908349	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+oro:101369401	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+oro:101369627	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+oro:101376824	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+oro:101383280	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+oro:101382200	MAP3K7CL; MAP3K7 C-terminal-like protein
+eju:114202140	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+eju:114209197	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+eju:114213021	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+eju:114217193	MAP3K7CL; MAP3K7 C-terminal-like protein
+eju:114218356	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+zca:113917583	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+zca:113921522	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+zca:113926671	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+zca:113927705	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+zca:113930783	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+mlx:117998660	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+mlx:118001048	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+mlx:118001330	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mlx:118007918	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+mlx:118018810	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+nsu:110570053	MAP3K7CL; MAP3K7 C-terminal-like protein
+nsu:110577941	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+nsu:110583336	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+nsu:110583654	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X2
+nsu:110594320	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+lww:102749266	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+lww:102750372	MAP3K7CL; MAP3K7 C-terminal-like protein
+lww:102732150	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+lww:102741918	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+lww:102750010	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+fca:101095899	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+fca:101083606	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X3
+fca:101097663	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X2
+fca:101098714	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+fca:101101545	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pyu:121013336	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pyu:121026076	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pyu:121029788	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pyu:121036032	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+pyu:121040322	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+pcoo:112849661	MAP3K7CL; MAP3K7 C-terminal-like protein
+pcoo:112861992	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pcoo:112862397	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pcoo:112863443	TAB1; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+pcoo:112871536	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pbg:122489770	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pbg:122490077	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pbg:122491261	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+pbg:122472775	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+pbg:122477640	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+lruf:124501060	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+lruf:124509432	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+lruf:124526386	MAP3K7 C-terminal-like protein
+lruf:124528760	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+ptg:102965447	MAP3K7CL; MAP3K7 C-terminal like
+ptg:102963341	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+ptg:102950874	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+ptg:102964345	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+ptg:102959790	TAB2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+ppad:109249383	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+ppad:109252493	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+ppad:109263420	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ppad:109265583	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+ppad:109277879	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+puc:125919627	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+puc:125920794	MAP3K7 C-terminal-like protein isoform X1
+puc:125931582	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+puc:125938017	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+aju:106979065	MAP3K7 C-terminal-like protein isoform X2
+aju:106987183	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+aju:106981055	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+aju:106983512	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+hhv:120231881	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+hhv:120233644	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+hhv:120235138	MAP3K7CL; MAP3K7 C-terminal-like protein
+hhv:120237570	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+hhv:120242823	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+bta:788288	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+bta:529146	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+bta:519958	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+bta:540203	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+bta:540879	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+bom:102264816	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+bom:102278516	TAB2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+bom:102266863	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+bom:102265057	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+bom:102274340	MAP3K7CL; MAP3K7 C-terminal like
+biu:109556464	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+biu:109559827	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+biu:109563902	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+biu:109564026	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+bbub:102415113	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X2
+bbub:102413576	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+bbub:102395643	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+bbub:102395598	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X2
+bbub:102413796	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+bbis:104984790	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+bbis:104987008	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+bbis:104991968	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+bbis:104992373	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+bbis:105004816	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+chx:102183911	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+chx:102172719	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X2
+chx:102169658	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+chx:102185161	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+chx:102187405	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+oas:101108056	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X2
+oas:101108531	MAP3K7CL; MAP3K7 C-terminal-like protein
+oas:101122114	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+oas:101119184	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+oas:101122943	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+btax:128048782	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+btax:128049014	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+btax:128053126	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+btax:128053252	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+btax:128070203	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+oda:120853941	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+oda:120857622	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+oda:120862594	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+oda:120862713	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+oda:120882365	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+ccad:122422588	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ccad:122423255	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+ccad:122428922	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+ccad:122433842	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+ccad:122434580	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+ssc:100135663	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+ssc:100153785	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+ssc:100624256	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+ssc:100156182	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+ssc:100517796	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+cfr:102508813	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cfr:102519538	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cfr:102504542	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X3
+cfr:102523544	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+cfr:102516031	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+cbai:105064109	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cbai:105070268	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+cbai:105073104	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cbai:105077308	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+cbai:105081080	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+cdk:105086795	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X2
+cdk:105095522	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cdk:105089299	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+cdk:105100906	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+cdk:105091931	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+vpc:102534059	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+vpc:102530894	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+vpc:102545976	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+vpc:102535671	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X2
+vpc:102534039	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+bacu:103019632	MAP3K7CL; MAP3K7 C-terminal like
+bacu:103003750	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+bacu:103016005	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+bacu:103019299	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+bacu:102997501	TAB2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+lve:103075340	MAP3K7; mitogen-activated protein kinase kinase kinase 7-like isoform X1
+lve:103084128	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+lve:103084326	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+lve:103074334	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+lve:103087925	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+oor:101284365	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+oor:101276060	MAP3K7CL; MAP3K7 C-terminal-like protein
+oor:101283961	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+oor:101282675	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+oor:101274139	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+dle:111163761	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+dle:111166813	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+dle:111168401	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+dle:111175098	MAP3K7CL; MAP3K7 C-terminal-like protein
+dle:111186464	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+pcad:102983590	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X2
+pcad:102979271	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X2
+pcad:102995727	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pcad:102995606	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X2
+pcad:102996495	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+psiu:116747683	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+psiu:116753671	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+psiu:116760244	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+psiu:116763242	MAP3K7; LOW QUALITY PROTEIN: mitogen-activated protein kinase kinase kinase 7
+psiu:116763460	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+nasi:112390747	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+nasi:112398342	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+nasi:112401606	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+nasi:112404790	MAP3K7CL; MAP3K7 C-terminal-like protein
+nasi:112410769	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+ecb:100051087	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+ecb:100060433	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+ecb:100065841	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X2
+ecb:100065440	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X2
+ecb:100070300	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+epz:103548723	TAB2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+epz:103548805	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+epz:103555484	MAP3K7CL; MAP3K7 C-terminal like
+epz:103565693	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+epz:103542291	MAP3K7 C-terminal-like protein
+epz:103542619	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+eai:106832710	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+eai:106836857	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+eai:106847203	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X2
+eai:106847421	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+eai:106837218	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+myb:106725326	MAP3K7 C-terminal-like protein
+myb:102249595	MAP3K7CL; MAP3K7 C-terminal like
+myb:102239405	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+myb:102254118	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+myb:102255876	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+myb:102248925	TAB2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+myd:102766857	MAP3K7CL; MAP3K7 C-terminal like
+myd:102770532	TAB2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+myd:102772625	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+myd:102752149	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+myd:102763957	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+mmyo:118650066	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+mmyo:118653678	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+mmyo:118659738	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+mmyo:118659996	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mmyo:118677726	MAP3K7CL; MAP3K7 C-terminal-like protein
+mlf:102439412	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+mlf:102429407	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mlf:102427825	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+mlf:102422846	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+mna:107531263	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+mna:107533446	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mna:107534451	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+mna:107539890	MAP3K7CL; MAP3K7 C-terminal-like protein
+mna:107545742	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pkl:118705059	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pkl:118705284	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pkl:118716015	MAP3K7CL; MAP3K7 C-terminal-like protein
+pkl:118719873	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pkl:118728922	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+hai:109374428	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+hai:109380888	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+hai:109389444	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+hai:109389465	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+hai:109392251	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+dro:112296959	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+dro:112297111	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+dro:112301988	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+dro:112308575	MAP3K7CL; MAP3K7 C-terminal-like protein
+dro:112322023	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+shon:118975632	MAP3K7CL; MAP3K7 C-terminal-like protein
+shon:118978986	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+shon:118982270	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+shon:119002380	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+ajm:119035636	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+ajm:119038675	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+ajm:119057909	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+ajm:119060232	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+ajm:119061035	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+pdic:114490056	MAP3K7CL; MAP3K7 C-terminal-like protein
+pdic:114493958	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pdic:114495234	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X2
+pdic:114504707	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X2
+pdic:114513395	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X2
+phas:123816012	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+phas:123821688	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+phas:123821751	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+phas:123828048	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+phas:123830057	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+mmf:118617587	MAP3K7CL; MAP3K7 C-terminal-like protein
+mmf:118619250	MAP3K7 C-terminal-like protein
+mmf:118620813	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+mmf:118621083	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mmf:118623445	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+mmf:118635648	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+rfq:117020162	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+rfq:117020204	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+rfq:117023975	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+rfq:117029047	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+rfq:117037464	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+pale:102881007	MAP3K7CL; MAP3K7 C-terminal-like protein
+pale:102882452	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pale:102898592	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pale:102882572	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+pale:102893268	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pgig:120589386	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pgig:120595002	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pgig:120598686	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+pgig:120603000	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+pgig:120615705	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pvp:105290797	MAP3K7CL; MAP3K7 C-terminal-like protein
+pvp:105298074	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+pvp:105309286	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pvp:105289440	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pvp:105297002	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+ray:107500809	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+ray:107502564	MAP3K7CL; MAP3K7 C-terminal-like protein
+ray:107503638	TAB3; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+ray:107508648	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ray:107518453	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+mjv:108395672	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+mjv:108397364	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+mjv:108399127	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mjv:108399390	MAP3K7CL; MAP3K7 C-terminal-like protein
+mjv:108406119	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+tod:119246246	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+tod:119247246	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+tod:119252700	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+tod:119252963	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+tod:119256750	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+sara:101546102	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+sara:101539336	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+sara:101547502	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+sara:101537390	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+sara:101539630	MAP3K7CL; MAP3K7 C-terminal-like protein
+lav:100667170	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X2
+lav:100671985	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+lav:100656450	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X2
+lav:100676418	MAP3K7CL; MAP3K7 C-terminal-like protein
+lav:100660911	TAB1; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+tmu:101340351	MAP3K7 C-terminal-like protein
+tmu:101344618	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+tmu:101355476	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+tmu:101355146	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+etf:101642439	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+etf:101647452	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+etf:101659464	MAP3K7CL; MAP3K7 C-terminal-like protein
+etf:101640111	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+etf:101649684	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+dnm:101412966	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+dnm:101416090	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+dnm:101443145	MAP3K7CL; MAP3K7 C-terminal-like protein
+dnm:101414179	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X2
+dnm:101447376	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+mdo:100026855	TAB2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+mdo:100019975	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+mdo:100018532	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+mdo:100012432	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+gas:123242420	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+gas:123243627	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+gas:123247552	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+gas:123249564	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+shr:100920451	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+shr:100920997	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+shr:100930713	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+shr:100917609	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+afz:127538308	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+afz:127553936	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+afz:127562312	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pcw:110192034	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pcw:110198776	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pcw:110205796	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+pcw:110208533	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+oaa:100076229	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+oaa:100074866	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+oaa:100091969	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+oaa:100075294	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+oaa:100080797	MAP3K7CL; MAP3K7 C-terminal-like protein
+gga:418014	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+gga:421622	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X2
+gga:418487	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+gga:421808	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+gga:418588	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X2
+pcoc:116232725	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pcoc:116233362	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+pcoc:116240737	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pcoc:116241586	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pcoc:116242060	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+mgp:100549097	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+mgp:100546234	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+mgp:100539749	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mgp:100543083	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+mgp:100540789	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+cjo:107311553	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+cjo:107311964	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X3
+cjo:107312690	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cjo:107322693	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+cjo:107324762	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+tpai:128073584	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+tpai:128075775	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+tpai:128076432	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+tpai:128076466	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+tpai:128079938	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+nmel:110392579	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+nmel:110395593	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+nmel:110395624	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+nmel:110402185	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+nmel:110404188	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+apla:101790309	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+apla:101802803	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+apla:101793675	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+apla:101803382	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+acyg:106034268	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+acyg:106035856	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+acyg:106043299	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+acyg:106043439	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+acyg:106035399	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+aful:116486860	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+aful:116487122	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+aful:116487158	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+aful:116487411	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+aful:116501976	MAP3K7CL; MAP3K7 C-terminal-like protein
+tgu:100227762	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X2
+tgu:100225126	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+tgu:100223478	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+tgu:100221443	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X5
+tgu:100222233	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+lsr:110468849	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+lsr:110473118	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+lsr:110478595	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+lsr:110483250	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+lsr:110483855	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+scan:103819102	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X5
+scan:103820698	MAP3K7CL; MAP3K7 C-terminal-like protein
+scan:103815792	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+scan:103818533	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+scan:103813611	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+pmoa:120501238	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pmoa:120504543	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pmoa:120510101	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+pmoa:120512386	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pmoa:120513410	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+otc:121333431	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+otc:121339974	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+otc:121342470	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+otc:121345449	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+otc:121346041	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pruf:121351584	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+pruf:121354820	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pruf:121356152	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pruf:121360539	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pruf:121361228	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+gfr:102037601	TAB2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+gfr:102039929	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+gfr:102037151	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+gfr:102033182	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+gfr:102031476	MAP3K7CL; MAP3K7 C-terminal like
+fab:101817699	MAP3K7CL; MAP3K7 C-terminal like
+fab:101818348	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+fab:101806997	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+fab:101808905	TAB2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+fab:101814532	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+phi:102102356	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+phi:102107403	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+phi:102109164	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+phi:102108515	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+phi:102100012	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+pmaj:107201717	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pmaj:107202278	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pmaj:107204714	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+pmaj:107209790	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pmaj:107210786	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X2
+ccae:111922923	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+ccae:111925720	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ccae:111926823	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+ccae:111934894	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+ccae:111940703	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+ccw:104689165	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+ccw:104686211	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+ccw:104692210	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ccw:104686981	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+ccw:104696529	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cbrc:103613845	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+cbrc:103615033	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+cbrc:103617060	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+cbrc:103618098	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cbrc:103621450	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+etl:114055360	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+etl:114057792	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+etl:114059074	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+etl:114059183	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+etl:114060010	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+zab:102066192	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+zab:102060975	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+zab:102064578	MAP3K7CL; MAP3K7 C-terminal-like protein
+zab:102062120	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+zab:102067079	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+achl:103797451	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+achl:103801279	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+achl:103804172	TAB2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+achl:103805164	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+achl:103805261	MAP3K7CL; MAP3K7 C-terminal-like protein
+svg:106854234	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+svg:106856231	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+svg:106856577	MAP3K7CL; MAP3K7 C-terminal-like protein
+svg:106858498	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+svg:106858544	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+fpg:101920039	TAB2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+fpg:101921953	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+fpg:101921035	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+fpg:101917746	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+fpg:101914822	MAP3K7CL; MAP3K7 C-terminal like
+fch:102047715	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+fch:102051113	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+fch:102058816	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+fch:102051250	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+fch:102056178	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+clv:102092362	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+clv:102085224	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+clv:102083690	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X2
+clv:102087262	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+clv:102097298	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+egz:104128215	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+egz:104133083	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+egz:104133546	TAB2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+egz:104134239	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+egz:104135405	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+nni:104013777	TAB2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+nni:104020077	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+nni:104020110	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+nni:104021621	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+nni:104021941	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+plet:104622579	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+plet:104623194	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+plet:104624032	TAB2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+plet:104613730	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+plet:104614978	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pcri:104028283	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+pcri:104028690	TAB2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pcri:104030137	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pcri:104024811	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+pcao:104046505	TAB2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pcao:104040114	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pcao:104048535	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+pcao:104049205	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pcao:104049563	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+acun:113478050	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+acun:113478283	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+acun:113479491	MAP3K7CL; MAP3K7 C-terminal-like protein
+acun:113480051	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+acun:113487745	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+tala:104357867	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+tala:104358632	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+tala:104356230	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+tala:104359596	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+tala:104363426	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+padl:103913621	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+padl:103915676	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+padl:103917026	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+padl:103920144	MAP3K7 C-terminal-like protein isoform X1
+padl:103920217	MAP3K7CL; MAP3K7 C-terminal-like protein
+padl:103925971	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+afor:103900674	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+afor:103901093	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+afor:103901955	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+afor:103902049	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+afor:103907874	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+achc:115335051	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+achc:115343621	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+achc:115344136	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+achc:115345137	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+achc:115352340	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+hald:104313338	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+hald:104311261	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+hald:104325173	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+hald:104325576	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+hle:104830622	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+hle:104830655	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+hle:104834169	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+hle:104840741	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+hle:104842747	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+agen:126038499	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+agen:126047737	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+agen:126053086	MAP3K7 C-terminal-like protein
+agen:126053297	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+gcl:127014098	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+gcl:127024011	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+gcl:127024162	MAP3K7 C-terminal-like protein
+gcl:127029449	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+ccri:104158154	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+ccri:104162184	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ccri:104155921	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+ccri:104167208	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+ccri:104167306	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+csti:104555214	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+csti:104555901	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+csti:104557552	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+csti:104561184	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+csti:104550541	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+ehs:104505334	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+ehs:104508000	TAB2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+ehs:104511180	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+ehs:104511643	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+ehs:104513498	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cmac:104478097	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cmac:104479068	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+cmac:104479751	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+cmac:104482240	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cmac:104484103	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+mui:104536541	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mui:104536892	TAB2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+mui:104541594	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+mui:104544731	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+mui:104546079	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+fga:104075678	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+fga:104077419	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+fga:104072137	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+fga:104083593	TAB2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+gste:104253367	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+gste:104261669	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+gste:104262916	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+gste:104263509	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+gste:104263861	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+ldi:104341150	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ldi:104346900	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+ldi:104348321	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+ldi:104349085	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+ldi:104342057	MAP3K7CL; MAP3K7 C-terminal-like protein
+mnb:103768840	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like
+mnb:103770732	MAP3K7CL; MAP3K7 C-terminal-like protein
+mnb:103774187	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+mnb:103779398	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mnb:103779675	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+mnb:103780878	TAB2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+oha:104328335	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+oha:104328697	TAB2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+oha:104329864	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+oha:104333487	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+oha:104338648	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+nnt:104402341	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+nnt:104401275	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+nnt:104407502	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+nnt:104400334	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+nnt:104400218	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+shab:115601316	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+shab:115604370	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+shab:115605620	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+shab:115609308	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+shab:115614010	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+dpub:104297166	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+dpub:104297616	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+dpub:104302014	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+dpub:104304898	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+dpub:104306051	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pguu:104461660	TAB2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pguu:104462361	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pguu:104467799	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+pguu:104468054	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pguu:104469347	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+acar:104520403	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+acar:104521496	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X2
+acar:104527031	MAP3K7CL; MAP3K7 C-terminal-like protein
+acar:104530967	TAB2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+acar:104518470	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cpea:104390776	TAB2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+cpea:104391251	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cpea:104392418	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+cpea:104394844	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+cpea:104394925	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+avit:104273039	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+avit:104269674	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+avit:104275827	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+avit:104276537	TAB2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+avit:104280973	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cvf:104284909	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+cvf:104285132	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+cvf:104288376	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cvf:104288670	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cvf:104295185	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+cuca:104056809	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+cuca:104057197	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+cuca:104064772	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+cuca:104065926	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cuca:104068232	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+teo:104373070	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+teo:104378171	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+teo:104382407	TAB2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+teo:104383588	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+teo:104383665	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+brhi:104493198	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+brhi:104493970	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+brhi:104495911	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+brhi:104496992	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+brhi:104498814	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+aam:106500175	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+aam:106486816	TAB2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+aam:106488645	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+aam:106489690	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+aam:106494924	MAP3K7CL; MAP3K7 C-terminal like
+arow:112963613	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+arow:112965723	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+arow:112967666	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+arow:112971851	MAP3K7CL; LOW QUALITY PROTEIN: MAP3K7 C-terminal-like protein
+arow:112974544	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+npd:112942684	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+npd:112946540	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+npd:112947715	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+npd:112951648	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+npd:112954154	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+tgt:104569901	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+tgt:104572947	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+tgt:104575445	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+tgt:104575761	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+tgt:104579833	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+dne:112979338	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+dne:112981291	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+dne:112983277	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+dne:112984180	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+dne:112985168	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+scam:104137958	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+scam:104139467	MAP3K7 C-terminal-like protein isoform X1
+scam:104139495	MAP3K7 C-terminal-like protein
+scam:104144138	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+scam:104149971	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+scam:104151181	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+asn:102371547	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X2
+asn:102388335	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+asn:102386999	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X2
+asn:102386987	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+asn:102378385	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+amj:102565412	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+amj:102567745	TAB2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+amj:102563482	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+amj:102569201	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+amj:102563826	MAP3K7CL; MAP3K7 C-terminal like
+cpoo:109305751	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+cpoo:109305944	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+cpoo:109311869	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cpoo:109316692	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cpoo:109320128	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+ggn:109295987	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+ggn:109299677	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ggn:109302936	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+ggn:109303378	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+ggn:109304564	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pss:102448977	MAP3K7CL; MAP3K7 C-terminal-like protein
+pss:102447310	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pss:102451479	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pss:102453103	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+pss:102450041	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cmy:102935715	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+cmy:102930031	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cmy:102936052	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cmy:102941166	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X2
+cmy:102930645	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+cpic:101945138	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X2
+cpic:101933752	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X2
+cpic:101931315	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cpic:101946612	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+cpic:101951442	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+tst:117868643	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+tst:117874855	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+tst:117875099	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+tst:117880237	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+tst:117889362	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+cabi:116819784	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+cabi:116820302	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cabi:116823323	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+cabi:116824430	MAP3K7CL; MAP3K7 C-terminal-like protein
+cabi:116824549	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+mrv:120372053	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+mrv:120372302	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+mrv:120395661	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+mrv:120400505	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mrv:120400767	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+acs:100553005	tab2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+acs:100554725	map3k7; mitogen-activated protein kinase kinase kinase 7
+acs:100558078	tab3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+acs:100556575	map3k7cl; MAP3K7 C-terminal like
+acs:100555014	tab1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+pvt:110074609	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pvt:110077675	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pvt:110080363	MAP3K7CL; MAP3K7 C-terminal-like protein
+pvt:110087432	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pvt:110088081	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+sund:121916815	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+sund:121924749	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+sund:121925281	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+sund:121929396	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+sund:121930589	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+pbi:103054695	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+pbi:103053426	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+pbi:103059092	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pbi:103058298	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X3
+pbi:103067633	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pbi:103054952	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pmur:107284430	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pmur:107287407	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pmur:107288135	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+pmur:107290501	MAP3K7CL; MAP3K7 C-terminal-like protein
+pmur:107302815	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+ctig:120301859	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+ctig:120304658	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+ctig:120307899	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ctig:120309542	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+ctig:120319747	MAP3K7CL; MAP3K7 C-terminal-like protein
+tsr:106541886	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+tsr:106542321	MAP3K7CL; MAP3K7 C-terminal-like protein
+tsr:106549515	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+tsr:106551715	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+tsr:106552457	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pgut:117655410	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+pgut:117660774	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pgut:117666352	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pgut:117669398	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pgut:117672655	MAP3K7CL; MAP3K7 C-terminal-like protein
+vko:123019868	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+vko:123022147	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+vko:123029167	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+vko:123029458	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+vko:123035987	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+pmua:114593961	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pmua:114594237	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pmua:114596024	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+pmua:114596188	TAB3; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pmua:114605668	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+zvi:118082025	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+zvi:118082247	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+zvi:118084805	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+zvi:118085301	MAP3K7CL; MAP3K7 C-terminal-like protein
+zvi:118090907	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+hcg:128326448	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+hcg:128341198	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+hcg:128343120	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+hcg:128347758	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+hcg:128350255	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+hcg:128352449	MAP3K7CL; MAP3K7 C-terminal-like protein
+gja:107106143	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+gja:107114113	TAB2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+gja:107114874	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+gja:107117159	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+gja:107120323	MAP3K7CL; MAP3K7 C-terminal like
+stow:125428599	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+stow:125431457	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+stow:125431633	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+stow:125432210	MAP3K7CL; MAP3K7 C-terminal-like protein
+stow:125435645	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+xla:379270	tab3.L, map3k7ip3, nap1, tab3, tab3-a, tab3-b, tab3.S; mitogen-activated protein kinase kinase kinase 7-interacting protein 3 homolog
+xla:379399	map3k7.S, MAPKKK, tak1, xTAK1; mitogen-activated protein kinase kinase kinase 7 S homeolog
+xla:398025	tab1.L, map3k7ip1, tab1; TGF-beta activated kinase 1/MAP3K7 binding protein 1 L homeolog
+xla:399459	map3k7.L, map3k7, MAPKKK, xTAK1; mitogen-activated protein kinase kinase kinase 7 L homeolog
+xla:108707887	MAP3K7 C-terminal-like protein
+xla:108709075	map3k7cl.S; MAP3K7 C-terminal-like protein
+xla:108715765	tab1.S; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+xla:108716751	tab2.L; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+xla:108717890	tab2.S; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+xtr:549217	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+xtr:100037849	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+xtr:100101764	map3k7; mitogen-activated protein kinase kinase kinase 7
+xtr:100495158	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+xtr:100494287	map3k7cl; MAP3K7 C-terminal-like protein
+npr:108786137	MAP3K7CL; MAP3K7 C-terminal-like protein
+npr:108789386	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+npr:108790769	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+npr:108798164	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+npr:108800110	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+rtem:120926513	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+rtem:120927880	MAP3K7CL; MAP3K7 C-terminal-like protein
+rtem:120937120	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+rtem:120937397	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+rtem:120945377	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+bbuf:120978788	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+bbuf:120993206	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+bbuf:120995648	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+bbuf:120998195	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+bbuf:120998562	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+bgar:122931160	TAB3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+bgar:122933009	MAP3K7CL; MAP3K7 C-terminal-like protein isoform X1
+bgar:122933749	MAP3K7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+bgar:122935018	TAB2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+bgar:122943908	TAB1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+dre:403084	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+dre:568142	map3k7cl; MAP3K7 C-terminal-like protein isoform X2
+dre:553788	map3k7; mitogen-activated protein kinase kinase kinase 7
+dre:494163	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+dre:566547	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+srx:107708311	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+srx:107717572	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+srx:107720602	map3k7cl; MAP3K7 C-terminal-like protein
+srx:107737983	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+srx:107739913	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+srx:107750565	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like
+sanh:107657918	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+sanh:107666659	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+sanh:107688309	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+sanh:107693871	MAP3K7 C-terminal-like protein
+sanh:107696859	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+sanh:107699984	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like
+sanh:107701103	MAP3K7 C-terminal-like protein
+sgh:107548594	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+sgh:107555091	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+sgh:107555143	MAP3K7 C-terminal-like protein
+sgh:107557207	MAP3K7 C-terminal-like protein
+sgh:107558968	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+sgh:107568749	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+sgh:107578538	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+sgh:107579556	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+sgh:107580549	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+sgh:107585843	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+ccar:109058840	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ccar:109062743	MAP3K7 C-terminal-like protein
+ccar:109070198	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ccar:109070678	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+ccar:109072354	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+ccar:109083633	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ccar:109085801	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like
+ccar:109113241	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+caua:113037720	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+caua:113063485	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+caua:113069881	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like
+caua:113071624	MAP3K7 C-terminal-like protein
+caua:113072767	MAP3K7 C-terminal-like protein
+caua:113089857	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+caua:113095144	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+caua:113095399	MAP3K7 C-terminal-like protein
+caua:113107965	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+caua:113109857	MAP3K7 C-terminal-like protein
+cgib:127959411	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+cgib:127963551	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+cgib:127966548	MAP3K7 C-terminal-like protein
+cgib:127983822	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+cgib:128015300	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cgib:128018791	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like
+cgib:128021667	MAP3K7 C-terminal-like protein
+ptet:122324605	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+ptet:122324727	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ptet:122333337	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+ptet:122350931	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+ptet:122352921	map3k7cl; MAP3K7 C-terminal-like protein
+pprm:120467961	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+pprm:120468311	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pprm:120476492	map3k7cl; MAP3K7 C-terminal-like protein isoform X1
+pprm:120482437	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pprm:120493637	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mamb:125258841	map3k7cl; MAP3K7 C-terminal-like protein
+mamb:125274426	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+mamb:125278037	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mamb:125278955	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+mamb:125279339	tab3; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+cide:127502214	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+cide:127513828	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+cide:127517362	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+cide:127521570	MAP3K7 C-terminal-like protein
+masi:127409886	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+masi:127414808	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+masi:127416155	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+masi:127424448	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+masi:127432836	MAP3K7 C-terminal-like protein
+masi:127433859	MAP3K7 C-terminal-like protein isoform X1
+masi:127446200	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+masi:127449622	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ipu:108265812	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+ipu:108273215	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+ipu:108277107	MAP3K7 C-terminal-like protein
+ipu:108275278	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+phyp:113529033	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+phyp:113529084	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+phyp:113535124	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+phyp:113538469	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+phyp:113543446	map3k7cl; MAP3K7 C-terminal-like protein isoform X1
+smeo:124386302	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+smeo:124393653	map3k7cl; MAP3K7 C-terminal-like protein
+smeo:124399988	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+smeo:124401282	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+smeo:124401369	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+tfd:113634553	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X3
+tfd:113647406	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+tfd:113659120	map3k7cl; MAP3K7 C-terminal-like protein
+tfd:113660549	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+tfd:113662047	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+amex:103038577	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+amex:103035047	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+amex:103032786	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+amex:103039333	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+amex:103029917	map3k7cl; MAP3K7 C-terminal-like protein
+eee:113579727	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+eee:113579878	map3k7; mitogen-activated protein kinase kinase kinase 7
+eee:113581666	map3k7cl; MAP3K7 C-terminal-like protein
+eee:113587553	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like
+eee:113589932	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+tru:105417501	map3k7cl; MAP3K7 C-terminal-like protein isoform X1
+tru:101069621	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+tru:101076763	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+tru:101062734	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+tru:101063524	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+lco:104918319	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X3
+lco:104920245	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+lco:104924081	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+lco:104925439	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+lco:113744301	map3k7cl; MAP3K7 C-terminal-like protein
+ncc:104941014	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+ncc:104963010	map3k7cl; MAP3K7 C-terminal-like protein
+ncc:104965933	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+cgob:115005482	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+cgob:115007023	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+cgob:115019260	map3k7cl; MAP3K7 C-terminal-like protein
+cgob:115028876	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cgob:115028960	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+ely:117254407	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+ely:117255916	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+ely:117265211	map3k7cl; MAP3K7 C-terminal-like protein
+ely:117270756	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ely:117270933	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+efo:125885436	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+efo:125895603	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+efo:125897007	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+efo:125897250	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+efo:125898245	map3k7cl; MAP3K7 C-terminal-like protein
+plep:121942549	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+plep:121952886	map3k7cl; MAP3K7 C-terminal-like protein isoform X1
+plep:121955268	map3k7; LOW QUALITY PROTEIN: mitogen-activated protein kinase kinase kinase 7
+plep:121955308	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+plep:121966435	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+sluc:116037123	map3k7cl; MAP3K7 C-terminal-like protein
+sluc:116040316	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+sluc:116040322	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+sluc:116042689	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+sluc:116055193	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+ecra:117950639	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+ecra:117952378	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+ecra:117954995	map3k7cl; MAP3K7 C-terminal-like protein
+ecra:117961374	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ecra:117961933	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+esp:116695153	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+esp:116700239	map3k7cl; MAP3K7 C-terminal-like protein
+esp:116700613	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+esp:116705943	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+esp:116706210	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pflv:114562090	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pflv:114567123	map3k7cl; MAP3K7 C-terminal-like protein
+pflv:114568112	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+pflv:114573089	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pflv:114573158	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+gat:120807983	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+gat:120808062	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+gat:120821646	map3k7cl; MAP3K7 C-terminal-like protein
+gat:120823950	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+ppug:119194913	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ppug:119195078	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+ppug:119214978	map3k7cl; MAP3K7 C-terminal-like protein
+ppug:119216485	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+ppug:119217964	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+msam:119895038	map3k7cl; MAP3K7 C-terminal-like protein
+msam:119898614	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+msam:119900668	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+msam:119908660	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+msam:119908779	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+schu:122862874	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+schu:122863405	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+schu:122871523	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+schu:122877675	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+schu:122888474	map3k7cl; MAP3K7 C-terminal-like protein isoform X1
+cud:121509064	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+cud:121512067	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+cud:121518930	map3k7cl; MAP3K7 C-terminal-like protein isoform X1
+cud:121520896	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cud:121521210	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+alat:119012337	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+alat:119012374	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+alat:119020932	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+alat:119028337	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+alat:119031790	map3k7cl; MAP3K7 C-terminal-like protein isoform X1
+mze:101481256	map3k7cl; MAP3K7 C-terminal-like protein
+mze:101484924	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mze:101482482	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+mze:101477256	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+mze:101484781	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+onl:100699300	map3k7cl; MAP3K7 C-terminal-like protein
+onl:100689877	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X3
+onl:100700219	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+onl:100709656	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X3
+onl:100698022	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+oau:116316818	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+oau:116321722	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+oau:116324753	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+oau:116329131	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X5
+oau:116331458	map3k7cl; MAP3K7 C-terminal-like protein isoform X1
+ola:101170779	map3k7cl; MAP3K7 C-terminal-like protein
+ola:101170170	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+ola:101163057	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+ola:101168511	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+ola:101164271	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+oml:112137107	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+oml:112142715	map3k7cl; MAP3K7 C-terminal-like protein
+oml:112150334	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+oml:112158233	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X2
+oml:112158259	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+xma:106699864	map3k7cl; MAP3K7 C-terminal-like protein
+xma:102220462	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+xma:102235135	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+xma:102226534	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+xma:102236763	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+xco:114144243	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+xco:114150868	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+xco:114152451	map3k7cl; MAP3K7 C-terminal-like protein
+xco:114158125	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+xco:114158518	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+xhe:116720597	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+xhe:116725590	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+xhe:116727908	map3k7cl; MAP3K7 C-terminal-like protein
+xhe:116733629	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+xhe:116734627	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pret:103457977	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pret:103458018	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pret:103475529	map3k7cl; MAP3K7 C-terminal-like protein
+pret:103478828	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+pret:103464181	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pfor:103138537	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pfor:103140458	map3k7cl; MAP3K7 C-terminal-like protein
+pfor:103140747	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pfor:103150840	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pfor:103156067	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+plai:106934785	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+plai:106942872	map3k7cl; MAP3K7 C-terminal-like protein
+plai:106950586	MAP3K7 C-terminal-like protein
+plai:106953413	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+plai:106953813	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+plai:106955519	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pmei:106904317	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pmei:106914100	MAP3K7 C-terminal-like protein
+pmei:106923896	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+pmei:106926274	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+gaf:122824823	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+gaf:122825699	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+gaf:122830327	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+gaf:122838652	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+gaf:122844861	map3k7cl; MAP3K7 C-terminal-like protein
+cvg:107084249	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+cvg:107087937	map3k7cl; MAP3K7 C-terminal-like protein
+cvg:107093279	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+cvg:107101164	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+ctul:119774594	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+ctul:119783455	map3k7cl; MAP3K7 C-terminal-like protein
+ctul:119786113	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ctul:119789456	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+ctul:119798256	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+gmu:124869146	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+gmu:124873952	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+gmu:124876651	map3k7cl; MAP3K7 C-terminal-like protein isoform X1
+gmu:124881860	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+gmu:124881924	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+nfu:107375154	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+nfu:107386957	map3k7cl; MAP3K7 C-terminal-like protein
+nfu:107392664	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+nfu:107395980	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+nfu:107396012	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+kmr:108230638	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+kmr:108232138	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+kmr:108236995	map3k7cl; MAP3K7 C-terminal-like protein
+kmr:108246525	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+kmr:108251536	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+alim:106511651	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+alim:106522488	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+alim:106522489	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+alim:106535535	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+alim:106537013	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+nwh:119418724	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+nwh:119420004	map3k7cl; MAP3K7 C-terminal-like protein
+nwh:119422425	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+nwh:119430634	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+aoce:111566069	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+aoce:111568495	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+aoce:111575878	MAP3K7 C-terminal-like protein
+aoce:111578164	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+mcep:124998805	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+mcep:124998932	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+mcep:125003854	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+mcep:125009044	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+mcep:125021328	map3k7cl; MAP3K7 C-terminal-like protein
+csem:103380691	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+csem:103383419	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+csem:103392147	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+csem:103395512	map3k7cl; MAP3K7 C-terminal-like protein
+csem:103380596	tab2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pov:109625660	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pov:109632517	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pov:109632543	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pov:109635779	LOW QUALITY PROTEIN: MAP3K7 C-terminal-like protein
+pov:109639281	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+ssen:122771099	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+ssen:122779275	map3k7cl; MAP3K7 C-terminal-like protein
+ssen:122780806	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+ssen:122783948	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+ssen:122784290	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+hhip:117758191	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+hhip:117758625	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+hhip:117759376	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+hhip:117759981	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+hhip:117774756	map3k7cl; MAP3K7 C-terminal-like protein
+hsp:118099163	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+hsp:118099311	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+hsp:118121041	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+hsp:118122447	map3k7cl; MAP3K7 C-terminal-like protein
+hsp:118124569	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+lcf:108881311	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+lcf:108889064	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+lcf:108893278	MAP3K7 C-terminal-like protein isoform X1
+lcf:108899320	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+sdu:111216386	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+sdu:111225611	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+sdu:111235905	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+sdu:111238781	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+slal:111645234	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+slal:111650181	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+slal:111652333	map3k7cl; MAP3K7 C-terminal-like protein
+slal:111653010	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+slal:111654495	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+slal:111661524	map3k7; LOW QUALITY PROTEIN: mitogen-activated protein kinase kinase kinase 7
+slal:111671826	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+xgl:120788739	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+xgl:120789016	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+xgl:120791244	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+xgl:120800783	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+xgl:120802696	map3k7cl; MAP3K7 C-terminal-like protein
+hcq:109509350	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+hcq:109509730	MAP3K7 C-terminal-like protein isoform X1
+hcq:109511279	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+hcq:109522014	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+hcq:109524845	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+sscv:125968686	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+sscv:125969512	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+sscv:125982427	MAP3K7 C-terminal-like protein
+sscv:125990574	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+bpec:110157716	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+bpec:110158365	MAP3K7 C-terminal-like protein
+bpec:110158440	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+bpec:110160075	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+bpec:110171242	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+malb:109952802	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+malb:109958262	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+malb:109959374	map3k7cl; MAP3K7 C-terminal-like protein
+malb:109967378	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+malb:109968091	tab2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+malb:109975048	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+bspl:114849393	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+bspl:114849544	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+bspl:114854441	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+bspl:114859929	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+bspl:114869633	map3k7cl; MAP3K7 C-terminal-like protein
+sasa:106590770	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+sasa:106590780	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+sasa:100196829	map3k7, m3k7; mitogen-activated protein kinase kinase kinase 7
+sasa:106607744	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+sasa:106613526	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like
+sasa:106563900	map3k7cl; MAP3K7 C-terminal like
+sasa:106564440	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+sasa:106571309	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+sasa:106573999	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like
+sasa:106594427	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+sasa:100286586	tab1; TGF-beta activated kinase 1/MAP3K7 binding protein 1
+stru:115147443	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+stru:115151555	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like
+stru:115157989	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+stru:115174890	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+stru:115178837	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+stru:115194003	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+stru:115194264	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+stru:115204665	map3k7cl; MAP3K7 C-terminal-like protein
+otw:112217538	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+otw:112250087	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+otw:112250635	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+otw:112252030	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+otw:112231459	map3k7cl; MAP3K7 C-terminal-like protein isoform X1
+otw:121842854	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+otw:112241134	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+otw:121843572	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+otw:121845284	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+omy:110522153	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+omy:110529530	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+omy:110534958	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+omy:110485597	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+omy:110494935	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+omy:118945329	map3k7cl; MAP3K7 C-terminal-like protein
+omy:110524038	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+ogo:123990682	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+ogo:123995018	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+ogo:123997268	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+ogo:124003947	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ogo:124004368	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+one:115107680	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+one:115108080	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+one:115109054	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like
+one:115117312	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+one:115117793	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+one:115139492	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+salp:111952491	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+salp:111954242	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+salp:111975436	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+salp:112068181	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+salp:112072398	tab1; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+snh:120019676	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+snh:120024108	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+snh:120032447	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+snh:120032642	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+snh:120053650	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+snh:120054628	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like
+cclu:121533747	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+cclu:121541288	map3k7cl; MAP3K7 C-terminal-like protein
+cclu:121548996	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+cclu:121552425	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+cclu:121576540	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+cclu:121555890	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+els:105007743	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+els:105017897	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+els:105031193	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+els:109615942	map3k7cl; MAP3K7 C-terminal-like protein
+els:105017873	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+sfm:108928827	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+sfm:108929345	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+sfm:108936120	map3k7cl; MAP3K7 C-terminal-like protein
+sfm:108938042	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+sfm:108929403	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pki:111834437	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pki:111835987	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+pki:111840425	map3k7cl; MAP3K7 C-terminal-like protein
+pki:111843005	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pki:111843039	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+aang:118214613	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+aang:118216816	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+aang:118230136	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+aang:118230511	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+aang:118236532	map3k7cl; MAP3K7 C-terminal-like protein
+aang:118237107	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+loc:102686870	map3k7cl; MAP3K7 C-terminal-like protein
+loc:102693991	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+loc:102694529	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+loc:102688534	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pspa:121306093	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+pspa:121315825	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+pspa:121316944	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pspa:121317588	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+pspa:121320568	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like
+pspa:121320877	MAP3K7 C-terminal-like protein
+pspa:121327551	MAP3K7 C-terminal-like protein isoform X1
+pspa:121327768	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+arut:117405874	MAP3K7 C-terminal-like protein isoform X1
+arut:117406066	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+arut:117406423	MAP3K7 C-terminal-like protein isoform X1
+arut:117407434	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+arut:117411069	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+arut:117411419	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+arut:117403068	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+psex:120523673	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+psex:120525344	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+psex:120525571	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+psex:120536791	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+lcm:102364705	TAB2; TGF-beta activated kinase 1/MAP3K7 binding protein 2
+lcm:102349986	TAB3; TGF-beta activated kinase 1/MAP3K7 binding protein 3
+lcm:102358159	MAP3K7; mitogen-activated protein kinase kinase kinase 7
+lcm:102346944	MAP3K7CL; MAP3K7 C-terminal like
+lcm:102359833	TAB1; TGF-beta activated kinase 1 (MAP3K7) binding protein 1
+cmk:103178276	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cmk:103183630	map3k7cl; MAP3K7 C-terminal-like protein
+cmk:103179281	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+cmk:103186405	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+cmk:103172117	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+rtp:109917334	tab2; LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+rtp:109923498	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+rtp:109927672	map3k7; mitogen-activated protein kinase kinase kinase 7
+rtp:109931376	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+rtp:109933410	map3k7cl; MAP3K7 C-terminal-like protein
+cpla:122542035	tab1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cpla:122546496	map3k7; mitogen-activated protein kinase kinase kinase 7 isoform X1
+cpla:122553035	tab2; TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+cpla:122555048	map3k7cl; MAP3K7 C-terminal-like protein isoform X1
+cpla:122555075	tab3; TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+bfo:118423580	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+bfo:118429240	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+bbel:109486382	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+bbel:109488122	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+cin:100186829	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+cin:100179989	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+sclv:120326885	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+sclv:120347167	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+spu:100887846	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+spu:591886	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+aplc:110981847	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ajc:117108233	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ajc:117108951	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+sko:100369012	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like
+sko:100370658	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+his:119659487	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+acoz:120949608	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+aara:120897060	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+amer:121588997	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+aste:118504485	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+aali:118460249	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+aag:5565238	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+aag:110681096	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+aalb:109402363	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+aalb:109416952	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+aalb:115259487	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+cpii:120412727	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+cpii:120418365	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+cns:116337543	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+bcoo:119085651	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ame:726947	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+ame:411720	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+acer:107997990	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+acer:108000983	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+alab:122711303	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+alab:122713701	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+bim:100744752	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+bim:100745732	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+bbif:117207252	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+bbif:117210117	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+bvk:117233585	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+bvk:117238641	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+bvan:117155461	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+bvan:117164420	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+bter:100647820	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+bter:100644347	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+bpyo:122575289	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+bpyo:122575930	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+ccal:108627822	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+ccal:108628793	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+obb:114877462	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+mgen:117219637	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+nmea:116426980	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+nmea:116431405	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+cgig:122394771	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+cgig:122397536	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+soc:105196529	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+soc:105203018	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+mpha:105828457	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X2
+mpha:105837212	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+aec:105146532	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+aec:105152974	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+acep:105624813	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+acep:105627500	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+pbar:105428111	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+pbar:105430083	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+vem:105558546	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+vem:105564137	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+hst:105184853	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+hst:105185405	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X3
+dqu:106745789	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+dqu:106749801	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+cfo:105254540	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+cfo:105256180	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+fex:115239910	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+fex:115239920	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+lhu:105671382	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+lhu:105672562	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+pgc:109853511	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+pgc:109854684	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+obo:105274898	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+obo:105283447	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pcf:106784177	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+pcf:106786985	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+pfuc:122515368	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+pfuc:122521875	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+vps:122635989	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+nvi:100678005	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+nvi:100117009	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+csol:105359972	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+csol:105367993	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+tpre:106653151	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X2
+lht:122502854	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+lbd:127277525	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+lbd:127282623	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+mdl:103571836	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+mdl:103573502	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+cglo:123268359	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+cglo:123271332	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+fas:105263374	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+fas:105270240	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+dam:107038375	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+dam:107043720	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+agif:122860984	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+cins:118073501	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+cins:118074480	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+ccin:107263059	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+ccin:107269445	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+npt:124214100	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+nfb:124177973	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+tca:658149	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+dpa:109538280	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+dpa:109545565	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+soy:115891859	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+agrg:126737109	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+agrg:126746493	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+atd:109596186	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+atd:109596958	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+cset:123312782	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+cset:123317033	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+agb:108905346	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+agb:108908343	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+ldc:111501812	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ldc:111512733	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+nvl:108560383	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+nvl:108563302	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+apln:108744916	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ppyr:116167305	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X1
+ppyr:116171006	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ppyr:116176727	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+otu:111426492	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+otu:111427312	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+bman:114241486	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+msex:115447620	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+bany:112044003	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+niq:126778196	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+pmac:106715864	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ppot:106105885	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+pxu:106116144	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+prap:110992156	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+pbx:123707693	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+pnap:125063145	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+zce:119837940	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ccrc:123702887	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+haw:110382611	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+hze:124642028	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+tnl:113494824	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+sliu:111357086	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ofu:114359116	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ofu:114359118	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+pxy:105398817	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+pxy:105381746	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+pxy:105382097	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+cfel:113377324	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+cfel:113387649	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+api:100164790	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+dnx:107169127	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+ags:114130105	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+rmd:113553638	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+dci:103505563	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+clec:106670466	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+hhal:106678348	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+nlu:111047720	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+nlu:111054910	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2
+foc:113204041	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+tpal:117641177	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+zne:110838167	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+zne:110839291	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+csec:111861364	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+csec:111862137	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+sgre:126335273	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+sgre:126354227	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+fcd:110854403	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+fcd:110858144	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+dmk:116930062	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X6
+dmk:116917939	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+dpz:124327152	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+dpz:124348649	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+pvm:113803511	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+pvm:113817175	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+pja:122245094	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+pchn:125033553	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+pmoo:119578124	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+hame:121866950	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+pcla:123766573	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ptru:123506349	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+esn:127001625	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+hazt:108680101	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+eaf:111695581	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+lsm:121120463	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+lsm:121123722	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+ppoi:119100652	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+ppoi:119101459	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+ppoi:119103322	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+ppoi:119111042	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ppoi:119111417	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+ppoi:119113110	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+dsv:119461438	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+rsan:119396198	LOW QUALITY PROTEIN: TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+vja:111269715	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+dpte:113797578	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+dfr:124491673	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+cscu:111621607	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+cscu:111634176	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+cscu:111640016	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like
+ptep:107457301	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+ptep:107447549	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1 isoform X1
+ptep:107438861	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+sdm:118189513	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+lpol:106458910	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+lpol:106469452	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+cel:CELE_C44H4.5	tap-1; TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+pcan:112561607	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+pcan:112565577	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+bgt:106073185	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+bgt:106079621	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+gae:121370813	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+gae:121379094	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+hrf:124111375	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+hrf:124151038	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+hrj:124263352	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+hrj:124275943	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+crg:105343186	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3 isoform X2
+crg:105348086	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+myi:110450561	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+myi:110451536	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+pmax:117324437	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+pmax:117327478	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+mcaf:127708974	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+mcaf:127726521	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+mmer:123563959	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+dpol:127868646	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+obi:106873708	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+osn:115209290	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+osn:115223165	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X3
+lak:106155643	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+lak:106177277	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+shx:MS3_00003104	MAP3K7_1; Mitogen-activated protein kinase kinase kinase 7, variant 2
+nve:5510151	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2 isoform X1
+nve:5520536	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+epa:110239969	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+aten:116307793	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+adf:107332669	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+amil:114956672	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+amil:114973709	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+pdam:113679341	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+spis:111321612	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like isoform X1
+dgt:114538428	TGF-beta-activated kinase 1 and MAP3K7-binding protein 2-like isoform X1
+dgt:114538450	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+dgt:114541717	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+xen:124443163	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like isoform X1
+xen:124448319	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+hmg:100201195	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1
+aqu:100641832	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+aqu:100636535	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+aqu:100636410	TGF-beta-activated kinase 1 and MAP3K7-binding protein 1-like
+aly:9317314	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3
+mdm:103453335	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like
+peq:110031515	TGF-beta-activated kinase 1 and MAP3K7-binding protein 3-like

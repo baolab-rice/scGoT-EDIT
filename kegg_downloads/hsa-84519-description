@@ -1,0 +1,54 @@
+ENTRY       84519             CDS       T01001
+SYMBOL      ACRBP, CT23, OY-TES-1, SP32
+NAME        (RefSeq) acrosin binding protein
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    12:complement(6638075..6647432)
+MOTIF       Pfam: PBP_sp32 Kazal_2 Kazal_1 TFIIF_alpha Plasmodium_Vir DDHD
+DBLINKS     NCBI-GeneID: 84519
+            NCBI-ProteinID: NP_115878
+            OMIM: 608352
+            HGNC: 17195
+            Ensembl: ENSG00000111644
+            Pharos: Q8NEB7(Tbio)
+            UniProt: Q8NEB7 A0A140VJD6
+AASEQ       543
+            MRKPAAGFLPSLLKVLLLPLAPAAAQDSTQASTPGSPLSPTEYERFFALLTPTWKAETTC
+            RLRATHGCRNPTLVQLDQYENHGLVPDGAVCSNLPYASWFESFCQFTHYRCSNHVYYAKR
+            VLCSQPVSILSPNTLKEIEASAEVSPTTMTSPISPHFTVTERQTFQPWPERLSNNVEELL
+            QSSLSLGGQEQAPEHKQEQGVEHRQEPTQEHKQEEGQKQEEQEEEQEEEGKQEEGQGTKE
+            GREAVSQLQTDSEPKFHSESLSSNPSSFAPRVREVESTPMIMENIQELIRSAQEIDEMNE
+            IYDENSYWRNQNPGSLLQLPHTEALLVLCYSIVENTCIITPTAKAWKYMEEEILGFGKSV
+            CDSLGRRHMSTCALCDFCSLKLEQCHSEASLQRQQCDTSHKTPFVSPLLASQSLSIGNQV
+            GSPESGRFYGLDLYGGLHMDFWCARLATKGCEDVRVSGWLQTEFLSFQDGDFPTKICDTD
+            YIQYPNYCSFKSQQCLMRNRNRKVSRMRCLQNETYSALSPGKSEDVVLRWSQEFSTLTLG
+            QFG
+NTSEQ       1632
+            atgaggaagccagccgctggcttccttccctcactcctgaaggtgctgctcctgcctctg
+            gcacctgccgcagcccaggattcgactcaggcctccactccaggcagccctctctctcct
+            accgaatacgaacgcttcttcgcactgctgactccaacctggaaggcagagactacctgc
+            cgtctccgtgcaacccacggctgccggaatcccacactcgtccagctggaccaatatgaa
+            aaccacggcttagtgcccgatggtgctgtctgctccaacctcccttatgcctcctggttt
+            gagtctttctgccagttcactcactaccgttgctccaaccacgtctactatgccaagaga
+            gtcctgtgttcccagccagtctctattctctcacctaacactctcaaggagatagaagct
+            tcagctgaagtctcacccaccacgatgacctcccccatctcaccccacttcacagtgaca
+            gaacgccagaccttccagccctggcctgagaggctcagcaacaacgtggaagagctccta
+            caatcctccttgtccctgggaggccaggagcaagcgccagagcacaagcaggagcaagga
+            gtggagcacaggcaggagccgacacaagaacacaagcaggaagaggggcagaaacaggaa
+            gagcaagaagaggaacaggaagaggagggaaagcaggaagaaggacaggggactaaggag
+            ggacgggaggctgtgtctcagctgcagacagactcagagcccaagtttcactctgaatct
+            ctatcttctaacccttcctcttttgctccccgggtacgagaagtagagtctactcctatg
+            ataatggagaacatccaggagctcattcgatcagcccaggaaatagatgaaatgaatgaa
+            atatatgatgagaactcctactggagaaaccaaaaccctggcagcctcctgcagctgccc
+            cacacagaggccttgctggtgctgtgctattcgatcgtggagaatacctgcatcataacc
+            cccacagccaaggcctggaagtacatggaggaggagatccttggtttcgggaagtcggtc
+            tgtgacagccttgggcggcgacacatgtctacctgtgccctctgtgacttctgctccttg
+            aagctggagcagtgccactcagaggccagcctgcagcggcaacaatgcgacacctcccac
+            aagactccctttgtcagccccttgcttgcctcccagagcctgtccatcggcaaccaggta
+            gggtccccagaatcaggccgcttttacgggctggatttgtacggtgggctccacatggac
+            ttctggtgtgcccggcttgccacgaaaggctgtgaagatgtccgagtctctgggtggctc
+            cagactgagttccttagcttccaggatggggatttccctaccaagatttgtgacacagac
+            tatatccagtacccaaactactgttccttcaaaagccagcagtgtctgatgagaaaccgc
+            aatcggaaggtgtcccgcatgagatgtctgcagaatgagacttacagtgcgctgagccct
+            ggcaaaagtgaggacgttgtgcttcgatggagccaggagttcagcaccttgactctaggc
+            cagttcggatga
+///

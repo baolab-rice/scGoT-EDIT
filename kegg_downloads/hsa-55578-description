@@ -1,0 +1,86 @@
+ENTRY       55578             CDS       T01001
+SYMBOL      SUPT20H, C13, C13orf19, FAM48A, FP757, P38IP, SPT20
+NAME        (RefSeq) SPT20 homolog, SAGA complex component
+ORTHOLOGY   K21245  transcription factor SPT20 homolog
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04140  Autophagy - animal
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09140 Cellular Processes
+              09141 Transport and catabolism
+               04140 Autophagy - animal
+                55578 (SUPT20H)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03036 Chromosome and associated proteins [BR:hsa03036]
+                55578 (SUPT20H)
+            Chromosome and associated proteins [BR:hsa03036]
+             Eukaryotic type
+              Histone modification proteins
+               HAT complexes
+                SAGA complex
+                 55578 (SUPT20H)
+POSITION    13:complement(37009312..37059688)
+MOTIF       Pfam: Spt20
+DBLINKS     NCBI-GeneID: 55578
+            NCBI-ProteinID: NP_001014308
+            OMIM: 613417
+            HGNC: 20596
+            Ensembl: ENSG00000102710
+            Pharos: Q8NEM7(Tbio)
+            UniProt: Q8NEM7
+STRUCTURE   PDB
+AASEQ       779
+            MQQALELALDRAEYVIESARQRPPKRKYLSSGRKSVFQKLYDLYIEECEKEPEVKKLRRN
+            VNLLEKLVMQETLSCLVVNLYPGNEGYSLMLRGKNGSDSETIRLPYEEGELLEYLDAEEL
+            PPILVDLLEKSQVNIFHCGCVIAEIRDYRQSSNMKSPGYQSRHILLRPTMQTLICDVHSI
+            TSDNHKWTQEDKLLLESQLILATAEPLCLDPSIAVTCTANRLLYNKQKMNTRPMKRCFKR
+            YSRSSLNRQQDLSHCPPPPQLRLLDFLQKRKERKAGQHYDLKISKAGNCVDMWKRSPCNL
+            AIPSEVDVEKYAKVEKSIKSDDSQPTVWPAHDVKDDYVFECEAGTQYQKTKLTILQSLGD
+            PLYYGKIQPCKADEESDSQMSPSHSSTDDHSNWFIIGSKTDAERVVNQYQELVQNEAKCP
+            VKMSHSSSGSASLSQVSPGKETDQTETVSVQSSVLGKGVKHRPPPIKLPSSSGNSSSGNY
+            FTPQQTSSFLKSPTPPPSSKPSSIPRKSSVDLNQVSMLSPAALSPASSSQRTTATQVMAN
+            SAGLNFINVVGSVCGAQALMSGSNPMLGCNTGAITPAGINLSGLLPSGGLLPNALPSAMQ
+            AASQAGVPFGLKNTSSLRPLNLLQLPGGSLIFNTLQQQQQQLSQFTPQQPQQPTTCSPQQ
+            PGEQGSEQGSTSQEQALSAQQAAVINLTGVGSFMQSQAAVLSQLGSAENRPEQSLPQQRF
+            QLSSAFQQQQQQIQQLRFLQHQMAMAAAAAQTAQLHHHRHTGSQSKSKMKRGTPTTPKF
+NTSEQ       2340
+            atgcaacaagctttagaactagctttggatcgtgcagagtatgtcattgaaagtgcccga
+            cagagacctcctaaaaggaaatacctatcaagtggaagaaaatctgtatttcaaaaactt
+            tatgacttgtatattgaagaatgtgaaaaagaacctgaagttaagaaattaagaagaaat
+            gtgaacttgttagagaagcttgttatgcaagagactttgtcatgtttagtggtcaatcta
+            tacccaggaaatgagggatattctctgatgctcaggggaaaaaacggatcagattccgag
+            accattcgactgccctatgaagaaggagagttgcttgaatatttggatgcagaagaatta
+            cctcctattttggttgatctcctagaaaaatctcaggttaatatttttcattgcggatgt
+            gtcatagcagaaatacgtgactacaggcagtccagtaacatgaaatctcctggttaccaa
+            agtcggcacattctcttacgtccaacaatgcagactttaatttgtgatgtacattcaata
+            acaagtgataaccacaaatggacccaggaagacaaacttttgcttgagagccagctcatc
+            ctagctacagctgaaccactctgtcttgatccttctatagcagtcacctgcactgcaaac
+            agactgctctataacaagcaaaagatgaacactcgcccaatgaaacggtgtttcaagagg
+            tattccagatcctctctgaatcggcagcaagatctatctcattgtccacctcctcctcag
+            ctgaggttacttgatttcttacaaaaaagaaaggaaagaaaagcaggtcagcattatgac
+            ctcaaaatttctaaggcaggaaattgtgtagatatgtggaaacggagtccctgtaatttg
+            gccataccttctgaagtagatgtggagaaatatgctaaagtggaaaagtctatcaaatct
+            gatgactcacagccaacagtctggccagcccatgatgtaaaagatgattatgtatttgaa
+            tgtgaagctggtactcagtatcagaaaacaaagctgaccatcttgcagtcgcttggagat
+            ccactttactatggtaaaatacagccatgtaaagcagatgaagaaagtgacagccagatg
+            tctccatcacactcgtccacagatgatcattcaaattggttcattattggatcaaagacc
+            gatgctgagagggtagtcaatcagtaccaagaattagtccagaatgaagccaaatgtccg
+            gtcaagatgtcacacagctccagtggctcagccagtctgagtcaggtttctccagggaaa
+            gaaacagatcaaactgaaaccgtgtcagttcagtcttcggtattggggaagggtgtaaaa
+            catcgacccccaccaatcaaacttccctcaagctcaggaaatagttcctcaggtaactat
+            tttacaccacaacagacaagcagctttctcaaatctccaactcctcctccttcttctaag
+            ccatcaagtattcctcggaaatcatctgtggatctcaatcaagttagcatgctttctcca
+            gctgccctatcacctgccagctcatcacaaagaaccacggccacccaggtcatggcaaac
+            tctgctggacttaacttcatcaatgtagtgggctctgtttgtggggcccaggctttgatg
+            agtggttcaaaccccatgctgggctgtaacactggtgccataactcctgcaggaataaac
+            ctgagcggccttctaccctcaggaggtctgctaccaaatgcactgcccagtgcaatgcag
+            gcagcttctcaagcaggtgttccatttggtttaaaaaatacttcaagtctcaggccctta
+            aatctactccagcttccaggtggttcacttatttttaacactctgcagcagcagcaacag
+            cagctctcccagtttacaccacaacaacctcagcagcccacaacttgtagtcctcaacag
+            ccaggggagcagggttctgagcaaggttcaaccagtcaagaacaggccttatctgctcag
+            caagctgctgttattaaccttactggagtaggaagttttatgcagtcacaggcagctgtg
+            ttgtctcagcttggctctgccgagaacagacctgagcaaagccttcctcagcagagattc
+            cagctctcctctgcctttcaacagcagcagcaacagatacaacagttgcgattcttgcag
+            catcaaatggctatggcagcagcagcagcacaaacagctcagctacatcatcatcggcat
+            acaggcagccagtcaaaaagtaaaatgaagagaggcacgccaaccactccaaaattttga
+///

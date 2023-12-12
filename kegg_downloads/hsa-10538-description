@@ -1,0 +1,42 @@
+ENTRY       10538             CDS       T01001
+SYMBOL      BATF, B-ATF, BATF1, SFA-2, SFA2
+NAME        (RefSeq) basic leucine zipper ATF-like transcription factor
+ORTHOLOGY   K09034  ATF-like basic leucine zipper transcriptional factor
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa05235  PD-L1 expression and PD-1 checkpoint pathway in cancer
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09161 Cancer: overview
+               05235 PD-L1 expression and PD-1 checkpoint pathway in cancer
+                10538 (BATF)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                10538 (BATF)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Basic leucine zipper (bZIP)
+               AP-1(-like) components, Fos
+                10538 (BATF)
+POSITION    14:75522469..75546992
+MOTIF       Pfam: bZIP_1 bZIP_2 bZIP_Maf Phlebovirus_NSM Sec34 TMCO5 AAA_11 HALZ Seryl_tRNA_N ATG14 TMPIT
+DBLINKS     NCBI-GeneID: 10538
+            NCBI-ProteinID: NP_006390
+            OMIM: 612476
+            HGNC: 958
+            Ensembl: ENSG00000156127
+            Pharos: Q16520(Tbio)
+            UniProt: Q16520
+AASEQ       125
+            MPHSSDSSDSSFSRSPPPGKQDSSDDVRRVQRREKNRIAAQKSRQRQTQKADTLHLESED
+            LEKQNAALRKEIKQLTEELKYFTSVLNSHEPLCSVLAASTPSPPEVVYSAHAFHQPHVSS
+            PRFQP
+NTSEQ       378
+            atgcctcacagctccgacagcagtgactccagcttcagccgctctcctccccctggcaaa
+            caggactcatctgatgatgtgagaagagttcagaggagggagaaaaatcgtattgccgcc
+            cagaagagccgacagaggcagacacagaaggccgacaccctgcacctggagagcgaagac
+            ctggagaaacagaacgcggctctacgcaaggagatcaagcagctcacagaggaactgaag
+            tacttcacgtcggtgctgaacagccacgagcccctgtgctcggtgctggccgccagcacg
+            ccctcgccccccgaggtggtgtacagcgcccacgcattccaccaacctcatgtcagctcc
+            ccgcgcttccagccctga
+///

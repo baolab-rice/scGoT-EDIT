@@ -1,0 +1,56 @@
+ENTRY       140801            CDS       T01001
+SYMBOL      RPL10L, RPL10_5_1358, SPGF63
+NAME        (RefSeq) ribosomal protein L10 like
+ORTHOLOGY   K02866  large subunit ribosomal protein L10e
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa03010  Ribosome
+            hsa05171  Coronavirus disease - COVID-19
+DISEASE     H01282  Spermatogenic failure
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09122 Translation
+               03010 Ribosome
+                140801 (RPL10L)
+             09160 Human Diseases
+              09172 Infectious disease: viral
+               05171 Coronavirus disease - COVID-19
+                140801 (RPL10L)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03011 Ribosome [BR:hsa03011]
+                140801 (RPL10L)
+            Ribosome [BR:hsa03011]
+             Ribosomal proteins
+              Eukaryotes
+               Large subunit
+                140801 (RPL10L)
+              Archaea
+                140801 (RPL10L)
+POSITION    14:complement(46651010..46651781)
+MOTIF       Pfam: Ribosomal_L16
+DBLINKS     NCBI-GeneID: 140801
+            NCBI-ProteinID: NP_542784
+            OMIM: 619655
+            HGNC: 17976
+            Ensembl: ENSG00000165496
+            Pharos: Q96L21(Tbio)
+            UniProt: Q96L21
+STRUCTURE   PDB
+AASEQ       214
+            MGRRPARCYRYCKNKPYPKSRFCRGVPDAKIRIFDLGRKKAKVDEFPLGGHMVSDEYEQL
+            SSEALEAARICANKYMVKSCGRDGFHMRVRLHPFHVIRINKMLSCAGADRLQTGMRGAFG
+            KPQGTVARVHIGQVIMSIRTKLQNEEHVIEALRRAKFKFPGRQKIHISKKWGFTKFNADE
+            FEDMVAKKCLIPDGCGVKYVPSHGPLDKWRVLHS
+NTSEQ       645
+            atggggcgccgtccagctcgctgttaccggtattgtaagaacaagccgtacccaaaatct
+            cgtttctgccgaggggttcctgatgccaagatccgcatctttgacctgggtagaaagaag
+            gcaaaagtggatgagttcccactcggtggccacatggtgtctgatgaatatgagcagctg
+            tcttctgaagccctggaggccgcccgtatttgtgccaacaaatacatggtgaaaagttgt
+            ggcagagatggctttcacatgcgagtgcggctccatcccttccatgtcatccgcatcaac
+            aagatgttgtcctgtgctggggctgacaggctccagacaggtatgcgaggtgcctttgga
+            aaaccccagggtactgtagcccgggtccacattggtcaagtcatcatgtccatccgcacc
+            aagcttcagaacgaggagcatgtgattgaagccttgcgcagggccaagttcaagttccct
+            ggacgccagaagattcatatctccaagaagtggggcttcacgaagtttaatgctgacgaa
+            tttgaagacatggtggccaagaagtgcctcatccctgatggttgtggagtcaagtacgtt
+            cccagtcatggccccttggacaagtggcgggttctgcactcatga
+///

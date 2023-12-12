@@ -1,0 +1,30 @@
+ENTRY       116842            CDS       T01001
+SYMBOL      LEAP2, LEAP-2
+NAME        (RefSeq) liver enriched antimicrobial peptide 2
+ORTHOLOGY   K25433  liver-expressed antimicrobial peptide 2
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09190 Not Included in Pathway or Brite
+              09193 Unclassified: signaling and cellular processes
+               99994 Others
+                116842 (LEAP2)
+POSITION    5:132873668..132875046
+MOTIF       Pfam: LEAP-2 EB
+DBLINKS     NCBI-GeneID: 116842
+            NCBI-ProteinID: NP_443203
+            OMIM: 611373
+            HGNC: 29571
+            Ensembl: ENSG00000164406
+            Pharos: Q969E1(Tbio)
+            CPD: C16064
+            UniProt: Q969E1
+STRUCTURE   PDB
+AASEQ       77
+            MWHLKLCAVLMIFLLLLGQIDGSPIPEVSSAKRRPRRMTPFWRGVSLRPIGASCRDDSEC
+            ITRLCRKRRCSLSVAQE
+NTSEQ       234
+            atgtggcacctcaaactttgtgcagtcctcatgatcttcctgttgctgttgggccagata
+            gatggctccccaataccagaagtgagttcggcaaagagaaggccacggagaatgacccca
+            ttttggagaggggtttccctcaggcctattggagcctcctgccgggatgattctgagtgt
+            atcacaaggctatgcagaaaaagacgctgttccttaagtgtggcccaggaatga
+///

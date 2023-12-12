@@ -1,0 +1,31 @@
+ENTRY       29098             CDS       T01001
+SYMBOL      RANGRF, HSPC165, HSPC236, MOG1, RANGNRF
+NAME        (RefSeq) RAN guanine nucleotide release factor
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    17:8288670..8290087
+MOTIF       Pfam: Mog1
+DBLINKS     NCBI-GeneID: 29098
+            NCBI-ProteinID: NP_057576
+            OMIM: 607954
+            HGNC: 17679
+            Ensembl: ENSG00000108961
+            Pharos: Q9HD47(Tbio)
+            UniProt: Q9HD47
+STRUCTURE   PDB
+AASEQ       186
+            MEPTRDCPLFGGAFSAILPMGAIDVSDLRPVPDNQEVFCHPVTDQSLIVELLELQAHVRG
+            EAAARYHFEDVGGVQGARAVHVESVQPLSLENLALRGRCQEAWVLSGKQQIAKENQQVAK
+            DVTLHQALLRLPQYQTDLLLTFNQPPPDNRSSLGPENLSPAPWSLGDFEQLVTSLTLHDP
+            NIFGPQ
+NTSEQ       561
+            atggagcccacgagagactgcccgctgttcgggggcgccttttccgccatcctccccatg
+            ggggccattgacgtaagcgacctccgaccggtcccggacaatcaagaagttttctgccat
+            cccgtgacggaccagagcctgatagtggaacttctcgagctgcaggcccacgtacggggc
+            gaagcggctgcgcggtaccactttgaggatgttggtggcgtgcagggggctagggctgtc
+            catgtggagtctgttcagcctctcagtttggagaacctggccctgaggggccgctgtcaa
+            gaagcctgggtcctctctggcaagcagcagatagctaaggaaaaccagcaggtagcaaag
+            gacgtgacacttcatcaggccttgctgaggctgccccagtaccagactgatctcttgctt
+            accttcaatcagcccccccctgacaacaggtcatctcttggccccgaaaatctgtcacct
+            gcaccctggagcctgggtgactttgaacagctggtgaccagtctgacccttcacgatcct
+            aacatctttggtccccagtaa
+///

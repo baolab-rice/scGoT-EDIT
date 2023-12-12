@@ -1,0 +1,76 @@
+ENTRY       55037             CDS       T01001
+SYMBOL      PTCD3, COXPD51, MRP-S39
+NAME        (RefSeq) pentatricopeptide repeat domain 3
+ORTHOLOGY   K17659  pentatricopeptide repeat domain-containing protein 3
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00891  Combined oxidative phosphorylation deficiency
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03029 Mitochondrial biogenesis [BR:hsa03029]
+                55037 (PTCD3)
+            Mitochondrial biogenesis [BR:hsa03029]
+             Mitochondrial DNA transcription, translation, and replication factors
+              Mitochondrial transcription and translation factors
+               Other mitochondrial DNA transcription and translation factors
+                55037 (PTCD3)
+POSITION    2:86106235..86142157
+MOTIF       Pfam: PPR_2 PPR_3 PPR_long PPR RPM2 aGPT-Pplase1
+DBLINKS     NCBI-GeneID: 55037
+            NCBI-ProteinID: NP_060422
+            OMIM: 614918
+            HGNC: 24717
+            Ensembl: ENSG00000132300
+            Pharos: Q96EY7(Tbio)
+            UniProt: Q96EY7
+STRUCTURE   PDB
+AASEQ       689
+            MAVVSAVRWLGLRSRLGQPLTGRRAGLCEQARSCRFYSGSATLSKVEGTDVTGIEEVVIP
+            KKKTWDKVAVLQALASTVNRDTTAVPYVFQDDPYLMPASSLESRSFLLAKKSGENVAKFI
+            INSYPKYFQKDIAEPHIPCLMPEYFEPQIKDISEAALKERIELRKVKASVDMFDQLLQAG
+            TTVSLETTNSLLDLLCYYGDQEPSTDYHFQQTGQSEALEEENDETSRRKAGHQFGVTWRA
+            KNNAERIFSLMPEKNEHSYCTMIRGMVKHRAYEQALNLYTELLNNRLHADVYTFNALIEA
+            TVCAINEKFEEKWSKILELLRHMVAQKVKPNLQTFNTILKCLRRFHVFARSPALQVLREM
+            KAIGIEPSLATYHHIIRLFDQPGDPLKRSSFIIYDIMNELMGKRFSPKDPDDDKFFQSAM
+            SICSSLRDLELAYQVHGLLKTGDNWKFIGPDQHRNFYYSKFFDLICLMEQIDVTLKWYED
+            LIPSAYFPHSQTMIHLLQALDVANRLEVIPKIWKDSKEYGHTFRSDLREEILMLMARDKH
+            PPELQVAFADCAADIKSAYESQPIRQTAQDWPATSLNCIAILFLRAGRTQEAWKMLGLFR
+            KHNKIPRSELLNELMDSAKVSNSPSQAIEVVELASAFSLPICEGLTQRVMSDFAINQEQK
+            EALSNLTALTSDSDTDSSSDSDSDTSEGK
+NTSEQ       2070
+            atggcggttgtatctgctgttcgctggctgggcctccgcagcaggcttggccagccgctg
+            acgggtcggcgggcgggtttgtgtgaacaggcacgcagctgcagattttattctggtagt
+            gcaaccctctcaaaggttgaaggaactgatgtaacagggattgaagaagtagtaattcca
+            aaaaagaaaacttgggataaagtagccgttcttcaggcacttgcatccacagtaaacagg
+            gataccacagctgtgccttatgtgtttcaagatgatccttaccttatgccagcatcatct
+            ttggaatctcgttcatttttactggcaaagaaatccggggagaatgtggccaagtttatt
+            attaattcataccccaaatattttcagaaggacatagctgaacctcatataccgtgttta
+            atgcctgagtactttgaacctcagatcaaagacataagtgaagccgccctgaaggaacga
+            attgagctcagaaaagtcaaagcctctgtggacatgtttgatcagcttttgcaagcagga
+            accactgtgtctcttgaaacaacaaatagtctcttggatttattgtgttactatggtgac
+            caggagccctcaactgattaccattttcaacaaactggacagtcagaagcattggaagag
+            gaaaatgatgagacatctaggaggaaagctggtcatcagtttggagttacatggcgagca
+            aaaaacaacgctgagagaatcttttctctaatgccagagaaaaatgaacattcctattgc
+            acaatgatccgaggaatggtgaagcaccgagcttatgagcaggcattaaacttgtacact
+            gagttactaaacaacagactccatgctgatgtatacacatttaatgcattgattgaagca
+            acagtatgtgcgataaatgagaaatttgaggaaaaatggagtaaaatactggagctgcta
+            agacacatggttgcacagaaggtgaaaccaaatcttcagacttttaataccattctgaaa
+            tgtctccgaagatttcatgtgtttgcaagatcgccagccttacaggttttacgtgaaatg
+            aaagccattggaatagaaccctcgcttgcaacatatcaccatattattcgcctgtttgat
+            caacctggagaccctttaaagagatcatccttcatcatttatgatataatgaatgaatta
+            atgggaaagagattttctccaaaggacccggatgatgataagttttttcagtcagccatg
+            agcatatgctcatctctcagagatctagaacttgcctaccaagtacatggccttttaaaa
+            accggagacaactggaaattcattggacctgatcaacatcgtaatttctattattccaag
+            ttcttcgatttgatttgtctaatggaacaaattgatgttaccttgaagtggtatgaggac
+            ctgataccttcagcctactttccccactcccaaacaatgatacatcttctccaagcattg
+            gatgtggccaatcggctagaagtgattcctaaaatttggaaagatagtaaagaatatggt
+            catactttccgcagtgacctgagagaagagatcctgatgctcatggcaagggacaagcac
+            ccaccagagcttcaggtggcatttgctgactgtgctgctgatatcaaatctgcgtatgaa
+            agccaacccatcagacagactgctcaggattggccagccacctctctcaactgtatagct
+            atcctctttttaagggctgggagaactcaggaagcctggaaaatgttggggcttttcagg
+            aagcataataagattcctagaagtgagttgctgaatgagcttatggacagtgcaaaagtg
+            tctaacagcccttcccaggccattgaagtagtagagctggcaagtgccttcagcttacct
+            atttgtgagggcctcacccagagagtaatgagtgattttgcaatcaaccaggaacaaaag
+            gaagccctaagtaatctaactgcattgaccagtgacagtgatactgacagcagcagtgac
+            agcgacagtgacaccagtgaaggcaaatga
+///

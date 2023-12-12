@@ -1,0 +1,51 @@
+ENTRY       9709              CDS       T01001
+SYMBOL      HERPUD1, HERP, Mif1, SUP
+NAME        (RefSeq) homocysteine inducible ER protein with ubiquitin like domain 1
+ORTHOLOGY   K14027  homocysteine-responsive endoplasmic reticulum-resident ubiquitin-like domain member 1 protein
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04141  Protein processing in endoplasmic reticulum
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09123 Folding, sorting and degradation
+               04141 Protein processing in endoplasmic reticulum
+                9709 (HERPUD1)
+POSITION    16:56932142..56944864
+MOTIF       Pfam: ubiquitin Dsc3_N
+DBLINKS     NCBI-GeneID: 9709
+            NCBI-ProteinID: NP_055500
+            OMIM: 608070
+            HGNC: 13744
+            Ensembl: ENSG00000051108
+            Pharos: Q15011(Tbio)
+            UniProt: Q15011 Q53FP9
+STRUCTURE   PDB
+AASEQ       391
+            MESETEPEPVTLLVKSPNQRHRDLELSGDRGWSVGHLKAHLSRVYPERPRPEDQRLIYSG
+            KLLLDHQCLRDLLPKQEKRHVLHLVCNVKSPSKMPEINAKVAESTEEPAGSNRGQYPEDS
+            SSDGLRQREVLRNLSSPGWENISRPEAAQQAFQGLGPGFSGYTPYGWLQLSWFQQIYARQ
+            YYMQYLAATAASGAFVPPPSAQEIPVVSAPAPAPIHNQFPAENQPANQNAAPQVVVNPGA
+            NQNLRMNAQGGPIVEEDDEINRDWLDWTYSAATFSVFLSILYFYSSLSRFLMVMGATVVM
+            YLHHVGWFPFRPRPVQNFPNDGPPPDVVNQDPNNNLQEGTDPETEDPNHLPPDRDVLDGE
+            QTSPSFMSTAWLVFKTFFASLLPEGPPAIAN
+NTSEQ       1176
+            atggagtccgagaccgaacccgagcccgtcacgctcctggtgaagagccccaaccagcgc
+            caccgcgacttggagctgagtggcgaccgcggctggagtgtgggccacctcaaggcccac
+            ctgagccgcgtctaccccgagcgtccgcgtccagaggaccagaggttaatttattctggg
+            aagctgttgttggatcaccaatgtctcagggacttgcttccaaagcaggaaaaacggcat
+            gttttgcatctggtgtgcaatgtgaagagtccttcaaaaatgccagaaatcaacgccaag
+            gtggctgaatccacagaggagcctgctggttctaatcggggacagtatcctgaggattcc
+            tcaagtgatggtttaaggcaaagggaagttcttcggaacctttcttcccctggatgggaa
+            aacatctcaaggcctgaagctgcccagcaggcattccaaggcctgggtcctggtttctcc
+            ggttacacaccctatgggtggcttcagctttcctggttccagcagatatatgcacgacag
+            tactacatgcaatatttagcagccactgctgcatcaggggcttttgttccaccaccaagt
+            gcacaagagatacctgtggtctctgcacctgctccagcccctattcacaaccagtttcca
+            gctgaaaaccagcctgccaatcagaatgctgctcctcaagtggttgttaatcctggagcc
+            aatcaaaatttgcggatgaatgcacaaggtggccctattgtggaagaagatgatgaaata
+            aatcgagattggttggattggacctattcagcagctacattttctgtttttctcagtatc
+            ctctacttctactcctccctgagcagattcctcatggtcatgggggccaccgttgttatg
+            tacctgcatcacgttgggtggtttccatttagaccgaggccggttcagaacttcccaaat
+            gatggtcctcctcctgacgttgtaaatcaggaccccaacaataacttacaggaaggcact
+            gatcctgaaactgaagaccccaaccacctccctccagacagggatgtactagatggcgag
+            cagaccagcccctcctttatgagcacagcatggcttgtcttcaagactttctttgcctct
+            cttcttccagaaggccccccagccatcgcaaactga
+///

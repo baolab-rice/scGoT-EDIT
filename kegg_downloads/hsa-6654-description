@@ -1,0 +1,352 @@
+ENTRY       6654              CDS       T01001
+SYMBOL      SOS1, GF1, GGF1, GINGF, HGF, NS4, SOS-1
+NAME        (RefSeq) SOS Ras/Rac guanine nucleotide exchange factor 1
+ORTHOLOGY   K03099  son of sevenless
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa01521  EGFR tyrosine kinase inhibitor resistance
+            hsa01522  Endocrine resistance
+            hsa04010  MAPK signaling pathway
+            hsa04012  ErbB signaling pathway
+            hsa04014  Ras signaling pathway
+            hsa04062  Chemokine signaling pathway
+            hsa04068  FoxO signaling pathway
+            hsa04072  Phospholipase D signaling pathway
+            hsa04150  mTOR signaling pathway
+            hsa04151  PI3K-Akt signaling pathway
+            hsa04510  Focal adhesion
+            hsa04540  Gap junction
+            hsa04630  JAK-STAT signaling pathway
+            hsa04650  Natural killer cell mediated cytotoxicity
+            hsa04660  T cell receptor signaling pathway
+            hsa04662  B cell receptor signaling pathway
+            hsa04664  Fc epsilon RI signaling pathway
+            hsa04714  Thermogenesis
+            hsa04722  Neurotrophin signaling pathway
+            hsa04810  Regulation of actin cytoskeleton
+            hsa04910  Insulin signaling pathway
+            hsa04912  GnRH signaling pathway
+            hsa04915  Estrogen signaling pathway
+            hsa04917  Prolactin signaling pathway
+            hsa04926  Relaxin signaling pathway
+            hsa04935  Growth hormone synthesis, secretion and action
+            hsa05034  Alcoholism
+            hsa05160  Hepatitis C
+            hsa05161  Hepatitis B
+            hsa05163  Human cytomegalovirus infection
+            hsa05165  Human papillomavirus infection
+            hsa05200  Pathways in cancer
+            hsa05205  Proteoglycans in cancer
+            hsa05206  MicroRNAs in cancer
+            hsa05207  Chemical carcinogenesis - receptor activation
+            hsa05208  Chemical carcinogenesis - reactive oxygen species
+            hsa05210  Colorectal cancer
+            hsa05211  Renal cell carcinoma
+            hsa05213  Endometrial cancer
+            hsa05214  Glioma
+            hsa05215  Prostate cancer
+            hsa05220  Chronic myeloid leukemia
+            hsa05221  Acute myeloid leukemia
+            hsa05223  Non-small cell lung cancer
+            hsa05224  Breast cancer
+            hsa05225  Hepatocellular carcinoma
+            hsa05226  Gastric cancer
+            hsa05231  Choline metabolism in cancer
+NETWORK     nt06114  PI3K signaling (viruses)
+            nt06162  Hepatitis B virus (HBV)
+            nt06163  Hepatitis C virus (HCV)
+            nt06164  Kaposi sarcoma-associated herpesvirus (KSHV)
+            nt06166  Human papillomavirus (HPV)
+            nt06167  Human cytomegalovirus (HCMV)
+            nt06170  Influenza A virus (IAV)
+            nt06210  ERK signaling
+            nt06213  Other RAS signaling
+            nt06214  PI3K signaling
+            nt06260  Colorectal cancer
+            nt06261  Gastric cancer
+            nt06262  Pancreatic cancer
+            nt06263  Hepatocellular carcinoma
+            nt06264  Renal cell carcinoma
+            nt06265  Bladder cancer
+            nt06266  Non-small cell lung cancer
+            nt06268  Melanoma
+            nt06270  Breast cancer
+            nt06271  Endometrial cancer
+            nt06273  Glioma
+            nt06274  Thyroid cancer
+            nt06275  Acute myeloid leukemia
+            nt06276  Chronic myeloid leukemia
+            nt06324  GHRH-GH-IGF signaling
+            nt06361  Hypogonadotropic hypogonadism
+            nt06526  MAPK signaling
+  ELEMENT   N00001  EGF-EGFR-RAS-ERK signaling pathway
+            N00002  BCR-ABL fusion kinase to RAS-ERK signaling pathway
+            N00003  Mutation-activated KIT to RAS-ERK signaling pathway
+            N00004  Duplication or mutation-activated FLT3 to RAS-ERK signaling pathway
+            N00005  Mutation-activated MET to RAS-ERK signaling pathway
+            N00006  Amplified EGFR to RAS-ERK signaling pathway
+            N00011  Mutation-activated FGFR3 to RAS-ERK signaling pathway
+            N00014  Mutation-activated EGFR to RAS-ERK signaling pathway
+            N00015  PDGF-PDGFR-RAS-ERK signaling pathway
+            N00016  PDGF-overexpression to RAS-ERK signaling pathway
+            N00018  Amplified PDGFR to RAS-ERK signaling pathway
+            N00019  FGF-FGFR-RAS-ERK signaling pathway
+            N00020  Amplified FGFR to RAS-ERK signaling pathway
+            N00021  EGF-ERBB2-RAS-ERK signaling pathway
+            N00022  ERBB2-overexpression to RAS-ERK signaling pathway
+            N00030  EGF-EGFR-RAS-PI3K signaling pathway
+            N00031  Duplication or mutation-activated FLT3 to RAS-PI3K signaling pathway
+            N00041  EGFR-overexpression to RAS-ERK signaling pathway
+            N00096  EGF-EGFR-RAS-RASSF1 signaling pathway
+            N00103  EGF-EGFR-RAS-RalGDS signaling pathway
+            N00215  KITLG-KIT-RAS-ERK signaling pathway
+            N00216  HGF-MET-RAS-ERK signaling pathway
+            N00217  FLT3LG-FLT3-RAS-ERK signaling pathway
+            N00218  FLT3LG-FLT3-RAS-PI3K signaling pathway
+            N00229  TGFA-EGFR-RAS-ERK signaling pathway
+            N00230  TGFA-overexpression to RAS-ERK signaling pathway
+            N00233  IGF-IGF1R-RAS-ERK signaling pathway
+            N00235  IGF2-overexpression to RAS-ERK signaling pathway
+            N00237  IGF1R-overexpression to RAS-ERK signaling pathway
+            N00246  HGF-overexpression to RAS-ERK signaling pathway
+            N00248  MET-overexpression to RAS-ERK signaling pathway
+            N00252  Amplified ERBB2 to RAS-ERK signaling pathway
+            N00259  Amplified MET to RAS-ERK signaling pathway
+            N00276  EGF-overexpression to RAS-ERK signaling pathway
+            N00277  EREG-EGFR-RAS-ERK signaling pathway
+            N00278  EREG-overexpression to RAS-ERK signaling pathway
+            N00279  AREG-EGFR-RAS-ERK signaling pathway
+            N00280  AREG-overexpression to RAS-ERK signaling pathway
+            N00367  HPV E5 to EGFR-RAS-ERK signaling pathway
+            N00386  HCMV gB to PDGFR-RAS-ERK signaling pathway
+            N00513  Mutation-activated EGFR to RAS-ERK signaling pathway
+            N00538  Ca2+-PYK2-RAS-ERK signaling pathway
+            N00540  HBV HBx to RAS-ERK signaling pathway
+            N00542  EGF-EGFR-RAS-JNK signaling pathway
+            N00876  Mutation-inactivated FGF8 to RAS-ERK signaling pathway
+            N00877  Mutation-inactivated FGF17 to RAS-ERK signaling pathway
+            N00878  Mutation-inactivated FGFR1 to RAS-ERK signaling pathway
+            N01062  Mutation-activated MET to RAS-ERK signaling pathway
+            N01354  BPA to RAS-ERK signaling pathway
+            N01360  P4-PR-RAS-ERK signaling pathway
+            N01361  P4/MPA to PR-RAS-ERK signaling pathway
+            N01592  GF-RTK-RAS-ERK signaling pathway
+            N01595  Regulation of GF-RTK-RAS-ERK signaling pathway, adaptor proteins
+DISEASE     H00523  Noonan syndrome and related disorders
+            H01250  Hereditary gingival fibromatosis
+            H01738  Noonan syndrome
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04010 MAPK signaling pathway
+                6654 (SOS1)
+               04012 ErbB signaling pathway
+                6654 (SOS1)
+               04014 Ras signaling pathway
+                6654 (SOS1)
+               04630 JAK-STAT signaling pathway
+                6654 (SOS1)
+               04068 FoxO signaling pathway
+                6654 (SOS1)
+               04072 Phospholipase D signaling pathway
+                6654 (SOS1)
+               04151 PI3K-Akt signaling pathway
+                6654 (SOS1)
+               04150 mTOR signaling pathway
+                6654 (SOS1)
+             09140 Cellular Processes
+              09144 Cellular community - eukaryotes
+               04510 Focal adhesion
+                6654 (SOS1)
+               04540 Gap junction
+                6654 (SOS1)
+              09142 Cell motility
+               04810 Regulation of actin cytoskeleton
+                6654 (SOS1)
+             09150 Organismal Systems
+              09151 Immune system
+               04650 Natural killer cell mediated cytotoxicity
+                6654 (SOS1)
+               04660 T cell receptor signaling pathway
+                6654 (SOS1)
+               04662 B cell receptor signaling pathway
+                6654 (SOS1)
+               04664 Fc epsilon RI signaling pathway
+                6654 (SOS1)
+               04062 Chemokine signaling pathway
+                6654 (SOS1)
+              09152 Endocrine system
+               04910 Insulin signaling pathway
+                6654 (SOS1)
+               04912 GnRH signaling pathway
+                6654 (SOS1)
+               04915 Estrogen signaling pathway
+                6654 (SOS1)
+               04917 Prolactin signaling pathway
+                6654 (SOS1)
+               04926 Relaxin signaling pathway
+                6654 (SOS1)
+               04935 Growth hormone synthesis, secretion and action
+                6654 (SOS1)
+              09156 Nervous system
+               04722 Neurotrophin signaling pathway
+                6654 (SOS1)
+              09159 Environmental adaptation
+               04714 Thermogenesis
+                6654 (SOS1)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05200 Pathways in cancer
+                6654 (SOS1)
+               05206 MicroRNAs in cancer
+                6654 (SOS1)
+               05205 Proteoglycans in cancer
+                6654 (SOS1)
+               05207 Chemical carcinogenesis - receptor activation
+                6654 (SOS1)
+               05208 Chemical carcinogenesis - reactive oxygen species
+                6654 (SOS1)
+               05231 Choline metabolism in cancer
+                6654 (SOS1)
+              09162 Cancer: specific types
+               05210 Colorectal cancer
+                6654 (SOS1)
+               05225 Hepatocellular carcinoma
+                6654 (SOS1)
+               05226 Gastric cancer
+                6654 (SOS1)
+               05214 Glioma
+                6654 (SOS1)
+               05221 Acute myeloid leukemia
+                6654 (SOS1)
+               05220 Chronic myeloid leukemia
+                6654 (SOS1)
+               05211 Renal cell carcinoma
+                6654 (SOS1)
+               05215 Prostate cancer
+                6654 (SOS1)
+               05213 Endometrial cancer
+                6654 (SOS1)
+               05224 Breast cancer
+                6654 (SOS1)
+               05223 Non-small cell lung cancer
+                6654 (SOS1)
+              09172 Infectious disease: viral
+               05161 Hepatitis B
+                6654 (SOS1)
+               05160 Hepatitis C
+                6654 (SOS1)
+               05163 Human cytomegalovirus infection
+                6654 (SOS1)
+               05165 Human papillomavirus infection
+                6654 (SOS1)
+              09165 Substance dependence
+               05034 Alcoholism
+                6654 (SOS1)
+              09176 Drug resistance: antineoplastic
+               01521 EGFR tyrosine kinase inhibitor resistance
+                6654 (SOS1)
+               01522 Endocrine resistance
+                6654 (SOS1)
+POSITION    2:complement(38981549..39124868)
+MOTIF       Pfam: RasGEF RasGEF_N RhoGEF PH PH_19 PH_10 IQ_SEC7_PH
+DBLINKS     NCBI-GeneID: 6654
+            NCBI-ProteinID: NP_005624
+            OMIM: 182530
+            HGNC: 11187
+            Ensembl: ENSG00000115904
+            Pharos: Q07889(Tbio)
+            UniProt: Q07889
+STRUCTURE   PDB
+AASEQ       1333
+            MQAQQLPYEFFSEENAPKWRGLLVPALKKVQGQVHPTLESNDDALQYVEELILQLLNMLC
+            QAQPRSASDVEERVQKSFPHPIDKWAIADAQSAIEKRKRRNPLSLPVEKIHPLLKEVLGY
+            KIDHQVSVYIVAVLEYISADILKLVGNYVRNIRHYEITKQDIKVAMCADKVLMDMFHQDV
+            EDINILSLTDEEPSTSGEQTYYDLVKAFMAEIRQYIRELNLIIKVFREPFVSNSKLFSAN
+            DVENIFSRIVDIHELSVKLLGHIEDTVEMTDEGSPHPLVGSCFEDLAEELAFDPYESYAR
+            DILRPGFHDRFLSQLSKPGAALYLQSIGEGFKEAVQYVLPRLLLAPVYHCLHYFELLKQL
+            EEKSEDQEDKECLKQAITALLNVQSGMEKICSKSLAKRRLSESACRFYSQQMKGKQLAIK
+            KMNEIQKNIDGWEGKDIGQCCNEFIMEGTLTRVGAKHERHIFLFDGLMICCKSNHGQPRL
+            PGASNAEYRLKEKFFMRKVQINDKDDTNEYKHAFEIILKDENSVIFSAKSAEEKNNWMAA
+            LISLQYRSTLERMLDVTMLQEEKEEQMRLPSADVYRFAEPDSEENIIFEENMQPKAGIPI
+            IKAGTVIKLIERLTYHMYADPNFVRTFLTTYRSFCKPQELLSLIIERFEIPEPEPTEADR
+            IAIENGDQPLSAELKRFRKEYIQPVQLRVLNVCRHWVEHHFYDFERDAYLLQRMEEFIGT
+            VRGKAMKKWVESITKIIQRKKIARDNGPGHNITFQSSPPTVEWHISRPGHIETFDLLTLH
+            PIEIARQLTLLESDLYRAVQPSELVGSVWTKEDKEINSPNLLKMIRHTTNLTLWFEKCIV
+            ETENLEERVAVVSRIIEILQVFQELNNFNGVLEVVSAMNSSPVYRLDHTFEQIPSRQKKI
+            LEEAHELSEDHYKKYLAKLRSINPPCVPFFGIYLTNILKTEEGNPEVLKRHGKELINFSK
+            RRKVAEITGEIQQYQNQPYCLRVESDIKRFFENLNPMGNSMEKEFTDYLFNKSLEIEPRN
+            PKPLPRFPKKYSYPLKSPGVRPSNPRPGTMRHPTPLQQEPRKISYSRIPESETESTASAP
+            NSPRTPLTPPPASGASSTTDVCSVFDSDHSSPFHSSNDTVFIQVTLPHGPRSASVSSISL
+            TKGTDEVPVPPPVPPRRRPESAPAESSPSKIMSKHLDSPPAIPPRQPTSKAYSPRYSISD
+            RTSISDPPESPPLLPPREPVRTPDVFSSSPLHLQPPPLGKKSDHGNAFFPNSPSPFTPPP
+            PQTPSPHGTRRHLPSPPLTQEVDLHSIAGPPVPPRQSTSQHIPKLPPKTYKREHTHPSMH
+            RDGPPLLENAHSS
+NTSEQ       4002
+            atgcaggcgcagcagctgccctacgagtttttcagcgaagagaacgcgcccaagtggcgg
+            ggactactggtgcctgcgctgaaaaaggtccaggggcaagttcatcctactctcgagtct
+            aatgatgatgctcttcagtatgttgaagaattaattttgcaattattaaatatgctatgc
+            caagctcagccccgaagtgcttcagatgtagaggaacgtgttcaaaaaagtttccctcat
+            ccaattgataaatgggcaatagctgatgcccaatcagctattgaaaagaggaagcgaaga
+            aaccctttatctctcccagtagaaaaaattcatcctttattaaaggaggtcctaggttat
+            aaaattgaccaccaggtttctgtttacatagtagcagtcttagaatacatttctgcagac
+            attttaaagctggttgggaattatgtaagaaatatacggcattatgaaattacaaaacaa
+            gatattaaagtggcaatgtgtgctgacaaggtattgatggatatgtttcatcaagatgta
+            gaagatattaatatattatctttaactgacgaagagccttccacctcaggagaacaaact
+            tactatgatttggtaaaagcatttatggcagaaattcgacaatatataagggaactaaat
+            ctaattataaaagtttttagagagccctttgtctccaattcaaaattgttttcagctaat
+            gatgtagaaaatatatttagtcgcatagtagatatacatgaacttagtgtaaagttactg
+            ggccatatagaagatacagtagaaatgacagatgaaggcagtccccatccactagtagga
+            agctgctttgaagacttagcagaggaactggcatttgatccatatgaatcgtatgctcga
+            gatattttgcgacctggttttcatgatcgtttccttagtcagttatcaaagcctggggca
+            gcactttatttgcagtcaataggcgaaggtttcaaagaagctgttcaatatgttttaccc
+            aggctgcttctggcccctgtttaccactgtctccattactttgaacttttgaagcagtta
+            gaagaaaaaagtgaagatcaagaagacaaggaatgtttaaaacaagcaataacagctttg
+            cttaatgttcagagtggtatggaaaaaatatgttctaaaagtcttgcaaaacgaagactg
+            agtgaatctgcatgtcggttttatagtcagcaaatgaaggggaaacaactagcaatcaag
+            aagatgaacgagattcagaagaatattgatggttgggagggaaaagacattggacagtgt
+            tgtaatgaatttataatggaaggaactcttacacgtgtaggagccaaacatgagagacac
+            atatttctctttgatggcttaatgatttgctgtaaatcaaatcatgggcagccaagactt
+            cctggtgctagcaatgcagaatatcgtcttaaagaaaagttttttatgcgaaaggtacaa
+            attaatgataaagatgacaccaatgaatacaagcatgcttttgaaataattttaaaagat
+            gaaaatagtgttatattttctgccaagtcagctgaagagaaaaacaattggatggcagca
+            ttgatatctttacagtaccggagtacactggaaaggatgcttgatgtaacaatgctacag
+            gaagagaaagaggagcagatgaggctgcctagtgctgatgtttatagatttgcagagcct
+            gactctgaagagaatattatatttgaagagaacatgcagcccaaggctggaattccaatt
+            atcaaagcaggaactgttattaaacttatagagaggcttacgtaccatatgtacgcagat
+            cccaattttgttcggacatttcttacaacatacagatccttttgcaaacctcaagaacta
+            ctgagtcttataatagaaaggtttgaaattccagagcctgagccaacagaagctgatcgc
+            atagctatagagaatggagatcaacccttgagtgcagaactgaaaagatttagaaaagaa
+            tatatacagcctgtgcaactgcgagtattaaatgtatgtcggcactgggtagagcaccac
+            ttctatgattttgaaagagatgcatatcttttgcaacgaatggaagaatttattggaaca
+            gtaagaggtaaagcaatgaaaaaatgggttgaatccatcactaaaataatccaaaggaaa
+            aaaattgcaagagacaatggaccaggtcataatattacatttcagagttcacctcccaca
+            gttgagtggcatataagcagacctgggcacatagagacttttgacctgctcaccttacac
+            ccaatagaaattgctcgacaactcactttacttgaatcagatctataccgagctgtacag
+            ccatcagaattagttggaagtgtgtggacaaaagaagacaaagaaattaactctcctaat
+            cttctgaaaatgattcgacataccaccaacctcactctgtggtttgagaaatgtattgta
+            gaaactgaaaatttagaagaaagagtagctgtggtgagtcgaattattgagattctacaa
+            gtctttcaagagttgaacaactttaatggtgtccttgaggttgtcagtgctatgaattca
+            tcacctgtttacagactagaccacacatttgagcaaataccaagtcgccagaagaaaatt
+            ttagaagaagctcatgaattgagtgaagatcactataagaaatatttggcaaaactcagg
+            tctattaatccaccatgtgtgcctttctttggaatttatctcactaatatcttgaaaaca
+            gaagaaggcaaccctgaggtcctaaaaagacatggaaaagagcttataaactttagcaaa
+            aggaggaaagtagcagaaataacaggagagatccagcagtaccaaaatcagccttactgt
+            ttacgagtagaatcagatatcaaaaggttctttgaaaacttgaatccgatgggaaatagc
+            atggagaaggaatttacagattatcttttcaacaaatccctagaaatagaaccacgaaac
+            cctaagcctctcccaagatttccaaaaaaatatagctatcccctaaaatctcctggtgtt
+            cgtccatcaaacccaagaccaggtaccatgaggcatcccacacctctgcagcaggagcca
+            aggaaaattagttatagtaggatccctgaaagtgaaacagaaagtacagcatctgcacca
+            aattctccaagaacaccgttaacacctccgcctgcttctggtgcttccagtaccacagat
+            gtttgcagtgtatttgattccgatcattcgagcccttttcactcaagcaatgataccgtc
+            tttatccaagttactctgccccatggcccaagatctgcttctgtatcatctataagttta
+            accaaaggcactgatgaagtgcctgtccctcctcctgttcctccacgaagacgaccagaa
+            tctgccccagcagaatcttcaccatctaagattatgtctaagcatttggacagtccccca
+            gccattcctcctaggcaacccacatcaaaagcctattcaccacgatattcaatatcagac
+            cggacctctatctcagaccctcctgaaagccctcccttattaccaccacgagaacctgtg
+            aggacacctgatgttttctcaagctcaccactacatctccaacctccccctttgggcaaa
+            aaaagtgaccatggcaatgccttcttcccaaacagcccttccccctttacaccacctcct
+            cctcaaacaccttctcctcacggcacaagaaggcatctgccatcaccaccattgacacaa
+            gaagtggaccttcattccattgctgggccgcctgttcctccacgacaaagcacttctcaa
+            catatccctaaactccctccaaaaacttacaaaagggagcacacacacccatccatgcac
+            agagatggaccaccactgttggagaatgcccattcttcctga
+///

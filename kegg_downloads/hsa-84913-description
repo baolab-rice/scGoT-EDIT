@@ -1,0 +1,50 @@
+ENTRY       84913             CDS       T01001
+SYMBOL      ATOH8, HATH6, bHLHa21
+NAME        (RefSeq) atonal bHLH transcription factor 8
+ORTHOLOGY   K09084  atonal protein 8
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                84913 (ATOH8)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Basic helix-loop-helix (bHLH)
+               Tal/Twist/Atonal/Hen, Atonal
+                84913 (ATOH8)
+POSITION    2:85753991..85791383
+MOTIF       Pfam: HLH
+DBLINKS     NCBI-GeneID: 84913
+            NCBI-ProteinID: NP_116216
+            OMIM: 619820
+            HGNC: 24126
+            Ensembl: ENSG00000168874
+            Pharos: Q96SQ7(Tbio)
+            UniProt: Q96SQ7
+AASEQ       321
+            MKHIPVLEDGPWKTVCVKELNGLKKLKRKGKEPARRANGYKTFRLDLEAPEPRAVATNGL
+            RDRTHRLQPVPVPVPVPVPVAPAVPPRGGTDTAGERGGSRAPEVSDARKRCFALGAVGPG
+            LPTPPPPPPPAPQSQAPGGPEAQPFREPGLRPRILLCAPPARPAPSAPPAPPAPPESTVR
+            PAPPTRPGESSYSSISHVIYNNHQDSSASPRKRPGEATAASSEIKALQQTRRLLANARER
+            TRVHTISAAFEALRKQVPCYSYGQKLSKLAILRIACNYILSLARLADLDYSADHSNLSFS
+            ECVQRCTRTLQAEGRAKKRKE
+NTSEQ       966
+            atgaagcacatcccggtcctcgaggacgggccgtggaagaccgtgtgcgtgaaggagctg
+            aacggccttaagaagctcaagcggaaaggcaaggagccggcgcggcgcgcgaacggctat
+            aaaactttccgactggacttggaagcgcccgagccccgcgccgtagccaccaacgggctg
+            cgggacaggacccatcggctgcagccggtcccggtaccggtgccggtgccagtcccagtg
+            gcgccggccgttcccccaagagggggcacggacacagccggggagcgcgggggctctcgg
+            gcgcccgaggtctccgacgcgcggaaacgctgcttcgccctaggcgcagtggggccagga
+            ctccccacgccgccgccgccgccgcctcctgcgccccagagccaggcacctgggggccca
+            gaggcacagcctttccgggagccgggtctgcgtcctcgcatcttgctgtgcgcaccgccc
+            gcgcgccccgcgccgtcagcacccccagcaccgccagcgcccccggagtccactgtgcgc
+            cctgcgcccccgacgcgccccggggaaagttcctactcgtcaatttcacacgtaatttac
+            aataaccaccaggattcctccgcgtcgcctaggaaacgaccgggcgaagcgactgccgcc
+            tcctccgagatcaaagccctgcagcagacccggaggctcctggcgaacgccagggagcgg
+            acgcgggtgcacaccatcagcgcagccttcgaggcgctcaggaagcaggtgccgtgctac
+            tcatatgggcagaagctgtccaaactggccatcctgaggatcgcctgtaactacatcctg
+            tccctggcgcggctggctgaccttgactacagtgccgaccacagcaacctcagcttctcc
+            gagtgtgtgcagcgctgcacccgcaccctgcaggccgagggacgtgccaagaagcgcaag
+            gagtga
+///

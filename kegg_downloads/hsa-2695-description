@@ -1,0 +1,45 @@
+ENTRY       2695              CDS       T01001
+SYMBOL      GIP
+NAME        (RefSeq) gastric inhibitory polypeptide
+ORTHOLOGY   K05258  gastric inhibitory polypeptide
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04024  cAMP signaling pathway
+            hsa04080  Neuroactive ligand-receptor interaction
+            hsa04911  Insulin secretion
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04024 cAMP signaling pathway
+                2695 (GIP)
+              09133 Signaling molecules and interaction
+               04080 Neuroactive ligand-receptor interaction
+                2695 (GIP)
+             09150 Organismal Systems
+              09152 Endocrine system
+               04911 Insulin secretion
+                2695 (GIP)
+POSITION    17:complement(48958554..48968596)
+MOTIF       Pfam: Hormone_2
+DBLINKS     NCBI-GeneID: 2695
+            NCBI-ProteinID: NP_004114
+            OMIM: 137240
+            HGNC: 4270
+            Ensembl: ENSG00000159224
+            Pharos: P09681(Tchem)
+            CPD: C15906
+            UniProt: P09681
+STRUCTURE   PDB
+AASEQ       153
+            MVATKTFALLLLSLFLAVGLGEKKEGHFSALPSLPVGSHAKVSSPQPRGPRYAEGTFISD
+            YSIAMDKIHQQDFVNWLLAQKGKKNDWKHNITQREARALELASQANRKEEEAVEPQSSPA
+            KNPSDEDLLRDLLIQELLACLLDQTNLCRLRSR
+NTSEQ       462
+            atggtggccacgaagacctttgctctgctgctgctgtccctgttcctggcagtgggacta
+            ggagagaagaaagagggtcacttcagcgctctcccctccctgcctgttggatctcatgct
+            aaggtgagcagccctcaacctcgaggccccaggtacgcggaagggactttcatcagtgac
+            tacagtattgccatggacaagattcaccaacaagactttgtgaactggctgctggcccaa
+            aaggggaagaagaatgactggaaacacaacatcacccagagggaggctcgggcgctggag
+            ctggccagtcaagctaataggaaggaggaggaggcagtggagccacagagctccccagcc
+            aagaaccccagcgatgaagatttgctgcgggacttgctgattcaagagctgttggcctgc
+            ttgctggatcagacaaacctctgcaggctcaggtctcggtga
+///

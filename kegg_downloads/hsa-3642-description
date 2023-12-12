@@ -1,0 +1,63 @@
+ENTRY       3642              CDS       T01001
+SYMBOL      INSM1, IA-1, IA1
+NAME        (RefSeq) INSM transcriptional repressor 1
+ORTHOLOGY   K25795  insulinoma-associated protein
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                3642 (INSM1)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Zinc finger
+               Cys2His2 Snail
+                3642 (INSM1)
+POSITION    20:20368104..20370949
+MOTIF       Pfam: zf-C2H2_4 zf-C2H2 zf-C2H2_6 zf-Di19
+DBLINKS     NCBI-GeneID: 3642
+            NCBI-ProteinID: NP_002187
+            OMIM: 600010
+            HGNC: 6090
+            Ensembl: ENSG00000173404
+            Pharos: Q01101(Tbio)
+            UniProt: Q01101
+STRUCTURE   PDB
+AASEQ       510
+            MPRGFLVKRSKKSTPVSYRVRGGEDGDRALLLSPSCGGARAEPPAPSPVPGPLPPPPPAE
+            RAHAALAAALACAPGPQPPPQGPRAAHFGNPEAAHPAPLYSPTRPVSREHEKHKYFERSF
+            NLGSPVSAESFPTPAALLGGGGGGGASGAGGGGTCGGDPLLFAPAELKMGTAFSAGAEAA
+            RGPGPGPPLPPAAALRPPGKRPPPPTAAEPPAKAVKAPGAKKPKAIRKLHFEDEVTTSPV
+            LGLKIKEGPVEAPRGRAGGAARPLGEFICQLCKEEYADPFALAQHKCSRIVRVEYRCPEC
+            AKVFSCPANLASHRRWHKPRPAPAAARAPEPEAAARAEAREAPGGGSDRDTPSPGGVSES
+            GSEDGLYECHHCAKKFRRQAYLRKHLLAHHQALQAKGAPLAPPAEDLLALYPGPDEKAPQ
+            EAAGDGEGAGVLGLSASAECHLCPVCGESFASKGAQERHLRLLHAAQVFPCKYCPATFYS
+            SPGLTRHINKCHPSENRQVILLQVPVRPAC
+NTSEQ       1533
+            atgccccgcggcttcctggtgaagcgcagcaagaagtccacgcccgtttcctaccgggtc
+            cgcggcggcgaggacggcgaccgcgcactgctgctctcgcccagctgcgggggcgcccgc
+            gccgagcccccggcgccgagcccggtccccgggccgctgccgccgccgccgcccgcggag
+            cgcgcccatgcagcgctcgccgccgcgcttgcctgcgcgcctgggccgcagccacccccg
+            cagggcccgcgggccgcgcacttcggcaaccccgaggctgcgcaccccgcgccgctctac
+            agtcccacgcggcccgtgagccgcgagcacgagaagcacaagtacttcgaacgcagcttc
+            aacctgggctcgccggtctcggccgagtccttccccacgcccgccgcgctgctcggaggg
+            ggcggcggcggcggcgcgagcggagctggcggaggcggcacctgcggcggcgacccgctg
+            ctcttcgcgcccgccgagctcaagatgggcacggcgttctcggctggcgccgaggcggcc
+            cgcggcccgggccccggccccccactgccccctgccgccgccctgcggcccccgggaaag
+            cggcccccgccccctaccgccgcggagccgcccgccaaggcagtcaaggccccgggcgcc
+            aagaagcccaaggccatccgcaagctgcacttcgaggacgaggtgaccacgtcgcccgtg
+            ctggggctcaagatcaaggagggcccggtggaggcgccgcggggccgcgcggggggcgcg
+            gcgcggccgctgggcgagttcatctgccagctgtgcaaggaggagtacgccgacccgttc
+            gcgctggcgcagcacaaatgctcgcgcatcgtgcgtgtggagtaccgctgtcccgagtgc
+            gccaaggtcttcagctgcccggccaacctggcctcgcaccgccgctggcacaaaccgcgg
+            cccgcgcccgccgccgcccgcgcgccggagccagaagcagcagccagggctgaggcgcgg
+            gaggcacccggcggcggcagcgaccgggacacgccgagccccggcggcgtgtccgagtcg
+            ggctccgaggacgggctctacgagtgccatcactgcgccaagaagttccgccgccaggcc
+            tacctacgcaagcacctgctggcgcaccaccaggcgctgcaggccaagggcgcgccgcta
+            gcgcccccggccgaggacctactggccttgtaccccgggcccgacgagaaggcgccccag
+            gaggcggccggcgacggcgagggggccggcgtgctgggcctgagtgcgtccgccgagtgc
+            cacctgtgcccagtgtgcggagagtcgttcgccagcaagggcgctcaggagcgccacctg
+            cgcctgctgcacgccgcccaggtgttcccctgcaagtactgcccggccaccttctacagc
+            tcgcccggccttacgcggcacatcaacaagtgccacccatccgaaaacagacaggtgatc
+            ctcctgcaggtgcccgtgcgcccggcctgctag
+///

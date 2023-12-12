@@ -1,0 +1,94 @@
+ENTRY       27136             CDS       T01001
+SYMBOL      MORC1, CT33, MORC, ZCW6
+NAME        (RefSeq) MORC family CW-type zinc finger 1
+ORTHOLOGY   K24135  MORC family CW-type zinc finger protein
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03036 Chromosome and associated proteins [BR:hsa03036]
+                27136 (MORC1)
+            Chromosome and associated proteins [BR:hsa03036]
+             Eukaryotic type
+              Chromatin remodeling factors
+               Other chromatin remodeling factors
+                27136 (MORC1)
+POSITION    3:complement(108958248..109118134)
+MOTIF       Pfam: HATPase_c_3 Morc6_S5 zf-CW HATPase_c p25-alpha
+DBLINKS     NCBI-GeneID: 27136
+            NCBI-ProteinID: NP_055244
+            OMIM: 603205
+            HGNC: 7198
+            Ensembl: ENSG00000114487
+            Pharos: Q86VD1(Tbio)
+            UniProt: Q86VD1
+AASEQ       984
+            MDDRYPALQRAQLRLDFIHANSTTHSFLFGALAELLDNARDAGAERLDVFSVDNEKLQGG
+            FMLCFLDDGCGMSPEEASDIIYFGRSKKRLSTLKFIGQYGNGLKSGSMRIGKDFILFTKK
+            EETMTCVFFSQTFCEEESLSEVVVPMPSWLIRTRESVTDDPQKFAMELSIIYKYSPFKTE
+            AELMQQFDVIYGKCGTLLVIYNLKLLLNGEPELDVKTDKEDILMAGALEDFPARWSFRAY
+            TSVLYFNPWMRIFIQAKRVKTKHLCYCLYRPRKYLYVTSSFKGAFKDEVKKAEEAVKIAE
+            SILKEAQIKVNQCDRTSLSSAKDVLQRALEDVEAKQKNLKEKQRELKTARTLSLFYGVNV
+            ENRSQAGMFIYSNNRLIKMHEKVGSQLKLKSLLGAGVVGIVNIPLEVMEPSHNKQEFLNV
+            QEYNHLLKVMGQYLVQYCKDTGINNRNLTLFCNEFGYQNDIDVEKPLNSFQYQRRQAMGI
+            PFIIQCDLCLKWRVLPSSTNYQEKEFFDIWICANNPNRLENSCHQVECLPSIPLGTMSTI
+            SPSKNEKEKQLRESVIKYQNRLAEQQPQPQFIPVDEITVTSTCLTSAHKENTKTQKIRLL
+            GDDLKHESLSSFELSASRRGQKRNIEETDSDVEYISETKIMKKSMEEKMNSQQQRIPVAL
+            PENVKLAERSQRSQIANITTVWRAQPTEGCLKNAQAASWEMKRKQSLNFVEECKVLTEDE
+            NTSDSDIILVSDKSNTDVSLKQEKKEIPLLNQEKQELCNDVLAMKRSSSLPSWKSLLNVP
+            MEDVNLSSGHIARVSVSGSCKVASSPASSQSTPVKETVRKLKSKLREILLYFFPEHQLPS
+            ELEEPALSCELEQCPEQMNKKLKMCFNQIQNTYMVQYEKKIKRKLQSIIYDSNTRGIHNE
+            ISLGQCENKRKISEDKLKNLRIKLALLLQKLQLGGPEGDLEQTDTYLEALLKEDNLLFQN
+            NLNKVTIDARHRLPLEKNEKTSEN
+NTSEQ       2955
+            atggacgacaggtaccctgcgcttcagcgggcccagctgcgtctggatttcatccacgcc
+            aactccaccactcacagtttcctttttggagcactggctgaattgctggacaatgcaaga
+            gatgcaggggctgaaagacttgatgtcttttcagtggataatgaaaaactgcagggggga
+            ttcatgttgtgtttcctggatgatggatgtggcatgagccctgaggaagcttcagacatc
+            atttactttggacgatccaaaaaacggctgtcaaccttgaagttcatagggcaatacggc
+            aatggtcttaaaagtgggtccatgagaattggaaaagactttattctttttacgaagaag
+            gaagaaacgatgacctgtgtgtttttttctcagacattctgtgaagaagaaagtcttagt
+            gaggttgtagttccaatgccctcatggttaataagaaccagagaatctgtcacagatgat
+            ccccagaaatttgcaatggaattatctataatttataaatactccccatttaaaactgaa
+            gcagaattgatgcagcagtttgatgtgatctatggaaaatgtggtactttgctggttatt
+            tataacttgaagcttctgcttaatggagaaccagagttggatgttaaaactgacaaagaa
+            gatatactgatggctggagctctggaggatttcccagcgaggtggtcattcagagcctac
+            acatctgttctgtattttaacccatggatgagaatattcattcaagccaagagagttaaa
+            actaaacatctttgctattgcctctacagacccagaaagtatctttatgtcacatcttct
+            tttaaaggagcatttaaagatgaagttaaaaaggcagaagaagcagtaaagattgctgaa
+            tccatattgaaagaagcacaaatcaaagtaaaccagtgtgacagaacctctttatcttct
+            gccaaggatgtattacagagagctttggaagatgtagaagcaaagcaaaagaatcttaaa
+            gagaaacaaagagaattaaaaacagcaagaacgctctccctgttctatggagtgaacgta
+            gaaaaccgaagccaagctggaatgttcatttacagtaataaccgtttgatcaaaatgcat
+            gaaaaagtgggctcacagttgaaactgaagtccttacttggcgcaggcgtggttggaatt
+            gttaatatacccttggaggtcatggaaccatcccataataaacaggaatttctcaatgtc
+            caagagtataatcatctactaaaagtcatgggacagtacttggtccagtactgtaaggac
+            accggcatcaataatagaaatttaacattgttttgcaatgaatttggataccagaatgac
+            atcgatgtggagaaacctttaaattcttttcaatatcaaagaagacaagccatgggtatc
+            ccattcatcatacaatgtgatctttgtcttaaatggagagtcttgccttcctctactaat
+            tatcaggaaaaagaattttttgacatttggatttgtgctaataatcccaaccgcttggaa
+            aacagttgtcatcaggtagaatgtctaccttccatcccactgggcaccatgagcacaata
+            tcaccatcaaaaaatgagaaagagaagcaacttagagagtcggtcataaagtatcaaaat
+            agactggcagaacagcagccacagcctcaatttataccagtggacgaaatcactgtcact
+            tccacctgcctaacttcagcacataaggaaaataccaaaacccagaaaatcaggcttttg
+            ggcgatgacttgaagcatgaatctctttcatcctttgagctttcagcgagccgtagagga
+            cagaaaagaaacatagaagagacagactctgatgtagagtatatttcagaaacaaaaatt
+            atgaaaaagtctatggaggagaaaatgaactctcaacagcagagaattccagtagctctg
+            ccagaaaatgtcaaactagctgagagatcccagagaagtcagattgctaatattaccact
+            gtctggagagctcaaccaactgaagggtgcctgaagaatgcccaggccgcttcttgggaa
+            atgaaaaggaagcagagtctgaactttgtagaggaatgtaaggtattgactgaagatgag
+            aacacgagtgattcagatataatcctggtttcagataaaagcaacactgatgtttcattg
+            aaacaagaaaaaaaggaaattcctcttttaaaccaagaaaaacaggagctgtgcaatgat
+            gttctagcaatgaaaagaagctcttcattacctagctggaaaagcttgctcaatgtgccg
+            atggaagatgtgaatctaagttctggacacatagccagagtttctgtgagtggcagttgt
+            aaagttgcttcttcgccagcgtcttctcaaagcacacctgtcaaggaaacagtgagaaaa
+            ctgaagtctaagttaagggagattcttctgtatttttttcctgagcatcagctaccatca
+            gaattggaagaacctgcattaagttgtgagctggagcagtgcccagagcagatgaacaaa
+            aagctgaaaatgtgtttcaaccagatacagaatacttacatggtccaatatgaaaaaaaa
+            ataaagaggaaattgcagtccattatctatgattcaaatacaagaggaatacataatgaa
+            atctctctggggcaatgtgaaaataaaagaaaaatctctgaggataagctgaagaatctt
+            cgtataaaactggcactattgttgcagaaactccaactgggtggtccagaaggtgacctg
+            gagcagactgacacttatttagaagctttgcttaaagaagataatcttctcttccagaac
+            aatttaaataaagtaactatagatgcaagacatagactccctttagaaaaaaatgaaaag
+            acttcggaaaattaa
+///

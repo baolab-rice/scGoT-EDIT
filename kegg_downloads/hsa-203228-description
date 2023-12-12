@@ -1,0 +1,80 @@
+ENTRY       203228            CDS       T01001
+SYMBOL      C9orf72, ALSFTD, DENND9, DENNL72, FTDALS, FTDALS1
+NAME        (RefSeq) C9orf72-SMCR8 complex subunit
+ORTHOLOGY   K23609  guanine nucleotide exchange protein C9orf72
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04140  Autophagy - animal
+            hsa05014  Amyotrophic lateral sclerosis
+            hsa05022  Pathways of neurodegeneration - multiple diseases
+NETWORK     nt06413  Autophagy
+            nt06464  Amyotrophic lateral sclerosis
+  ELEMENT   N01142  C9orf72-mediated autophagy initiation
+            N01143  Mutation-inactivated C9orf72 to C9orf72-mediated autophagy initiation
+DISEASE     H02342  Frontotemporal dementia and amyotrophic lateral sclerosis
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09140 Cellular Processes
+              09141 Transport and catabolism
+               04140 Autophagy - animal
+                203228 (C9orf72)
+             09160 Human Diseases
+              09164 Neurodegenerative disease
+               05014 Amyotrophic lateral sclerosis
+                203228 (C9orf72)
+               05022 Pathways of neurodegeneration - multiple diseases
+                203228 (C9orf72)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                203228 (C9orf72)
+            Membrane trafficking [BR:hsa04131]
+             Autophagy
+              Other autophagy associated proteins
+               Rab associated proteins
+                203228 (C9orf72)
+POSITION    9:complement(27546546..27573866)
+MOTIF       Pfam: C9orf72-like
+DBLINKS     NCBI-GeneID: 203228
+            NCBI-ProteinID: NP_001242983
+            OMIM: 614260
+            HGNC: 28337
+            Ensembl: ENSG00000147894
+            Pharos: Q96LT7(Tbio)
+            UniProt: Q96LT7
+STRUCTURE   PDB
+AASEQ       481
+            MSTLCPPPSPAVAKTEIALSGKSPLLAATFAYWDNILGPRVRHIWAPKTEQVLLSDGEIT
+            FLANHTLNGEILRNAESGAIDVKFFVLSEKGVIIVSLIFDGNWNGDRSTYGLSIILPQTE
+            LSFYLPLHRVCVDRLTHIIRKGRIWMHKERQENVQKIILEGTERMEDQGQSIIPMLTGEV
+            IPVMELLSSMKSHSVPEEIDIADTVLNDDDIGDSCHEGFLLNAISSHLQTCGCSVVVGSS
+            AEKVNKIVRTLCLFLTPAERKCSRLCEAESSFKYESGLFVQGLLKDSTGSFVLPFRQVMY
+            APYPTTHIDVDVNTVKQMPPCHEHIYNQRRYMRSELTAFWRATSEEDMAQDTIIYTDESF
+            TPDLNIFQDVLHRDTLVKAFLDQVFQLKPGLSLRSTFLAQFLLVLHRKALTLIKYIEDDT
+            QKGKKPFKSLRNLKIDLDLTAEGDLNIIMALAEKIKPGLHSFIFGRPFYTSVQERDVLMT
+            F
+NTSEQ       1446
+            atgtcgactctttgcccaccgccatctccagctgttgccaagacagagattgctttaagt
+            ggcaaatcacctttattagcagctacttttgcttactgggacaatattcttggtcctaga
+            gtaaggcacatttgggctccaaagacagaacaggtacttctcagtgatggagaaataact
+            tttcttgccaaccacactctaaatggagaaatccttcgaaatgcagagagtggtgctata
+            gatgtaaagttttttgtcttgtctgaaaagggagtgattattgtttcattaatctttgat
+            ggaaactggaatggggatcgcagcacatatggactatcaattatacttccacagacagaa
+            cttagtttctacctcccacttcatagagtgtgtgttgatagattaacacatataatccgg
+            aaaggaagaatatggatgcataaggaaagacaagaaaatgtccagaagattatcttagaa
+            ggcacagagagaatggaagatcagggtcagagtattattccaatgcttactggagaagtg
+            attcctgtaatggaactgctttcatctatgaaatcacacagtgttcctgaagaaatagat
+            atagctgatacagtactcaatgatgatgatattggtgacagctgtcatgaaggctttctt
+            ctcaatgccatcagctcacacttgcaaacctgtggctgttccgttgtagtaggtagcagt
+            gcagagaaagtaaataagatagtcagaacattatgcctttttctgactccagcagagaga
+            aaatgctccaggttatgtgaagcagaatcatcatttaaatatgagtcagggctctttgta
+            caaggcctgctaaaggattcaactggaagctttgtgctgcctttccggcaagtcatgtat
+            gctccatatcccaccacacacatagatgtggatgtcaatactgtgaagcagatgccaccc
+            tgtcatgaacatatttataatcagcgtagatacatgagatccgagctgacagccttctgg
+            agagccacttcagaagaagacatggctcaggatacgatcatctacactgacgaaagcttt
+            actcctgatttgaatatttttcaagatgtcttacacagagacactctagtgaaagccttc
+            ctggatcaggtctttcagctgaaacctggcttatctctcagaagtactttccttgcacag
+            tttctacttgtccttcacagaaaagccttgacactaataaaatatatagaagacgatacg
+            cagaagggaaaaaagccctttaaatctcttcggaacctgaagatagaccttgatttaaca
+            gcagagggcgatcttaacataataatggctctggctgagaaaattaaaccaggcctacac
+            tcttttatctttggaagacctttctacactagtgtgcaagaacgagatgttctaatgact
+            ttttaa
+///

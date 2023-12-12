@@ -1,0 +1,39 @@
+ENTRY       84080             CDS       T01001
+SYMBOL      ENKD1, C16orf48, DAKV6410, FBB11
+NAME        (RefSeq) enkurin domain containing 1
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    16:complement(67662945..67666750)
+MOTIF       Pfam: Enkurin
+DBLINKS     NCBI-GeneID: 84080
+            NCBI-ProteinID: NP_115516
+            HGNC: 25246
+            Ensembl: ENSG00000124074
+            Pharos: Q9H0I2(Tdark)
+            UniProt: Q9H0I2
+AASEQ       346
+            MCEGPSRISGPIPPDPTLCPDNYRRPTSAQGRLEGNALKLDLLTSDRALDTTAPRGPCIG
+            PGAGEILERGQRGVGDVLLQLEGISLGPGASLKRKDPKDHEKENLRRIREIQKRFREQER
+            SREQGQPRPLKALWRSPKYDKVESRVKAQLQEPGPASGTESAHFLRAHSRCGPGLPPPHV
+            SSPQPTPPGPEAKEPGLGVDFIRHNARAAKRAPRRHSCSLQVLAQVLEQQRQAQEHYNAT
+            QKGHVPHYLLERRDLWRREAEARKQSQPDPAMPPGHTRMPENQRLETLTKLLQSQSQLLR
+            ELVLLPAGADSLRAQSHRAELDRKLVQVEEAIKIFSRPKVFVKMDD
+NTSEQ       1041
+            atgtgcgagggcccgtcccgcatctcggggcccatccccccagacccgacgctctgtcct
+            gacaactacaggcggccgacctcggctcaagggcgcctcgagggaaacgcgctgaagctg
+            gacttgctgacttccgaccgggccctggacaccaccgctccccgtggcccctgcatcggt
+            cccggtgccggagagatcctggagcgcggccagcgcggcgtcggggacgtgctgttgcaa
+            ctcgaggggatctccctaggtcctggggcctctctcaagaggaaggaccctaaggaccat
+            gagaaggagaacctgaggcggatcagggagattcagaagcgcttcagagaacaggagcgc
+            agccgggagcagggccagcccaggcccctgaaagctctgtggcgctcacccaagtacgac
+            aaggtggagtcccgggtcaaggcccagctccaggagcctggccctgcctctgggacagag
+            tctgcccacttcctgcgggcgcactcccgctgcggccctggcctcccaccaccccatgta
+            tctagtccccagccaaccccaccaggtcccgaagctaaggagccaggcctgggggtggac
+            ttcattcgtcacaatgcacgagctgccaagagagccccccggaggcattcctgctcactg
+            caggtcctggcacaagtgctagagcagcagcggcaggcccaggagcactacaatgccacg
+            cagaagggccatgtgccacattacttgttggagcgcagggacctgtggcggcgggaggcc
+            gaggcccgcaagcagagccagccggaccctgccatgcccccaggccacacgcgcatgcct
+            gagaaccagcggctggaaacactgaccaagctgctccagagccagagccagctgctgcgt
+            gagctggtactgctgcctgctggggcagactcactgagagcccagagccaccgtgctgag
+            ctggaccggaagctggtgcaggtagaggaggccatcaagatcttttctcggcccaaagtc
+            ttcgtgaagatggacgactga
+///

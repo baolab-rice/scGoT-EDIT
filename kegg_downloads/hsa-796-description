@@ -1,0 +1,44 @@
+ENTRY       796               CDS       T01001
+SYMBOL      CALCA, CALC1, CGRP, CGRP-I, CGRP-alpha, CGRP1, CT, KC, PCT
+NAME        (RefSeq) calcitonin related polypeptide alpha
+ORTHOLOGY   K12332  calcitonin
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04080  Neuroactive ligand-receptor interaction
+            hsa04270  Vascular smooth muscle contraction
+DRUG_TARGET Eptinezumab: D11303<US>
+            Fremanezumab: D11055<JP/US>
+            Galcanezumab: D10936<JP/US>
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09133 Signaling molecules and interaction
+               04080 Neuroactive ligand-receptor interaction
+                796 (CALCA)
+             09150 Organismal Systems
+              09153 Circulatory system
+               04270 Vascular smooth muscle contraction
+                796 (CALCA)
+POSITION    11:complement(14966668..14972351)
+MOTIF       Pfam: Calc_CGRP_IAPP
+DBLINKS     NCBI-GeneID: 796
+            NCBI-ProteinID: NP_001029124
+            OMIM: 114130
+            HGNC: 1437
+            Ensembl: ENSG00000110680
+            Pharos: P01258(Tbio)
+            CPD: C16125 C15876
+            UniProt: P01258
+STRUCTURE   PDB
+AASEQ       141
+            MGFQKFSPFLALSILVLLQAGSLHAAPFRSALESSPADPATLSEDEARLLLAALVQDYVQ
+            MKASELEQEQEREGSSLDSPRSKRCGNLSTCMLGTYTQDFNKFHTFPQTAIGVGAPGKKR
+            DMSSDLERDHRPHVSMPQNAN
+NTSEQ       426
+            atgggcttccaaaagttctcccccttcctggctctcagcatcttggtcctgttgcaggca
+            ggcagcctccatgcagcaccattcaggtctgccctggagagcagcccagcagacccggcc
+            acgctcagtgaggacgaagcgcgcctcctgctggctgcactggtgcaggactatgtgcag
+            atgaaggccagtgagctggagcaggagcaagagagagagggctccagcctggacagcccc
+            agatctaagcggtgcggtaatctgagtacttgcatgctgggcacatacacgcaggacttc
+            aacaagtttcacacgttcccccaaactgcaattggggttggagcacctggaaagaaaagg
+            gatatgtccagcgacttggagagagaccatcgccctcatgttagcatgccccagaatgcc
+            aactaa
+///

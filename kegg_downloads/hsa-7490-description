@@ -1,0 +1,74 @@
+ENTRY       7490              CDS       T01001
+SYMBOL      WT1, AWT1, GUD, NPHS4, WAGR, WIT-2, WT-1, WT33
+NAME        (RefSeq) WT1 transcription factor
+ORTHOLOGY   K09234  Wilms tumor protein 1
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa05202  Transcriptional misregulation in cancer
+NETWORK     nt06240  Transcription
+  ELEMENT   N00137  EWSR1-WT1 fusion to transcriptional activation
+DISEASE     H00607  46,XY gonadal dysgenesis
+            H01657  Nephrotic syndrome
+            H01985  Desmoplastic small round cell tumor
+            H02301  Nephroblastoma
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09161 Cancer: overview
+               05202 Transcriptional misregulation in cancer
+                7490 (WT1)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                7490 (WT1)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Zinc finger
+               Cys2His2 SP/KLF family and related proteins
+                7490 (WT1)
+POSITION    11:complement(32387775..32435539)
+MOTIF       Pfam: WT1 zf-H2C2_2 zf-C2H2 zf-C2H2_4 FOXP-CC zf-met Ofd1_CTDD
+DBLINKS     NCBI-GeneID: 7490
+            NCBI-ProteinID: NP_000369
+            OMIM: 607102
+            HGNC: 12796
+            Ensembl: ENSG00000184937
+            Pharos: P19544(Tbio)
+            UniProt: P19544 Q6PI38
+STRUCTURE   PDB
+AASEQ       502
+            MDFLLLQDPASTCVPEPASQHTLRSGPGCLQQPEQQGVRDPGGIWAKLGAAEASAERLQG
+            RRSRGASGSEPQQMGSDVRDLNALLPAVPSLGGGGGCALPVSGAAQWAPVLDFAPPGASA
+            YGSLGGPAPPPAPPPPPPPPPHSFIKQEPSWGGAEPHEEQCLSAFTVHFSGQFTGTAGAC
+            RYGPFGPPPPSQASSGQARMFPNAPYLPSCLESQPAIRNQGYSTVTFDGTPSYGHTPSHH
+            AAQFPNHSFKHEDPMGQQGSLGEQQYSVPPPVYGCHTPTDSCTGSQALLLRTPYSSDNLY
+            QMTSQLECMTWNQMNLGATLKGHSTGYESDNHTTPILCGAQYRIHTHGVFRGIQDVRRVP
+            GVAPTLVRSASETSEKRPFMCAYPGCNKRYFKLSHLQMHSRKHTGEKPYQCDFKDCERRF
+            SRSDQLKRHQRRHTGVKPFQCKTCQRKFSRSDHLKTHTRTHTGEKPFSCRWPSCQKKFAR
+            SDELVRHHNMHQRNMTKLQLAL
+NTSEQ       1509
+            ctggacttcctcttgctgcaggacccggcttccacgtgtgtcccggagccggcgtctcag
+            cacacgctccgctccgggcctgggtgcctacagcagccagagcagcagggagtccgggac
+            ccgggcggcatctgggccaagttaggcgccgccgaggccagcgctgaacgtctccagggc
+            cggaggagccgcggggcgtccgggtctgagccgcagcaaatgggctccgacgtgcgggac
+            ctgaacgcgctgctgcccgccgtcccctccctgggtggcggcggcggctgtgccctgcct
+            gtgagcggcgcggcgcagtgggcgccggtgctggactttgcgcccccgggcgcttcggct
+            tacgggtcgttgggcggccccgcgccgccaccggctccgccgccacccccgccgccgccg
+            cctcactccttcatcaaacaggagccgagctggggcggcgcggagccgcacgaggagcag
+            tgcctgagcgccttcactgtccacttttccggccagttcactggcacagccggagcctgt
+            cgctacgggcccttcggtcctcctccgcccagccaggcgtcatccggccaggccaggatg
+            tttcctaacgcgccctacctgcccagctgcctcgagagccagcccgctattcgcaatcag
+            ggttacagcacggtcaccttcgacgggacgcccagctacggtcacacgccctcgcaccat
+            gcggcgcagttccccaaccactcattcaagcatgaggatcccatgggccagcagggctcg
+            ctgggtgagcagcagtactcggtgccgcccccggtctatggctgccacacccccaccgac
+            agctgcaccggcagccaggctttgctgctgaggacgccctacagcagtgacaatttatac
+            caaatgacatcccagcttgaatgcatgacctggaatcagatgaacttaggagccacctta
+            aagggccacagcacagggtacgagagcgataaccacacaacgcccatcctctgcggagcc
+            caatacagaatacacacgcacggtgtcttcagaggcattcaggatgtgcgacgtgtgcct
+            ggagtagccccgactcttgtacggtcggcatctgagaccagtgagaaacgccccttcatg
+            tgtgcttacccaggctgcaataagagatattttaagctgtcccacttacagatgcacagc
+            aggaagcacactggtgagaaaccataccagtgtgacttcaaggactgtgaacgaaggttt
+            tctcgttcagaccagctcaaaagacaccaaaggagacatacaggtgtgaaaccattccag
+            tgtaaaacttgtcagcgaaagttctcccggtccgaccacctgaagacccacaccaggact
+            catacaggtgaaaagcccttcagctgtcggtggccaagttgtcagaaaaagtttgcccgg
+            tcagatgaattagtccgccatcacaacatgcatcagagaaacatgaccaaactccagctg
+            gcgctttga
+///

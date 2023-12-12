@@ -1,0 +1,20 @@
+ENTRY       102723655         CDS       T01001
+SYMBOL      TP53TG3, TP53TG3B, TP53TG3C, TP53TG3D, TP53TG3E, TP53TG3F
+NAME        (RefSeq) TP53-target gene 3 protein
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    16
+DBLINKS     NCBI-GeneID: 102723655
+            NCBI-ProteinID: NP_001355166
+AASEQ       124
+            MRASPCISQPAASWHPRPSALRPTAGSGPDTRTPGTVEDGSAPCPAFRSPAVSPCGEEPC
+            CFQISPAEETLELGRLVSPGNCDTLSPRAAGFYACHVRSLIPCRSTKGRWPLTASAAGLS
+            SFSG
+NTSEQ       375
+            atgcgcgcctcaccctgcatctcccagcccgcagccagctggcatcctagaccctctgcc
+            ctgcgaccaacagccgggagcggaccagacaccagaactcccggaacggttgaagacggt
+            tccgctccctgtcccgcctttcgcagcccagcagtttcgccctgcggagaggagccttgc
+            tgtttccaaatctctcctgctgaagagacattggagctagggcggctagtttcacctggt
+            aattgtgacaccctgtctcctcgagctgcaggcttttatgcttgtcatgttcgaagtttg
+            ataccttgcagatcaacaaagggccggtggcctctcactgcctccgcggcagggttgtca
+            agtttttcaggttaa
+///

@@ -1,0 +1,66 @@
+ENTRY       55103             CDS       T01001
+SYMBOL      RALGPS2, dJ595C2.1
+NAME        (RefSeq) Ral GEF with PH domain and SH3 binding motif 2
+ORTHOLOGY   K24023  Ras-specific guanine nucleotide-releasing factor RalGPS
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04990 Domain-containing proteins not elsewhere classified [BR:hsa04990]
+                55103 (RALGPS2)
+            Domain-containing proteins not elsewhere classified [BR:hsa04990]
+             Pleckstrin homology (PH) domain-containing proteins
+              Other PH domain-containing proteins
+               55103 (RALGPS2)
+POSITION    1:178725244..178921840
+MOTIF       Pfam: RasGEF PH CRISPR_Cas9_WED
+DBLINKS     NCBI-GeneID: 55103
+            NCBI-ProteinID: NP_689876
+            OMIM: 617819
+            HGNC: 30279
+            Ensembl: ENSG00000116191
+            Pharos: Q86X27(Tdark)
+            UniProt: Q86X27
+AASEQ       583
+            MDLMNGQASSVNIAATASEKSSSSESLSDKGSELKKSFDAVVFDVLKVTPEEYAGQITLM
+            DVPVFKAIQPDELSSCGWNKKEKYSSAPNAVAFTRRFNHVSFWVVREILHAQTLKIRAEV
+            LSHYIKTAKKLYELNNLHALMAVVSGLQSAPIFRLTKTWALLSRKDKTTFEKLEYVMSKE
+            DNYKRLRDYISSLKMTPCIPYLGIYLSDLTYIDSAYPSTGSILENEQRSNLMNNILRIIS
+            DLQQSCEYDIPMLPHVQKYLNSVQYIEELQKFVEDDNYKLSLKIEPGTSTPRSAASREDL
+            VGPEVGASPQSGRKSVAAEGALLPQTPPSPRNLIPHGHRKCHSLGYNFIHKMNTAEFKSA
+            TFPNAGPRHLLDDSVMEPHAPSRGQAESSTLSSGISIGSSDGSELSEETSWPAFERNRLY
+            HSLGPVTRVARNGYRSHMKASSSAESEDLAVHLYPGAVTIQGVLRRKTLLKEGKKPTVAS
+            WTKYWAALCGTQLFYYAAKSLKATERKHFKSTSNKNVSVIGWMVMMADDPEHPDLFLLTD
+            SEKGNSYKFQAGNRMNAMLWFKHLSAACQSNKQQVPTNLMTFE
+NTSEQ       1752
+            atggacctaatgaacgggcaggcaagcagtgtcaatattgcagctactgcttctgagaaa
+            agtagcagctctgaatccttaagtgacaaaggctctgaattgaagaaaagctttgatgct
+            gtggtattcgatgttcttaaggttacaccagaagaatatgcgggtcagataacattaatg
+            gatgttccagtatttaaagctattcaaccagatgagctttcaagttgtggatggaataaa
+            aaagaaaaatatagttctgcaccaaatgcagttgccttcacaagaagattcaatcatgta
+            agcttttgggttgttagagagattcttcatgctcaaacattaaaaattagagcagaagtt
+            ttgagccactatattaaaactgctaagaaactgtatgagctgaataaccttcatgcactt
+            atggcagtggtttctggcctacagagtgccccaattttcaggttgactaaaacatgggcg
+            ttattaagtcgaaaagacaaaactacctttgaaaaattagaatatgtaatgagtaaagaa
+            gataactacaaaagactcagagactatataagtagcttaaagatgacaccttgcattccc
+            tatttaggtatctatttgtcagatttaacatacatcgattcagcatacccatcaactggc
+            agcattctagaaaatgagcaaagatcaaatttaatgaataatatccttcgaataatttct
+            gatttacagcagtcttgtgaatatgatattcccatgttgcctcatgtccaaaaatatctc
+            aactctgttcagtatatagaagaactacaaaaatttgtggaagacgataattacaagctt
+            tcattaaagatagaaccagggacaagcaccccacgttctgctgcttccagagaagattta
+            gtaggtcctgaagtaggagcgtctccacagagtggacgaaaaagtgtggcagctgaagga
+            gccttgctcccacagacaccgccatcccctcggaatctgattccacatggacataggaag
+            tgccatagtttgggttataatttcattcataaaatgaacacagcagaatttaagagtgca
+            acgtttccaaatgcaggaccaagacatctgttagatgatagcgtcatggagccccatgcg
+            ccatctcgaggccaagctgaaagttctactctttctagtggaatatcaataggtagcagc
+            gatggttctgaactaagtgaagagacctcatggcctgcttttgaaaggaacagattatac
+            cattctctcggcccggtgacaagagtggcacgaaatggctatcgaagtcacatgaaggcc
+            agcagttctgcagaatcagaagatttggcagtacatttatatccaggagctgttactatt
+            caaggtgttctcaggagaaaaactttgttaaaagaaggcaaaaagcctacagtagcatct
+            tggacaaaatattgggcagctttgtgtgggacacagcttttttactatgctgccaaatct
+            ctaaaggctaccgaaagaaaacatttcaaatcaacatccaataagaacgtatctgtgata
+            ggatggatggtgatgatggctgatgaccctgaacatcctgatctcttcctgctgactgac
+            tctgagaaaggaaattcgtacaagtttcaagctggcaatagaatgaatgcaatgttatgg
+            tttaagcatttgagtgcagcctgccaaagtaacaaacaacaggttcctacaaacttgatg
+            acttttgagtag
+///

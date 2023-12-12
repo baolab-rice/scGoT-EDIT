@@ -1,0 +1,643 @@
+hsa:3814	KISS1, HH13, KiSS-1; KiSS-1 metastasis suppressor
+hsa:84634	KISS1R, AXOR12, CPPB1, GPR54, HH8, HOT7T175, KISS-1R; KISS1 receptor
+ptr:741289	KISS1R; kiSS-1 receptor
+ptr:457654	KISS1; metastasis-suppressor KiSS-1
+pps:112436700	KISS1; metastasis-suppressor KiSS-1
+pps:100967874	KISS1R; kiSS-1 receptor
+ggo:101131167	KISS1; metastasis-suppressor KiSS-1
+pon:100434707	KISS1; metastasis-suppressor KiSS-1
+pon:100455007	KISS1R; kiSS-1 receptor
+nle:100593139	KISS1; metastasis-suppressor KiSS-1
+nle:100597276	KISS1R; kiSS-1 receptor
+hmh:116457626	KISS1; metastasis-suppressor KiSS-1
+hmh:116482901	KISS1R; kiSS-1 receptor
+mcc:574305	KISS1R; kiSS-1 receptor
+mcc:574306	KISS1; LOW QUALITY PROTEIN: metastasis-suppressor KiSS-1
+mcf:102122810	KISS1; metastasis-suppressor KiSS-1
+mcf:102121191	KISS1R; kiSS-1 receptor
+mthb:126942960	kiSS-1 receptor
+mni:105484788	KISS1; LOW QUALITY PROTEIN: metastasis-suppressor KiSS-1
+mni:105486394	KISS1R; kiSS-1 receptor isoform X1
+csab:103233566	KISS1R; KISS1 receptor
+csab:103230254	KISS1; KiSS-1 metastasis-suppressor
+caty:105591694	KISS1R; kiSS-1 receptor
+panu:101018020	KISS1; LOW QUALITY PROTEIN: metastasis-suppressor KiSS-1
+panu:100846981	KISS1R; kiSS-1 receptor
+tge:112608069	KISS1; LOW QUALITY PROTEIN: metastasis-suppressor KiSS-1
+tge:112612308	KISS1R; kiSS-1 receptor
+mleu:105547060	KISS1; metastasis-suppressor KiSS-1
+rro:104667394	KISS1; metastasis-suppressor KiSS-1
+rro:104671430	KISS1R; kiSS-1 receptor
+rbb:108535193	KISS1; metastasis-suppressor KiSS-1
+rbb:108537876	KISS1R; LOW QUALITY PROTEIN: kiSS-1 receptor
+tfn:117075013	KISS1R; kiSS-1 receptor isoform X1
+tfn:117075296	KISS1; metastasis-suppressor KiSS-1
+pteh:111522802	KISS1; metastasis-suppressor KiSS-1
+pteh:111534191	KISS1R; kiSS-1 receptor isoform X1
+cang:105504382	KISS1; metastasis-suppressor KiSS-1
+cjc:103789282	KISS1; KiSS-1 metastasis-suppressor
+sbq:101033536	KISS1; metastasis-suppressor KiSS-1
+sbq:101031777	KISS1R; kiSS-1 receptor
+cimi:108293188	KISS1R; kiSS-1 receptor
+cimi:108302026	KISS1; LOW QUALITY PROTEIN: metastasis-suppressor KiSS-1
+mmur:105869235	KISS1; metastasis-suppressor KiSS-1
+mmur:105860724	KISS1R; kiSS-1 receptor
+lcat:123626880	KISS1; metastasis-suppressor KiSS-1
+lcat:123632727	KISS1R; kiSS-1 receptor
+pcoq:105811280	KISS1R; kiSS-1 receptor
+oga:100961104	KISS1R; kiSS-1 receptor
+oga:100955764	KISS1; metastasis-suppressor KiSS-1
+mmu:68338	Golt1a, 0610012C01Rik, Kiss1, metastatin; golgi transport 1A
+mmu:280287	Kiss1, kisspeptin, metastatin; KiSS-1 metastasis-suppressor
+mmu:114229	Kiss1r, Gpr54, KiSS-1, kiSS-1R; KISS1 receptor
+mcal:110298958	Kiss1; metastasis-suppressor KiSS-1
+mcal:110303825	Kiss1r; kiSS-1 receptor isoform X1
+mpah:110322322	Kiss1; metastasis-suppressor KiSS-1 isoform X1
+mpah:110326966	Kiss1r; kiSS-1 receptor
+rno:78976	Kiss1r; kiSS-1 receptor isoform 1
+rno:289023	Kiss1; metastasis-suppressor KiSS-1 precursor
+mcoc:116070178	Kiss1; metastasis-suppressor KiSS-1
+mcoc:116075958	Kiss1r; kiSS-1 receptor isoform X1
+anu:117696146	Kiss1r; kiSS-1 receptor
+anu:117716359	Kiss1; metastasis-suppressor KiSS-1
+mun:110546729	Kiss1; metastasis-suppressor KiSS-1
+mun:110551326	Kiss1r; kiSS-1 receptor
+cge:100762823	Kiss1; metastasis-suppressor KiSS-1
+cge:100753032	Kiss1r; kiSS-1 receptor isoform X2
+maua:101842254	Kiss1; metastasis-suppressor KiSS-1 precursor
+maua:101842825	Kiss1r; LOW QUALITY PROTEIN: kiSS-1 receptor
+prob:127216520	Kiss1r; LOW QUALITY PROTEIN: kiSS-1 receptor
+prob:127236430	Kiss1; metastasis-suppressor KiSS-1
+pleu:114684115	Kiss1r; LOW QUALITY PROTEIN: kiSS-1 receptor
+pleu:114698043	Kiss1; metastasis-suppressor KiSS-1
+morg:121459563	Kiss1r; kiSS-1 receptor
+mfot:126489343	LOW QUALITY PROTEIN: kiSS-1 receptor
+aamp:119815352	Kiss1r; kiSS-1 receptor
+aamp:119828087	Kiss1; metastasis-suppressor KiSS-1
+ngi:103737352	Kiss1r; KISS1 receptor
+ngi:103731873	Kiss1; KiSS-1 metastasis-suppressor
+hgl:101725228	Kiss1; KiSS-1 metastasis-suppressor
+hgl:101713680	Kiss1r; KISS1 receptor
+cpoc:100725508	Kiss1r; kiSS-1 receptor
+cpoc:100720081	Kiss1; metastasis-suppressor KiSS-1
+ccan:109693680	Kiss1r; kiSS-1 receptor
+ccan:109698789	Kiss1; metastasis-suppressor KiSS-1
+dord:105986426	Kiss1; metastasis-suppressor KiSS-1
+dord:105990402	Kiss1r; kiSS-1 receptor
+dsp:122109488	Kiss1; metastasis-suppressor KiSS-1
+dsp:122122830	Kiss1r; kiSS-1 receptor
+plop:125348528	Kiss1r; kiSS-1 receptor
+ncar:124968883	kiSS-1 receptor
+ocu:127489908	kiSS-1 receptor
+opi:101531557	KISS1; metastasis-suppressor KiSS-1
+opi:101534090	KISS1R; kiSS-1 receptor
+tup:102487068	KISS1; KiSS-1 metastasis-suppressor
+tup:102498669	KISS1R; KISS1 receptor
+gvr:103610995	KISS1R; kiSS-1 receptor
+cfa:612374	KISS1R; kiSS-1 receptor
+cfa:106558365	KISS1; metastasis-suppressor KiSS-1 isoform X1
+clud:112666962	KISS1R; kiSS-1 receptor
+clud:112643246	KISS1; metastasis-suppressor KiSS-1
+vvp:112914598	KISS1; metastasis-suppressor KiSS-1
+vvp:112935476	KISS1R; LOW QUALITY PROTEIN: kiSS-1 receptor
+vlg:121471544	KISS1; metastasis-suppressor KiSS-1
+vlg:121495831	KISS1R; LOW QUALITY PROTEIN: kiSS-1 receptor
+aml:100470342	KISS1; metastasis-suppressor KiSS-1
+aml:100483950	KISS1R; kiSS-1 receptor
+umr:103681767	KISS1R; KISS1 receptor
+uah:113242709	KISS1R; kiSS-1 receptor
+uar:123785851	KISS1; metastasis-suppressor KiSS-1
+uar:123794050	KISS1R; kiSS-1 receptor
+elk:111161777	kiSS-1 receptor
+llv:125087372	kiSS-1 receptor-like isoform X1
+mpuf:101670236	KISS1; metastasis-suppressor KiSS-1
+mpuf:101683070	KISS1R; kiSS-1 receptor isoform X2
+nvs:122910831	KISS1R; kiSS-1 receptor
+nvs:122918191	KISS1; metastasis-suppressor KiSS-1
+oro:101373016	KISS1; metastasis-suppressor KiSS-1
+oro:101374753	KISS1R; kiSS-1 receptor
+eju:114221895	KISS1; metastasis-suppressor KiSS-1
+eju:114226153	KISS1R; kiSS-1 receptor
+zca:113918063	KISS1R; kiSS-1 receptor
+zca:113932626	KISS1; metastasis-suppressor KiSS-1
+mlx:118005168	KISS1R; kiSS-1 receptor
+mlx:118013673	KISS1; metastasis-suppressor KiSS-1
+nsu:110577292	KISS1; metastasis-suppressor KiSS-1
+nsu:110594099	KISS1R; kiSS-1 receptor
+lww:102729966	KISS1R; kiSS-1 receptor
+lww:102743164	KISS1; LOW QUALITY PROTEIN: metastasis-suppressor KiSS-1
+fca:109497110	KISS1R; kiSS-1 receptor
+fca:101083480	KISS1; metastasis-suppressor KiSS-1
+pyu:121021501	KISS1R; kiSS-1 receptor
+pyu:121021676	KISS1; metastasis-suppressor KiSS-1
+pcoo:112857722	KISS1; metastasis-suppressor KiSS-1
+pbg:122486625	KISS1R; kiSS-1 receptor
+pbg:122476096	KISS1; metastasis-suppressor KiSS-1
+lruf:124527650	kiSS-1 receptor-like
+ptg:102955631	KISS1; KiSS-1 metastasis-suppressor
+ppad:109256872	KISS1; metastasis-suppressor KiSS-1
+ppad:109257661	KISS1R; kiSS-1 receptor
+puc:125928784	kiSS-1 receptor
+aju:113596385	kiSS-1 receptor
+hhv:120228845	KISS1; metastasis-suppressor KiSS-1
+hhv:120242409	KISS1R; kiSS-1 receptor
+bta:615613	KISS1; metastasis-suppressor KiSS-1
+bta:528699	KISS1R; kiSS-1 receptor
+bom:102268071	KISS1; KiSS-1 metastasis-suppressor
+bom:102275777	KISS1R; KISS1 receptor
+biu:109561261	KISS1R; kiSS-1 receptor
+biu:109570767	KISS1; metastasis-suppressor KiSS-1
+bbub:102399302	KISS1R; kiSS-1 receptor
+bbub:102393947	KISS1; metastasis-suppressor KiSS-1
+bbis:104991957	KISS1R; kiSS-1 receptor
+chx:100860861	KISS1; metastasis-suppressor KiSS-1 precursor
+chx:106502331	KISS1R; kiSS-1 receptor
+oas:101107719	KISS1; metastasis-suppressor KiSS-1 precursor
+oas:100144753	KISS1R; kiSS-1 receptor
+btax:128051687	KISS1R; kiSS-1 receptor
+btax:128061861	KISS1; metastasis-suppressor KiSS-1
+oda:120863723	KISS1R; kiSS-1 receptor
+oda:120879994	KISS1; metastasis-suppressor KiSS-1
+ccad:122452519	KISS1; metastasis-suppressor KiSS-1
+ssc:733704	KISS1R; kiSS-1 receptor
+ssc:100145896	KISS1; metastasis-suppressor KiSS-1 precursor
+cfr:102506735	KISS1R; kiSS-1 receptor
+cfr:116659308	KISS1; metastasis-suppressor KiSS-1 isoform X1
+cbai:105078348	KISS1R; kiSS-1 receptor
+cdk:105104135	KISS1R; kiSS-1 receptor
+cdk:105098665	KISS1; metastasis-suppressor KiSS-1
+vpc:102524796	KISS1R; kiSS-1 receptor
+vpc:116285177	KISS1; metastasis-suppressor KiSS-1
+bacu:103002998	KISS1R; KISS1 receptor
+lve:103073689	KISS1R; kiSS-1 receptor
+lve:103069354	KISS1; metastasis-suppressor KiSS-1
+oor:101283792	KISS1; metastasis-suppressor KiSS-1
+oor:101271744	KISS1R; kiSS-1 receptor
+dle:111170500	KISS1R; kiSS-1 receptor
+dle:111184616	KISS1; metastasis-suppressor KiSS-1
+pcad:102980652	KISS1; metastasis-suppressor KiSS-1
+pcad:112067639	KISS1R; kiSS-1 receptor isoform X1
+psiu:116751644	KISS1R; kiSS-1 receptor
+psiu:116764158	KISS1; metastasis-suppressor KiSS-1
+nasi:112396376	KISS1R; kiSS-1 receptor
+nasi:112403578	KISS1; metastasis-suppressor KiSS-1
+ecb:100054297	KISS1; metastasis-suppressor KiSS-1 precursor
+ecb:111774156	KISS1R; kiSS-1 receptor
+epz:103545401	KISS1R; KISS1 receptor
+eai:106834237	KISS1R; kiSS-1 receptor isoform X1
+myb:106726168	KISS1R; KISS1 receptor
+myd:102757143	KISS1R; KISS1 receptor
+mmyo:118659157	KISS1R; LOW QUALITY PROTEIN: kiSS-1 receptor
+mmyo:118672942	KISS1; LOW QUALITY PROTEIN: metastasis-suppressor KiSS-1
+mlf:102437128	KISS1R; LOW QUALITY PROTEIN: kiSS-1 receptor
+mna:107538541	kiSS-1 receptor-like
+mna:107538542	LOW QUALITY PROTEIN: kiSS-1 receptor-like
+mna:107539044	KISS1; metastasis-suppressor KiSS-1
+pkl:118711797	KISS1R; LOW QUALITY PROTEIN: kiSS-1 receptor
+pkl:118721465	KISS1; LOW QUALITY PROTEIN: metastasis-suppressor KiSS-1
+hai:109390591	KISS1R; kiSS-1 receptor
+dro:112312286	KISS1R; LOW QUALITY PROTEIN: kiSS-1 receptor
+dro:112315875	KISS1; metastasis-suppressor KiSS-1
+shon:118984594	KISS1R; kiSS-1 receptor
+shon:119001679	KISS1; metastasis-suppressor KiSS-1
+ajm:119044578	KISS1R; LOW QUALITY PROTEIN: kiSS-1 receptor
+ajm:119055069	KISS1; metastasis-suppressor KiSS-1
+pdic:114503605	KISS1R; kiSS-1 receptor isoform X1
+pdic:118498231	KISS1; metastasis-suppressor KiSS-1
+phas:123814024	KISS1R; kiSS-1 receptor isoform X1
+phas:123820675	KISS1; metastasis-suppressor KiSS-1
+mmf:118616091	KISS1R; kiSS-1 receptor
+mmf:118637729	KISS1; LOW QUALITY PROTEIN: metastasis-suppressor KiSS-1
+rfq:117015042	KISS1; metastasis-suppressor KiSS-1
+rfq:117037516	KISS1R; kiSS-1 receptor isoform X1
+pale:102889443	KISS1R; kiSS-1 receptor
+pale:102891253	KISS1; metastasis-suppressor KiSS-1
+pgig:120583642	KISS1R; kiSS-1 receptor
+pgig:120617977	KISS1; metastasis-suppressor KiSS-1
+pvp:105302245	KISS1R; kiSS-1 receptor
+pvp:105300741	KISS1; metastasis-suppressor KiSS-1
+ray:107500953	KISS1R; kiSS-1 receptor
+ray:107508265	KISS1; metastasis-suppressor KiSS-1
+mjv:108395537	KISS1R; kiSS-1 receptor
+tod:119234705	KISS1; metastasis-suppressor KiSS-1
+tod:119240360	KISS1R; kiSS-1 receptor
+sara:101549730	KISS1; metastasis-suppressor KiSS-1
+sara:101554500	KISS1R; kiSS-1 receptor
+lav:100654215	KISS1; LOW QUALITY PROTEIN: metastasis-suppressor KiSS-1
+lav:100673146	KISS1R; LOW QUALITY PROTEIN: kiSS-1 receptor
+tmu:101349961	LOW QUALITY PROTEIN: kiSS-1 receptor
+etf:101653320	KISS1R; kiSS-1 receptor
+dnm:101433137	KISS1; metastasis-suppressor KiSS-1
+dnm:105744641	KISS1R; kiSS-1 receptor
+mdo:100023110	KISS1R; KISS1 receptor
+mdo:100240684	KISS1; KiSS-1 metastasis-suppressor
+gas:123245664	KISS1; metastasis-suppressor KiSS-1
+gas:123256770	KISS1R; kiSS-1 receptor
+shr:116419091	KISS1; metastasis-suppressor KiSS-1
+shr:100931987	KISS1R; kiSS-1 receptor
+afz:127545088	kiSS-1 receptor
+pcw:110196175	KISS1R; kiSS-1 receptor
+pcw:110219676	KISS1; metastasis-suppressor KiSS-1
+oaa:100075659	KISS1R; kiSS-1 receptor
+oaa:100084853	G-protein coupled receptor 54-like
+oaa:114813154	KISS1; metastasis-suppressor KiSS-1
+asn:102388165	KISS1R; kiSS-1 receptor
+asn:112550457	KISS1; metastasis-suppressor KiSS-1
+amj:102571962	KISS1R; KISS1 receptor
+cpoo:109312293	KISS1R; kiSS-1 receptor
+cpoo:109317698	KISS1; metastasis-suppressor KiSS-1
+ggn:109294928	KISS1R; kiSS-1 receptor
+ggn:109295084	KISS1; metastasis-suppressor KiSS-1
+pss:102461499	G-protein coupled receptor 54-like isoform X1
+pss:102447573	KISS1R; kiSS-1 receptor
+pss:102449625	KISS1; metastasis-suppressor KiSS-1
+cmy:102930611	KISS1R; kiSS-1 receptor
+cmy:102946740	G-protein coupled receptor 54 isoform X1
+cmy:102946250	KISS1; metastasis-suppressor KiSS-1
+cpic:101946617	KISS1R; kiSS-1 receptor
+cpic:101950929	KISS1; metastasis-suppressor KiSS-1
+cpic:101933211	G-protein coupled receptor 54-like
+tst:117869102	KISS1R; kiSS-1 receptor
+tst:117889284	G-protein coupled receptor 54-like
+cabi:116824445	G-protein coupled receptor 54-like isoform X1
+cabi:116827790	KISS1R; kiSS-1 receptor
+cabi:116827880	KISS1; metastasis-suppressor KiSS-1
+mrv:120391053	G-protein coupled receptor 54-like isoform X1
+mrv:120391787	KISS1R; kiSS-1 receptor isoform X1
+acs:100567120	kiss1r; G-protein coupled receptor 54
+pvt:110072687	KISS1R; kiSS-1 receptor
+pvt:110080406	G-protein coupled receptor 54-like isoform X1
+sund:121916613	KISS1R; kiSS-1 receptor
+sund:121917815	kiSS-1 receptor-like
+sund:121922156	G-protein coupled receptor 54-like
+pbi:103059940	G-protein coupled receptor 54-like
+pbi:103063077	G-protein coupled receptor 54-like
+pmur:107282174	KISS1R; kiSS-1 receptor
+pmur:107295231	G-protein coupled receptor 54-like
+pmur:107302992	KISS1; metastasis-suppressor KiSS-1
+ctig:120304320	KISS1R; kiSS-1 receptor
+ctig:120306822	KISS1; metastasis-suppressor KiSS-1
+ctig:120315348	G-protein coupled receptor 54-like isoform X1
+tsr:106556384	G-protein coupled receptor 54-like
+tsr:106557108	KISS1; metastasis-suppressor KiSS-1
+pgut:117659413	G-protein coupled receptor 54-like
+pgut:117664388	KISS1; metastasis-suppressor KiSS-1
+pgut:117677523	KISS1R; kiSS-1 receptor
+vko:123035349	KISS1R; kiSS-1 receptor
+vko:123035615	LOW QUALITY PROTEIN: G-protein coupled receptor 54-like
+pmua:114588234	KISS1R; LOW QUALITY PROTEIN: kiSS-1 receptor
+pmua:114592729	G-protein coupled receptor 54-like
+zvi:118085984	KISS1R; kiSS-1 receptor
+zvi:118088537	KISS1; metastasis-suppressor KiSS-1
+hcg:128323375	KISS1; metastasis-suppressor KiSS-1
+hcg:128343766	KISS1R; kiSS-1 receptor
+gja:107117640	G-protein coupled receptor 54-like
+gja:107120757	KISS1R; KISS1 receptor
+stow:125429615	G-protein coupled receptor 54-like isoform X1
+stow:125432662	KISS1R; kiSS-1 receptor
+stow:125432914	KISS1; metastasis-suppressor KiSS-1
+xla:100316928	kiss1.S, kiss-1, kiss-1b, kiss1, metastin; kisspeptin S homeolog precursor
+xla:108696164	G-protein coupled receptor 54
+xla:108704875	G-protein coupled receptor 54
+xla:108706208	G-protein coupled receptor 54
+xla:108713653	G-protein coupled receptor 54
+xla:108714648	G-protein coupled receptor 54
+xla:108715096	G-protein coupled receptor 54
+xtr:100233214	kiss1; metastasis-suppressor KiSS-1 precursor
+xtr:100316929	kiss1r; kiSS-1 receptor
+xtr:100316931	kiss1b; kisspeptin
+xtr:100329184	kissr1b; G protein-coupled receptor 54 isoform 1b
+xtr:100329185	kissr2; G protein-coupled receptor 54
+npr:108789485	KISS1R; kiSS-1 receptor
+npr:108798481	G-protein coupled receptor 54-like
+npr:108800051	G-protein coupled receptor 54-like
+npr:108804865	KISS1; metastasis-suppressor KiSS-1
+rtem:120942288	G-protein coupled receptor 54-like
+rtem:120946130	G-protein coupled receptor 54-like
+bbuf:120978953	G-protein coupled receptor 54-like
+bbuf:120989438	KISS1R; kiSS-1 receptor
+bbuf:120990858	G-protein coupled receptor 54-like
+bgar:122927958	G-protein coupled receptor 54-like
+bgar:122930719	KISS1R; kiSS-1 receptor
+bgar:122944014	G-protein coupled receptor 54-like
+bgar:122944020	G-protein coupled receptor 54-like
+dre:561898	kiss1ra; KISS1 receptor a
+dre:100134982	kiss1; metastasis-suppressor KiSS-1 precursor
+dre:100002715	kiss1rb; KISS1 receptor b
+srx:107722062	G-protein coupled receptor 54
+srx:107728362	G-protein coupled receptor 54-like
+sanh:107657423	G-protein coupled receptor 54
+sanh:107662048	G-protein coupled receptor 54-like
+sanh:107700977	G-protein coupled receptor 54-like
+sanh:107702921	G-protein coupled receptor 54-like
+sgh:107559038	G-protein coupled receptor 54-like
+sgh:107599909	G-protein coupled receptor 54
+ccar:109045059	G-protein coupled receptor 54-like
+ccar:109088452	G-protein coupled receptor 54-like
+ccar:109100054	LOW QUALITY PROTEIN: G-protein coupled receptor 54-like
+caua:113038255	G-protein coupled receptor 54-like
+caua:113045532	G-protein coupled receptor 54-like
+caua:113085247	G-protein coupled receptor 54-like isoform X1
+caua:113118785	G-protein coupled receptor 54-like
+cgib:127951342	G-protein coupled receptor 54-like
+cgib:127990211	KISS1 receptor b
+cgib:128030802	G-protein coupled receptor 54-like
+ptet:122345189	kiss1rb; KISS1 receptor b
+ptet:122354114	kiss1; metastasis-suppressor KiSS-1
+ptet:122355646	kiss1ra; KISS1 receptor a
+pprm:120465158	kiss1ra; KISS1 receptor a
+pprm:120472100	kiss1rb; KISS1 receptor b isoform X1
+pprm:120495474	kiss1; metastasis-suppressor KiSS-1
+mamb:125251273	kiss1ra; KISS1 receptor a
+mamb:125256992	kiss1; metastasis-suppressor KiSS-1
+mamb:125267832	kiss1rb; KISS1 receptor b
+cide:127513238	KISS1 receptor b isoform X1
+cide:127525658	KISS1 receptor a
+masi:127441600	G-protein coupled receptor 54-like
+masi:127442147	G-protein coupled receptor 54-like
+ipu:108267265	kiss1ra; KISS1 receptor a
+ipu:108271284	G-protein coupled receptor 54
+phyp:113531697	G-protein coupled receptor 54-like
+phyp:113539964	G-protein coupled receptor 54
+smeo:124386778	kiss1ra; KISS1 receptor a
+smeo:124391389	G-protein coupled receptor 54-like
+smeo:124401964	kiss1; LOW QUALITY PROTEIN: metastasis-suppressor KiSS-1
+tfd:113657708	G-protein coupled receptor 54
+tfd:113663609	kiss1ra; KISS1 receptor a
+amex:103024304	G-protein coupled receptor 54-like
+amex:103023540	G-protein coupled receptor 54
+eee:113568734	G-protein coupled receptor 54-like
+eee:113581908	G-protein coupled receptor 54-like
+tru:101072505	kiss1r; kiSS-1 receptor
+tng:GSTEN00026514G001	unnamed protein product
+lco:104917721	G-protein coupled receptor 54
+lco:104922994	G-protein coupled receptor 54
+ncc:104942405	G-protein coupled receptor 54
+ncc:104960609	G-protein coupled receptor 54-like isoform X1
+cgob:115013178	vegetative cell wall protein gp1-like isoform X1
+cgob:115022778	G-protein coupled receptor 54
+ely:117252890	kiss1rb; KISS1 receptor b
+ely:117271571	kiss1ra; KISS1 receptor a
+efo:125890198	kiss1rb; KISS1 receptor b
+efo:125902157	kiss1ra; KISS1 receptor a
+plep:121944403	kiss1rb; KISS1 receptor b
+plep:121951390	kiss1ra; KISS1 receptor a
+plep:121961276	kiss1; metastasis-suppressor KiSS-1
+sluc:116046232	kiss1ra; KISS1 receptor a
+sluc:116054266	kiss1rb; KISS1 receptor b
+sluc:118495244	kiss1; metastasis-suppressor KiSS-1
+ecra:117943191	kiss1; metastasis-suppressor KiSS-1
+ecra:117944203	kiss1rb; KISS1 receptor b isoform X1
+ecra:117954212	kiss1ra; KISS1 receptor a
+esp:116690093	G-protein coupled receptor 54-like
+esp:116698524	G-protein coupled receptor 54
+pflv:114555252	G-protein coupled receptor 54-like isoform X1
+pflv:114565022	G-protein coupled receptor 54
+gat:120816431	kiss1ra; KISS1 receptor a
+ppug:119209695	kiss1ra; KISS1 receptor a
+msam:119886996	kiss1; metastasis-suppressor KiSS-1
+msam:119891260	kiss1rb; KISS1 receptor b
+msam:119901947	kiss1ra; KISS1 receptor a
+schu:122876734	kiss1rb; KISS1 receptor b isoform X1
+schu:122886546	kiss1ra; KISS1 receptor a isoform X1
+cud:121507261	kiss1; metastasis-suppressor KiSS-1
+cud:121509860	kiss1rb; KISS1 receptor b isoform X1
+cud:121520299	kiss1ra; KISS1 receptor a
+alat:119010984	kiss1ra; KISS1 receptor a
+mze:101463985	G-protein coupled receptor 54
+onl:100534519	kiss1ra; G-protein coupled receptor 54
+onl:100711506	G-protein coupled receptor 54-like
+oau:116315308	kiss1ra; KISS1 receptor a
+oau:116312320	kiss1rb; KISS1 receptor b
+ola:101162001	G-protein coupled receptor 54
+ola:101172085	G-protein coupled receptor 54-like isoform X1
+oml:112147441	kiss1ra; KISS1 receptor a
+oml:112148330	kiss1rb; KISS1 receptor b
+xma:102219384	kiss1r; kiSS-1 receptor
+xco:114145861	kiss1r; kiSS-1 receptor
+xhe:116720895	kiss1r; kiSS-1 receptor
+pret:103479853	kiss1r; kiSS-1 receptor
+pfor:103135712	kiss1r; kiSS-1 receptor
+plai:106958908	kiss1r; kiSS-1 receptor
+pmei:106924526	G-protein coupled receptor 54
+gaf:122841063	kiss1ra; KISS1 receptor a
+cvg:107081689	kiss1r; kiSS-1 receptor
+ctul:119776084	kiss1ra; KISS1 receptor a
+gmu:124869469	kiss1ra; KISS1 receptor a
+nfu:107383818	G-protein coupled receptor 54
+kmr:108241638	kiss1ra; KISS1 receptor a
+kmr:108233622	kiss1rb; KISS1 receptor b
+alim:106519865	G-protein coupled receptor 54-like
+alim:106532877	G-protein coupled receptor 54
+nwh:119412947	kiss1rb; KISS1 receptor b
+nwh:119414697	kiss1ra; KISS1 receptor a
+aoce:111567693	G-protein coupled receptor 54
+aoce:111580748	kiss1r; kiSS-1 receptor
+mcep:125010124	kiss1ra; KISS1 receptor a
+csem:103396364	G-protein coupled receptor 54
+csem:103397908	G-protein coupled receptor 54-like
+pov:109637060	G-protein coupled receptor 54-like
+pov:109641387	G-protein coupled receptor 54
+ssen:122759984	kiss1ra; KISS1 receptor a
+ssen:122769293	kiss1rb; KISS1 receptor b
+hhip:117778666	kiss1ra; KISS1 receptor a
+hsp:118117222	kiss1ra; KISS1 receptor a
+lcf:108881289	LOW QUALITY PROTEIN: KISS1 receptor b
+lcf:108883306	kiss1ra; KISS1 receptor a
+sdu:111231007	G-protein coupled receptor 54
+sdu:111236156	G-protein coupled receptor 54-like
+slal:111644634	G-protein coupled receptor 54-like
+slal:111652294	G-protein coupled receptor 54
+slal:111652939	G-protein coupled receptor 54-like
+xgl:120799036	kiss1ra; KISS1 receptor a
+xgl:120805346	kiss1rb; KISS1 receptor b
+hcq:109524073	kiss1r; kiSS-1 receptor
+sscv:125985015	KISS1 receptor a isoform X1
+bpec:110164128	kiss1r; kiSS-1 receptor
+malb:109955350	G-protein coupled receptor 54
+bspl:114844428	kiss1ra; KISS1 receptor a isoform X1
+sasa:106599611	G-protein coupled receptor 54-like
+sasa:106569085	G-protein coupled receptor 54-like
+sasa:106591399	G-protein coupled receptor 54-like
+stru:115157004	G-protein coupled receptor 54
+stru:115165070	G-protein coupled receptor 54-like
+stru:115169766	G-protein coupled receptor 54-like
+otw:112226476	G-protein coupled receptor 54-like
+otw:112260466	kiss1ra; KISS1 receptor a
+otw:121846327	uncharacterized protein LOC121846327 isoform X1
+otw:121846810	kiss1; metastasis-suppressor KiSS-1
+omy:110530318	kiss1ra; KISS1 receptor a
+omy:110508183	G-protein coupled receptor 54
+omy:118964800	G-protein coupled receptor 54-like
+omy:118965361	kiss1; metastasis-suppressor KiSS-1
+ogo:124010105	G-protein coupled receptor 54
+ogo:124029004	kiss1; metastasis-suppressor KiSS-1
+ogo:124040945	G-protein coupled receptor 54-like
+one:115101788	G-protein coupled receptor 54-like
+one:115113937	G-protein coupled receptor 54
+salp:111956315	G-protein coupled receptor 54
+salp:111979562	G-protein coupled receptor 54-like
+snh:120020041	G-protein coupled receptor 54-like
+snh:120040942	kiss1; metastasis-suppressor KiSS-1
+snh:120056316	G-protein coupled receptor 54
+cclu:121534619	G-protein coupled receptor 54
+cclu:121581503	G-protein coupled receptor 54-like
+cclu:121584029	G-protein coupled receptor 54-like
+els:105008036	G-protein coupled receptor 54
+els:105022692	G-protein coupled receptor 54 isoform X1
+sfm:108935014	G-protein coupled receptor 54-like
+sfm:108938466	G-protein coupled receptor 54-like
+pki:111839251	G-protein coupled receptor 54-like isoform X1
+pki:111846071	G-protein coupled receptor 54-like
+aang:118207096	G-protein coupled receptor 54-like
+aang:118211794	kiss1; metastasis-suppressor KiSS-1
+aang:118224517	G-protein coupled receptor 54-like
+aang:118229246	kiss1ra; KISS1 receptor a
+loc:102683909	G-protein coupled receptor 54-like
+loc:102697424	G-protein coupled receptor 54-like
+loc:102690076	G-protein coupled receptor 54-like
+loc:102685477	G-protein coupled receptor 54-like
+pspa:121301345	G-protein coupled receptor 54-like
+pspa:121309096	G-protein coupled receptor 54-like
+pspa:121319709	G-protein coupled receptor 54-like
+pspa:121326637	G-protein coupled receptor 54-like
+pspa:121326865	G-protein coupled receptor 54-like
+pspa:121331119	G-protein coupled receptor 54-like
+arut:117401494	G-protein coupled receptor 54-like
+arut:117402061	G-protein coupled receptor 54-like
+arut:117412353	kiss1ra; KISS1 receptor a
+arut:117417324	G-protein coupled receptor 54-like
+arut:117421399	G-protein coupled receptor 54-like
+arut:117428981	G-protein coupled receptor 54-like
+psex:120515116	kiss1ra; LOW QUALITY PROTEIN: KISS1 receptor a
+psex:120522102	G-protein coupled receptor 54-like
+psex:120527327	G-protein coupled receptor 54-like
+psex:120537912	G-protein coupled receptor 54-like
+psex:120539978	G-protein coupled receptor 54-like
+lcm:102356905	KISS1; KiSS-1 metastasis-suppressor
+lcm:102352758	G-protein coupled receptor 54-like
+lcm:102367676	KISS1R; KISS1 receptor
+lcm:102350085	G-protein coupled receptor 54-like
+lcm:106702129	KiSSR4; G-protein coupled receptor 54-like
+cmk:103182742	kiss1ra; LOW QUALITY PROTEIN: KISS1 receptor a
+cmk:103188180	G-protein coupled receptor 54-like
+cmk:103188331	G-protein coupled receptor 54
+rtp:109917585	G-protein coupled receptor 54-like
+rtp:109918059	G-protein coupled receptor 54-like
+rtp:109935271	kiss1r; kiSS-1 receptor
+cpla:122552448	G-protein coupled receptor 54-like
+cpla:122554713	kiss1ra; KISS1 receptor a
+cpla:122565251	G-protein coupled receptor 54-like
+bfo:118404927	G-protein coupled receptor 54-like
+bfo:118407379	G-protein coupled receptor 54-like
+bfo:118409165	G-protein coupled receptor 54-like
+bfo:118410158	G-protein coupled receptor 54-like
+bfo:118411947	G-protein coupled receptor 54-like
+bfo:118412617	G-protein coupled receptor 54-like isoform X1
+bfo:118417561	G-protein coupled receptor 54-like
+bfo:118419799	G-protein coupled receptor 54-like
+bfo:118423762	G-protein coupled receptor 54-like
+bfo:118423935	G-protein coupled receptor 54-like
+bfo:118423937	G-protein coupled receptor 54-like
+bfo:118423938	G-protein coupled receptor 54-like
+bfo:118423939	G-protein coupled receptor 54-like
+bfo:118423940	G-protein coupled receptor 54-like
+bfo:118424225	G-protein coupled receptor 54-like
+bfo:118424226	G-protein coupled receptor 54-like
+bfo:118424648	G-protein coupled receptor 54-like
+bfo:118424889	G-protein coupled receptor 54-like
+bfo:118424966	G-protein coupled receptor 54-like
+bfo:118425077	G-protein coupled receptor 54-like
+bfo:118431356	G-protein coupled receptor 54-like
+bbel:109461747	galanin receptor type 1-like
+bbel:109466585	LOW QUALITY PROTEIN: G-protein coupled receptor 54-like
+bbel:109468385	G-protein coupled receptor 54-like
+bbel:109470027	G-protein coupled receptor 54-like
+bbel:109471234	G-protein coupled receptor 54-like
+bbel:109474412	G-protein coupled receptor 54-like
+bbel:109474414	G-protein coupled receptor 54-like
+bbel:109474580	G-protein coupled receptor 54-like
+bbel:109474585	G-protein coupled receptor 54-like
+bbel:109474656	G-protein coupled receptor 54-like
+bbel:109477993	G-protein coupled receptor 54-like
+bbel:109477999	G-protein coupled receptor 54-like
+bbel:109478054	G-protein coupled receptor 54-like
+bbel:109478653	G-protein coupled receptor 54-like
+bbel:109478665	G-protein coupled receptor 54-like
+bbel:109478666	G-protein coupled receptor 54-like
+bbel:109478667	G-protein coupled receptor 54-like
+bbel:109478792	G-protein coupled receptor 54-like
+bbel:109478793	G-protein coupled receptor 54-like
+bbel:109478795	G-protein coupled receptor 54-like
+bbel:109478854	galanin receptor type 1-like
+bbel:109479458	G-protein coupled receptor 54-like
+bbel:109480263	G-protein coupled receptor 54-like
+bbel:109481950	G-protein coupled receptor 54-like
+bbel:109482421	G-protein coupled receptor 54-like
+bbel:109485232	allatostatin-A receptor-like isoform X1
+bbel:109486062	G-protein coupled receptor 54-like
+bbel:109488127	G-protein coupled receptor 54-like
+spu:591638	G-protein coupled receptor 54
+spu:579587	G-protein coupled receptor 54
+spu:115925901	G-protein coupled receptor 54-like
+spu:100889710	G-protein coupled receptor 54
+spu:582521	G-protein coupled receptor 54-like
+spu:588225	G-protein coupled receptor 54-like
+spu:115926163	G-protein coupled receptor 54-like
+aplc:110977259	G-protein coupled receptor 54-like
+aplc:110981226	G-protein coupled receptor 54-like
+aplc:110981251	G-protein coupled receptor 54-like
+aplc:110981802	G-protein coupled receptor 54-like
+aplc:110982543	G-protein coupled receptor 54-like
+aplc:110982575	G-protein coupled receptor 54-like
+aplc:110982618	G-protein coupled receptor 54-like
+aplc:110987327	kiSS-1 receptor-like
+aplc:110990465	G-protein coupled receptor 54-like
+ajc:117125203	G-protein coupled receptor 54-like
+sko:100371405	G-protein coupled receptor 54-like
+sko:100376554	G-protein coupled receptor 54-like
+sko:100376705	G-protein coupled receptor 54-like
+sko:100366760	G-protein coupled receptor 54-like
+sko:102808979	G-protein coupled receptor 54-like
+sko:100313640	kisspeptin receptor 1
+sko:100313641	kisspeptin receptor 2
+bpyo:122566430	uncharacterized protein LOC122566430 isoform X1
+dmk:116930242	uncharacterized protein LOC116930242 isoform X1
+pja:122252133	G-protein coupled receptor 54-like
+hame:121862421	QRFP-like peptide receptor
+pcla:123753760	QRFP-like peptide receptor
+esn:127007627	QRFP-like peptide receptor isoform X1
+pcan:112565238	G-protein coupled receptor 54-like isoform X1
+bgt:106063585	G-protein coupled receptor 54-like
+bgt:106072355	galanin receptor type 2-like isoform X1
+gae:121373953	gastrin/cholecystokinin type B receptor-like
+gae:121374553	gastrin/cholecystokinin type B receptor-like
+gae:121381780	G-protein coupled receptor 54-like
+hrf:124141028	kiSS-1 receptor-like
+hrf:124144661	allatostatin-A receptor-like
+hrf:124114683	G-protein coupled receptor 54-like
+hrf:124152049	orexin receptor type 2-like
+hrf:124130090	galanin receptor 2a-like
+hrj:124264928	G-protein coupled receptor 54-like
+hrj:124268174	G-protein coupled receptor 54-like
+hrj:124281839	galanin receptor type 1-like
+crg:105320642	G-protein coupled receptor 54 isoform X1
+crg:105327594	uncharacterized protein LOC105327594
+crg:105330885	G-protein coupled receptor 54 isoform X2
+myi:110448500	G-protein coupled receptor 54-like
+myi:110451815	galanin receptor type 2-like
+pmax:117343936	G-protein coupled receptor 54-like
+pmax:117343944	galanin receptor type 2-like
+mmer:123532234	galanin receptor type 1-like
+mmer:123563572	QRFP-like peptide receptor
+dpol:127854662	galanin receptor type 1-like
+aten:116286643	G-protein coupled receptor 54-like
+aten:116289126	QRFP-like peptide receptor
+aten:116291386	C-C chemokine receptor type 1-like
+aten:116292571	QRFP-like peptide receptor
+aten:116295347	prolactin-releasing peptide receptor-like
+aten:116295463	QRFP-like peptide receptor
+aten:116296155	QRFP-like peptide receptor
+aten:116302525	neuromedin-K receptor-like
+aten:116306794	QRFP-like peptide receptor
+dgt:114527827	delta-type opioid receptor-like

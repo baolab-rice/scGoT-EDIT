@@ -1,0 +1,24 @@
+ENTRY       203413            CDS       T01001
+SYMBOL      CT83, CXorf61, KK-LC-1, KKLC1
+NAME        (RefSeq) cancer/testis antigen 83
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    X:complement(116461686..116462976)
+MOTIF       Pfam: KKLCAg1 TMCCDC2 Hemolysin_N TrbL_2
+DBLINKS     NCBI-GeneID: 203413
+            NCBI-ProteinID: NP_001017978
+            OMIM: 300625
+            HGNC: 33494
+            Ensembl: ENSG00000204019
+            Pharos: Q5H943(Tdark)
+            UniProt: Q5H943
+AASEQ       113
+            MNFYLLLASSILCALIVFWKYRRFQRNTGEMSSNSTALALVRPSSSGLINSNTDNNLAVY
+            DLSRDILNNFPHSIARQKRILVNLSMVENKLVELEHTLLSKGFRGASPHRKST
+NTSEQ       342
+            atgaacttctatttactcctagcgagcagcattctgtgtgccttgattgtcttctggaaa
+            tatcgccgctttcagagaaacactggcgaaatgtcatcaaattcaactgctcttgcacta
+            gtgagaccctcttcttctgggttaattaacagcaatacagacaacaatcttgcagtctac
+            gacctctctcgggatattttaaataatttcccacactcaatagccaggcagaagcgaata
+            ttggtaaacctcagtatggtggaaaacaagctggttgaactggaacatactctacttagc
+            aagggtttcagaggtgcatcacctcaccggaaatccacctaa
+///

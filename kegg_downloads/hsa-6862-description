@@ -1,0 +1,60 @@
+ENTRY       6862              CDS       T01001
+SYMBOL      TBXT, SAVA, T, TFT
+NAME        (RefSeq) T-box transcription factor T
+ORTHOLOGY   K10172  brachyury protein
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H02324  Sacral agenesis with vertebral anomalies
+            H02563  Neural tube defects
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                6862 (TBXT)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Other transcription factors
+               T-box
+                6862 (TBXT)
+POSITION    6:complement(166157656..166168655)
+MOTIF       Pfam: T-box
+DBLINKS     NCBI-GeneID: 6862
+            NCBI-ProteinID: NP_003172
+            OMIM: 601397
+            HGNC: 11515
+            Ensembl: ENSG00000164458
+            Pharos: O15178(Tbio)
+            UniProt: O15178
+STRUCTURE   PDB
+AASEQ       435
+            MSSPGTESAGKSLQYRVDHLLSAVENELQAGSEKGDPTERELRVGLEESELWLRFKELTN
+            EMIVTKNGRRMFPVLKVNVSGLDPNAMYSFLLDFVAADNHRWKYVNGEWVPGGKPEPQAP
+            SCVYIHPDSPNFGAHWMKAPVSFSKVKLTNKLNGGGQIMLNSLHKYEPRIHIVRVGGPQR
+            MITSHCFPETQFIAVTAYQNEEITALKIKYNPFAKAFLDAKERSDHKEMMEEPGDSQQPG
+            YSQWGWLLPGTSTLCPPANPHPQFGGALSLPSTHSCDRYPTLRSHRSSPYPSPYAHRNNS
+            PTYSDNSPACLSMLQSHDNWSSLGMPAHPSMLPVSHNASPPTSSSQYPSLWSVSNGAVTP
+            GSQAAAVSNGLGAQFFRGSPAHYTPLTHPVSAPSSSGSPLYEGAAAATDIVDSQYDAAAQ
+            GRLIASWTPVSPPSM
+NTSEQ       1308
+            atgagctcccctggcaccgagagcgcgggaaagagcctgcagtaccgagtggaccacctg
+            ctgagcgccgtggagaatgagctgcaggcgggcagcgagaagggcgaccccacagagcgc
+            gaactgcgcgtgggcctggaggagagcgagctgtggctgcgcttcaaggagctcaccaat
+            gagatgatcgtgaccaagaacggcaggaggatgtttccggtgctgaaggtgaacgtgtct
+            ggcctggaccccaacgccatgtactccttcctgctggacttcgtggcggcggacaaccac
+            cgctggaagtacgtgaacggggaatgggtgccggggggcaagccggagccgcaggcgccc
+            agctgcgtctacatccaccccgactcgcccaacttcggggcccactggatgaaggctccc
+            gtctccttcagcaaagtcaagctcaccaacaagctcaacggagggggccagatcatgctg
+            aactccttgcataagtatgagcctcgaatccacatagtgagagttgggggtccacagcgc
+            atgatcaccagccactgcttccctgagacccagttcatagcggtgactgcttatcagaac
+            gaggagatcacagctcttaaaattaagtacaatccatttgcaaaagctttccttgatgca
+            aaggaaagaagtgatcacaaagagatgatggaggaacccggagacagccagcaacctggg
+            tactcccaatgggggtggcttcttcctggaaccagcaccctgtgtccacctgcaaatcct
+            catcctcagtttggaggtgccctctccctcccctccacgcacagctgtgacaggtaccca
+            accctgaggagccaccggtcctcaccctaccccagcccctatgctcatcggaacaattct
+            ccaacctattctgacaactcacctgcatgtttatccatgctgcaatcccatgacaattgg
+            tccagccttggaatgcctgcccatcccagcatgctccccgtgagccacaatgccagccca
+            cctaccagctccagtcagtaccccagcctgtggtctgtgagcaacggcgccgtcaccccg
+            ggctcccaggcagcagccgtgtccaacgggctgggggcccagttcttccggggctccccc
+            gcgcactacacacccctcacccatccggtctcggcgccctcttcctcgggatccccactg
+            tacgaaggggcggccgcggccacagacatcgtggacagccagtacgacgccgcagcccaa
+            ggccgcctcatagcctcatggacacctgtgtcgccaccttccatgtga
+///

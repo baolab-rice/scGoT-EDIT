@@ -1,0 +1,40 @@
+ENTRY       9412              CDS       T01001
+SYMBOL      MED21, SRB7, SURB7, hSrb7
+NAME        (RefSeq) mediator complex subunit 21
+ORTHOLOGY   K15152  mediator of RNA polymerase II transcription subunit 21
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                9412 (MED21)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Mediator complex
+                Middle
+                 9412 (MED21)
+POSITION    12:27022558..27038951
+MOTIF       Pfam: Med21 TelA F420_ligase
+DBLINKS     NCBI-GeneID: 9412
+            NCBI-ProteinID: NP_004255
+            OMIM: 603800
+            HGNC: 11473
+            Ensembl: ENSG00000152944
+            Pharos: Q13503(Tbio)
+            UniProt: Q13503 A0A024RAW0
+STRUCTURE   PDB
+AASEQ       144
+            MADRLTQLQDAVNSLADQFCNAIGVLQQCGPPASFNNIQTAINKDQPANPTEEYAQLFAA
+            LIARTAKDIDVLIDSLPSEESTAALQAASLYKLEEENHEAATCLEDVVYRGDMLLEKIQS
+            ALADIAQSQLKTRSGTHSQSLPDS
+NTSEQ       435
+            atggcggatcggctcacgcagcttcaggacgctgtgaattcgcttgcagatcagttttgt
+            aatgccattggagtattgcagcaatgtggtcctcctgcctctttcaataatattcagaca
+            gcaattaacaaagaccagccagctaaccctacagaagagtatgcccagctttttgcagca
+            ctgattgcacgaacagcaaaagacattgatgttttgatagattccttacccagtgaagaa
+            tctacagctgctttacaggctgctagcttgtataagctagaagaagaaaaccatgaagct
+            gctacatgtctggaggatgttgtttatcgaggagacatgcttctggagaagatacaaagc
+            gcacttgctgatattgcacagtcacagctgaagacaagaagtggtacccatagccagtct
+            cttccagactcatag
+///

@@ -1,0 +1,64 @@
+ENTRY       7342              CDS       T01001
+SYMBOL      UBP1, LBP-1B, LBP-1a, LBP1A, LBP1B
+NAME        (RefSeq) upstream binding protein 1
+ORTHOLOGY   K09275  transcription factor CP2 and related proteins
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                7342 (UBP1)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              beta-Scaffold factors with minor groove contacts
+               Grainyhead
+                7342 (UBP1)
+POSITION    3:complement(33388336..33441399)
+MOTIF       Pfam: CP2 SAM_3 SAM_1 SAM_PNT SAM_2
+DBLINKS     NCBI-GeneID: 7342
+            NCBI-ProteinID: NP_001121633
+            OMIM: 609784
+            HGNC: 12507
+            Ensembl: ENSG00000153560
+            Pharos: Q9NZI7(Tbio)
+            UniProt: Q9NZI7 A8KAN5
+AASEQ       540
+            MAWVLKMDEVIESGLVHDFDASLSGIGQELGAGAYSMSDVLALPIFKQEDSSLPLDGETE
+            HPPFQYVMCAATSPAVKLHDETLTYLNQGQSYEIRMLDNRKMGDMPEINGKLVKSIIRVV
+            FHDRRLQYTEHQQLEGWKWNRPGDRLLDLDIPMSVGIIDTRTNPSQLNAVEFLWDPAKRT
+            SAFIQVHCISTEFTPRKHGGEKGVPFRIQVDTFKQNENGEYTDHLHSASCQIKVFKPKGA
+            DRKQKTDREKMEKRTAHEKEKYQPSYDTTILTEMRLEPIIEDAVEHEQKKSSKRTLPADY
+            GDSLAKRGSCSPWPDAPTAYVNNSPSPAPTFTSPQQSTCSVPDSNSSSPNHQGDGASQTS
+            GEQIQPSATIQETQQWLLKNRFSSYTRLFSNFSGADLLKLTKEDLVQICGAADGIRLYNS
+            LKSRSVRPRLTIYVCREQPSSTVLQGQQQAASSASENGSGAPYVYHAIYLEEMIASEVAR
+            KLALVFNIPLHQINQVYRQGPTGIHILVSDQMVQNFQDESCFLFSTVKAESSDGIHIILK
+NTSEQ       1623
+            atggcctgggtgctcaagatggacgaggtgatcgagtccgggctggtgcacgacttcgac
+            gccagcctctcgggcatcgggcaggaactgggcgccggcgcttacagcatgagtgatgtc
+            ttggcattgcccattttcaagcaggaagattccagccttccattggatggtgaaacagag
+            cacccaccctttcagtatgtgatgtgtgctgcaacgtcaccagcagtaaaactgcatgat
+            gaaacgcttacttatttgaaccaaggtcagtcatatgaaattcggatgctggataatcgg
+            aaaatgggtgatatgcctgagatcaatggaaaattagtaaagagcatcataagggttgta
+            ttccatgacagacggctacaatacacagagcatcagcaacttgaaggatggaagtggaat
+            cgcccaggagacagacttcttgatttagatattccaatgtctgtgggaataattgacaca
+            aggacgaatccaagccagttaaatgcggttgaatttctgtgggacccagcaaaacgcacc
+            tctgctttcattcaggtacactgcatcagcacagaatttactccacggaagcacggaggt
+            gaaaagggagtgccctttaggatccaggttgacacctttaagcagaatgaaaatggagaa
+            tacacagatcatctacactcagctagctgccaaatcaaagtttttaagcctaaaggtgca
+            gacaggaaacaaaaaactgaccgagagaagatggagaagagaacagctcatgaaaaagaa
+            aagtatcagccgtcctatgataccacaatcctcacagagatgaggcttgagcctataatt
+            gaagatgcagttgaacatgagcagaaaaagtccagcaagcggactttgccagcagactac
+            ggtgattctctggcaaagcgaggcagttgttctccgtggcccgatgcccccacagcctat
+            gtgaataacagcccttccccagcgcccactttcacctccccacagcagagcacttgcagt
+            gtcccagacagcaattcttcttccccaaatcatcagggagatggagcttcacagacctct
+            ggtgaacaaattcagccttcagctacgatccaggaaacacagcaatggctgctcaaaaac
+            agattctcttcctacacaagactgttctctaatttttcaggtgccgacttattaaaactg
+            acaaaggaggatttagttcaaatttgtggtgcagccgatggaattcggctctataattca
+            ctgaagtcaaggtcggttagaccccgtttaaccatctatgtctgccgggagcagccaagc
+            agcacagtgctgcaagggcagcagcaagctgcaagcagtgcaagcgagaatggcagtggg
+            gcaccctatgtttatcatgcaatctacttggaagaaatgattgcctcagaagttgctcga
+            aaacttgcgctggtgtttaatatccctctccaccaaattaatcaggtttacagacagggt
+            cccaccggtattcacattcttgttagtgatcagatggttcagaattttcaagatgagagt
+            tgttttttattctccacagtaaaagctgaaagtagtgatggcatccacataattttgaag
+            tga
+///

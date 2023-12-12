@@ -1,0 +1,68 @@
+ENTRY       253152            CDS       T01001
+SYMBOL      EPHX4, ABHD7, EH4, EPHXRP
+NAME        (RefSeq) epoxide hydrolase 4
+ORTHOLOGY   K22369  epoxide hydrolase 4 [EC:3.3.-.-]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa05207  Chemical carcinogenesis - receptor activation
+            hsa05208  Chemical carcinogenesis - reactive oxygen species
+NETWORK     nt06251  CYP-mediated ROS formation
+  ELEMENT   N01401  Benzo[a]pyrenre to CYP-mediated metabolism
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09161 Cancer: overview
+               05207 Chemical carcinogenesis - receptor activation
+                253152 (EPHX4)
+               05208 Chemical carcinogenesis - reactive oxygen species
+                253152 (EPHX4)
+             09180 Brite Hierarchies
+              09181 Protein families: metabolism
+               01002 Peptidases and inhibitors [BR:hsa01002]
+                253152 (EPHX4)
+            Enzymes [BR:hsa01000]
+             3. Hydrolases
+              3.3  Acting on ether bonds
+               3.3.-
+                3.3.-.-
+                 253152 (EPHX4)
+            Peptidases and inhibitors [BR:hsa01002]
+             Serine peptidases
+              Family S33
+               253152 (EPHX4)
+POSITION    1:92029985..92063538
+MOTIF       Pfam: Abhydrolase_1 Abhydrolase_6 Hydrolase_4 Ndr PGAP1
+DBLINKS     NCBI-GeneID: 253152
+            NCBI-ProteinID: NP_775838
+            OMIM: 617401
+            HGNC: 23758
+            Ensembl: ENSG00000172031
+            Pharos: Q8IUS5(Tdark)
+            UniProt: Q8IUS5
+AASEQ       362
+            MARLRDCLPRLMLTLRSLLFWSLVYCYCGLCASIHLLKLLWSLGKGPAQTFRRPAREHPP
+            ACLSDPSLGTHCYVRIKDSGLRFHYVAAGERGKPLMLLLHGFPEFWYSWRYQLREFKSEY
+            RVVALDLRGYGETDAPIHRQNYKLDCLITDIKDILDSLGYSKCVLIGHDWGGMIAWLIAI
+            CYPEMVMKLIVINFPHPNVFTEYILRHPAQLLKSSYYYFFQIPWFPEFMFSINDFKVLKH
+            LFTSHSTGIGRKGCQLTTEDLEAYIYVFSQPGALSGPINHYRNIFSCLPLKHHMVTTPTL
+            LLWGENDAFMEVEMAEVTKIYVKNYFRLTILSEASHWLQQDQPDIVNKLIWTFLKEETRK
+            KD
+NTSEQ       1089
+            atggcgaggctgcgggattgcctgccccgcctgatgctcacgctccggtccctgctcttc
+            tggtccctggtctactgctactgcgggctctgcgcctccatccacctgctcaaacttttg
+            tggagcctcggcaaggggccggcgcagaccttccggcggcccgcccgggagcaccctccc
+            gcgtgcctgagcgacccctccttgggcacccactgctacgtgcggatcaaggattcaggg
+            ttaagatttcactatgttgctgctggagaaagaggcaaaccacttatgctgctgcttcat
+            ggatttccagaattctggtattcttggcgttaccaactgagagaatttaaaagtgaatat
+            cgagttgtagcactggatttgagaggttatggagaaacagatgctcccattcatcgacag
+            aattataaattggattgtctaattacagatataaaggatattttagattctttagggtat
+            agcaaatgtgttcttattggccatgactgggggggcatgattgcttggctaattgccatc
+            tgttatcctgaaatggtgatgaagcttattgttattaacttccctcatccaaatgtattt
+            acagaatatattttacgacaccctgctcagctgttgaaatccagttattattacttcttc
+            caaataccatggttcccagaatttatgttctcaataaatgatttcaaggttttgaaacat
+            ctgtttaccagtcacagcactggcattggaagaaaaggatgccaattaacaacagaggat
+            cttgaagcttatatttatgtcttttctcagcctggagcattaagtggcccaattaaccat
+            taccgaaatatcttcagctgcctgcctctcaaacatcacatggtgaccactccaacacta
+            ctactgtggggagagaatgacgcattcatggaggttgagatggctgaagtcacaaagatt
+            tatgttaaaaactatttcaggctaactattttgtcagaagccagtcattggcttcagcaa
+            gaccaacctgacatagtgaacaaattgatatggacatttctaaaagaagaaacaagaaaa
+            aaagattga
+///

@@ -1,0 +1,47 @@
+ENTRY       219541            CDS       T01001
+SYMBOL      MED19, DT2P1G7, LCMR1, MED19AS
+NAME        (RefSeq) mediator complex subunit 19
+ORTHOLOGY   K15137  mediator of RNA polymerase II transcription subunit 19
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                219541 (MED19)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Mediator complex
+                Head
+                 219541 (MED19)
+POSITION    11:complement(57703709..57712215)
+MOTIF       Pfam: Med19 RNA_polI_A34 Connexin
+DBLINKS     NCBI-GeneID: 219541
+            NCBI-ProteinID: NP_001304007
+            OMIM: 612385
+            HGNC: 29600
+            Ensembl: ENSG00000156603
+            Pharos: A0JLT2(Tbio)
+            UniProt: A0JLT2
+STRUCTURE   PDB
+AASEQ       244
+            MENFTALFGAQADPPPPPTALGFGPGKPPPPPPPPAGGGPGTAPPPTAATAPPGADKSGA
+            GCGPFYLMRELPGSTELTGSTNLITHYNLEQAYNKFCGKKVKEKLSNFLPDLPGMIDLPG
+            SHDNSSLRSLIEKPPILSSSFNPITGTMLAGFRLHTGPLPEQCRLMHIQPPKKKNKHKHK
+            QSRTQDPVPPETPSDSDHKKKKKKKEEDPERKRKKKEKKKKKNRHSPDHPGMGSSQASSS
+            SSLR
+NTSEQ       735
+            atggagaatttcacggcactgtttggggctcaggctgacccaccaccgcccccaaccgca
+            ctcggcttcggaccaggaaagcctccacccccgccaccgcctcctgcgggcgggggaccc
+            ggcacggccccgcctcccaccgcggccacggctcctcctggcgcggacaagtcaggagct
+            ggctgtggccctttttacctcatgagggaactgccaggtagcacagagctgacaggcagc
+            acgaatctgatcacacactacaacttggaacaagcctataataaattctgtgggaagaag
+            gtgaaggagaagctaagtaacttcctgcctgacctgccagggatgattgatctgcctggt
+            tcccatgataacagcagcctccgctctctcattgagaagccccctattctcagtagctct
+            ttcaatcctatcacagggaccatgctggccggcttccgcctccacactggcccgttgccg
+            gagcagtgtcgtctgatgcatattcagcctcccaagaagaagaataagcacaagcacaaa
+            cagagccgtacccaggatcctgtccccccagaaacaccatctgattcagatcacaagaag
+            aagaaaaagaaaaaagaagaggatcctgaacggaaaaggaagaagaaagagaagaagaaa
+            aagaagaatcgacatagtccagaccacccaggtatgggcagctcccaggccagcagcagc
+            agcagcctacgctaa
+///

@@ -1,0 +1,98 @@
+ENTRY       2059              CDS       T01001
+SYMBOL      EPS8, DFNB102
+NAME        (RefSeq) epidermal growth factor receptor pathway substrate 8
+ORTHOLOGY   K17277  epidermal growth factor receptor kinase substrate 8
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00605  Deafness, autosomal recessive
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                2059 (EPS8)
+              09183 Protein families: signaling and cellular processes
+               03037 Cilium and associated proteins [BR:hsa03037]
+                2059 (EPS8)
+               04147 Exosome [BR:hsa04147]
+                2059 (EPS8)
+            Membrane trafficking [BR:hsa04131]
+             Autophagy
+              Chaperone mediated autophagy (CMA)
+               Selective cargos
+                2059 (EPS8)
+            Cilium and associated proteins [BR:hsa03037]
+             Other cilia and associated proteins
+              Stereociliary proteins
+               2059 (EPS8)
+            Exosome [BR:hsa04147]
+             Exosomal proteins
+              Exosomal proteins of epithelial cells
+               2059 (EPS8)
+POSITION    12:complement(15620134..15789388)
+MOTIF       Pfam: PTB SAM_3 SH3_1 SH3_9 PID SH3_2 SH3_3 SAM_PNT
+DBLINKS     NCBI-GeneID: 2059
+            NCBI-ProteinID: NP_004438
+            OMIM: 600206
+            HGNC: 3420
+            Ensembl: ENSG00000151491
+            Pharos: Q12929(Tbio)
+            UniProt: Q12929 B4E3T6
+STRUCTURE   PDB
+AASEQ       822
+            MNGHISNHPSSFGMYPSQMNGYGSSPTFSQTDREHGSKTSAKALYEQRKNYARDSVSSVS
+            DISQYRVEHLTTFVLDRKDAMITVDDGIRKLKLLDAKGKVWTQDMILQVDDRAVSLIDLE
+            SKNELENFPLNTIQHCQAVMHSCSYDSVLALVCKEPTQNKPDLHLFQCDEVKANLISEDI
+            ESAISDSKGGKQKRRPDALRMISNADPSIPPPPRAPAPAPPGTVTQVDVRSRVAAWSAWA
+            ADQGDFEKPRQYHEQEETPEMMAARIDRDVQILNHILDDIEFFITKLQKAAEAFSELSKR
+            KKNKKGKRKGPGEGVLTLRAKPPPPDEFLDCFQKFKHGFNLLAKLKSHIQNPSAADLVHF
+            LFTPLNMVVQATGGPELASSVLSPLLNKDTIDFLNYTVNGDERQLWMSLGGTWMKARAEW
+            PKEQFIPPYVPRFRNGWEPPMLNFMGATMEQDLYQLAESVANVAEHQRKQEIKRLSTEHS
+            SVSEYHPADGYAFSSNIYTRGSHLDQGEAAVAFKPTSNRHIDRNYEPLKTQPKKYAKSKY
+            DFVARNNSELSVLKDDILEILDDRKQWWKVRNASGDSGFVPNNILDIVRPPESGLGRADP
+            PYTHTIQKQRMEYGPRPADTPPAPSPPPTPAPVPVPLPPSTPAPVPVSKVPANITRQNSS
+            SSDSGGSIVRDSQRHKQLPVDRRKSQMEEVQDELIHRLTIGRSAAQKKFHVPRQNVPVIN
+            ITYDSTPEDVKTWLQSKGFNPVTVNSLGVLNGAQLFSLNKDELRTVCPEGARVYSQITVQ
+            KAALEDSSGSSELQEIMRRRQEKISAAASDSGVESFDEGSSH
+NTSEQ       2469
+            atgaatggtcatatttctaatcatcccagtagttttggaatgtacccatctcagatgaat
+            ggctacggatcatcacctaccttttcccagacggacagagaacatggttcaaaaacaagt
+            gcaaaggccctttatgaacaaaggaagaattatgcacgggacagtgtcagcagtgtgtca
+            gatatatctcaataccgtgttgaacacttgactacctttgtcctggatcggaaagatgct
+            atgatcactgttgatgatggaataaggaaattgaaattgcttgatgccaagggcaaagtg
+            tggactcaagatatgattcttcaagtggatgacagagctgtgagcctgattgatttagaa
+            tcaaagaatgaactggagaattttcctttaaacacaatccagcactgccaagctgtgatg
+            cattcatgcagctatgattcagttcttgcactggtgtgcaaagagccaacccagaacaag
+            ccagatcttcatctcttccagtgtgatgaggttaaggcaaacctaattagtgaagatatt
+            gaaagtgcaatcagtgacagtaaaggagggaaacagaagaggcggcccgacgccctgagg
+            atgatttccaatgcagaccctagtataccgcctccacccagagctcctgcccctgcgccc
+            cctgggaccgtcacccaggtggatgttagaagtcgagtggcagcctggtctgcatgggca
+            gccgaccaaggggactttgagaaaccaaggcagtatcatgagcaggaagaaacacctgag
+            atgatggcagcccgcattgacagagatgtgcaaatcttaaaccacattttggatgacatt
+            gaattttttatcacaaaactccaaaaagcagcagaagcattttctgagctttctaaaagg
+            aagaaaaacaagaaaggtaaaaggaaaggaccaggagagggtgttttaacgctgcgggca
+            aaacctccacctcctgatgaatttcttgactgtttccaaaagtttaaacacggatttaac
+            cttctggccaaactgaagtctcatattcagaatcctagtgctgcagatttggttcacttt
+            ttgtttactccattaaatatggtggtgcaggcaacaggaggtcctgaactagccagttca
+            gtacttagtcccctattgaataaggacacaattgatttcttaaattatactgtcaatggt
+            gatgaacggcagctgtggatgtcattgggaggaacttggatgaaagccagagcagagtgg
+            ccaaaagaacagtttattccaccatatgttccacgattccgcaatggctgggagccccca
+            atgctgaactttatgggagccacaatggaacaagatctttatcaactggcagaatctgtg
+            gcaaatgtagcagaacatcagcgcaaacaggaaataaaaagattatccacagagcattcc
+            agtgtatcagagtatcatccagccgatggctatgcgttcagtagcaacatttacacaaga
+            ggatcccacctggaccaaggggaagctgctgttgcttttaagccaacttctaatcgccat
+            atagatagaaattatgaaccactcaaaacacaacccaagaaatatgccaaatccaagtat
+            gactttgtagcaaggaacaacagtgagctctcggttctaaaggatgatattttagagata
+            cttgatgatcggaagcaatggtggaaagttcgaaatgcaagtggagactctggatttgtg
+            ccaaataacattttggatattgtgagacctccagaatctggattggggcgtgctgatcca
+            ccttatactcatactatacagaaacaaaggatggagtatggcccaagaccagctgatact
+            ccccctgctccatcacctcctccaacaccagctcctgttcctgttccccttcccccttcc
+            actccagcacctgttcctgtgtcaaaggtcccagcaaatataacacgtcaaaacagcagc
+            tccagtgacagtggtggcagtatcgtgcgagacagccagagacacaaacaacttccggtg
+            gaccgaaggaaatctcagatggaggaagtgcaagatgaactcatccacagactgaccatt
+            ggtcggagtgccgctcagaagaaattccatgtgccacggcagaacgtgccagttatcaat
+            atcacttacgactccacaccagaggatgtgaagacgtggttacagtcaaagggattcaac
+            cctgtgactgtcaatagtcttggagtattaaatggtgcacaacttttctctctcaataag
+            gatgaactgaggacagtctgccctgaaggggcgagagtctatagccaaatcactgtacaa
+            aaagctgcattggaggatagcagtggcagctccgagttacaagaaattatgagaagacga
+            caggaaaaaatcagtgctgccgctagtgattcaggagtggaatcttttgatgaaggaagc
+            agtcactaa
+///

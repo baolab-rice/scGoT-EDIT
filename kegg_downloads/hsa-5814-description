@@ -1,0 +1,57 @@
+ENTRY       5814              CDS       T01001
+SYMBOL      PURB, PURBETA
+NAME        (RefSeq) purine rich element binding protein B
+ORTHOLOGY   K21799  transcriptional activator protein Pur-beta
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                5814 (PURB)
+               03019 Messenger RNA biogenesis [BR:hsa03019]
+                5814 (PURB)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Other transcription factors
+               Others
+                5814 (PURB)
+            Messenger RNA biogenesis [BR:hsa03019]
+             Eukaryotic type
+              mRNA surveillance and transport factors
+               Transport factors
+                Other transport factors
+                 5814 (PURB)
+POSITION    7:complement(44876299..44885530)
+MOTIF       Pfam: PurA
+DBLINKS     NCBI-GeneID: 5814
+            NCBI-ProteinID: NP_150093
+            OMIM: 608887
+            HGNC: 9702
+            Ensembl: ENSG00000146676
+            Pharos: Q96QR8(Tbio)
+            UniProt: Q96QR8
+AASEQ       312
+            MADGDSGSERGGGGGPCGFQPASRGGGEQETQELASKRLDIQNKRFYLDVKQNAKGRFLK
+            IAEVGAGGSKSRLTLSMAVAAEFRDSLGDFIEHYAQLGPSSPEQLAAGAEEGGGPRRALK
+            SEFLVRENRKYYLDLKENQRGRFLRIRQTVNRGGGGFGAGPGPGGLQSGQTIALPAQGLI
+            EFRDALAKLIDDYGGEDDELAGGPGGGAGGPGGGLYGELPEGTSITVDSKRFFFDVGCNK
+            YGVFLRVSEVKPSYRNAITVPFKAWGKFGGAFCRYADEMKEIQERQRDKLYERRGGGSGG
+            GEESEGEEVDED
+NTSEQ       939
+            atggcggacggcgacagcggcagcgagcgcggcggcggcggtgggccgtgcgggttccag
+            cccgcgtcccgcggcggcggcgagcaagagacgcaggagctggcctcgaagcggctggac
+            atccagaacaagcgcttctacttagatgtgaagcagaacgccaagggccgcttcctcaag
+            atcgccgaggtgggcgcgggcggttccaagagccgcctcacgctgtccatggcggtggcc
+            gccgagttccgcgactcgctgggcgacttcatagaacactacgcgcagctgggccctagc
+            agccccgagcagctggcggctggcgccgaggagggcggcgggccgcggcgcgcgctcaag
+            agcgaattcttggtgcgtgagaaccgcaagtactacctggacctcaaggagaaccagcgc
+            ggccgcttcctgcgcatccgccaaacggtcaaccgcggcggtggcggcttcggcgcgggc
+            cccgggccgggcggcttgcagagcggccagaccatcgcgctgcctgcgcagggcctcatc
+            gagttccgcgacgcgctggcgaagctcatagacgactacggaggcgaggacgacgagctg
+            gcaggcggcccgggaggcggcgccgggggcccagggggcggcctgtatggagagctcccg
+            gagggcacctccatcaccgtggactccaagcgcttcttcttcgatgtgggctgcaacaaa
+            tacggggtgtttctgcgagtgagcgaggtgaagccgtcctaccgcaatgccatcaccgta
+            cccttcaaagcctggggcaagttcggaggcgccttttgccggtatgcggatgagatgaaa
+            gaaatccaggaacgacagagggataagctttatgagcgacgtggtgggggcagcggcggc
+            ggcgaagagtcagagggtgaggaggtggatgaggattga
+///

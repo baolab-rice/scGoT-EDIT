@@ -1,0 +1,42 @@
+ENTRY       285381            CDS       T01001
+SYMBOL      DPH3, DELGIP, DELGIP1, DESR1, DPH3A, KTI11, ZCSL2
+NAME        (RefSeq) diphthamide biosynthesis 3
+ORTHOLOGY   K15455  diphthamide biosynthesis protein 3
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03016 Transfer RNA biogenesis [BR:hsa03016]
+                285381 (DPH3)
+               03012 Translation factors [BR:hsa03012]
+                285381 (DPH3)
+            Transfer RNA biogenesis [BR:hsa03016]
+             Eukaryotic type
+              tRNA modification factors
+               Elongator related proteins
+                285381 (DPH3)
+            Translation factors [BR:hsa03012]
+             Eukaryotic type
+              Elongation factors
+               Elongation associated factors
+                285381 (DPH3)
+POSITION    3:complement(16257061..16264943)
+MOTIF       Pfam: zf-CSL zf-RING_7
+DBLINKS     NCBI-GeneID: 285381
+            NCBI-ProteinID: NP_996662
+            OMIM: 608959
+            HGNC: 27717
+            Ensembl: ENSG00000154813
+            Pharos: Q96FX2(Tdark)
+            UniProt: Q96FX2
+STRUCTURE   PDB
+AASEQ       82
+            MAVFHDEVEIEDFQYDEDSETYFYPCPCGDNFSITKEDLENGEDVATCPSCSLIIKVIYD
+            KDQFVCGETVPAPSANKELVKC
+NTSEQ       249
+            atggcagtgtttcatgacgaggtggaaatcgaggacttccaatatgacgaggactcggag
+            acgtatttctatccctgcccatgtggagataacttctccatcaccaaggaagatttggag
+            aatggggaagacgtggcaacgtgtcctagctgctctctcattataaaagtgatttatgac
+            aaagatcagtttgtgtgtggagaaacagtcccagccccttcagccaacaaagaattagtt
+            aaatgctga
+///

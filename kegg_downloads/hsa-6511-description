@@ -1,0 +1,82 @@
+ENTRY       6511              CDS       T01001
+SYMBOL      SLC1A6, EAAT4
+NAME        (RefSeq) solute carrier family 1 member 6
+ORTHOLOGY   K05617  solute carrier family 1 (high affinity glutamate/aspartate transporter), member 6
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04721  Synaptic vesicle cycle
+            hsa04724  Glutamatergic synapse
+            hsa05017  Spinocerebellar ataxia
+NETWORK     nt06440  Transcription
+            nt06462  Spinocerebellar ataxia
+  ELEMENT   N00965  RORA-mediated transcription
+            N00966  Mutation-caused aberrant ATXN1 to RORA-mediated transcription
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09150 Organismal Systems
+              09156 Nervous system
+               04724 Glutamatergic synapse
+                6511 (SLC1A6)
+               04721 Synaptic vesicle cycle
+                6511 (SLC1A6)
+             09160 Human Diseases
+              09164 Neurodegenerative disease
+               05017 Spinocerebellar ataxia
+                6511 (SLC1A6)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               02000 Transporters [BR:hsa02000]
+                6511 (SLC1A6)
+            Transporters [BR:hsa02000]
+             Solute carrier family (SLC)
+              SLC1: High-affinity glutamate and neutral amino acid transporter
+               6511 (SLC1A6)
+POSITION    19:complement(14950033..15010643)
+MOTIF       Pfam: SDF
+DBLINKS     NCBI-GeneID: 6511
+            NCBI-ProteinID: NP_005062
+            OMIM: 600637
+            HGNC: 10944
+            Ensembl: ENSG00000105143
+            Pharos: P48664(Tchem)
+            UniProt: P48664 B7Z7Q5
+AASEQ       564
+            MSSHGNSLFLRESGQRLGRVGWLQRLQESLQQRALRTRLRLQTMTLEHVLRFLRRNAFIL
+            LTVSAVVIGVSLAFALRPYQLTYRQIKYFSFPGELLMRMLQMLVLPLIVSSLVTGMASLD
+            NKATGRMGMRAAVYYMVTTIIAVFIGILMVTIIHPGKGSKEGLHREGRIETIPTADAFMD
+            LIRNMFPPNLVEACFKQFKTQYSTRVVTRTMVRTENGSEPGASMPPPFSVENGTSFLENV
+            TRALGTLQEMLSFEETVPVPGSANGINALGLVVFSVAFGLVIGGMKHKGRVLRDFFDSLN
+            EAIMRLVGIIIWYAPVGILFLIAGKILEMEDMAVLGGQLGMYTLTVIVGLFLHAGIVLPL
+            IYFLVTHRNPFPFIGGMLQALITAMGTSSSSATLPITFRCLEEGLGVDRRITRFVLPVGA
+            TVNMDGTALYEALAAIFIAQVNNYELNLGQITTISITATAASVGAAGIPQAGLVTMVIVL
+            TSVGLPTEDITLIIAVDWFLDRLRTMTNVLGDSIGAAVIEHLSQRELELQEAELTLPSLG
+            KPYKSLMAQEKGASRGRGGNESAM
+NTSEQ       1695
+            atgagcagccatggcaacagcctgttcctgcgggagagcggccagcggctgggccgggtg
+            ggctggctgcagcggctgcaggaaagcctgcagcagagagcactgcgcacgcgcctgcgc
+            ctgcagaccatgaccctcgagcacgtgctgcgcttcctgcgccgaaacgccttcattctg
+            ctgacggtcagcgccgtggtcattggggtcagcctggcctttgccctgcgcccatatcag
+            ctcacctaccgccagatcaagtacttctcttttcctggagagcttctgatgaggatgctg
+            cagatgctggtgttacctctcattgtctccagcctggtcacaggtatggcatccctggac
+            aacaaggccacggggcggatggggatgcgggcagctgtgtactacatggtgaccaccatc
+            atcgcggtcttcatcggcatcctcatggtcaccatcatccatcccgggaagggctccaag
+            gaggggctgcaccgggagggccggatcgagaccatccccacagctgatgccttcatggac
+            ctgatcagaaatatgtttccaccaaaccttgtggaggcctgcttcaaacagttcaagacg
+            cagtacagcacgagggtggtaaccaggaccatggtgaggacagagaacgggtctgagccg
+            ggtgcctccatgcctcctccattctcagtggagaacggaaccagcttcctggaaaatgtc
+            actcgggccttgggtaccctgcaggagatgctgagctttgaggagactgtacccgtgcct
+            ggctccgccaatggcatcaacgccctgggcctcgtggtcttctctgtggcctttgggctg
+            gtcattggtggcatgaaacacaagggcagagtcctcagggacttcttcgacagcctcaat
+            gaggctattatgaggctggtgggcatcattatctggtatgcacctgtgggcatcctgttc
+            ctgattgctgggaagattctggagatggaagacatggccgtcctggggggtcagctgggc
+            atgtacaccctgaccgtcatcgtgggcctgttcctccatgccggcattgtccttcccctc
+            atctacttcctcgtcactcaccggaaccccttccccttcattgggggcatgctacaagcc
+            ctcatcaccgctatgggcacgtcttccagctcggcaacgctgcccatcaccttccgctgc
+            ctggaggagggcctgggtgtggaccgccgcatcaccaggttcgtcctgcccgtgggcgcc
+            acggtcaacatggatggcactgccctctacgaggccctggctgccatcttcattgctcaa
+            gttaacaactacgagctcaacctgggtcagatcacaaccatcagcatcacggccacagca
+            gccagtgttggggctgctggcatcccccaggcgggtctggtcaccatggtcattgtgctt
+            acgtcggtcggcttgcccacggaagacatcacgctcatcattgccgtggactggttcctt
+            gaccggcttcgcacaatgaccaacgtactgggggactcaattggagcggccgtcatcgag
+            cacttgtctcagcgggagctggagcttcaggaagctgagcttaccctccccagcctgggg
+            aaaccctacaagtccctcatggcacaggagaagggggcatcccggggacggggaggcaac
+            gagagtgctatgtga
+///

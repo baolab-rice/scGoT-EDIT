@@ -1,0 +1,57 @@
+ENTRY       94081             CDS       T01001
+SYMBOL      SFXN1, SLC56A1, TCC
+NAME        (RefSeq) sideroflexin 1
+ORTHOLOGY   K23500  sideroflexin-1/3
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03029 Mitochondrial biogenesis [BR:hsa03029]
+                94081 (SFXN1)
+              09183 Protein families: signaling and cellular processes
+               02000 Transporters [BR:hsa02000]
+                94081 (SFXN1)
+            Mitochondrial biogenesis [BR:hsa03029]
+             Mitochondrial quality control factors
+              Regulator of mitochondrial biogenesis
+               Proteins involved in Fe-S cluster biogenesis
+                94081 (SFXN1)
+            Transporters [BR:hsa02000]
+             Solute carrier family (SLC)
+              SLC56: Sideroflexin
+               94081 (SFXN1)
+POSITION    5:175478560..175529742
+MOTIF       Pfam: SFXNs
+DBLINKS     NCBI-GeneID: 94081
+            NCBI-ProteinID: NP_001309906
+            OMIM: 615569
+            HGNC: 16085
+            Ensembl: ENSG00000164466
+            Pharos: Q9H9B4(Tdark)
+            UniProt: Q9H9B4
+AASEQ       322
+            MSGELPPNINIKEPRWDQSTFIGRANHFFTVTDPRNILLTNEQLESARKIVHDYRQGIVP
+            PGLTENELWRAKYIYDSAFHPDTGEKMILIGRMSAQVPMNMTITGCMMTFYRTTPAVLFW
+            QWINQSFNAVVNYTNRSGDAPLTVNELGTAYVSATTGAVATALGLNALTKHVSPLIGRFV
+            PFAAVAAANCINIPLMRQRELKVGIPVTDENGNRLGESANAAKQAITQVVVSRILMAAPG
+            MAIPPFIMNTLEKKAFLKRFPWMSAPIQVGLVGFCLVFATPLCCALFPQKSSMSVTSLEA
+            ELQAKIQESHPELRRVYFNKGL
+NTSEQ       969
+            atgtctggagaactaccaccaaacattaacatcaaggaacctcgatgggatcaaagcact
+            ttcattggacgagccaatcatttcttcactgtaactgaccccaggaacattctgttaacc
+            aacgaacaactcgagagtgcgagaaaaatagtacatgattacaggcaaggaattgttcct
+            cctggtcttacagaaaatgaattgtggagagcaaagtacatctatgattcagcttttcat
+            cctgacactggtgagaagatgattttgataggaagaatgtcagcccaggttcccatgaac
+            atgaccatcacaggttgtatgatgacgttttacaggactacgccggctgtgctgttctgg
+            cagtggattaaccagtccttcaatgccgtcgtcaattacaccaacagaagtggagacgca
+            cccctcactgtcaatgagttgggaacagcttacgtttctgcaacaactggtgccgtagca
+            acagctctaggactcaatgcattgaccaagcatgtctcaccactgataggacgttttgtt
+            ccctttgctgccgtagctgctgctaattgcattaatattccattaatgaggcaaagggaa
+            ctcaaagttggcattcccgtcacggatgagaatgggaaccgcttgggggagtcggcgaac
+            gctgcgaaacaagccatcacgcaagttgtcgtgtccaggattctcatggcagcccctggc
+            atggccatccctccattcattatgaacactttggaaaagaaagcctttttgaagaggttc
+            ccatggatgagtgcacccattcaagttgggttagttggcttctgtttggtgtttgctaca
+            cccctgtgttgtgccctgtttcctcagaaaagttccatgtctgtgacaagcttggaggcc
+            gagttgcaagctaagatccaagagagccatcctgaattgcgacgcgtgtacttcaataag
+            ggattgtaa
+///

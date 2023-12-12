@@ -1,0 +1,53 @@
+ENTRY       3820              CDS       T01001
+SYMBOL      KLRB1, CD161, CLEC5B, NKR, NKR-P1, NKR-P1A, NKRP1A, hNKR-P1A
+NAME        (RefSeq) killer cell lectin like receptor B1
+ORTHOLOGY   K06543  killer cell lectin-like receptor subfamily B
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa05144  Malaria
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09174 Infectious disease: parasitic
+               05144 Malaria
+                3820 (KLRB1)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04090 CD molecules [BR:hsa04090]
+                3820 (KLRB1)
+               04091 Lectins [BR:hsa04091]
+                3820 (KLRB1)
+            CD molecules [BR:hsa04090]
+             Proteins
+              3820 (KLRB1)
+            Lectins [BR:hsa04091]
+             C-Type lectins
+              Gropu 5: NK-cell receptors
+               3820 (KLRB1)
+POSITION    12:complement(9594551..9607916)
+MOTIF       Pfam: Lectin_C
+DBLINKS     NCBI-GeneID: 3820
+            NCBI-ProteinID: NP_002249
+            OMIM: 602890
+            HGNC: 6373
+            Ensembl: ENSG00000111796
+            Pharos: Q12918(Tbio)
+            UniProt: Q12918
+STRUCTURE   PDB
+AASEQ       225
+            MDQQAIYAELNLPTDSGPESSSPSSLPRDVCQGSPWHQFALKLSCAGIILLVLVVTGLSV
+            SVTSLIQKSSIEKCSVDIQQSRNKTTERPGLLNCPIYWQQLREKCLLFSHTVNPWNNSLA
+            DCSTKESSLLLIRDKDELIHTQNLIRDKAILFWIGLNFSLSEKNWKWINGSFLNSNDLEI
+            RGDAKENSCISISQTSVYSEYCSTEIRWICQKELTPVRNKVYPDS
+NTSEQ       678
+            atggaccaacaagcaatatatgctgagttaaacttacccacagactcaggcccagaaagt
+            tcttcaccttcatctcttcctcgggatgtctgtcagggttcaccttggcatcaatttgcc
+            ctgaaacttagctgtgctgggattattctccttgtcttggttgttactgggttgagtgtt
+            tcagtgacatccttaatacagaaatcatcaatagaaaaatgcagtgtggacattcaacag
+            agcaggaataaaacaacagagagaccgggtctcttaaactgcccaatatattggcagcaa
+            ctccgagagaaatgcttgttattttctcacactgtcaacccttggaataacagtctagct
+            gattgttccaccaaagaatccagcctgctgcttattcgagataaggatgaattgatacac
+            acacagaacctgatacgtgacaaagcaattctgttttggattggattaaatttttcatta
+            tcagaaaagaactggaagtggataaacggctcttttttaaattctaatgacttagaaatt
+            agaggtgatgctaaagaaaacagctgtatttccatctcacagacatctgtgtattctgag
+            tactgtagtacagaaatcagatggatctgccaaaaagaactaacacctgtgagaaataaa
+            gtgtatcctgactcttga
+///

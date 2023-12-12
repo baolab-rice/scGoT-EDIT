@@ -1,0 +1,17 @@
+CIITA	hsa05145	Toxoplasmosis
+DAB2	hsa04144	Endocytosis
+DDIT3	hsa05417	Lipid and atherosclerosis
+IFNA8	hsa05160	Hepatitis C
+IFNA8	hsa05417	Lipid and atherosclerosis
+LDLR	hsa04144	Endocytosis
+LDLR	hsa04913	Ovarian steroidogenesis
+LDLR	hsa04925	Aldosterone synthesis and secretion
+LDLR	hsa04927	Cortisol synthesis and secretion
+LDLR	hsa04934	Cushing syndrome
+LDLR	hsa04976	Bile secretion
+LDLR	hsa04979	Cholesterol metabolism
+LDLR	hsa05145	Toxoplasmosis
+LDLR	hsa05160	Hepatitis C
+LDLR	hsa05417	Lipid and atherosclerosis
+MAP3K7	hsa05145	Toxoplasmosis
+MAP3K7	hsa05417	Lipid and atherosclerosis

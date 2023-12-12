@@ -1,0 +1,129 @@
+ENTRY       6778              CDS       T01001
+SYMBOL      STAT6, D12S1644, IL-4-STAT, STAT6B, STAT6C
+NAME        (RefSeq) signal transducer and activator of transcription 6
+ORTHOLOGY   K11225  signal transducer and activator of transcription 6
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04217  Necroptosis
+            hsa04630  JAK-STAT signaling pathway
+            hsa04658  Th1 and Th2 cell differentiation
+            hsa04659  Th17 cell differentiation
+            hsa05161  Hepatitis B
+            hsa05200  Pathways in cancer
+            hsa05321  Inflammatory bowel disease
+NETWORK     nt06160  Human T-cell leukemia virus 1 (HTLV-1)
+            nt06162  Hepatitis B virus (HBV)
+            nt06164  Kaposi sarcoma-associated herpesvirus (KSHV)
+            nt06165  Epstein-Barr virus (EBV)
+            nt06219  JAK-STAT signaling
+            nt06263  Hepatocellular carcinoma
+            nt06266  Non-small cell lung cancer
+            nt06276  Chronic myeloid leukemia
+            nt06518  JAK-STAT signaling
+  ELEMENT   N00053  Cytokine-Jak-STAT signaling pathway
+            N01554  IL2 family to Jak-STAT signaling pathway
+            N01556  IL6 family to Jak-STAT signaling pathway
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04630 JAK-STAT signaling pathway
+                6778 (STAT6)
+             09140 Cellular Processes
+              09143 Cell growth and death
+               04217 Necroptosis
+                6778 (STAT6)
+             09150 Organismal Systems
+              09151 Immune system
+               04658 Th1 and Th2 cell differentiation
+                6778 (STAT6)
+               04659 Th17 cell differentiation
+                6778 (STAT6)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05200 Pathways in cancer
+                6778 (STAT6)
+              09172 Infectious disease: viral
+               05161 Hepatitis B
+                6778 (STAT6)
+              09163 Immune disease
+               05321 Inflammatory bowel disease
+                6778 (STAT6)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                6778 (STAT6)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              beta-Scaffold factors with minor groove contacts
+               STAT
+                6778 (STAT6)
+POSITION    12:complement(57095408..57111362)
+MOTIF       Pfam: STAT6_C STAT_bind STAT_int STAT_alpha SH2
+DBLINKS     NCBI-GeneID: 6778
+            NCBI-ProteinID: NP_001171549
+            OMIM: 601512
+            HGNC: 11368
+            Ensembl: ENSG00000166888
+            Pharos: P42226(Tchem)
+            UniProt: P42226
+STRUCTURE   PDB
+AASEQ       847
+            MSLWGLVSKMPPEKVQRLYVDFPQHLRHLLGDWLESQPWEFLVGSDAFCCNLASALLSDT
+            VQHLQASVGEQGEGSTILQHISTLESIYQRDPLKLVATFRQILQGEKKAVMEQFRHLPMP
+            FHWKQEELKFKTGLRRLQHRVGEIHLLREALQKGAEAGQVSLHSLIETPANGTGPSEALA
+            MLLQETTGELEAAKALVLKRIQIWKRQQQLAGNGAPFEESLAPLQERCESLVDIYSQLQQ
+            EVGAAGGELEPKTRASLTGRLDEVLRTLVTSCFLVEKQPPQVLKTQTKFQAGVRFLLGLR
+            FLGAPAKPPLVRADMVTEKQARELSVPQGPGAGAESTGEIINNTVPLENSIPGNCCSALF
+            KNLLLKKIKRCERKGTESVTEEKCAVLFSASFTLGPGKLPIQLQALSLPLVVIVHGNQDN
+            NAKATILWDNAFSEMDRVPFVVAERVPWEKMCETLNLKFMAEVGTNRGLLPEHFLFLAQK
+            IFNDNSLSMEAFQHRSVSWSQFNKEILLGRGFTFWQWFDGVLDLTKRCLRSYWSDRLIIG
+            FISKQYVTSLLLNEPDGTFLLRFSDSEIGGITIAHVIRGQDGSPQIENIQPFSAKDLSIR
+            SLGDRIRDLAQLKNLYPKKPKDEAFRSHYKPEQMGKDGRGYVPATIKMTVERDQPLPTPE
+            LQMPTMVPSYDLGMAPDSSMSMQLGPDMVPQVYPPHSHSIPPYQGLSPEESVNVLSAFQE
+            PHLQMPPSLGQMSLPFDQPHPQGLLPCQPQEHAVSSPDPLLCSDVTMVEDSCLSQPVTAF
+            PQGTWIGEDIFPPLLPPTEQDLTKLLLEGQGESGGGSLGAQPLLQPSHYGQSGISMSHMD
+            LRANPSW
+NTSEQ       2544
+            atgtctctgtggggtctggtctccaagatgcccccagaaaaagtgcagcggctctatgtc
+            gactttccccaacacctgcggcatcttctgggtgactggctggagagccagccctgggag
+            ttcctggtcggctccgacgccttctgctgcaacttggctagtgccctactttcagacact
+            gtccagcaccttcaggcctcggtgggagagcagggggaggggagcaccatcttgcaacac
+            atcagcacccttgagagcatatatcagagggaccccctgaagctggtggccactttcaga
+            caaatacttcaaggagagaaaaaagctgttatggaacagttccgccacttgccaatgcct
+            ttccactggaagcaggaagaactcaagtttaagacaggcttgcggaggctgcagcaccga
+            gtaggggagatccaccttctccgagaagccctgcagaagggggctgaggctggccaagtg
+            tctctgcacagcttgatagaaactcctgctaatgggactgggccaagtgaggccctggcc
+            atgctactgcaggagaccactggagagctagaggcagccaaagccctagtgctgaagagg
+            atccagatttggaaacggcagcagcagctggcagggaatggcgcaccgtttgaggagagc
+            ctggccccactccaggagaggtgtgaaagcctggtggacatttattcccagctacagcag
+            gaggtaggggcggctggtggggagcttgagcccaagacccgggcatcgctgactggccgg
+            ctggatgaagtcctgagaaccctcgtcaccagttgcttcctggtggagaagcagcccccc
+            caggtactgaagactcagaccaagttccaggctggagttcgattcctgttgggcttgagg
+            ttcctgggggccccagccaagcctccgctggtcagggccgacatggtgacagagaagcag
+            gcgcgggagctgagtgtgcctcagggtcctggggctggagcagaaagcactggagaaatc
+            atcaacaacactgtgcccttggagaacagcattcctgggaactgctgctctgccctgttc
+            aagaacctgcttctcaagaagatcaagcggtgtgagcggaagggcactgagtctgtcaca
+            gaggagaagtgcgctgtgctcttctctgccagcttcacacttggccccggcaaactcccc
+            atccagctccaggccctgtctctgcccctggtggtcatcgtccatggcaaccaagacaac
+            aatgccaaagccactatcctgtgggacaatgccttctctgagatggaccgcgtgcccttt
+            gtggtggctgagcgggtgccctgggagaagatgtgtgaaactctgaacctgaagttcatg
+            gctgaggtggggaccaaccgggggctgctcccagagcacttcctcttcctggcccagaag
+            atcttcaatgacaacagcctcagtatggaggccttccagcaccgttctgtgtcctggtcg
+            cagttcaacaaggagatcctgctgggccgtggcttcaccttttggcagtggtttgatggt
+            gtcctggacctcaccaaacgctgtctccggagctactggtctgaccggctgatcattggc
+            ttcatcagcaaacagtacgttactagccttcttctcaatgagcccgacggaacctttctc
+            ctccgcttcagcgactcagagattgggggcatcaccattgcccatgtcatccggggccag
+            gatggctctccacagatagagaacatccagccattctctgccaaagacctgtccattcgc
+            tcactgggggaccgaatccgggatcttgctcagctcaaaaatctctatcccaagaagccc
+            aaggatgaggctttccggagccactacaagcctgaacagatgggtaaggatggcaggggt
+            tatgtcccagctaccatcaagatgaccgtggaaagggaccaaccacttcctaccccagag
+            ctccagatgcctaccatggtgccttcttatgaccttggaatggcccctgattcctccatg
+            agcatgcagcttggcccagatatggtgccccaggtgtacccaccacactctcactccatc
+            cccccgtatcaaggcctctccccagaagaatcagtcaacgtgttgtcagccttccaggag
+            cctcacctgcagatgccccccagcctgggccagatgagcctgccctttgaccagcctcac
+            ccccagggcctgctgccgtgccagcctcaggagcatgctgtgtccagccctgaccccctg
+            ctctgctcagatgtgaccatggtggaagacagctgcctgagccagccagtgacagcgttt
+            cctcagggcacttggattggtgaagacatattccctcctctgctgcctcccactgaacag
+            gacctcactaagcttctcctggaggggcaaggggagtcggggggagggtccttgggggca
+            cagcccctcctgcagccctcccactatgggcaatctgggatctcaatgtcccacatggac
+            ctaagggccaaccccagttggtga
+///

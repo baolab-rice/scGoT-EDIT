@@ -1,0 +1,52 @@
+ENTRY       256297            CDS       T01001
+SYMBOL      PTF1A, PACA, PAGEN2, PTF1-p48, bHLHa29, p48
+NAME        (RefSeq) pancreas associated transcription factor 1a
+ORTHOLOGY   K09073  pancreas-specific transcription factor 1a
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00512  Permanent neonatal diabetes mellitus
+            H00861  Pancreatic agenesis
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                256297 (PTF1A)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Basic helix-loop-helix (bHLH)
+               Tal/Twist/Atonal/Hen, Mesodermal Twist-like factors
+                256297 (PTF1A)
+POSITION    10:23192312..23194245
+MOTIF       Pfam: HLH
+DBLINKS     NCBI-GeneID: 256297
+            NCBI-ProteinID: NP_835455
+            OMIM: 607194
+            HGNC: 23734
+            Ensembl: ENSG00000168267
+            Pharos: Q7RTS3(Tbio)
+            UniProt: Q7RTS3
+AASEQ       328
+            MDAVLLEHFPGGLDAFPSSYFDEDDFFTDQSSRDPLEDGDELLADEQAEVEFLSHQLHEY
+            CYRDGACLLLQPAPPAAPLALAPPSSGGLGEPDDGGGGGYCCETGAPPGGFPYSPGSPPS
+            CLAYPCAGAAVLSPGARLRGLSGAAAAAARRRRRVRSEAELQQLRQAANVRERRRMQSIN
+            DAFEGLRSHIPTLPYEKRLSKVDTLRLAIGYINFLSELVQADLPLRGGGAGGCGGPGGGG
+            RLGGDSPGSQAQKVIICHRGTRSPSPSDPDYGLPPLAGHSLSWTDEKQLKEQNIIRTAKV
+            WTPEDPRKLNSKSSFNNIENEPPFEFVS
+NTSEQ       987
+            atggacgcggtgttgctggagcacttccccgggggcctagacgcctttccttcttcgtac
+            ttcgacgaggacgacttcttcaccgaccagtcttcacgggaccccctggaggacggcgat
+            gagctgctggcggacgagcaggccgaggtggagttccttagccaccagctccacgagtac
+            tgctaccgcgacggggcgtgcctgctgctgcagcccgcgcccccggccgccccgctagcg
+            ctcgccccgccgtcctcggggggcctcggtgagccagacgacggcggcggcggcggctac
+            tgctgcgagacgggggcgcccccaggcggcttcccctactcgcccggctcgccgccctcg
+            tgcctggcctacccgtgcgccggggcggcagtactgtctcccggggcgcggctgcgcggc
+            ctgagcggagcggcggctgcggcggcgcggcgccggcggcgggtgcgctccgaggcggag
+            ctgcagcagctgcggcaggcggccaacgtgcgcgagcggcggcgcatgcagtccatcaac
+            gacgccttcgaggggctgcgctcgcacatccccacgctgccctacgagaagcgcctctcc
+            aaggtggacacgctgcgcctggccatcggctacatcaacttcctcagcgagctcgtgcag
+            gccgacctgcccttgcgcggcggtggcgcgggcggctgcggggggccgggcggcggcggg
+            cgcctgggcggggacagcccgggcagccaggcccagaaggtcatcatctgccatcggggc
+            acccggtccccctcccccagcgaccctgattatggcctccctcccctagcaggacactct
+            ctctcatggactgatgaaaaacaactcaaggaacaaaatattatccgaacagccaaagtc
+            tggaccccagaggaccccagaaaactcaacagcaaatcttccttcaacaacatagaaaac
+            gaaccaccatttgagtttgtgtcctga
+///

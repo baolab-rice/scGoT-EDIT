@@ -1,0 +1,68 @@
+ENTRY       2077              CDS       T01001
+SYMBOL      ERF, CHYTS, CRS4, PE-2, PE2
+NAME        (RefSeq) ETS2 repressor factor
+ORTHOLOGY   K09434  ETS domain-containing transcription factor ERF
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H02160  Craniosynostoses
+            H02630  Chitayat syndrome
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                2077 (ERF)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Helix-turn-helix
+               Tryptophan clusters Ets-type
+                2077 (ERF)
+POSITION    19:complement(42247569..42255128)
+MOTIF       Pfam: Ets HSF_DNA-bind
+DBLINKS     NCBI-GeneID: 2077
+            NCBI-ProteinID: NP_006485
+            OMIM: 611888
+            HGNC: 3444
+            Ensembl: ENSG00000105722
+            Pharos: P50548(Tbio)
+            UniProt: P50548 A0A024R0L4
+STRUCTURE   PDB
+AASEQ       548
+            MKTPADTGFAFPDWAYKPESSPGSRQIQLWHFILELLRKEEYQGVIAWQGDYGEFVIKDP
+            DEVARLWGVRKCKPQMNYDKLSRALRYYYNKRILHKTKGKRFTYKFNFNKLVLVNYPFID
+            VGLAGGAVPQSAPPVPSGGSHFRFPPSTPSEVLSPTEDPRSPPACSSSSSSLFSAVVARR
+            LGRGSVSDCSDGTSELEEPLGEDPRARPPGPPDLGAFRGPPLARLPHDPGVFRVYPRPRG
+            GPEPLSPFPVSPLAGPGSLLPPQLSPALPMTPTHLAYTPSPTLSPMYPSGGGGPSGSGGG
+            SHFSFSPEDMKRYLQAHTQSVYNYHLSPRAFLHYPGLVVPQPQRPDKCPLPPMAPETPPV
+            PSSASSSSSSSSSPFKFKLQPPPLGRRQRAAGEKAVAGADKSGGSAGGLAEGAGALAPPP
+            PPPQIKVEPISEGESEEVEVTDISDEDEEDGEVFKTPRAPPAPPKPEPGEAPGASQCMPL
+            KLRFKRRWSEDCRLEGGGGPAGGFEDEGEDKKVRGEGPGEAGGPLTPRRVSSDLQHATAQ
+            LSLEHRDS
+NTSEQ       1647
+            atgaagaccccggcggacacagggtttgccttcccggattgggcctacaagccagagtcg
+            tcccctggctcaaggcagatccagctgtggcactttatcctggagctgctgcggaaggag
+            gagtaccagggcgtcattgcctggcagggggactacggggaattcgtcatcaaagaccct
+            gatgaggtggcccggctgtggggcgttcgcaagtgcaagccccagatgaattacgacaag
+            ctgagccgggccctgcgctattactataacaagcgcattctgcacaagaccaaggggaaa
+            cggttcacctacaagttcaatttcaacaaactggtgctggtcaattacccattcattgat
+            gtggggttggctgggggtgcagtgccccagagtgccccgccagtgccgtcgggtggtagc
+            cacttccgcttccctccctcaacgccctccgaggtgctgtcccccaccgaggacccccgc
+            tcaccaccagcctgctcttcatcttcatcttccctcttctcggctgtggtggcccgccgc
+            ctgggccgaggctcagtcagtgactgtagtgatggcacgtcagagctggaggaaccgctg
+            ggagaggatccccgcgcccgaccacccggccctccggatctgggtgccttccgagggccc
+            ccgctggcccgcctgccccatgaccctggtgtcttccgagtctatccccggcctcggggt
+            ggccctgaacccctcagccccttccctgtgtcgcctctggccggtcctggatccctgctg
+            ccccctcagctctccccggctctgcccatgacgcccacccacctggcctacactccctcg
+            cccacgctgagcccgatgtaccccagtggtggcggggggcccagcggctcagggggaggc
+            tcccacttctccttcagccctgaggacatgaaacggtacctgcaggcccacacccaaagc
+            gtctacaactaccacctcagcccccgcgccttcctgcactaccctgggctggtggtgccc
+            cagccccagcgccctgacaagtgcccgctgccgcccatggcacccgagaccccaccggtc
+            ccctcctcggcctcgtcatcctcttcttcttcttcctccccattcaagtttaagctccag
+            ccgcccccactcggacgccggcagcgggcagctggggagaaggccgtagccggtgctgac
+            aagagcggtggcagtgcaggcgggctggctgagggggcaggggcgctagccccaccgccc
+            ccgccaccacagatcaaggtggagcccatctcggaaggcgagtcggaggaggtagaggtg
+            actgacatcagtgatgaggatgaggaagacggggaggtgttcaagacgccccgtgcccca
+            cctgcaccccctaagcctgagcccggcgaggcacccggggcatcccagtgcatgcccctc
+            aagctacgctttaagcggcgctggagtgaagactgtcgcctcgaagggggtgggggcccc
+            gctgggggctttgaggatgagggtgaggacaagaaggtgcgtggggaggggcctggggag
+            gctggggggcccctcaccccaaggcgggtgagctctgacctccagcatgccacggcccag
+            ctctccctggagcaccgagactcctga
+///

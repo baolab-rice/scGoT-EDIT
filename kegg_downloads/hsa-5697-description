@@ -1,0 +1,32 @@
+ENTRY       5697              CDS       T01001
+SYMBOL      PYY, PYY-I, PYY1
+NAME        (RefSeq) peptide YY
+ORTHOLOGY   K05233  peptide YY
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04080  Neuroactive ligand-receptor interaction
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09133 Signaling molecules and interaction
+               04080 Neuroactive ligand-receptor interaction
+                5697 (PYY)
+POSITION    17:complement(43952733..44004445)
+MOTIF       Pfam: Hormone_3 DUF4733
+DBLINKS     NCBI-GeneID: 5697
+            NCBI-ProteinID: NP_004151
+            OMIM: 600781
+            HGNC: 9748
+            Ensembl: ENSG00000131096
+            Pharos: P10082(Tbio)
+            CPD: C16118
+            UniProt: P10082
+STRUCTURE   PDB
+AASEQ       97
+            MVFVRRPWPALTTVLLALLVCLGALVDAYPIKPEAPREDASPEELNRYYASLRHYLNLVT
+            RQRYGKRDGPDTLLSKTFFPDGEDRPVRSRSEGPDLW
+NTSEQ       294
+            atggtgttcgtgcgcaggccgtggcccgccttgaccacagtgcttctggccctgctcgtc
+            tgcctaggggcgctggtcgacgcctaccccatcaaacccgaggctccccgcgaagacgcc
+            tcgccggaggagctgaaccgctactacgcctccctgcgccactacctcaacctggtcacc
+            cggcagcggtatgggaaaagagacggcccggacacgcttctttccaaaacgttcttcccc
+            gacggcgaggaccgccccgtcaggtcgcggtcggagggcccagacctgtggtga
+///

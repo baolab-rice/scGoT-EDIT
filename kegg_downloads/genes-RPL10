@@ -1,0 +1,1096 @@
+hsa:4736	RPL10A, CSA19, Csa-19, L10A, NEDD6, uL1; ribosomal protein L10a
+hsa:140801	RPL10L, RPL10_5_1358, SPGF63; ribosomal protein L10 like
+hsa:6138	RPL15, DBA12, EC45, L15, RPL10, RPLY10, RPYL10, eL15; ribosomal protein L15
+hsa:124995	MRPL10, L10MT, MRP-L10, MRP-L8, MRPL8, RPML8; mitochondrial ribosomal protein L10
+hsa:6134	RPL10, AUTSX5, DXS648, DXS648E, L10, MRXS35, NOV, QM, uL16; ribosomal protein L10
+ptr:465944	RPL10; 60S ribosomal protein L10
+ptr:749267	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X2
+ptr:462637	RPL10A; 60S ribosomal protein L10a
+ptr:467447	RPL10L; 60S ribosomal protein L10-like
+pps:100982236	RPL10; 60S ribosomal protein L10 isoform X2
+pps:100995453	RPL10A; 60S ribosomal protein L10a
+pps:100984860	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X2
+pps:100987659	RPL10L; 60S ribosomal protein L10-like
+ggo:101152977	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X2
+ggo:101125892	RPL10L; 60S ribosomal protein L10-like
+ggo:101136536	RPL10; 60S ribosomal protein L10 isoform X1
+ggo:101143365	RPL10A; 60S ribosomal protein L10a
+pon:100172946	RPL10; 60S ribosomal protein L10
+pon:100454738	RPL10L; 60S ribosomal protein L10-like isoform X1
+pon:100441338	MRPL10; 39S ribosomal protein L10, mitochondrial
+pon:100456000	RPL10A; 60S ribosomal protein L10a isoform X1
+nle:100585361	RPL10L; 60S ribosomal protein L10-like isoform X1
+nle:100600785	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+nle:100586122	RPL10A; 60S ribosomal protein L10a
+nle:100598425	RPL10; 60S ribosomal protein L10
+hmh:116460387	RPL10A; 60S ribosomal protein L10a
+hmh:116474710	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+hmh:116484891	RPL10L; 60S ribosomal protein L10-like isoform X1
+hmh:116812164	RPL10; 60S ribosomal protein L10
+mcc:700795	RPL10; 60S ribosomal protein L10
+mcc:702986	RPL10L; 60S ribosomal protein L10-like
+mcc:695136	MRPL10; 39S ribosomal protein L10, mitochondrial
+mcc:718783	RPL10A; 60S ribosomal protein L10a
+mcf:102142919	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+mcf:101867181	RPL10; 60S ribosomal protein L10 isoform X1
+mcf:102123136	RPL10A; 60S ribosomal protein L10a
+mcf:101925609	RPL10L; 60S ribosomal protein L10-like
+mni:105467951	RPL10; 60S ribosomal protein L10
+mni:105472293	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+mni:105474502	RPL10A; 60S ribosomal protein L10a
+mni:105481881	RPL10L; 60S ribosomal protein L10-like
+csab:103243584	MRPL10; mitochondrial ribosomal protein L10
+csab:103221612	RPL10A; ribosomal protein L10a
+csab:103228917	RPL10L; ribosomal protein L10 like
+csab:103247433	RPL10; ribosomal protein L10
+caty:105579506	MRPL10; 39S ribosomal protein L10, mitochondrial
+caty:105579731	RPL10; 60S ribosomal protein L10 isoform X1
+caty:105592869	RPL10A; 60S ribosomal protein L10a
+caty:105599030	RPL10L; 60S ribosomal protein L10-like isoform X1
+panu:100137264	RPL10; 60S ribosomal protein L10
+panu:101016900	RPL10A; 60S ribosomal protein L10a
+panu:101022111	RPL10L; 60S ribosomal protein L10-like
+panu:101000587	MRPL10; 39S ribosomal protein L10, mitochondrial
+tge:112609457	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+tge:112615103	RPL10; 60S ribosomal protein L10 isoform X1
+tge:112622287	RPL10A; 60S ribosomal protein L10a isoform X1
+tge:112629006	RPL10L; 60S ribosomal protein L10-like isoform X1
+mleu:105534269	RPL10; LOW QUALITY PROTEIN: 60S ribosomal protein L10
+mleu:105544209	RPL10A; 60S ribosomal protein L10a isoform X1
+mleu:105546542	RPL10L; 60S ribosomal protein L10-like isoform X1
+mleu:105553326	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+rro:104657431	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+rro:104667036	RPL10; 60S ribosomal protein L10 isoform X1
+rro:104672121	RPL10L; 60S ribosomal protein L10-like isoform X1
+rro:104682857	RPL10A; 60S ribosomal protein L10a
+rbb:108518769	RPL10; 60S ribosomal protein L10 isoform X1
+rbb:108528315	RPL10A; LOW QUALITY PROTEIN: 60S ribosomal protein L10a
+rbb:108533938	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+rbb:108540502	RPL10L; 60S ribosomal protein L10-like
+tfn:117067141	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+tfn:117071188	RPL10L; 60S ribosomal protein L10-like
+tfn:117087103	RPL10A; 60S ribosomal protein L10a
+tfn:117089204	RPL10; 60S ribosomal protein L10
+pteh:111537509	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+pteh:111542960	RPL10A; 60S ribosomal protein L10a
+pteh:111549507	RPL10L; 60S ribosomal protein L10-like isoform X1
+cang:105514263	RPL10A; 60S ribosomal protein L10a
+cang:105515282	RPL10L; 60S ribosomal protein L10-like isoform X1
+cang:105521640	RPL10; 60S ribosomal protein L10 isoform X1
+cang:105524654	MRPL10; 39S ribosomal protein L10, mitochondrial
+cjc:100398751	RPL10L; ribosomal protein L10 like
+cjc:100400624	RPL10A; ribosomal protein L10a
+cjc:100398944	MRPL10; mitochondrial ribosomal protein L10
+cjc:100415355	RPL10; ribosomal protein L10
+sbq:101034178	RPL10A; 60S ribosomal protein L10a
+sbq:101027564	RPL10L; 60S ribosomal protein L10-like isoform X1
+sbq:101031999	MRPL10; 39S ribosomal protein L10, mitochondrial
+sbq:101040117	RPL10; LOW QUALITY PROTEIN: 60S ribosomal protein L10
+cimi:108281490	MRPL10; 39S ribosomal protein L10, mitochondrial
+cimi:108299763	RPL10A; 60S ribosomal protein L10a isoform X1
+cimi:108298087	RPL10; 60S ribosomal protein L10 isoform X1
+csyr:103250904	RPL10; 60S ribosomal protein L10 isoform X1
+csyr:103276483	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X3
+csyr:103261449	RPL10A; 60S ribosomal protein L10a
+mmur:105861195	RPL10L; 60S ribosomal protein L10-like
+mmur:105861385	RPL10A; 60S ribosomal protein L10a isoform X1
+mmur:105867804	RPL10; 60S ribosomal protein L10 isoform X1
+mmur:105872156	MRPL10; 39S ribosomal protein L10, mitochondrial
+lcat:123620791	MRPL10; 39S ribosomal protein L10, mitochondrial
+lcat:123628487	RPL10; 60S ribosomal protein L10 isoform X1
+lcat:123632853	RPL10A; 60S ribosomal protein L10a
+lcat:123649680	RPL10L; 60S ribosomal protein L10-like
+pcoq:105812218	RPL10A; 60S ribosomal protein L10a
+pcoq:105824536	RPL10; 60S ribosomal protein L10 isoform X1
+pcoq:105824992	MRPL10; 39S ribosomal protein L10, mitochondrial
+oga:100947886	RPL10L; 60S ribosomal protein L10-like isoform X1
+oga:100954483	RPL10; 60S ribosomal protein L10
+oga:100964855	MRPL10; 39S ribosomal protein L10, mitochondrial
+oga:100943866	RPL10A; 60S ribosomal protein L10a
+mmu:110954	Rpl10, D0HXS648, DXHXS648, DXHXS648E, QM, QM16; ribosomal protein L10
+mmu:238217	Rpl10l, EG238217; ribosomal protein L10-like
+mmu:107732	Mrpl10, 0610040E02Rik, L10mt, MRP-L8, Rpml8; mitochondrial ribosomal protein L10
+mmu:19896	Rpl10a, CsA-19, Nedd6; ribosomal protein L10A
+mcal:110286529	Rpl10; 60S ribosomal protein L10
+mcal:110304412	Mrpl10; 39S ribosomal protein L10, mitochondrial
+mcal:110307092	Rpl10l; 60S ribosomal protein L10-like
+mcal:110312691	Rpl10a; 60S ribosomal protein L10a
+mpah:110313376	Rpl10; 60S ribosomal protein L10 isoform X1
+mpah:110324819	Rpl10l; 60S ribosomal protein L10-like isoform X1
+mpah:110331944	Mrpl10; 39S ribosomal protein L10, mitochondrial
+mpah:110338075	Rpl10a; 60S ribosomal protein L10a
+rno:691075	Mrpl10; 39S ribosomal protein L10, mitochondrial
+rno:81729	Rpl10a; 60S ribosomal protein L10a
+rno:81764	Rpl10; 60S ribosomal protein L10
+rno:299106	Rpl10l; 60S ribosomal protein L10-like
+mcoc:116074712	Rpl10a; 60S ribosomal protein L10a isoform X1
+mcoc:116078730	Mrpl10; 39S ribosomal protein L10, mitochondrial
+mcoc:116079787	Rpl10l; 60S ribosomal protein L10-like
+mcoc:116086209	Rpl10; LOW QUALITY PROTEIN: 60S ribosomal protein L10
+anu:117694126	Rpl10; 60S ribosomal protein L10
+anu:117711383	Mrpl10; 39S ribosomal protein L10, mitochondrial isoform X1
+anu:117717193	Rpl10l; 60S ribosomal protein L10-like isoform X1
+anu:117724327	Rpl10a; 60S ribosomal protein L10a isoform X1
+mun:110542984	Rpl10a; 60S ribosomal protein L10a
+mun:110551416	Mrpl10; 39S ribosomal protein L10, mitochondrial
+mun:110562540	Rpl10; 60S ribosomal protein L10
+cge:100765562	Rpl10a; 60S ribosomal protein L10a isoform X2
+cge:100754497	Mrpl10; 39S ribosomal protein L10, mitochondrial isoform X1
+cge:100758401	Rpl10; 60S ribosomal protein L10
+maua:101834642	Mrpl10; 39S ribosomal protein L10, mitochondrial isoform X1
+maua:101844600	Rpl10a; 60S ribosomal protein L10a isoform X1
+maua:101842773	Rpl10l; 60S ribosomal protein L10-like
+maua:101828611	Rpl10; 60S ribosomal protein L10
+prob:127214952	Mrpl10; 39S ribosomal protein L10, mitochondrial
+prob:127217370	Rpl10; 60S ribosomal protein L10
+prob:127224221	Rpl10a; 60S ribosomal protein L10a
+prob:127230791	Rpl10l; 60S ribosomal protein L10-like
+pleu:114684735	Rpl10l; 60S ribosomal protein L10-like
+pleu:114692947	Mrpl10; LOW QUALITY PROTEIN: 39S ribosomal protein L10, mitochondrial
+pleu:114706132	Rpl10a; 60S ribosomal protein L10a isoform X1
+pleu:114706191	Rpl10; 60S ribosomal protein L10
+morg:121435456	Rpl10a; 60S ribosomal protein L10a isoform X1
+morg:121452544	Rpl10l; 60S ribosomal protein L10-like isoform X1
+morg:121456041	Mrpl10; 39S ribosomal protein L10, mitochondrial
+aamp:119805024	Rpl10; 60S ribosomal protein L10
+aamp:119811961	Mrpl10; 39S ribosomal protein L10, mitochondrial
+aamp:119822281	Rpl10a; 60S ribosomal protein L10a
+ngi:103739669	Rpl10a; ribosomal protein L10a
+ngi:103731218	Rpl10; ribosomal protein L10
+hgl:101720279	Rpl10a; ribosomal protein L10a
+hgl:101699051	Mrpl10; mitochondrial ribosomal protein L10
+hgl:101702793	Rpl10; ribosomal protein L10
+cpoc:100717843	Rpl10l; 60S ribosomal protein L10-like isoform X1
+cpoc:100724866	Rpl10a; 60S ribosomal protein L10a isoform X1
+cpoc:100724614	Rpl10; 60S ribosomal protein L10 isoform X1
+cpoc:106027069	Mrpl10; 39S ribosomal protein L10, mitochondrial isoform X1
+ccan:109689869	Rpl10a; 60S ribosomal protein L10a
+dord:105982631	Rpl10l; 60S ribosomal protein L10-like isoform X1
+dord:105995789	Rpl10a; 60S ribosomal protein L10a
+dord:106000161	Rpl10; 60S ribosomal protein L10 isoform X1
+dord:106002160	Mrpl10; 39S ribosomal protein L10, mitochondrial
+dsp:122097013	Rpl10; 60S ribosomal protein L10 isoform X1
+dsp:122103241	Mrpl10; 39S ribosomal protein L10, mitochondrial
+dsp:122106535	Rpl10l; 60S ribosomal protein L10-like isoform X1
+dsp:122111409	Rpl10a; 60S ribosomal protein L10a
+plop:125343822	Rpl10; 60S ribosomal protein L10 isoform X1
+plop:125352662	Rpl10a; 60S ribosomal protein L10a
+plop:125363348	Rpl10l; 60S ribosomal protein L10-like isoform X1
+plop:125365575	Mrpl10; 39S ribosomal protein L10, mitochondrial
+ocu:100328757	RPL10; 60S ribosomal protein L10
+opi:101523357	RPL10L; 60S ribosomal protein L10-like isoform X2
+opi:101523057	RPL10A; 60S ribosomal protein L10a
+opi:101520358	MRPL10; 39S ribosomal protein L10, mitochondrial
+opi:101525563	RPL10; 60S ribosomal protein L10
+tup:102497757	RPL10A; ribosomal protein L10a
+tup:102467752	MRPL10; mitochondrial ribosomal protein L10
+tup:102492001	RPL10; ribosomal protein L10
+gvr:103582894	RPL10; 60S ribosomal protein L10
+gvr:103589097	MRPL10; 39S ribosomal protein L10, mitochondrial
+gvr:103601297	RPL10A; 60S ribosomal protein L10a
+cfa:474884	RPL10A; 60S ribosomal protein L10a
+cfa:608696	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X2
+cfa:490672	RPL10L; 60S ribosomal protein L10-like
+clud:112641466	RPL10A; 60S ribosomal protein L10a isoform X1
+clud:112654993	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+clud:112657642	RPL10L; 60S ribosomal protein L10-like
+clud:112668364	RPL10; 60S ribosomal protein L10 isoform X1
+vvp:112911462	RPL10; 60S ribosomal protein L10 isoform X1
+vvp:112914139	RPL10A; 60S ribosomal protein L10a
+vvp:112917816	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+vvp:112921340	RPL10L; 60S ribosomal protein L10-like isoform X1
+vlg:121473403	MRPL10; 39S ribosomal protein L10, mitochondrial
+vlg:121483134	RPL10; 60S ribosomal protein L10 isoform X1
+vlg:121493272	RPL10L; 60S ribosomal protein L10-like isoform X1
+vlg:121497388	RPL10A; 60S ribosomal protein L10a
+aml:100466465	RPL10A; 60S ribosomal protein L10a
+aml:100468790	RPL10; 60S ribosomal protein L10
+aml:100472247	MRPL10; 39S ribosomal protein L10, mitochondrial
+aml:100481204	RPL10L; 60S ribosomal protein L10-like
+umr:103660791	MRPL10; mitochondrial ribosomal protein L10
+umr:103665627	RPL10L; ribosomal protein L10 like
+umr:103665544	RPL10A; ribosomal protein L10a
+umr:103679662	RPL10; ribosomal protein L10
+uah:113243844	RPL10A; 60S ribosomal protein L10a
+uah:113247845	RPL10; 60S ribosomal protein L10 isoform X1
+uah:113265560	MRPL10; 39S ribosomal protein L10, mitochondrial
+uah:113266046	RPL10L; 60S ribosomal protein L10-like
+uar:123776203	RPL10A; 60S ribosomal protein L10a
+uar:123787811	RPL10; 60S ribosomal protein L10 isoform X1
+uar:123793463	RPL10L; 60S ribosomal protein L10-like
+uar:123802876	MRPL10; 39S ribosomal protein L10, mitochondrial
+mpuf:101693135	RPL10L; 60S ribosomal protein L10-like
+mpuf:101685929	MRPL10; 39S ribosomal protein L10, mitochondrial
+mpuf:101690567	RPL10; 60S ribosomal protein L10 isoform X1
+mpuf:101671092	RPL10A; 60S ribosomal protein L10a
+nvs:122893192	RPL10L; 60S ribosomal protein L10-like
+nvs:122897676	RPL10; 60S ribosomal protein L10 isoform X1
+nvs:122906637	MRPL10; 39S ribosomal protein L10, mitochondrial
+nvs:122910155	RPL10A; 60S ribosomal protein L10a isoform X1
+oro:101376775	MRPL10; 39S ribosomal protein L10, mitochondrial
+oro:101365419	RPL10L; 60S ribosomal protein L10-like isoform X1
+oro:101363929	RPL10A; 60S ribosomal protein L10a isoform X1
+eju:114198404	MRPL10; 39S ribosomal protein L10, mitochondrial
+eju:114201585	RPL10; 60S ribosomal protein L10 isoform X1
+eju:114207284	RPL10L; LOW QUALITY PROTEIN: 60S ribosomal protein L10-like
+eju:114222218	RPL10A; 60S ribosomal protein L10a isoform X1
+zca:113909931	RPL10L; LOW QUALITY PROTEIN: 60S ribosomal protein L10-like
+zca:113926758	RPL10A; 60S ribosomal protein L10a isoform X1
+zca:113931110	RPL10; 60S ribosomal protein L10 isoform X1
+zca:113939583	MRPL10; 39S ribosomal protein L10, mitochondrial
+mlx:118001392	RPL10A; 60S ribosomal protein L10a
+mlx:118002619	RPL10L; 60S ribosomal protein L10-like isoform X1
+mlx:118014600	RPL10; 60S ribosomal protein L10 isoform X1
+mlx:118024817	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+nsu:110575668	RPL10A; 60S ribosomal protein L10a
+nsu:110590508	RPL10L; 60S ribosomal protein L10-like isoform X1
+nsu:110593026	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+nsu:110578606	RPL10; 60S ribosomal protein L10 isoform X1
+lww:102729170	RPL10L; 60S ribosomal protein L10-like isoform X1
+lww:102726798	RPL10A; 60S ribosomal protein L10a
+lww:102730655	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+fca:101090016	RPL10A; 60S ribosomal protein L10a
+fca:101089777	RPL10L; 60S ribosomal protein L10-like
+fca:101086017	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+fca:101083663	RPL10; 60S ribosomal protein L10 isoform X1
+pyu:121025085	RPL10; 60S ribosomal protein L10 isoform X1
+pyu:121029338	RPL10A; 60S ribosomal protein L10a
+pyu:121031715	RPL10L; 60S ribosomal protein L10-like
+pyu:121044869	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+pcoo:112854042	MRPL10; 39S ribosomal protein L10, mitochondrial
+pcoo:112862405	RPL10A; 60S ribosomal protein L10a
+pcoo:112871096	RPL10; 60S ribosomal protein L10
+pbg:122485440	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+pbg:122490333	RPL10A; 60S ribosomal protein L10a
+pbg:122467944	RPL10L; 60S ribosomal protein L10-like
+pbg:122477855	RPL10; 60S ribosomal protein L10 isoform X1
+ptg:102971011	RPL10A; ribosomal protein L10a
+ptg:102951962	MRPL10; mitochondrial ribosomal protein L10
+ptg:102957760	RPL10; ribosomal protein L10
+ptg:102956357	RPL10L; ribosomal protein L10 like
+ppad:109247370	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+ppad:109261154	RPL10; 60S ribosomal protein L10 isoform X1
+ppad:109268527	RPL10L; 60S ribosomal protein L10-like
+ppad:109271501	RPL10A; 60S ribosomal protein L10a
+hhv:120226627	RPL10; 60S ribosomal protein L10 isoform X1
+hhv:120229030	MRPL10; 39S ribosomal protein L10, mitochondrial
+hhv:120233846	RPL10A; 60S ribosomal protein L10a
+bta:533310	RPL10A; 60S ribosomal protein L10a
+bta:515014	MRPL10; 39S ribosomal protein L10, mitochondrial
+bta:538748	RPL10L; 60S ribosomal protein L10-like
+bta:286790	RPL10; 60S ribosomal protein L10
+bom:102282087	MRPL10; mitochondrial ribosomal protein L10
+bom:102266540	RPL10; ribosomal protein L10
+bom:102282155	RPL10A; ribosomal protein L10a
+biu:109555329	RPL10; 60S ribosomal protein L10 isoform X1
+biu:109564538	RPL10L; 60S ribosomal protein L10-like isoform X1
+biu:109573943	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+biu:109577287	RPL10A; 60S ribosomal protein L10a
+bbub:102401118	RPL10; 60S ribosomal protein L10 isoform X1
+bbub:102392488	RPL10A; 60S ribosomal protein L10a
+bbub:102410985	RPL10L; 60S ribosomal protein L10-like
+bbub:102404400	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X2
+bbis:104990566	MRPL10; 39S ribosomal protein L10, mitochondrial
+bbis:104994928	RPL10A; 60S ribosomal protein L10a
+chx:102170700	RPL10L; 60S ribosomal protein L10-like isoform X1
+chx:102172754	MRPL10; 39S ribosomal protein L10, mitochondrial
+chx:100860995	RPL10A; 60S ribosomal protein L10a
+chx:102187639	RPL10; 60S ribosomal protein L10
+oas:100127215	RPL10; 60S ribosomal protein L10
+oas:101120838	RPL10L; 60S ribosomal protein L10-like isoform X1
+oas:101118201	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+oas:106990094	RPL10A; 60S ribosomal protein L10a
+btax:128054381	RPL10L; 60S ribosomal protein L10-like
+btax:128056399	RPL10A; 60S ribosomal protein L10a
+btax:128064945	MRPL10; 39S ribosomal protein L10, mitochondrial
+btax:128069807	RPL10; 60S ribosomal protein L10
+oda:120853144	RPL10L; 60S ribosomal protein L10-like isoform X1
+oda:120867266	MRPL10; 39S ribosomal protein L10, mitochondrial
+oda:120870222	RPL10A; 60S ribosomal protein L10a
+oda:120881857	RPL10; 60S ribosomal protein L10
+ccad:122442406	MRPL10; 39S ribosomal protein L10, mitochondrial
+ccad:122429200	RPL10A; 60S ribosomal protein L10a
+ccad:122434787	RPL10; 60S ribosomal protein L10 isoform X1
+ssc:733593	RPL10; 60S ribosomal protein L10
+ssc:100037993	RPL10A; 60S ribosomal protein L10a
+ssc:100514266	RPL10L; 60S ribosomal protein L10-like
+ssc:100518988	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+cfr:102506777	MRPL10; 39S ribosomal protein L10, mitochondrial
+cfr:102522292	RPL10A; 60S ribosomal protein L10a
+cfr:102516309	RPL10L; 60S ribosomal protein L10-like
+cfr:102520221	RPL10; 60S ribosomal protein L10
+cbai:105064185	RPL10A; 60S ribosomal protein L10a
+cbai:105073296	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+cbai:105076062	RPL10; 60S ribosomal protein L10
+cbai:105078450	RPL10L; 60S ribosomal protein L10-like isoform X1
+cdk:105086460	RPL10L; 60S ribosomal protein L10-like
+cdk:105101347	RPL10A; 60S ribosomal protein L10a
+cdk:105106950	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+cdk:105106621	RPL10; 60S ribosomal protein L10
+vpc:102544369	RPL10L; 60S ribosomal protein L10-like
+vpc:102530312	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+vpc:102529113	RPL10A; 60S ribosomal protein L10a
+vpc:102535899	RPL10; 60S ribosomal protein L10
+bacu:103014647	RPL10A; ribosomal protein L10a
+bacu:103010949	MRPL10; mitochondrial ribosomal protein L10
+bacu:103019046	RPL10; ribosomal protein L10
+lve:103071302	RPL10; 60S ribosomal protein L10 isoform X1
+lve:103087948	MRPL10; 39S ribosomal protein L10, mitochondrial
+lve:103074466	RPL10A; 60S ribosomal protein L10a
+oor:101273262	RPL10A; 60S ribosomal protein L10a
+oor:101279300	RPL10L; 60S ribosomal protein L10-like isoform X1
+oor:101273062	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+oor:101275068	RPL10; 60S ribosomal protein L10 isoform X1
+dle:111166358	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+dle:111170958	RPL10; 60S ribosomal protein L10 isoform X1
+dle:111173292	RPL10L; 60S ribosomal protein L10-like isoform X1
+dle:111178722	RPL10A; 60S ribosomal protein L10a isoform X1
+pcad:102989802	RPL10L; 60S ribosomal protein L10-like isoform X1
+pcad:102988346	RPL10A; 60S ribosomal protein L10a
+pcad:102978895	RPL10; 60S ribosomal protein L10 isoform X1
+pcad:102991575	MRPL10; 39S ribosomal protein L10, mitochondrial
+psiu:116745318	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+psiu:116747568	RPL10; 60S ribosomal protein L10 isoform X1
+psiu:116749329	RPL10L; 60S ribosomal protein L10-like isoform X1
+psiu:116762637	RPL10A; 60S ribosomal protein L10a
+nasi:112400271	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+nasi:112400459	RPL10; 60S ribosomal protein L10 isoform X1
+nasi:112413898	RPL10A; 60S ribosomal protein L10a
+ecb:100064278	RPL10L; 60S ribosomal protein L10-like
+ecb:100055406	MRPL10; 39S ribosomal protein L10, mitochondrial
+ecb:100053449	RPL10A; 60S ribosomal protein L10a
+ecb:100146244	RPL10; 60S ribosomal protein L10
+epz:103552597	RPL10A; ribosomal protein L10a
+epz:103565383	MRPL10; mitochondrial ribosomal protein L10
+epz:103545045	RPL10; ribosomal protein L10
+eai:106826442	MRPL10; 39S ribosomal protein L10, mitochondrial
+eai:106826659	RPL10; 60S ribosomal protein L10 isoform X1
+eai:106827669	RPL10L; 60S ribosomal protein L10-like
+eai:106834559	RPL10A; 60S ribosomal protein L10a
+myb:102255460	MRPL10; mitochondrial ribosomal protein L10
+myb:102243966	RPL10L; ribosomal protein L10 like
+myb:102262863	RPL10A; ribosomal protein L10a
+myb:102257301	RPL10; ribosomal protein L10
+myd:102751929	RPL10; ribosomal protein L10
+myd:102760975	MRPL10; mitochondrial ribosomal protein L10
+myd:102763186	RPL10L; ribosomal protein L10 like
+mmyo:118654195	RPL10; 60S ribosomal protein L10 isoform X1
+mmyo:118660008	RPL10A; 60S ribosomal protein L10a
+mmyo:118672157	MRPL10; 39S ribosomal protein L10, mitochondrial
+mlf:102442647	RPL10; 60S ribosomal protein L10
+mlf:102423387	RPL10L; 60S ribosomal protein L10-like isoform X1
+mlf:102427989	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X3
+mlf:102417601	RPL10A; 60S ribosomal protein L10a
+mna:107528978	MRPL10; 39S ribosomal protein L10, mitochondrial
+mna:107529553	RPL10L; 60S ribosomal protein L10-like isoform X1
+mna:107544155	RPL10; 60S ribosomal protein L10
+mna:107545572	RPL10A; 60S ribosomal protein L10a
+pkl:118705085	RPL10A; 60S ribosomal protein L10a
+pkl:118706415	RPL10; 60S ribosomal protein L10 isoform X1
+pkl:118706421	RPL10L; 60S ribosomal protein L10-like
+pkl:118732295	MRPL10; 39S ribosomal protein L10, mitochondrial
+hai:109377336	RPL10; 60S ribosomal protein L10
+hai:109380844	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+dro:112296310	RPL10; 60S ribosomal protein L10
+dro:112302348	RPL10A; 60S ribosomal protein L10a
+dro:112316286	MRPL10; 39S ribosomal protein L10, mitochondrial
+dro:112316996	RPL10L; 60S ribosomal protein L10-like isoform X1
+shon:118978152	MRPL10; 39S ribosomal protein L10, mitochondrial
+shon:118987837	RPL10L; 60S ribosomal protein L10-like
+shon:118991531	RPL10A; 60S ribosomal protein L10a
+shon:118994316	RPL10; 60S ribosomal protein L10 isoform X1
+ajm:119048668	RPL10A; 60S ribosomal protein L10a
+ajm:119052617	MRPL10; 39S ribosomal protein L10, mitochondrial
+ajm:119053591	RPL10; 60S ribosomal protein L10 isoform X1
+pdic:114492775	RPL10L; 60S ribosomal protein L10-like
+pdic:114494762	RPL10A; 60S ribosomal protein L10a
+pdic:114503521	MRPL10; 39S ribosomal protein L10, mitochondrial
+pdic:114505069	RPL10; 60S ribosomal protein L10 isoform X1
+phas:123816263	RPL10A; 60S ribosomal protein L10a
+phas:123817240	MRPL10; 39S ribosomal protein L10, mitochondrial
+phas:123823127	RPL10; 60S ribosomal protein L10
+phas:123825259	RPL10L; 60S ribosomal protein L10-like isoform X1
+mmf:118621084	RPL10A; 60S ribosomal protein L10a
+mmf:118634410	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+mmf:118635730	RPL10; 60S ribosomal protein L10 isoform X1
+mmf:118642063	RPL10L; LOW QUALITY PROTEIN: 60S ribosomal protein L10-like
+rfq:117013677	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+rfq:117020839	RPL10A; 60S ribosomal protein L10a isoform X1
+rfq:117023220	RPL10L; LOW QUALITY PROTEIN: 60S ribosomal protein L10-like
+rfq:117023569	RPL10; 60S ribosomal protein L10 isoform X1
+pale:102897987	RPL10A; 60S ribosomal protein L10a
+pale:102890423	RPL10; 60S ribosomal protein L10 isoform X1
+pale:102895292	MRPL10; 39S ribosomal protein L10, mitochondrial
+pgig:120597689	RPL10A; 60S ribosomal protein L10a
+pgig:120597786	RPL10L; 60S ribosomal protein L10-like
+pgig:120605904	RPL10; 60S ribosomal protein L10
+pgig:120611236	MRPL10; 39S ribosomal protein L10, mitochondrial
+pvp:105301027	RPL10A; 60S ribosomal protein L10a
+pvp:105302495	RPL10; 60S ribosomal protein L10
+pvp:105307268	MRPL10; 39S ribosomal protein L10, mitochondrial
+ray:107499475	RPL10; 60S ribosomal protein L10
+ray:107520724	MRPL10; 39S ribosomal protein L10, mitochondrial
+mjv:108396553	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+mjv:108396582	RPL10L; 60S ribosomal protein L10-like
+mjv:108402302	RPL10A; 60S ribosomal protein L10a
+mjv:108408740	RPL10; 60S ribosomal protein L10 isoform X1
+tod:119232285	MRPL10; 39S ribosomal protein L10, mitochondrial
+tod:119238267	RPL10L; 60S ribosomal protein L10-like
+tod:119245791	RPL10; 60S ribosomal protein L10
+tod:119253293	RPL10A; 60S ribosomal protein L10a
+sara:101539056	RPL10; 60S ribosomal protein L10 isoform X1
+sara:101543822	MRPL10; 39S ribosomal protein L10, mitochondrial
+sara:101542145	RPL10L; 60S ribosomal protein L10-like isoform X1
+sara:101552490	RPL10A; 60S ribosomal protein L10a
+lav:100662375	RPL10L; 60S ribosomal protein L10-like
+lav:100655937	MRPL10; 39S ribosomal protein L10, mitochondrial
+lav:100666403	RPL10A; LOW QUALITY PROTEIN: 60S ribosomal protein L10a
+lav:100674477	RPL10; LOW QUALITY PROTEIN: 60S ribosomal protein L10
+etf:101641535	MRPL10; 39S ribosomal protein L10, mitochondrial
+etf:101658001	RPL10A; 60S ribosomal protein L10a
+etf:101650631	RPL10; LOW QUALITY PROTEIN: 60S ribosomal protein L10
+dnm:101422492	MRPL10; 39S ribosomal protein L10, mitochondrial
+dnm:101417551	RPL10A; 60S ribosomal protein L10a
+dnm:101444008	RPL10; 60S ribosomal protein L10
+mdo:100019737	MRPL10; mitochondrial ribosomal protein L10
+mdo:100028440	RPL10A; ribosomal protein L10a
+mdo:100011942	RPL10; ribosomal protein L10
+gas:123243735	RPL10A; 60S ribosomal protein L10a
+gas:123243820	MRPL10; 39S ribosomal protein L10, mitochondrial
+shr:100934710	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+shr:100924603	RPL10; 60S ribosomal protein L10
+shr:100926582	RPL10A; 60S ribosomal protein L10a
+pcw:110200379	RPL10; 60S ribosomal protein L10
+pcw:110215801	MRPL10; 39S ribosomal protein L10, mitochondrial
+pcw:110217284	RPL10A; 60S ribosomal protein L10a
+oaa:100077001	RPL10; 60S ribosomal protein L10
+oaa:100681582	RPL10A; 60S ribosomal protein L10a
+oaa:100084532	MRPL10; 39S ribosomal protein L10, mitochondrial
+gga:419895	RPL10A; 60S ribosomal protein L10a isoform X2
+gga:426521	MRPL10; 39S ribosomal protein L10, mitochondrial
+pcoc:116233681	MRPL10; 39S ribosomal protein L10, mitochondrial
+pcoc:116236980	RPL10A; 60S ribosomal protein L10a
+pcoc:116240322	RPL10; 60S ribosomal protein L10
+mgp:104915646	MRPL10; 39S ribosomal protein L10, mitochondrial
+mgp:100544053	RPL10A; 60S ribosomal protein L10a
+cjo:107315881	RPL10; 60S ribosomal protein L10
+cjo:107324803	RPL10A; 60S ribosomal protein L10a
+cjo:107325223	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+tpai:128088126	RPL10A; 60S ribosomal protein L10a
+tpai:128089070	MRPL10; 39S ribosomal protein L10, mitochondrial
+nmel:110388158	RPL10A; 60S ribosomal protein L10a
+nmel:110388512	MRPL10; 39S ribosomal protein L10, mitochondrial
+apla:101790813	RPL10A; 60S ribosomal protein L10a
+acyg:106048483	MRPL10; 39S ribosomal protein L10, mitochondrial
+acyg:106046174	RPL10A; 60S ribosomal protein L10a
+aful:116498407	MRPL10; 39S ribosomal protein L10, mitochondrial
+aful:116498913	RPL10A; 60S ribosomal protein L10a
+tgu:100231695	RPL10A; 60S ribosomal protein L10a
+tgu:115490708	MRPL10; 39S ribosomal protein L10, mitochondrial
+lsr:110473458	RPL10A; 60S ribosomal protein L10a
+lsr:110482784	RPL10; 60S ribosomal protein L10
+lsr:110478685	MRPL10; 39S ribosomal protein L10, mitochondrial
+scan:103823346	RPL10A; 60S ribosomal protein L10a
+pmoa:120495864	RPL10A; 60S ribosomal protein L10a
+pmoa:120500178	MRPL10; 39S ribosomal protein L10, mitochondrial
+otc:121334843	MRPL10; 39S ribosomal protein L10, mitochondrial
+otc:121347966	RPL10A; 60S ribosomal protein L10a
+pruf:121353215	RPL10A; 60S ribosomal protein L10a
+pruf:121356966	MRPL10; 39S ribosomal protein L10, mitochondrial
+gfr:102034915	RPL10A; ribosomal protein L10a
+fab:101810577	MRPL10; mitochondrial ribosomal protein L10
+fab:101821157	RPL10A; ribosomal protein L10a
+phi:102112953	RPL10A; 60S ribosomal protein L10a
+phi:102105402	MRPL10; 39S ribosomal protein L10, mitochondrial
+pmaj:107214896	RPL10A; 60S ribosomal protein L10a isoform X1
+pmaj:107198952	MRPL10; 39S ribosomal protein L10, mitochondrial
+ccae:111939614	RPL10A; 60S ribosomal protein L10a
+ccw:104692387	RPL10A; 60S ribosomal protein L10a isoform X2
+cbrc:103625355	RPL10A; 60S ribosomal protein L10a
+cbrc:103619954	MRPL10; 39S ribosomal protein L10, mitochondrial
+etl:114065751	RPL10A; 60S ribosomal protein L10a
+etl:114071371	MRPL10; 39S ribosomal protein L10, mitochondrial
+zab:102073944	RPL10A; 60S ribosomal protein L10a
+achl:103802556	RPL10A; 60S ribosomal protein L10a
+svg:106851042	RPL10A; 60S ribosomal protein L10a
+svg:106862962	MRPL10; 39S ribosomal protein L10, mitochondrial
+svg:106863839	RPL10; 60S ribosomal protein L10
+fpg:101921675	MRPL10; mitochondrial ribosomal protein L10
+fpg:101922838	RPL10A; ribosomal protein L10a
+fch:102056836	MRPL10; 39S ribosomal protein L10, mitochondrial
+fch:102046108	RPL10A; 60S ribosomal protein L10a
+clv:102088385	MRPL10; 39S ribosomal protein L10, mitochondrial
+clv:102084685	RPL10A; 60S ribosomal protein L10a
+egz:104125761	RPL10A; 60S ribosomal protein L10a
+egz:104131448	MRPL10; 39S ribosomal protein L10, mitochondrial
+nni:104012286	MRPL10; 39S ribosomal protein L10, mitochondrial
+nni:104013227	RPL10A; 60S ribosomal protein L10a
+plet:104613931	MRPL10; 39S ribosomal protein L10, mitochondrial
+plet:104623451	RPL10A; 60S ribosomal protein L10a
+pcri:104024008	MRPL10; 39S ribosomal protein L10, mitochondrial
+pcri:104024638	RPL10A; 60S ribosomal protein L10a
+pcao:104040527	RPL10A; 60S ribosomal protein L10a
+pcao:104051282	MRPL10; 39S ribosomal protein L10, mitochondrial
+acun:113488964	RPL10A; 60S ribosomal protein L10a
+tala:104360866	RPL10A; 60S ribosomal protein L10a isoform X2
+tala:104361267	MRPL10; 39S ribosomal protein L10, mitochondrial
+padl:103919885	RPL10A; LOW QUALITY PROTEIN: 60S ribosomal protein L10a
+afor:103893724	RPL10A; 60S ribosomal protein L10a
+afor:103905961	MRPL10; 39S ribosomal protein L10, mitochondrial
+achc:115334835	RPL10A; 60S ribosomal protein L10a
+achc:115344853	MRPL10; 39S ribosomal protein L10, mitochondrial
+hald:104318368	RPL10A; 60S ribosomal protein L10a
+hald:104325777	MRPL10; 39S ribosomal protein L10, mitochondrial
+hle:104842363	RPL10A; 60S ribosomal protein L10a isoform X1
+hle:104842884	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+ccri:104164995	MRPL10; 39S ribosomal protein L10, mitochondrial
+ccri:104156055	RPL10A; 60S ribosomal protein L10a
+csti:104556913	MRPL10; LOW QUALITY PROTEIN: 39S ribosomal protein L10, mitochondrial
+csti:104560512	RPL10A; 60S ribosomal protein L10a
+ehs:104511539	MRPL10; 39S ribosomal protein L10, mitochondrial
+ehs:104515676	RPL10A; 60S ribosomal protein L10a
+cmac:104481633	MRPL10; 39S ribosomal protein L10, mitochondrial
+cmac:104486010	RPL10A; 60S ribosomal protein L10a
+mui:104540529	RPL10A; 60S ribosomal protein L10a
+mui:104548393	MRPL10; 39S ribosomal protein L10, mitochondrial
+fga:104078978	MRPL10; 39S ribosomal protein L10, mitochondrial
+fga:104081836	RPL10A; 60S ribosomal protein L10a
+gste:104250640	MRPL10; 39S ribosomal protein L10, mitochondrial
+gste:104262011	RPL10A; 60S ribosomal protein L10a
+ldi:104352109	MRPL10; 39S ribosomal protein L10, mitochondrial
+ldi:104353912	RPL10A; 60S ribosomal protein L10a
+mnb:103775564	RPL10A; 60S ribosomal protein L10a
+mnb:103782427	MRPL10; 39S ribosomal protein L10, mitochondrial
+oha:104328918	RPL10A; 60S ribosomal protein L10a
+nnt:104399845	RPL10A; 60S ribosomal protein L10a
+shab:115602227	RPL10A; 60S ribosomal protein L10a isoform X1
+shab:115617930	MRPL10; 39S ribosomal protein L10, mitochondrial
+dpub:104305368	RPL10A; 60S ribosomal protein L10a
+dpub:104308607	MRPL10; 39S ribosomal protein L10, mitochondrial
+pguu:104461982	MRPL10; 39S ribosomal protein L10, mitochondrial
+pguu:104463462	RPL10A; 60S ribosomal protein L10a
+acar:104523878	MRPL10; 39S ribosomal protein L10, mitochondrial
+acar:104523152	RPL10A; 60S ribosomal protein L10a isoform X1
+cpea:104385326	MRPL10; 39S ribosomal protein L10, mitochondrial
+cpea:104397181	RPL10A; 60S ribosomal protein L10a
+avit:104271663	RPL10A; 60S ribosomal protein L10a
+avit:104275164	MRPL10; 39S ribosomal protein L10, mitochondrial
+cvf:104287851	MRPL10; 39S ribosomal protein L10, mitochondrial
+cvf:104289392	RPL10A; 60S ribosomal protein L10a
+cuca:104055027	MRPL10; 39S ribosomal protein L10, mitochondrial
+cuca:104064945	RPL10A; 60S ribosomal protein L10a
+teo:104377987	RPL10A; 60S ribosomal protein L10a
+teo:104381278	MRPL10; 39S ribosomal protein L10, mitochondrial
+brhi:104489649	RPL10A; 60S ribosomal protein L10a
+brhi:104501974	MRPL10; 39S ribosomal protein L10, mitochondrial
+aam:106487732	RPL10A; ribosomal protein L10a
+aam:106482543	MRPL10; mitochondrial ribosomal protein L10
+arow:112961475	RPL10A; 60S ribosomal protein L10a
+arow:112969035	MRPL10; 39S ribosomal protein L10, mitochondrial
+npd:112959158	RPL10A; 60S ribosomal protein L10a
+npd:112960184	MRPL10; 39S ribosomal protein L10, mitochondrial
+tgt:104567099	MRPL10; 39S ribosomal protein L10, mitochondrial
+tgt:104576371	RPL10A; 60S ribosomal protein L10a
+dne:112990207	RPL10A; 60S ribosomal protein L10a
+dne:112992127	MRPL10; 39S ribosomal protein L10, mitochondrial
+scam:104141059	MRPL10; 39S ribosomal protein L10, mitochondrial
+scam:104142115	RPL10A; 60S ribosomal protein L10a
+asn:102371580	RPL10; 60S ribosomal protein L10
+asn:102377025	MRPL10; 39S ribosomal protein L10, mitochondrial
+asn:102385111	RPL10A; 60S ribosomal protein L10a
+amj:102562520	MRPL10; mitochondrial ribosomal protein L10
+amj:102564462	RPL10A; ribosomal protein L10a
+amj:102573302	RPL10, RPL10L; 60S ribosomal protein L10-like
+cpoo:109317835	RPL10A; 60S ribosomal protein L10a isoform X1
+cpoo:109318888	MRPL10; 39S ribosomal protein L10, mitochondrial
+ggn:109295341	RPL10A; 60S ribosomal protein L10a isoform X1
+pss:102451325	RPL10A; 60S ribosomal protein L10a
+pss:102464067	RPL10; 60S ribosomal protein L10
+cmy:102942677	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+cpic:101953822	MRPL10; 39S ribosomal protein L10, mitochondrial
+cpic:101940851	RPL10; 60S ribosomal protein L10
+cpic:101940887	RPL10A; LOW QUALITY PROTEIN: 60S ribosomal protein L10a
+tst:117875883	RPL10A; 60S ribosomal protein L10a
+cabi:116831421	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+cabi:116832104	RPL10A; 60S ribosomal protein L10a
+mrv:120388649	RPL10; 60S ribosomal protein L10
+mrv:120392185	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+mrv:120403605	RPL10A; 60S ribosomal protein L10a
+acs:100567702	rpl10; ribosomal protein L10
+acs:100554553	rpl10a; ribosomal protein L10a
+acs:100567924	mrpl10; mitochondrial ribosomal protein L10
+pvt:110074865	MRPL10; 39S ribosomal protein L10, mitochondrial
+pvt:110078604	RPL10; 60S ribosomal protein L10
+pvt:110079708	RPL10A; 60S ribosomal protein L10a
+sund:121922104	RPL10; 60S ribosomal protein L10
+sund:121929457	RPL10A; 60S ribosomal protein L10a
+sund:121934172	MRPL10; 39S ribosomal protein L10, mitochondrial
+pbi:103048273	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+pbi:103057552	RPL10; 60S ribosomal protein L10
+pbi:103058844	RPL10A; 60S ribosomal protein L10a
+pmur:107282636	MRPL10; 39S ribosomal protein L10, mitochondrial
+pmur:107286700	RPL10; 60S ribosomal protein L10
+pmur:107289041	RPL10A; 60S ribosomal protein L10a
+ctig:120298974	RPL10A; 60S ribosomal protein L10a
+ctig:120303550	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+ctig:120318457	RPL10; 60S ribosomal protein L10 isoform X1
+tsr:106540549	RPL10A; 60S ribosomal protein L10a
+tsr:106542248	MRPL10; 39S ribosomal protein L10, mitochondrial
+pgut:117664027	RPL10A; 60S ribosomal protein L10a isoform X1
+pgut:117664573	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+pgut:117675488	RPL10; 60S ribosomal protein L10
+vko:123030131	RPL10; 60S ribosomal protein L10
+vko:123030663	MRPL10; 39S ribosomal protein L10, mitochondrial
+pmua:114581576	MRPL10; 39S ribosomal protein L10, mitochondrial
+pmua:114587472	RPL10; 60S ribosomal protein L10
+pmua:114599196	RPL10A; 60S ribosomal protein L10a
+zvi:118089077	RPL10A; 60S ribosomal protein L10a
+zvi:118095062	MRPL10; 39S ribosomal protein L10, mitochondrial
+zvi:118097486	RPL10; 60S ribosomal protein L10
+hcg:128329816	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+hcg:128346729	RPL10; 60S ribosomal protein L10
+gja:107105575	RPL10; ribosomal protein L10
+gja:107111485	MRPL10; mitochondrial ribosomal protein L10
+gja:107111695	RPL10A; ribosomal protein L10a
+stow:125429243	RPL10; 60S ribosomal protein L10
+stow:125433033	RPL10A; 60S ribosomal protein L10a isoform X1
+stow:125444719	MRPL10; 39S ribosomal protein L10, mitochondrial
+xla:379897	rpl10a.S, rpl10a; 60S ribosomal protein L10a
+xla:380358	rpl10.S, rpl10, rpl10.L; ribosomal protein L10 S homeolog
+xla:108698076	rpl10.L; 60S ribosomal protein L10
+xla:446962	mrpl10.S; 39S ribosomal protein L10, mitochondrial
+xtr:448389	rpl10; 60S ribosomal protein L10
+xtr:100144995	rpl10a; 60S ribosomal protein L10a
+xtr:100496025	mrpl10; 39S ribosomal protein L10, mitochondrial
+npr:108789231	RPL10; 60S ribosomal protein L10 isoform X1
+npr:108792784	RPL10A; 60S ribosomal protein L10a
+npr:108794537	MRPL10; 39S ribosomal protein L10, mitochondrial
+rtem:120913937	RPL10; 60S ribosomal protein L10
+rtem:120919200	MRPL10; 39S ribosomal protein L10, mitochondrial
+rtem:120927233	RPL10A; 60S ribosomal protein L10a
+bbuf:120977392	RPL10; 60S ribosomal protein L10
+bbuf:120995147	RPL10A; 60S ribosomal protein L10a
+bbuf:121003435	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+bgar:122933287	RPL10A; 60S ribosomal protein L10a
+bgar:122940215	MRPL10; 39S ribosomal protein L10, mitochondrial isoform X1
+bgar:122946474	RPL10; 60S ribosomal protein L10
+dre:336712	rpl10; 60S ribosomal protein L10
+dre:323305	rpl10a; 60S ribosomal protein L10a
+dre:541330	mrpl10; 39S ribosomal protein L10, mitochondrial precursor
+sanh:107675017	mrpl10; 39S ribosomal protein L10, mitochondrial
+sgh:107549967	rpl10a; 60S ribosomal protein L10a
+ccar:109048750	rpl10; 60S ribosomal protein L10 isoform X1
+caua:113111486	mrpl10; 39S ribosomal protein L10, mitochondrial
+ptet:122350232	rpl10a; 60S ribosomal protein L10a
+ptet:122355578	mrpl10; 39S ribosomal protein L10, mitochondrial
+pprm:120469155	rpl10a; 60S ribosomal protein L10a
+pprm:120473378	rpl10; 60S ribosomal protein L10
+pprm:120474558	mrpl10; 39S ribosomal protein L10, mitochondrial
+mamb:125255209	mrpl10; 39S ribosomal protein L10, mitochondrial
+mamb:125259575	rpl10; 60S ribosomal protein L10
+mamb:125279647	rpl10a; 60S ribosomal protein L10a
+ipu:100304526	rpl10; 60S ribosomal protein L10
+ipu:100305047	rpl10a; 60S ribosomal protein L10a
+ipu:100528245	mrpl10; 39S ribosomal protein L10, mitochondrial
+phyp:113527490	mrpl10; 39S ribosomal protein L10, mitochondrial
+phyp:113530975	rpl10; 60S ribosomal protein L10
+phyp:113536520	rpl10a; 60S ribosomal protein L10a
+smeo:124389212	mrpl10; 39S ribosomal protein L10, mitochondrial
+smeo:124400470	rpl10a; 60S ribosomal protein L10a
+tfd:113656117	rpl10a; 60S ribosomal protein L10a
+tfd:113658203	rpl10; 60S ribosomal protein L10
+tfd:113638928	mrpl10; 39S ribosomal protein L10, mitochondrial
+amex:103045470	rpl10a; 60S ribosomal protein L10a
+amex:103030346	rpl10; 60S ribosomal protein L10
+amex:103044201	mrpl10; 39S ribosomal protein L10, mitochondrial
+eee:113583973	mrpl10; 39S ribosomal protein L10, mitochondrial
+eee:113590107	rpl10a; 60S ribosomal protein L10a
+tru:101073948	mrpl10; 39S ribosomal protein L10, mitochondrial
+tru:101066929	rpl10a; 60S ribosomal protein L10a
+lco:104935654	rpl10; ribosomal protein L10
+lco:104933107	rpl10a; 60S ribosomal protein L10a
+lco:104925151	mrpl10; 39S ribosomal protein L10, mitochondrial
+ncc:104945476	mrpl10; 39S ribosomal protein L10, mitochondrial
+ncc:104964405	rpl10a; 60S ribosomal protein L10a
+cgob:115010605	rpl10; 60S ribosomal protein L10
+cgob:115011402	rpl10a; 60S ribosomal protein L10a
+cgob:115024200	mrpl10; 39S ribosomal protein L10, mitochondrial
+ely:117246911	mrpl10; 39S ribosomal protein L10, mitochondrial
+ely:117257770	rpl10a; 60S ribosomal protein L10a
+ely:117258921	rpl10; 60S ribosomal protein L10
+efo:125881200	mrpl10; 39S ribosomal protein L10, mitochondrial
+efo:125891144	rpl10a; 60S ribosomal protein L10a isoform X1
+efo:125892047	rpl10; 60S ribosomal protein L10
+plep:121947305	rpl10; 60S ribosomal protein L10
+plep:121947513	rpl10a; 60S ribosomal protein L10a
+plep:121959009	mrpl10; LOW QUALITY PROTEIN: 39S ribosomal protein L10, mitochondrial
+sluc:116039595	rpl10a; 60S ribosomal protein L10a isoform X1
+sluc:116058161	rpl10; 60S ribosomal protein L10
+sluc:116061300	mrpl10; 39S ribosomal protein L10, mitochondrial
+ecra:117936538	mrpl10; 39S ribosomal protein L10, mitochondrial
+ecra:117947202	rpl10; 60S ribosomal protein L10
+ecra:117948319	rpl10a; 60S ribosomal protein L10a isoform X1
+esp:116671639	mrpl10; 39S ribosomal protein L10, mitochondrial
+esp:116693185	rpl10; 60S ribosomal protein L10
+pflv:114548445	mrpl10; 39S ribosomal protein L10, mitochondrial
+pflv:114558447	rpl10a; 60S ribosomal protein L10a
+gat:120819713	mrpl10; 39S ribosomal protein L10, mitochondrial
+gat:120829492	rpl10a; 60S ribosomal protein L10a isoform X1
+gat:120829671	rpl10; LOW QUALITY PROTEIN: 60S ribosomal protein L10
+ppug:119212778	mrpl10; 39S ribosomal protein L10, mitochondrial
+ppug:119223245	rpl10a; 60S ribosomal protein L10a
+msam:119905763	rpl10; 60S ribosomal protein L10
+msam:119906078	rpl10a; LOW QUALITY PROTEIN: 60S ribosomal protein L10a
+msam:119915396	mrpl10; 39S ribosomal protein L10, mitochondrial
+schu:122867728	mrpl10; 39S ribosomal protein L10, mitochondrial
+schu:122883543	rpl10a; 60S ribosomal protein L10a isoform X1
+schu:122883569	rpl10; 60S ribosomal protein L10
+cud:121517315	rpl10; 60S ribosomal protein L10
+cud:121517665	rpl10a; 60S ribosomal protein L10a
+cud:121528365	mrpl10; 39S ribosomal protein L10, mitochondrial
+alat:119009582	mrpl10; 39S ribosomal protein L10, mitochondrial
+alat:119022831	rpl10; 60S ribosomal protein L10
+alat:119023567	rpl10a; 60S ribosomal protein L10a
+mze:101464337	rpl10a; 60S ribosomal protein L10a
+mze:101487709	mrpl10; 39S ribosomal protein L10, mitochondrial
+onl:100702190	rpl10a; 60S ribosomal protein L10a isoform X1
+onl:100705238	mrpl10; 39S ribosomal protein L10, mitochondrial
+onl:100697190	rpl10; 60S ribosomal protein L10
+oau:116325859	rpl10a; 60S ribosomal protein L10a
+oau:116326590	rpl10; 60S ribosomal protein L10
+oau:116335629	mrpl10; 39S ribosomal protein L10, mitochondrial
+ola:101161636	rpl10a; 60S ribosomal protein L10a
+ola:101175688	mrpl10; 39S ribosomal protein L10, mitochondrial
+oml:112154411	mrpl10; 39S ribosomal protein L10, mitochondrial
+oml:112159466	rpl10a; 60S ribosomal protein L10a
+oml:112159253	rpl10; 60S ribosomal protein L10
+xma:102218613	rpl10a; 60S ribosomal protein L10a
+xma:102237112	rpl10; 60S ribosomal protein L10
+xma:102226532	mrpl10; 39S ribosomal protein L10, mitochondrial
+xco:114147586	rpl10a; 60S ribosomal protein L10a
+xco:114152334	mrpl10; 39S ribosomal protein L10, mitochondrial
+xhe:116721507	rpl10; 60S ribosomal protein L10
+xhe:116726647	rpl10a; 60S ribosomal protein L10a
+xhe:116727585	mrpl10; 39S ribosomal protein L10, mitochondrial
+pret:103466955	rpl10; 60S ribosomal protein L10
+pret:103467294	rpl10a; 60S ribosomal protein L10a
+pret:103481843	mrpl10; 39S ribosomal protein L10, mitochondrial
+pfor:103152049	mrpl10; 39S ribosomal protein L10, mitochondrial
+pfor:103155316	rpl10; 60S ribosomal protein L10
+plai:106945419	mrpl10; 39S ribosomal protein L10, mitochondrial
+plai:106949567	rpl10; 60S ribosomal protein L10
+plai:106960467	rpl10a; 60S ribosomal protein L10a
+pmei:106915955	mrpl10; 39S ribosomal protein L10, mitochondrial
+pmei:106924488	rpl10; 60S ribosomal protein L10
+gaf:122823149	mrpl10; 39S ribosomal protein L10, mitochondrial
+gaf:122837382	rpl10a; 60S ribosomal protein L10a
+gaf:122846685	rpl10; 60S ribosomal protein L10
+cvg:107093797	mrpl10; 39S ribosomal protein L10, mitochondrial
+cvg:107095166	rpl10a; 60S ribosomal protein L10a
+cvg:107098920	rpl10; 60S ribosomal protein L10
+ctul:119782236	rpl10a; 60S ribosomal protein L10a isoform X1
+ctul:119782468	mrpl10; 39S ribosomal protein L10, mitochondrial
+ctul:119789432	rpl10; 60S ribosomal protein L10
+gmu:124869471	rpl10a; 60S ribosomal protein L10a isoform X1
+gmu:124875157	mrpl10; 39S ribosomal protein L10, mitochondrial
+gmu:124876359	rpl10; 60S ribosomal protein L10
+nfu:107387447	mrpl10; 39S ribosomal protein L10, mitochondrial isoform X1
+nfu:107390826	rpl10a; 60S ribosomal protein L10a
+nfu:107391529	rpl10; 60S ribosomal protein L10
+kmr:108244558	rpl10a; 60S ribosomal protein L10a
+kmr:108248043	mrpl10; 39S ribosomal protein L10, mitochondrial
+kmr:108249171	rpl10; 60S ribosomal protein L10
+alim:106521958	mrpl10; 39S ribosomal protein L10, mitochondrial
+alim:106523010	rpl10; 60S ribosomal protein L10
+alim:106525421	rpl10a; 60S ribosomal protein L10a
+nwh:119416998	rpl10a; 60S ribosomal protein L10a
+nwh:119417212	rpl10; 60S ribosomal protein L10
+nwh:119423835	mrpl10; 39S ribosomal protein L10, mitochondrial
+aoce:111565163	rpl10; 60S ribosomal protein L10
+aoce:111566981	rpl10a; 60S ribosomal protein L10a
+aoce:111588326	mrpl10; 39S ribosomal protein L10, mitochondrial
+mcep:125014939	rpl10; 60S ribosomal protein L10
+mcep:125023044	mrpl10; 39S ribosomal protein L10, mitochondrial
+mcep:125023820	rpl10a; 60S ribosomal protein L10a
+csem:103381871	mrpl10; 39S ribosomal protein L10, mitochondrial
+csem:103384612	rpl10a; 60S ribosomal protein L10a
+csem:103384720	rpl10; LOW QUALITY PROTEIN: 60S ribosomal protein L10
+pov:109630979	rpl10a; 60S ribosomal protein L10a
+pov:109631001	rpl10; 60S ribosomal protein L10
+pov:109645260	mrpl10; 39S ribosomal protein L10, mitochondrial isoform X1
+ssen:122759046	mrpl10; 39S ribosomal protein L10, mitochondrial isoform X1
+ssen:122777122	rpl10a; 60S ribosomal protein L10a isoform X1
+ssen:122777776	rpl10; 60S ribosomal protein L10
+hhip:117753284	mrpl10; 39S ribosomal protein L10, mitochondrial
+hhip:117764166	rpl10a; 60S ribosomal protein L10a
+hhip:117765401	rpl10; 60S ribosomal protein L10
+hsp:118100805	mrpl10; 39S ribosomal protein L10, mitochondrial
+hsp:118110953	rpl10; 60S ribosomal protein L10
+hsp:118111216	rpl10a; 60S ribosomal protein L10a
+lcf:108899627	rpl10; 60S ribosomal protein L10
+sdu:111219136	rpl10a; 60S ribosomal protein L10a
+sdu:111220137	mrpl10; 39S ribosomal protein L10, mitochondrial
+sdu:111237019	rpl10; 60S ribosomal protein L10
+slal:111654845	rpl10; 60S ribosomal protein L10
+slal:111655390	mrpl10; 39S ribosomal protein L10, mitochondrial
+slal:111670809	rpl10a; 60S ribosomal protein L10a
+xgl:120794881	mrpl10; 39S ribosomal protein L10, mitochondrial
+xgl:120804408	rpl10; 60S ribosomal protein L10
+xgl:120804483	rpl10a; 60S ribosomal protein L10a
+hcq:109520883	rpl10a; 60S ribosomal protein L10a
+hcq:109530220	mrpl10; 39S ribosomal protein L10, mitochondrial isoform X1
+bpec:110154321	mrpl10; 39S ribosomal protein L10, mitochondrial
+bpec:110164576	rpl10a; 60S ribosomal protein L10a
+malb:109962751	mrpl10; 39S ribosomal protein L10, mitochondrial isoform X1
+malb:109972085	rpl10a; 60S ribosomal protein L10a
+bspl:114845757	mrpl10; 39S ribosomal protein L10, mitochondrial
+bspl:114859297	rpl10; 60S ribosomal protein L10
+bspl:114859322	rpl10a; 60S ribosomal protein L10a
+sasa:106579316	mrpl10; mitochondrial ribosomal protein L10
+stru:115158536	mrpl10; 39S ribosomal protein L10, mitochondrial
+stru:115165240	rpl10; 60S ribosomal protein L10
+otw:112223584	mrpl10; 39S ribosomal protein L10, mitochondrial
+omy:110491497	mrpl10; 39S ribosomal protein L10, mitochondrial
+omy:110512849	rpl10; 60S ribosomal protein L10
+ogo:124048262	mrpl10; 39S ribosomal protein L10, mitochondrial
+one:115106471	mrpl10; 39S ribosomal protein L10, mitochondrial
+salp:111978031	mrpl10; 39S ribosomal protein L10, mitochondrial
+snh:120037697	rpl10; 60S ribosomal protein L10
+snh:120046198	mrpl10; 39S ribosomal protein L10, mitochondrial
+cclu:121530819	rpl10; 60S ribosomal protein L10
+cclu:121546280	mrpl10; 39S ribosomal protein L10, mitochondrial
+cclu:121546501	rpl10a; 60S ribosomal protein L10a
+els:105013505	rpl10; 60S ribosomal protein L10
+els:105007314	mrpl10; 39S ribosomal protein L10, mitochondrial isoform X1
+sfm:108918580	rpl10; 60S ribosomal protein L10
+sfm:108918725	mrpl10; 39S ribosomal protein L10, mitochondrial
+sfm:108931173	rpl10a; 60S ribosomal protein L10a
+pki:111834382	rpl10a; 60S ribosomal protein L10a isoform X1
+pki:111845141	mrpl10; 39S ribosomal protein L10, mitochondrial isoform X1
+pki:111856991	rpl10; 60S ribosomal protein L10
+aang:118208087	rpl10; 60S ribosomal protein L10
+aang:118208311	rpl10a; 60S ribosomal protein L10a
+aang:118220146	mrpl10; 39S ribosomal protein L10, mitochondrial
+loc:102695511	rpl10; 60S ribosomal protein L10
+loc:102692656	rpl10a; 60S ribosomal protein L10a
+loc:102689827	mrpl10; 39S ribosomal protein L10, mitochondrial
+pspa:121299799	rpl10a; 60S ribosomal protein L10a isoform X1
+pspa:121301705	mrpl10; 39S ribosomal protein L10, mitochondrial
+arut:117433507	mrpl10; 39S ribosomal protein L10, mitochondrial
+psex:120517180	mrpl10; 39S ribosomal protein L10, mitochondrial
+psex:120525936	rpl10a; 60S ribosomal protein L10a
+psex:120542524	rpl10; 60S ribosomal protein L10
+lcm:102351637	RPL10A; ribosomal protein L10a
+lcm:102348112	MRPL10; mitochondrial ribosomal protein L10
+lcm:102345426	RPL10; ribosomal protein L10
+cmk:103189721	rpl10a; 60S ribosomal protein L10a
+rtp:109926581	rpl10; 60S ribosomal protein L10
+rtp:109930465	mrpl10; 39S ribosomal protein L10, mitochondrial
+rtp:109935359	rpl10a; 60S ribosomal protein L10a isoform X1
+cpla:122539813	mrpl10; 39S ribosomal protein L10, mitochondrial isoform X1
+cpla:122563301	rpl10a; 60S ribosomal protein L10a
+dme:Dmel_CG17521	RpL10; ribosomal protein L10, isoform E
+dme:Dmel_CG3843	RpL10Aa; ribosomal protein L10Aa
+dme:Dmel_CG11488	mRpL10; mitochondrial ribosomal protein L10
+dme:Dmel_CG7283	RpL10Ab; ribosomal protein L10Ab, isoform A
+bmor:692602	RpL10; ribosomal protein L10
+bmor:692665	RpL10A; ribosomal protein L10A
+api:100166592	Rpl10; ribosomal protein L10
+shx:MS3_00009050	RPL10_1; 60S ribosomal protein L10, variant 4
+shx:MS3_00007385	RPL10A; 60S ribosomal protein L10A
+ath:AT1G26910	RPL10B; Ribosomal protein L16p/L10e family protein
+cit:36487060	rpl10, DDH47_mgp04; ribosomal protein L10
+gra:27429614	rpl10, A6772_mgp10; ribosomal protein L10
+ghi:24679492	rpl10, ACQ14_gp35; ribosomal protein L10
+gab:33134402	rpl10, CEE71_mgp17; ribosomal protein L10
+egr:38466561	rpl10, EI154_mgp34; ribosomal protein L10
+zju:27215274	rpl10, A4327_gp10; ribosomal protein L10
+csav:27215482	rpl10, A5N79_gp37; ribosomal protein L10
+csv:11123860	rpl10, CusaM_p10; ribosomal protein L10
+rcu:10221401	rpl10, RCOM_Mp11; ribosomal protein L10
+mesc:42317532	rpl10, GH804_mgp13; ribosomal protein L10
+palz:39331275	rpl10, E2229_mgp19; ribosomal protein L10
+sly:34678303	rpl10, CQW56_mgp18; ribosomal protein L10
+sly:34678322	rpl10, CQW56_mgp06; ribosomal protein L10
+spen:34926017	rpl10, CQW55_mgp22; ribosomal protein L10
+cann:19989122	rpl10, KY47_p053; ribosomal protein L10
+nta:107778281	RPL10; 60S ribosomal protein L10-like
+nta:107763454	CL10, RPL10; 50S ribosomal protein L10, chloroplastic
+nau:35198972	rpl10, CQR31_mgp12; ribosomal protein L10
+ini:29082037	rpl10, IPN_mp28; ribosomal protein L10
+han:18250999	rpl10, AT66_p19; ribosomal protein L10
+lsv:40498748	rpl10, FKU89_mgp22; ribosomal protein L10
+lsv:40498768	rpl10, FKU89_mgp08; ribosomal protein L10
+dcr:12598628	rpl10, DacassM_p051; ribosomal protein L10
+csin:40867552	rpl10, FPH45_mgp13; ribosomal protein L10
+nnu:28482699	rpl10, NnMt_P30, BFS39_gp09; ribosomal protein L10
+ncol:36487328	rpl10, DDH69_mgp04; ribosomal protein L10
+vcn:VOLCADRAFT_109777	rpl10A; component of cytosolic 80S ribosome and 60S large subunit
+vcn:VOLCADRAFT_76448	rpl10E; component of cytosolic 80S ribosome and 60S large subunit
+vcn:VOLCADRAFT_102827	prpL10; plastid/chloroplast ribosomal protein L10
+olu:OSTLU_36113	PRPL10; Plastid ribosomal protein L10, imported to chloroplast, large ribosomal subunit
+olu:OSTLU_30754	RPL10; Ribosomal protein L10, component of cytosolic 80S ribosome and 60S large subunit
+olu:OSTLU_45590	RPL10a; Ribosomal protein L10a, component of cytosolic 80S ribosome and 60S large subunit
+sce:YLR029C	RPL15A, RPL10A; ribosomal 60S subunit protein L15A
+sce:YLR075W	RPL10, GRC5, QSR1; ribosomal 60S subunit protein L10
+sce:YLR340W	RPP0, RPL10E; ribosomal protein P0
+sce:YNL284C	MRPL10, MRPL18, uL15m; mitochondrial 54S ribosomal protein YmL10/YmL18
+seub:DI49_3602	RPL10-like protein
+seub:DI49_4465	MRPL10-like protein
+spao:SPAR_L01300	Rpl10
+spao:SPAR_N00480	Mrpl10
+kmx:KLMA_40558	RPL10A; 60S ribosomal protein L10a
+kmx:KLMA_70037	RPL10; 60S ribosomal protein L10
+pic:PICST_77042	RPL10; 60S ribosomal protein L10
+cal:CAALFM_C102460WA	RPL10, CaO19.2935; ribosomal 60S subunit protein L10
+cal:CAALFM_C205000CA	MRPL10, CaO19.3532; mitochondrial 54S ribosomal protein YmL10/YmL18
+cal:CAALFM_C602240CA	RPL10A, CaO19.3465; ribosomal 60S subunit protein L1A
+cot:CORT_0A09280	Mrpl10 mitochondrial large subunit ribosomal protein
+cot:CORT_0B07680	Rpl10 ribosomal protein L10
+cot:CORT_0F02330	Rpl10a predicted ribosomal protein L10
+slb:AWJ20_559	MRPL10; mitochondrial 54S ribosomal protein YmL10/YmL18
+slb:AWJ20_4356	RPL10; ribosomal 60S subunit protein L10
+bbrx:BRETT_004924	RPL10A; 60S ribosomal protein L10A
+ptkz:JDV02_001036	RPL10A; 60S ribosomal protein L10A
+ptkz:JDV02_010864	RPL10; 60S ribosomal protein L10
+ptkz:JDV02_008768	MRPL10; YmL10
+bfu:BCIN_08g00590	Bcmrpl10
+bfu:BCIN_09g05590	Bcrpl10
+aluc:AKAW2_30622S	MRPL10; YmL10
+ache:ACHE_30288A	MRPL10; YmL10
+apuu:APUU_50667A	MRPL10; YmL10
+spo:SPAP7G5.05	rpl1002; 60S ribosomal protein L10
+spo:SPBC9B6.06	mrpl10; putative mitochondrial ribosomal protein subunit L15
+spo:SPBC18E5.04	rpl1001; 60S ribosomal protein L10
+spo:SPBC30D10.18c	rpl102; 60S ribosomal protein L1
+spo:SPCC1183.08c	rpl101; 60S ribosomal protein L1
+more:E1B28_007147	RPL10; 60S ribosomal protein L10
+ddi:DDB_G0276871	rpl10a; S60 ribosomal protein L10a
+ddi:DDB_G0288273	rpl10; S60 ribosomal protein L10
+dfa:DFA_00905	rpl10a; S60 ribosomal protein L10a
+dfa:DFA_06534	rpl10; S60 ribosomal protein L10
+tgo:TGME49_288720	RPL10; ribosomal protein RPL10
+tgo:TGME49_215470	RPL10A; ribosomal protein RPL10A
+gtt:GUITHDRAFT_96429	RPL10Ae; large subunit ribosomal protein L10Ae, cytoplasmic
+gtt:GUITHDRAFT_159352	RPL10e; large subunit ribosomal protein L10e, cytoplasmic
+lma:LMJF_36_3760	RPL10a; putative 60S ribosomal protein L10a
+lif:LINJ_36_3950	RPL10a; putative 60S ribosomal protein L10a
+hin:HI_0640	ribosomal protein L10 (rpL10)
+hie:R2846_1700	rpL10; 50S ribosomal protein L10
+hiz:R2866_1843	rpL10; 50S ribosomal protein L10
+pmu:PM1739	rpL10; RpL10
+cza:CYCME_0736	rpl10; 50S ribosomal protein L10
+bma:BMA2643	rpL10; ribosomal protein L10
+hpy:HP_1200	ribosomal protein L10 (rpl10)
+hpd:KHP_1094	rpl10; ribosomal protein L10
+spm:spyM18_1048	rpl10; 50S ribosomal protein L10
+uur:UU010	rpL10; ribosomal protein L10
+syn:sll1745	rpl10; 50S ribosomal protein L10
+syz:MYO_18480	rpl10; 50S ribosomal protein L10
+syy:SYNGTS_0843	rpl10; 50S ribosomal protein L10
+syt:SYNGTI_0843	rpl10; 50S ribosomal protein L10
+sys:SYNPCCN_0842	rpl10; 50S ribosomal protein L10
+syq:SYNPCCP_0842	rpl10; 50S ribosomal protein L10
+syj:D082_17970	rpl10; LSU ribosomal protein L10p (P0)
+syc:syc0893_d	rpl10; 50S ribosomal protein L10
+syp:SYNPCC7002_A1027	rpl10; 50S ribosomal protein L10
+syh:Syncc8109_2578	rpl10; 50S ribosomal protein L10
+syw:SYNW2341	rpl10, rplJ; 50S ribosomal protein L10
+pmm:PMM0202	rpl10, rplJ; 50S ribosomal protein L10
+tvn:NIES2134_103980	rpl10; 50S ribosomal protein L10
+tel:tlr0297	rpl10; 50S ribosomal protein L10
+chon:NIES4102_15680	rpl10; 50S ribosomal protein L10
+mar:MAE_43870	rpl10; 50S ribosomal protein L10
+mvz:myaer102_18040	rpl10; 50S ribosomal protein L10
+cyt:cce_0224	rpl10; 50S ribosomal protein L10
+gvi:glr1601	rpl10; ORF_ID:glr1601
+ana:alr5302	rpl10; 50S ribosomal protein L10
+stan:STA3757_33200	rpl10; 50S ribosomal protein L10
+cfe:CF0318	rpl10; 50S ribosomal protein L10
+mesg:MLAUSG7_0033	rpl10e; 50S ribosomal protein L10e
+mesa:MLASG1_1213	rpl10e; 50S ribosomal protein L10e
+mmd:GYY_07280	rpl10e; 50S ribosomal protein L10e
+mmak:MMKA1_15140	rpl10e; 50S ribosomal protein L10e
+mmao:MMOS7_13960	rpl10e; 50S ribosomal protein L10e
+mmg:MTBMA_c15020	rpl10e; 50S ribosomal protein L10e
+mwo:MWSIV6_0219	rpl10; 50S ribosomal protein L10
+mwo:MWSIV6_1510	rpl10e; 50S ribosomal protein L10e {ECO:0000255|HAMAP-Rule:MF_00448}
+mst:Msp_0327	rpl10e; 50S ribosomal protein L10e
+mst:Msp_1264	rpl10p; 50S ribosomal protein L10P
+mru:mru_1898	ribosomal protein L10e Rpl10e
+meb:Abm4_1503	ribosomal protein L10e Rpl10e
+mmil:sm9_0349	rplPO; ribosomal protein L10 Rpl10
+mmil:sm9_2001	ribosomal protein L10e Rpl10e
+mol:YLM1_1354	ribosomal protein L10e Rpl10e
+meth:MBMB1_1649	rpl10e; 50S ribosomal protein L10e
+mfc:BRM9_0903	ribosomal protein L10e Rpl10e
+mfi:DSM1535_0870	rpl10e; 50S ribosomal protein L10e
+mcub:MCBB_0404	rpl10; 50S ribosomal protein L10 {ECO:0000255|HAMAP-Rule:MF_00280}
+mcub:MCBB_1955	rpl10e; 50S ribosomal protein L10e {ECO:0000255|HAMAP-Rule:MF_00448}
+afu:AF_1491	LSU ribosomal protein L10E (rpl10E)
+pfi:PFC_05610	rpl10e; 50S ribosomal protein L10e
+pab:PAB1444	rpl10E ribosomal protein L10
+pab:PAB1167	rpl10E LSU ribosomal protein L10E
+pys:Py04_1121	RPL10, large subunit ribosomal protein L10e
+tga:TGAM_0488	rpl10E-1; LSU ribosomal protein L10E (rpl10E)
+tga:TGAM_2010	rpl10E-2; LSU ribosomal protein L10 (rpl10E)
+the:GQS_04910	rpl10e; 50S ribosomal protein L10e
+thh:CDI07_00985	rpl10e; 50S ribosomal protein L16
+tcq:TIRI35C_0420	rpl10e; 50S ribosomal protein L10e
+mbu:Mbur_1422	rpl10ae; LSU ribosomal protein L10AE
+mbu:Mbur_1947	rpl10e; LSU ribosomal protein L10E
+mbg:BN140_0899	rpl10e; 50S ribosomal protein L10e
+mema:MMAB1_1174	rpl10e; 50S ribosomal protein L10e
+mpd:MCP_0368	rpl10e; 50S ribosomal protein L10e
+mez:Mtc_0068	rpl10e; LSU ribosomal protein L10AE
+rci:LRC25	rpl10e; 50S ribosomal protein L10E
+rci:RCIX1996	rpl10e; 50S ribosomal protein L10E
+hal:VNG_0099G	rpl10e; 50S ribosomal protein L10E
+hal:VNG_1104G	rpl10p; 50S ribosomal protein L10P
+hsl:OE_2601R	rpl10; 50S ribosomal protein L10
+hhb:Hhub_2311	rpl10; 50S ribosomal protein L10
+halh:HTSR_0249	rpl10e; 50S ribosomal protein L10e
+halh:HTSR_1068	rpl10p; 50S ribosomal protein L10
+hhsr:HSR6_0236	rpl10e; 50S ribosomal protein L10e
+hhsr:HSR6_1105	rpl10p; 50S ribosomal protein L10
+hsu:HLASF_0347	rpl10e; 50S ribosomal protein L10e
+hsu:HLASF_1101	rpl10p; 50S ribosomal protein L10
+hsf:HLASA_0346	rpl10e; 50S ribosomal protein L10e
+hsf:HLASA_1090	rpl10p; 50S ribosomal protein L10
+sali:L593_10960	rpl10e; 50S ribosomal protein L10e
+hma:rrnAC1417	rpl10E; 50S ribosomal protein L10E
+hma:rrnAC2357	rpl10E; 50S ribosomal protein L10e
+nph:NP_4450A	rpl10; 50S ribosomal protein L10
+nmo:Nmlp_3055	rpl10; 50S ribosomal protein L10
+hall:LC1Hm_1642	rpl10p; Ribosomal protein L10
+hall:LC1Hm_3160	rpl10e; Ribosomal protein L10e
+hwa:HQ_2902A	rpl10; 50S ribosomal protein L10
+hwc:Hqrw_3302	rpl10; 50S ribosomal protein L10
+hvo:HVO_2756	rpl10; 50S ribosomal protein L10
+hdf:AArcSl_0295	rpl10p; 50S ribosomal protein L10
+hdf:AArcSl_1554	rpl10e; 50S ribosomal protein L10e
+nmg:Nmag_3519	rpl10; 50S ribosomal protein L10
+mer:MMINT_13240	rpl10e; 50S ribosomal protein L10e
+marc:AR505_1421	ribosomal protein L10e Rpl10e
+ape:APE_0449	rpl10e; 50S ribosomal protein L10e
+acj:ACAM_0328	rpl10e; 50S ribosomal protein L10
+sto:STK_22640	rpl10e; 50S ribosomal protein L10e
+sso:SSO0294	rpl10E; LSU ribosomal protein L10E (rpl10E)
+sacn:SacN8_00835	rpl10e; 50S ribosomal protein L10e
+sacr:SacRon12I_00835	rpl10e; 50S ribosomal protein L10e
+ttn:TTX_0511	rpl10p; 50S ribosomal protein L10p
+ttn:TTX_1804	rpl10e; 50S ribosomal protein L10e
+nir:NSED_02325	rpl10e; 50S ribosomal protein L10e
+nkr:NKOR_02235	rpl10e; 50S ribosomal protein L10e
+nid:NPIRD3C_1910	rpl10e; 50S ribosomal protein L10e
+nin:NADRNF5_1724	rpl10e; 50S ribosomal protein L10e
+nga:Ngar_c00870	rpl10p; acidic ribosomal protein P0
+nga:Ngar_c18610	rpl10e; 50S ribosomal protein L10e
+nvn:NVIE_003540	rpl10e; 50S ribosomal protein L10e
+nvn:NVIE_016660	rpl10p; acidic ribosomal protein P0 (L10p)
+nfn:NFRAN_0451	rpl10e; 50S ribosomal protein L10e
+ncv:NCAV_0900	rpl10e; 50S ribosomal protein L10e
+ncv:NCAV_1541	rpl10p; Acidic ribosomal protein P0 (L10p)
+ndv:NDEV_0421	rpl10e; 50S ribosomal protein L10e
+ncon:LC1Nh_0099	rpl10p; 50S ribosomal protein L10
+ncon:LC1Nh_1146	rpl10e; 50S ribosomal protein L10e

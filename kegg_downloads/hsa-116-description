@@ -1,0 +1,54 @@
+ENTRY       116               CDS       T01001
+SYMBOL      ADCYAP1, PACAP
+NAME        (RefSeq) adenylate cyclase activating polypeptide 1
+ORTHOLOGY   K05262  pituitary adenylate cyclase-activating polypeptide
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04024  cAMP signaling pathway
+            hsa04080  Neuroactive ligand-receptor interaction
+            hsa04713  Circadian entrainment
+            hsa04911  Insulin secretion
+            hsa04924  Renin secretion
+DRUG_TARGET Vipalanebart: D12459
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04024 cAMP signaling pathway
+                116 (ADCYAP1)
+              09133 Signaling molecules and interaction
+               04080 Neuroactive ligand-receptor interaction
+                116 (ADCYAP1)
+             09150 Organismal Systems
+              09152 Endocrine system
+               04911 Insulin secretion
+                116 (ADCYAP1)
+               04924 Renin secretion
+                116 (ADCYAP1)
+              09159 Environmental adaptation
+               04713 Circadian entrainment
+                116 (ADCYAP1)
+POSITION    18:904411..912172
+MOTIF       Pfam: Hormone_2
+DBLINKS     NCBI-GeneID: 116
+            NCBI-ProteinID: NP_001093203
+            OMIM: 102980
+            HGNC: 241
+            Ensembl: ENSG00000141433
+            Pharos: P18509(Tbio)
+            CPD: C16088 C16089
+            UniProt: P18509
+STRUCTURE   PDB
+AASEQ       176
+            MTMCSGARLALLVYGIIMHSSVYSSPAAAGLRFPGIRPEEEAYGEDGNPLPDFDGSEPPG
+            AGSPASAPRAAAAWYRPAGRRDVAHGILNEAYRKVLDQLSAGKHLQSLVARGVGGSLGGG
+            AGDDAEPLSKRHSDGIFTDSYSRYRKQMAVKKYLAAVLGKRYKQRVKNKGRRIAYL
+NTSEQ       531
+            atgaccatgtgtagcggagcgaggctggccctgctggtctatgggataatcatgcacagc
+            agcgtctacagctcacctgccgccgccggactccggttccccgggatcaggccagaggaa
+            gaggcgtacggcgaggacggaaacccgctgccagacttcgatggctcggagccgccgggc
+            gcagggagccccgcctccgcgccgcgcgccgccgccgcctggtaccgcccggccgggaga
+            agagatgtcgcccacgggatccttaacgaggcctaccgcaaagtgctggaccagctgtcc
+            gccgggaagcacctgcagtcgctcgtggcccggggcgtgggtgggagcctcggcggcggc
+            gcgggggacgacgcggagccgctctccaagcgccactcggacgggatcttcacggacagc
+            tacagccgctaccggaaacaaatggctgtcaagaaatacttggcggccgtcctagggaag
+            aggtataaacaaagggttaaaaacaaaggacgccgaatagcttatttgtag
+///

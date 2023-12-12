@@ -1,0 +1,91 @@
+ENTRY       1535              CDS       T01001
+SYMBOL      CYBA, CGD4, p22-PHOX
+NAME        (RefSeq) cytochrome b-245 alpha chain
+ORTHOLOGY   K08009  cytochrome b-245, alpha polypeptide
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04145  Phagosome
+            hsa04380  Osteoclast differentiation
+            hsa04613  Neutrophil extracellular trap formation
+            hsa04621  NOD-like receptor signaling pathway
+            hsa04670  Leukocyte transendothelial migration
+            hsa05020  Prion disease
+            hsa05140  Leishmaniasis
+            hsa05208  Chemical carcinogenesis - reactive oxygen species
+            hsa05415  Diabetic cardiomyopathy
+            hsa05417  Lipid and atherosclerosis
+            hsa05418  Fluid shear stress and atherosclerosis
+NETWORK     nt06415  PI3K signaling
+            nt06465  Prion disease
+  ELEMENT   N01204  PRNP-PI3K-NOX2 signaling pathway
+            N01205  Scrapie conformation PrPSc to PRNP-PI3K-NOX2 signaling pathway
+DISEASE     H00098  Chronic granulomatous disease
+            H01167  Granulibacter infection
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09140 Cellular Processes
+              09141 Transport and catabolism
+               04145 Phagosome
+                1535 (CYBA)
+             09150 Organismal Systems
+              09151 Immune system
+               04613 Neutrophil extracellular trap formation
+                1535 (CYBA)
+               04621 NOD-like receptor signaling pathway
+                1535 (CYBA)
+               04670 Leukocyte transendothelial migration
+                1535 (CYBA)
+              09158 Development and regeneration
+               04380 Osteoclast differentiation
+                1535 (CYBA)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05208 Chemical carcinogenesis - reactive oxygen species
+                1535 (CYBA)
+              09174 Infectious disease: parasitic
+               05140 Leishmaniasis
+                1535 (CYBA)
+              09164 Neurodegenerative disease
+               05020 Prion disease
+                1535 (CYBA)
+              09166 Cardiovascular disease
+               05417 Lipid and atherosclerosis
+                1535 (CYBA)
+               05418 Fluid shear stress and atherosclerosis
+                1535 (CYBA)
+               05415 Diabetic cardiomyopathy
+                1535 (CYBA)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                1535 (CYBA)
+            Membrane trafficking [BR:hsa04131]
+             Others
+              NADPH oxidases (Nox) and associated proteins
+               Nox associated proteins
+                1535 (CYBA)
+POSITION    16:complement(88643289..88651053)
+MOTIF       Pfam: Cytochrom_B558a Cg6151-P DUF6030 DUF308
+DBLINKS     NCBI-GeneID: 1535
+            NCBI-ProteinID: NP_000092
+            OMIM: 608508
+            HGNC: 2577
+            Ensembl: ENSG00000051523
+            Pharos: P13498(Tbio)
+            UniProt: P13498 B4DT46
+STRUCTURE   PDB
+AASEQ       195
+            MGQIEWAMWANEQALASGLILITGGIVATAGRFTQWYFGAYSIVAGVFVCLLEYPRGKRK
+            KGSTMERWGQKYMTAVVKLFGPFTRNYYVRAVLHLLLSVPAGFLLATILGTACLAIASGI
+            YLLAAVRGEQWTPIEPKPRERPQIGGTIKQPPSNPPPRPPAEARKKPSEEEAAVAAGGPP
+            GGPQVNPIPVTDEVV
+NTSEQ       588
+            atggggcagatcgagtgggccatgtgggccaacgaacaggcgctggcgtccggcctgatc
+            ctcatcaccgggggcatcgtggccacagctgggcgcttcacccagtggtactttggtgcc
+            tactccattgtggcgggcgtgtttgtgtgcctgctggagtacccccgggggaagaggaag
+            aagggctccaccatggagcgctggggacagaagtacatgaccgccgtggtgaagctgttc
+            gggccctttaccaggaattactatgttcgggccgtcctgcatctcctgctctcggtgccc
+            gccggcttcctgctggccaccatccttgggaccgcctgcctggccattgcgagcggcatc
+            tacctactggcggctgtgcgtggcgagcagtggacgcccatcgagcccaagccccgggag
+            cggccgcagatcggaggcaccatcaagcagccgcccagcaaccccccgccgcggcccccg
+            gccgaggcccgcaagaagcccagcgaggaggaggctgcggtggcggcggggggacccccg
+            ggaggtccccaggtcaaccccatcccggtgaccgacgaggtcgtgtga
+///

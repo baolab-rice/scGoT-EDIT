@@ -1,0 +1,59 @@
+ENTRY       9095              CDS       T01001
+SYMBOL      TBX19, TBS19, TPIT, dJ747L4.1
+NAME        (RefSeq) T-box transcription factor 19
+ORTHOLOGY   K10184  T-box protein 19
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H01011  Adrenocorticotropic hormone deficiency
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                9095 (TBX19)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Other transcription factors
+               T-box
+                9095 (TBX19)
+POSITION    1:168280877..168314426
+MOTIF       Pfam: T-box
+DBLINKS     NCBI-GeneID: 9095
+            NCBI-ProteinID: NP_005140
+            OMIM: 604614
+            HGNC: 11596
+            Ensembl: ENSG00000143178
+            Pharos: O60806(Tbio)
+            UniProt: O60806 B3KRD9
+AASEQ       448
+            MAMSELGTRKPSDGTVSHLLNVVESELQAGREKGDPTEKQLQIILEDAPLWQRFKEVTNE
+            MIVTKNGRRMFPVLKISVTGLDPNAMYSLLLDFVPTDSHRWKYVNGEWVPAGKPEVSSHS
+            CVYIHPDSPNFGAHWMKAPISFSKVKLTNKLNGGGQIMLNSLHKYEPQVHIVRVGSAHRM
+            VTNCSFPETQFIAVTAYQNEEITALKIKYNPFAKAFLDAKERNHLRDVPEAISESQHVTY
+            SHLGGWIFSNPDGVCTAGNSNYQYAAPLPLPAPHTHHGCEHYSGLRGHRQAPYPSAYMHR
+            NHSPSVNLIESSSNNLQVFSGPDSWTSLSSTPHASILSVPHTNGPINPGPSPYPCLWTIS
+            NGAGGPSGPGPEVHASTPGAFLLGNPAVTSPPSVLSTQAPTSAGVEVLGEPSLTSIAVST
+            WTAVASHPFAGWGGPGAGGHHSPSSLDG
+NTSEQ       1347
+            atggccatgagtgagctgggcactcggaagcccagcgatggcactgtttctcatctgctc
+            aatgtggtggagagtgagcttcaggcagggagggaaaaaggcgaccctacggagaagcaa
+            cttcagatcatcctggaggatgcacctctctggcagagattcaaggaagtcactaatgag
+            atgattgtgaccaagaatggcagacggatgtttccagtcctaaagattagtgtcacaggg
+            ttggaccccaatgccatgtactccctcctgctggactttgtccctacggacagtcaccgc
+            tggaagtacgtcaacggggaatgggtgcccgctggcaagccagaggtctccagccacagc
+            tgcgtctacattcacccggactcccccaactttggggcccactggatgaaagctcccatc
+            tccttcagcaaagtgaagctgaccaacaagctcaatggaggcgggcagataatgttgaat
+            tctctgcataaatatgaaccccaggttcacatagtgcgtgttggaagtgcccatcgaatg
+            gtaacaaactgctccttccctgaaacccagttcatagccgtgactgcctatcagaatgag
+            gagataacggctctcaaaatcaagtacaatccttttgccaaagccttcttggatgccaag
+            gaaagaaatcacctaagagacgtaccggaggctatctctgagagccagcatgtgacctat
+            tctcacttgggaggctggatcttttccaatccagatggagtgtgcacagcaggaaactcc
+            aattaccagtatgccgctcctctgcctctgcctgctccccacacccaccatggctgtgag
+            cactattcgggtctccgaggacaccggcaggctccctacccttctgcgtacatgcacaga
+            aaccattctccctcagtgaatttgatagaaagctcaagcaataatctgcaagttttctcg
+            ggacctgacagctggacttccttatcctccacaccccatgccagcatcctgtctgtaccc
+            cacaccaacggaccaatcaatccagggcccagcccctacccgtgcctgtggaccatcagc
+            aatggtgccggaggccccagtgggccaggcccggaggtgcacgccagcaccccaggagca
+            tttctcctcggaaacccagctgtgacttcacccccttctgtgctctccacccaagcaccc
+            acttcggctggtgtggaggttctgggggagccctcgctaaccagcattgctgtgtccacc
+            tggacagcagtggcctcgcatcccttcgcgggctggggtggcccaggagcgggtgggcac
+            cattctccttcctcactggatggttaa
+///

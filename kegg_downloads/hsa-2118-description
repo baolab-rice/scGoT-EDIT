@@ -1,0 +1,69 @@
+ENTRY       2118              CDS       T01001
+SYMBOL      ETV4, E1A-F, E1AF, PEA3, PEAS3
+NAME        (RefSeq) ETS variant transcription factor 4
+ORTHOLOGY   K15592  ets translocation variant 4
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa05202  Transcriptional misregulation in cancer
+DISEASE     H00024  Prostate cancer
+            H00035  Ewing sarcoma
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09161 Cancer: overview
+               05202 Transcriptional misregulation in cancer
+                2118 (ETV4)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                2118 (ETV4)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Helix-turn-helix
+               Tryptophan clusters Ets-type
+                2118 (ETV4)
+POSITION    17:complement(43527846..43546340)
+MOTIF       Pfam: ETS_PEA3_N Ets
+DBLINKS     NCBI-GeneID: 2118
+            NCBI-ProteinID: NP_001073143
+            OMIM: 600711
+            HGNC: 3493
+            Ensembl: ENSG00000175832
+            Pharos: P43268(Tbio)
+            UniProt: P43268
+STRUCTURE   PDB
+AASEQ       484
+            MERRMKAGYLDQQVPYTFSSKSPGNGSLREALIGPLGKLMDPGSLPPLDSEDLFQDLSHF
+            QETWLAEAQVPDSDEQFVPDFHSENLAFHSPTTRIKKEPQSPRTDPALSCSRKPPLPYHH
+            GEQCLYSSAYDPPRQIAIKSPAPGALGQSPLQPFPRAEQRNFLRSSGTSQPHPGHGYLGE
+            HSSVFQQPLDICHSFTSQGGGREPLPAPYQHQLSEPCPPYPQQSFKQEYHDPLYEQAGQP
+            AVDQGGVNGHRYPGAGVVIKQEQTDFAYDSDVTGCASMYLHTEGFSGPSPGDGAMGYGYE
+            KPLRPFPDDVCVVPEKFEGDIKQEGVGAFREGPPYQRRGALQLWQFLVALLDDPTNAHFI
+            AWTGRGMEFKLIEPEEVARLWGIQKNRPAMNYDKLSRSLRYYYEKGIMQKVAGERYVYKF
+            VCEPEALFSLAFPDNQRPALKAEFDRPVSEEDTVPLSHLDESPAYLPELAGPAQPFGPKG
+            GYSY
+NTSEQ       1455
+            atggagcggaggatgaaagccggatacttggaccagcaagtgccctacaccttcagcagc
+            aaatcgcccggaaatgggagcttgcgcgaagcgctgatcggcccgctggggaagctcatg
+            gacccgggctccctgccgcccctcgactctgaagatctcttccaggatctaagtcacttc
+            caggagacgtggctcgctgaagctcaggtaccagacagtgatgagcagtttgttcctgat
+            ttccattcagaaaacctagctttccacagccccaccaccaggatcaagaaggagccccag
+            agtccccgcacagacccggccctgtcctgcagcaggaagccgccactcccctaccaccat
+            ggcgagcagtgcctttactccagtgcctatgacccccccagacaaatcgccatcaagtcc
+            cctgcccctggtgcccttggacagtcgcccctacagccctttccccgggcagagcaacgg
+            aatttcctgagatcctctggcacctcccagccccaccctggccatgggtacctcggggaa
+            catagctccgtcttccagcagcccctggacatttgccactccttcacatctcagggaggg
+            ggccgggaacccctcccagccccctaccaacaccagctgtcggagccctgcccaccctat
+            ccccagcagagctttaagcaagaataccatgatcccctgtatgaacaggcgggccagcca
+            gccgtggaccagggtggggtcaatgggcacaggtacccaggggcgggggtggtgatcaaa
+            caggaacagacggacttcgcctacgactcagatgtcaccgggtgcgcatcaatgtacctc
+            cacacagagggcttctctgggccctctccaggtgacggggccatgggctatggctatgag
+            aaacctctgcgaccattcccagatgatgtctgcgttgtccctgagaaatttgaaggagac
+            atcaagcaggaaggggtcggtgcatttcgagaggggccgccctaccagcgccggggtgcc
+            ctgcagctgtggcaatttctggtggccttgctggatgacccaacaaatgcccatttcatt
+            gcctggacgggccggggaatggagttcaagctcattgagcctgaggaggtcgccaggctc
+            tggggcatccagaagaaccggccagccatgaattacgacaagctgagccgctcgctccga
+            tactattatgagaaaggcatcatgcagaaggtggctggtgagcgttacgtgtacaagttt
+            gtgtgtgagcccgaggccctcttctctttggccttcccggacaatcagcgtccagctctc
+            aaggctgagtttgaccggcctgtcagtgaggaggacacagtccctttgtcccacttggat
+            gagagccccgcctacctcccagagctggctggccccgcccagccatttggccccaagggt
+            ggctactcttactag
+///

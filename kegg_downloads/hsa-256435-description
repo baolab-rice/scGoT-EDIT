@@ -1,0 +1,63 @@
+ENTRY       256435            CDS       T01001
+SYMBOL      ST6GALNAC3, PRO7177, SIAT7C, ST6GALNACIII, STY
+NAME        (RefSeq) ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase 3
+ORTHOLOGY   K03373  N-acetylgalactosaminide alpha-2,6-sialyltransferase (sialyltransferase 7C) [EC:2.4.3.7]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00512  Mucin type O-glycan biosynthesis
+            hsa00604  Glycosphingolipid biosynthesis - ganglio series
+            hsa01100  Metabolic pathways
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09107 Glycan biosynthesis and metabolism
+               00512 Mucin type O-glycan biosynthesis
+                256435 (ST6GALNAC3)
+               00604 Glycosphingolipid biosynthesis - ganglio series
+                256435 (ST6GALNAC3)
+             09180 Brite Hierarchies
+              09181 Protein families: metabolism
+               01003 Glycosyltransferases [BR:hsa01003]
+                256435 (ST6GALNAC3)
+            Enzymes [BR:hsa01000]
+             2. Transferases
+              2.4  Glycosyltransferases
+               2.4.3  Sialyltransferases
+                2.4.3.7  alpha-N-acetylneuraminyl-2,3-beta-galactosyl-1,3-N-acetylgalactosaminide 6-alpha-sialyltransferase
+                 256435 (ST6GALNAC3)
+            Glycosyltransferases [BR:hsa01003]
+             Terminal extension
+              Sialyltransferase
+               256435 (ST6GALNAC3)
+POSITION    1:76074746..76637339
+MOTIF       Pfam: Glyco_transf_29 PIF
+DBLINKS     NCBI-GeneID: 256435
+            NCBI-ProteinID: NP_694541
+            OMIM: 610133
+            HGNC: 19343
+            Ensembl: ENSG00000184005
+            Pharos: Q8NDV1(Tbio)
+            UniProt: Q8NDV1
+AASEQ       305
+            MACILKRKSVIAVSFIAAFLFLLVVRLVNEVNFPLLLNCFGQPGTKWIPFSYTYRRPLRT
+            HYGYINVKTQEPLQLDCDLCAIVSNSGQMVGQKVGNEIDRSSCIWRMNNAPTKGYEEDVG
+            RMTMIRVVSHTSVPLLLKNPDYFFKEANTTIYVIWGPFRNMRKDGNGIVYNMLKKTVGIY
+            PNAQIYVTTEKRMSYCDGVFKKETGKDRVQSGSYLSTGWFTFLLAMDACYGIHVYGMIND
+            TYCKTEGYRKVPYHYYEQGRDECDEYFLHEHAPYGGHRFITEKKVFAKWAKKHRIIFTHP
+            NWTLS
+NTSEQ       918
+            atggcctgcatcctgaagagaaagtctgtgattgctgtgagcttcatagcagcgttcctt
+            ttcctgctggttgtgcgtcttgtaaatgaagtgaatttcccattgctactaaactgcttt
+            ggacaacctggtacaaagtggataccattctcctacacatacaggcggccccttcgaact
+            cactatggatacataaatgtgaagacacaagagcctttgcaactggactgtgacctttgt
+            gccatagtgtcaaactcaggtcagatggttggccagaaggtgggaaatgagatagatcga
+            tcctcctgcatttggagaatgaacaatgcccccaccaaaggttatgaagaagatgtcggc
+            cgcatgaccatgattcgagttgtgtcccataccagcgttcctcttttgctaaaaaaccct
+            gattattttttcaaggaagcgaatactactatttatgttatttggggacctttccgcaat
+            atgaggaaagatggcaatggcatcgtttacaacatgttgaaaaagacagttggtatctat
+            ccgaatgcccaaatatacgtgaccacagagaagcgcatgagttactgtgatggagttttt
+            aagaaggaaactgggaaggacagagtccagtctggctcatatctcagcacagggtggttt
+            accttccttctggccatggacgcctgttatggcattcacgtctacgggatgataaatgac
+            acctactgcaagacagaagggtatagaaaagtcccctaccattattatgaacaaggaaga
+            gatgagtgtgatgaatattttcttcatgaacatgccccatatgggggtcataggtttatc
+            actgaaaagaaagtgtttgctaaatgggccaagaagcacaggataatatttacacatcca
+            aactggacattgtcttga
+///

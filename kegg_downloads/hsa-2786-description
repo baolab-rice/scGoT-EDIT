@@ -1,0 +1,117 @@
+ENTRY       2786              CDS       T01001
+SYMBOL      GNG4, HG3C
+NAME        (RefSeq) G protein subunit gamma 4
+ORTHOLOGY   K04541  guanine nucleotide-binding protein G(I)/G(S)/G(O) subunit gamma-4
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04014  Ras signaling pathway
+            hsa04062  Chemokine signaling pathway
+            hsa04151  PI3K-Akt signaling pathway
+            hsa04371  Apelin signaling pathway
+            hsa04713  Circadian entrainment
+            hsa04723  Retrograde endocannabinoid signaling
+            hsa04724  Glutamatergic synapse
+            hsa04725  Cholinergic synapse
+            hsa04726  Serotonergic synapse
+            hsa04727  GABAergic synapse
+            hsa04728  Dopaminergic synapse
+            hsa04926  Relaxin signaling pathway
+            hsa05032  Morphine addiction
+            hsa05034  Alcoholism
+            hsa05163  Human cytomegalovirus infection
+            hsa05167  Kaposi sarcoma-associated herpesvirus infection
+            hsa05170  Human immunodeficiency virus 1 infection
+            hsa05200  Pathways in cancer
+NETWORK     nt06124  Chemokine signaling (viruses)
+            nt06161  Human immunodeficiency virus type 1 (HIV-1)
+            nt06164  Kaposi sarcoma-associated herpesvirus (KSHV)
+            nt06167  Human cytomegalovirus (HCMV)
+            nt06224  CXCR signaling
+  ELEMENT   N00152  CXCR-GNB/G-ERK signaling pathway
+            N00153  CCR/CXCR-GNB/G-PI3K-RAC signaling pathway
+            N00154  CXCR-GNB/G-PI3K-AKT signaling pathway
+            N00157  KSHV vGPCR to GNB/G-ERK signaling pathway
+            N00158  KSHV vGPCR to GNB/G-PI3K-AKT signaling pathway
+            N00178  KSHV vGPCR to GNB/G-PI3K-JNK signaling pathway
+            N00399  CCR2-GNB/G-PI3K-NFKB signaling pathway
+            N00400  HCMV US28 to GNB/G-PI3K-NFKB signaling pathway
+            N00408  LPAR-GNB/G-Rho signaling pathway
+            N00409  HCMV UL33 to GNB/G-Rho signaling pathway
+            N00413  CXCR4-GNB/G-PLCB-PKC signaling pathway
+            N00428  CCR5-GNB/G-PLCB/G-PKC signaling pathway
+            N00433  CXCR4-GNB/G-RAC signaling pathway
+            N00434  HIV gp120 to CXCR4-GNB/G-RAC signaling pathway
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04014 Ras signaling pathway
+                2786 (GNG4)
+               04371 Apelin signaling pathway
+                2786 (GNG4)
+               04151 PI3K-Akt signaling pathway
+                2786 (GNG4)
+             09150 Organismal Systems
+              09151 Immune system
+               04062 Chemokine signaling pathway
+                2786 (GNG4)
+              09152 Endocrine system
+               04926 Relaxin signaling pathway
+                2786 (GNG4)
+              09156 Nervous system
+               04724 Glutamatergic synapse
+                2786 (GNG4)
+               04727 GABAergic synapse
+                2786 (GNG4)
+               04725 Cholinergic synapse
+                2786 (GNG4)
+               04728 Dopaminergic synapse
+                2786 (GNG4)
+               04726 Serotonergic synapse
+                2786 (GNG4)
+               04723 Retrograde endocannabinoid signaling
+                2786 (GNG4)
+              09159 Environmental adaptation
+               04713 Circadian entrainment
+                2786 (GNG4)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05200 Pathways in cancer
+                2786 (GNG4)
+              09172 Infectious disease: viral
+               05170 Human immunodeficiency virus 1 infection
+                2786 (GNG4)
+               05163 Human cytomegalovirus infection
+                2786 (GNG4)
+               05167 Kaposi sarcoma-associated herpesvirus infection
+                2786 (GNG4)
+              09165 Substance dependence
+               05032 Morphine addiction
+                2786 (GNG4)
+               05034 Alcoholism
+                2786 (GNG4)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04031 GTP-binding proteins [BR:hsa04031]
+                2786 (GNG4)
+            GTP-binding proteins [BR:hsa04031]
+             Heterotrimeric G-proteins
+              Gamma Subunits
+               Gamma [OT]
+                2786 (GNG4)
+POSITION    1:complement(235547685..235650608)
+MOTIF       Pfam: G-gamma ATP-synt_F Adeno_PV
+DBLINKS     NCBI-GeneID: 2786
+            NCBI-ProteinID: NP_001092191
+            OMIM: 604388
+            HGNC: 4407
+            Ensembl: ENSG00000168243
+            Pharos: P50150(Tdark)
+            UniProt: P50150 B1APZ0
+AASEQ       75
+            MKEGMSNNSTTSISQARKAVEQLKMEACMDRVKVSQAAADLLAYCEAHVREDPLIIPVPA
+            SENPFREKKFFCTIL
+NTSEQ       228
+            atgaaagagggcatgtctaataacagcaccactagcatctcccaagccaggaaagctgtg
+            gagcagctaaagatggaagcctgtatggacagggtcaaggtctcccaggcagctgcggac
+            ctcctggcctactgtgaagctcacgtgcgggaagatcctctcatcattccagtgcctgca
+            tcagaaaacccctttcgcgagaagaagttcttttgtaccattctctaa
+///

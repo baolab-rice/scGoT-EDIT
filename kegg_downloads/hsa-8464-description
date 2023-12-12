@@ -1,0 +1,74 @@
+ENTRY       8464              CDS       T01001
+SYMBOL      SUPT3H, SPT3, SPT3L
+NAME        (RefSeq) SPT3 homolog, SAGA and STAGA complex component
+ORTHOLOGY   K11313  transcription initiation protein SPT3
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa05202  Transcriptional misregulation in cancer
+NETWORK     nt06240  Transcription
+  ELEMENT   N00119  MLL-AF4 fusion to transcriptional activation
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09161 Cancer: overview
+               05202 Transcriptional misregulation in cancer
+                8464 (SUPT3H)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                8464 (SUPT3H)
+               03036 Chromosome and associated proteins [BR:hsa03036]
+                8464 (SUPT3H)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Coactivators
+                SAGA/TFTC/STAGA complex
+                 8464 (SUPT3H)
+            Chromosome and associated proteins [BR:hsa03036]
+             Eukaryotic type
+              Histone modification proteins
+               HAT complexes
+                PCAF complex
+                 8464 (SUPT3H)
+                STAGA complex
+                 8464 (SUPT3H)
+                TFTC complex
+                 8464 (SUPT3H)
+                SAGA complex
+                 8464 (SUPT3H)
+                SLIK complex
+                 8464 (SUPT3H)
+POSITION    6:complement(44809057..45377934)
+MOTIF       Pfam: TFIID-18kDa DUF4093 CBFD_NFYB_HMF Hit1_C
+DBLINKS     NCBI-GeneID: 8464
+            NCBI-ProteinID: NP_003590
+            OMIM: 602947
+            HGNC: 11466
+            Ensembl: ENSG00000196284
+            Pharos: O75486(Tbio)
+            UniProt: O75486 A0A024RD67
+STRUCTURE   PDB
+AASEQ       317
+            MNNTAASPMSTATSSSGRSTGKSISFATELQSMMYSLGDARRPLHETAVLVEDVVHTQLI
+            NLLQQAAEVSQLRGARVITPEDLLFLMRKDKKKLRRLLKYMFIRDYKSKIVKGIDEDDLL
+            EDKLSGSNNANKRQKIAQDFLNSIDQTGELLAMFEDDEIDEVKQERMERAERQTRIMDSA
+            QYAEFCESRQLSFSKKASKFRDWLDCSSMEIKPNVVAMEILAYLAYETVAQLVDLALLVR
+            QDMVTKAGDPFSHAISATFIQYHNSAESTAACGVEAHSDAIQPCHIREAIRRYSHRIGPL
+            SPFTNAYRRNGMAFLAC
+NTSEQ       954
+            atgaataatacggcagctagtccaatgtctactgcaacttcaagtagtggaaggagtaca
+            gggaagtctataagctttgcaacagaattacagagtatgatgtattctttaggtgatgct
+            agaaggcctcttcatgaaacagcagttttggtagaagatgtggtacacactcagttaatt
+            aatctgttacagcaagctgctgaagtttctcagctgcggggagcaagggtaatcactcct
+            gaagatcttctgtttttgatgcgcaaagataagaaaaaacttagaagactgctaaaatac
+            atgtttatccgagactacaaatcaaagattgtcaaaggcatcgatgaggatgatcttctc
+            gaagacaaattgagtggcagcaataatgcgaacaaaagacaaaagattgctcaggacttc
+            ctcaactctattgaccagacaggagaacttttagcaatgtttgaagatgacgaaattgat
+            gaagttaaacaagaaagaatggagagagcagaaagacaaactcgaattatggattcagct
+            caatatgcagaattctgtgaaagtcgacaattaagtttctccaaaaaagcttccaaattt
+            cgagactggttggactgcagcagtatggagataaaacccaatgttgtcgcaatggaaatc
+            ttagcatatttagcgtatgaaactgtggcacagttagtggatctggctcttcttgtgagg
+            caagacatggtaaccaaggcaggggaccccttcagccatgccatttctgcaaccttcatt
+            cagtatcacaactctgctgagagcactgcagcctgtggtgttgaggctcacagcgatgcc
+            atccagccctgccacatcagagaggccattcgacgctacagccacaggattggcccactt
+            tccccattcacaaatgcctaccgcaggaatgggatggcttttctagcctgctga
+///

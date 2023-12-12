@@ -1,0 +1,118 @@
+ENTRY       5333              CDS       T01001
+SYMBOL      PLCD1, NDNC3, PLC-III
+NAME        (RefSeq) phospholipase C delta 1
+ORTHOLOGY   K05857  phosphatidylinositol phospholipase C, delta [EC:3.1.4.11]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00562  Inositol phosphate metabolism
+            hsa01100  Metabolic pathways
+            hsa04020  Calcium signaling pathway
+            hsa04070  Phosphatidylinositol signaling system
+            hsa04919  Thyroid hormone signaling pathway
+            hsa04933  AGE-RAGE signaling pathway in diabetic complications
+            hsa05131  Shigellosis
+MODULE      hsa_M00130  Inositol phosphate metabolism, PI=> PIP2 => Ins(1,4,5)P3 => Ins(1,3,4,5)P4
+DISEASE     H01307  Nonsyndromic congenital nail disorder
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09101 Carbohydrate metabolism
+               00562 Inositol phosphate metabolism
+                5333 (PLCD1)
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04020 Calcium signaling pathway
+                5333 (PLCD1)
+               04070 Phosphatidylinositol signaling system
+                5333 (PLCD1)
+             09150 Organismal Systems
+              09152 Endocrine system
+               04919 Thyroid hormone signaling pathway
+                5333 (PLCD1)
+             09160 Human Diseases
+              09171 Infectious disease: bacterial
+               05131 Shigellosis
+                5333 (PLCD1)
+              09167 Endocrine and metabolic disease
+               04933 AGE-RAGE signaling pathway in diabetic complications
+                5333 (PLCD1)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                5333 (PLCD1)
+            Enzymes [BR:hsa01000]
+             3. Hydrolases
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.11  phosphoinositide phospholipase C
+                 5333 (PLCD1)
+            Membrane trafficking [BR:hsa04131]
+             Exocytosis
+              Calcium ion-dependent exocytosis
+               Phospholipases
+                5333 (PLCD1)
+             Endocytosis
+              Macropinocytosis
+               Phospholipase C
+                5333 (PLCD1)
+POSITION    3:complement(38007496..38029642)
+MOTIF       Pfam: PI-PLC-X PI-PLC-Y EF-hand_like EF-hand_10 C2 PH_12 EF-hand_7 EF-hand_6 PH EF-hand_1 EF-hand_5 TEP1_N
+DBLINKS     NCBI-GeneID: 5333
+            NCBI-ProteinID: NP_006216
+            OMIM: 602142
+            HGNC: 9060
+            Ensembl: ENSG00000187091
+            Pharos: P51178(Tchem)
+            UniProt: P51178 A8K8F9 A0A384MR47
+AASEQ       756
+            MDSGRDFLTLHGLQDDEDLQALLKGSQLLKVKSSSWRRERFYKLQEDCKTIWQESRKVMR
+            TPESQLFSIEDIQEVRMGHRTEGLEKFARDVPEDRCFSIVFKDQRNTLDLIAPSPADAQH
+            WVLGLHKIIHHSGSMDQRQKLQHWIHSCLRKADKNKDNKMSFKELQNFLKELNIQVDDSY
+            ARKIFRECDHSQTDSLEDEEIEAFYKMLTQRVEIDRTFAEAAGSGETLSVDQLVTFLQHQ
+            QREEAAGPALALSLIERYEPSETAKAQRQMTKDGFLMYLLSADGSAFSLAHRRVYQDMGQ
+            PLSHYLVSSSHNTYLLEDQLAGPSSTEAYIRALCKGCRCLELDCWDGPNQEPIIYHGYTF
+            TSKILFCDVLRAIRDYAFKASPYPVILSLENHCTLEQQRVMARHLHAILGPMLLNRPLDG
+            VTNSLPSPEQLKGKILLKGKKLGGLLPPGGEGGPEATVVSDEDEAAEMEDEAVRSRVQHK
+            PKEDKLRLAQELSDMVIYCKSVHFGGFSSPGTPGQAFYEMASFSENRALRLLQESGNGFV
+            RHNVGHLSRIYPAGWRTDSSNYSPVEMWNGGCQIVALNFQTPGPEMDVYQGRFQDNGACG
+            YVLKPAFLRDPNGTFNPRALAQGPWWARKRLNIRVISGQQLPKVNKNKNSIVDPKVTVEI
+            HGVSRDVASRQTAVITNNGFNPWWDTEFAFEVVVPDLALIRFLVEDYDASSKNDFIGQST
+            IPLNSLKQGYRHVHLMSKNGDQHPSATLFVKISLQD
+NTSEQ       2271
+            atggactcgggccgggacttcctgaccctgcacggcctacaggatgatgaggatctacag
+            gcgctgctgaagggcagccagctcctgaaggtgaagtccagctcatggaggagagagcgc
+            ttctacaagttgcaggaggactgcaagaccatctggcaggagtcccgcaaggtcatgcgg
+            accccggagtcccagctgttctccatcgaggacattcaggaggtgcgaatggggcaccgc
+            acggagggtctggagaagttcgcccgtgatgtgcccgaggaccgctgcttctccattgtc
+            ttcaaggaccagcgcaatacactagacctcatcgccccatcgccagctgatgcccagcac
+            tgggtgctggggctgcacaagatcatccaccactcaggctccatggaccagcgtcagaag
+            ctacagcactggattcactcctgcttgcgaaaagctgacaaaaacaaggacaacaagatg
+            agcttcaaggagctgcagaacttcctgaaggagctcaacatccaggtggacgacagctat
+            gcccggaagatcttcagggagtgtgaccactcccagacagactccctggaggacgaggag
+            attgaggccttctacaagatgctgacccagcgggtggagatcgaccgcaccttcgccgag
+            gccgcgggctcaggggagactctgtcggtggatcagttagtgacgttcctgcagcaccag
+            cagcgggaggaggcggcagggcctgcgctggccctctccctcattgagcgctacgagccc
+            agcgagactgccaaggcgcagcggcagatgaccaaggacggcttcctcatgtacttactg
+            tcggctgacggcagcgccttcagcctggcacaccgccgtgtctaccaggacatgggccag
+            ccacttagccactacctggtgtcctcttcacacaacacctacctgctggaggaccagcta
+            gccgggcccagcagcactgaagcctacatccgggcactgtgcaaaggctgccgatgcctg
+            gagcttgactgctgggacgggcccaaccaggaaccaatcatctaccacggctatactttc
+            acttccaagatcctcttctgcgatgtgctcagggccatccgggactatgccttcaaggcg
+            tccccctaccctgtcatcctatccctggagaaccactgcacactggagcagcagcgcgtg
+            atggcgcggcacctgcatgccatcctgggccccatgctgttgaaccgaccactggatggg
+            gtcaccaacagcctgccctcccctgagcaactgaaggggaagatcctgctgaaggggaag
+            aagctcggggggctcctgccccctggaggggagggtggccctgaggccactgtggtgtca
+            gacgaagacgaggctgctgagatggaggatgaggcagtgaggagccgtgtgcagcacaag
+            cccaaggaggacaagctcaggctagcacaggagctctctgacatggtcatttactgcaag
+            agtgtccactttgggggcttctccagtcctggcacccctggacaggccttctacgagatg
+            gcgtccttctctgagaaccgtgcccttcgactgctccaagaatcaggaaacggctttgtc
+            cgccacaacgtggggcacctgagcagaatctacccggctggatggagaacagactcctcc
+            aactacagccccgtggagatgtggaatgggggctgccagatcgtggccctgaatttccag
+            acacctgggccagagatggacgtgtaccagggccgcttccaggacaacggggcctgtggg
+            tacgtgctgaagcccgccttcctgcgagaccccaacggcacctttaacccccgcgccctg
+            gctcaggggccctggtgggcacggaagcggctcaacatcagggtcatttcggggcagcag
+            ctgccaaaagtcaacaagaataagaattcaattgtggaccccaaagtgacagtggagatc
+            catggcgtgagccgggacgtggccagccgccagactgctgtcatcaccaacaatggtttc
+            aacccatggtgggacacggagtttgcgtttgaggtagttgtgcctgaccttgccctcatc
+            cgcttcttggtggaagattatgatgcctcctccaagaatgacttcattggccagagtacc
+            atccccttgaacagcctcaagcaaggataccgccatgtccacctcatgtctaagaacggg
+            gaccagcatccatcagccaccctctttgtgaagatctccctccaggactag
+///

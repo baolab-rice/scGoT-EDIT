@@ -1,0 +1,41 @@
+ENTRY       51002             CDS       T01001
+SYMBOL      TPRKB, CGI-121, CGI121, GAMOS5
+NAME        (RefSeq) TP53RK binding protein
+ORTHOLOGY   K15901  EKC/KEOPS complex subunit TPRKB/CGI121
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H01722  Galloway-Mowat syndrome
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03016 Transfer RNA biogenesis [BR:hsa03016]
+                51002 (TPRKB)
+            Transfer RNA biogenesis [BR:hsa03016]
+             Eukaryotic type
+              tRNA modification factors
+               KEOPS/EKC complex
+                51002 (TPRKB)
+POSITION    2:complement(73729873..73737345)
+MOTIF       Pfam: CGI-121
+DBLINKS     NCBI-GeneID: 51002
+            NCBI-ProteinID: NP_001317317
+            OMIM: 608680
+            HGNC: 24259
+            Ensembl: ENSG00000144034
+            Pharos: Q9Y3C4(Tdark)
+            UniProt: Q9Y3C4
+STRUCTURE   PDB
+AASEQ       175
+            MQLTHQLDLFPECRVTLLLFKDVKNAGDLRRKAMEGTIDGSLINPTVIVDPFQILVAANK
+            AVHLYKLGKMKTRTLSTEIIFNLSPNNNISEALKKFGISANDTSILIVYIEEGEKQINQE
+            YLISQVEGHQVSLKNLPEIMNITEVKKIYKLSSQEESIGTLLDAIICRMSTKDVL
+NTSEQ       528
+            atgcagttaacacatcagctggacctatttcccgaatgcagggtaacccttctgttattt
+            aaagatgtaaaaaatgcgggagacttgagaagaaaggccatggaaggcaccatcgatgga
+            tcactgataaatcctacagtgattgttgatccatttcagatacttgtggcagcaaacaaa
+            gcagttcacctctacaaactgggaaaaatgaagacaagaactctatctactgaaattatt
+            ttcaacctttccccaaataacaatatttcagaggctttgaaaaaatttggtatctcagca
+            aatgacacttcaattctaattgtttacattgaagagggagaaaaacaaataaatcaagaa
+            tacctaatatctcaagtagaaggtcatcaggtttctctgaaaaatcttcctgaaataatg
+            aatattacagaagtcaaaaagatatataaactctcttcacaagaagaaagtattgggaca
+            ttattggatgctatcatttgtagaatgtcaacaaaagatgttttatga
+///

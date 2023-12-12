@@ -1,0 +1,49 @@
+ENTRY       9117              CDS       T01001
+SYMBOL      SEC22C, SEC22L3
+NAME        (RefSeq) SEC22 homolog C, vesicle trafficking protein
+ORTHOLOGY   K08520  SEC22 vesicle trafficking protein A/C
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                9117 (SEC22C)
+            Membrane trafficking [BR:hsa04131]
+             SNARE
+              VAMP, Ykt6, Sec22 (R)
+               Putative SNAREs
+                9117 (SEC22C)
+POSITION    3:complement(42547969..42601078)
+MOTIF       Pfam: Longin
+DBLINKS     NCBI-GeneID: 9117
+            NCBI-ProteinID: NP_116752
+            OMIM: 604028
+            HGNC: 16828
+            Ensembl: ENSG00000093183
+            Pharos: Q9BRL7(Tdark)
+            UniProt: Q9BRL7 A0A024R2N5
+AASEQ       303
+            MSVIFFACVVRVRDGLPLSASTDFYHTQDFLEWRRRLKSLALRLAQYPGRGSAEGCDFSI
+            HFSSFGDVACMAICSCQCPAAMAFCFLETLWWEFTASYDTTCIGLASRPYAFLEFDSIIQ
+            KVKWHFNYVSSSQMECSLEKIQEELKLQPPAVLTLEDTDVANGVMNGHTPMHLEPAPNFR
+            MEPVTALGILSLILNIMCAALNLIRGVHLAEHSLQVAHEEIGNILAFLVPFVACIFQCYL
+            YLFYSPARTMKVVLMLLFICLGNMYLHGLRNLWQILFHIGVAFLSSYQILTRQLQEKQSD
+            CGV
+NTSEQ       912
+            atgtccgtgatcttttttgcctgcgtggtacgggtaagggatggactgcccctctcagcc
+            tctactgatttttaccacacccaagattttttggaatggaggagacggctcaagagttta
+            gccttgcgactggcccagtatccaggtcgaggttctgcagaaggttgtgactttagtata
+            catttttcttctttcggggacgtggcctgcatggctatctgctcctgccagtgtccagca
+            gccatggccttctgcttcctggagaccctgtggtgggaattcacagcttcctatgacact
+            acctgcattggcctagcctccaggccatacgcttttcttgagtttgacagcatcattcag
+            aaagtgaagtggcattttaactatgtaagttcctctcagatggagtgcagcttggaaaaa
+            attcaggaggagctcaagttgcagcctccagcggttctcactctggaggacacagatgtg
+            gcaaatggggtgatgaatggtcacacaccgatgcacttggagcctgctcctaatttccga
+            atggaaccagtgacagccctgggtatcctctccctcattctcaacatcatgtgtgctgcc
+            ctgaatctcattcgaggagttcaccttgcagaacattctttacaggttgcccatgaggaa
+            attggaaacattctggcttttcttgttcctttcgtagcctgcattttccagtgttatttg
+            tacctgttctacagtccagccaggactatgaaggtggtgcttatgctgctctttatttgc
+            ctgggcaacatgtacctgcacgggctgaggaacctctggcaaatccttttccacatagga
+            gtggcttttctgtcttcatatcagatactaacaaggcagcttcaggagaagcagtctgac
+            tgtggagtatga
+///

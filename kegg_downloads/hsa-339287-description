@@ -1,0 +1,60 @@
+ENTRY       339287            CDS       T01001
+SYMBOL      MSL1, MSL-1
+NAME        (RefSeq) MSL complex subunit 1
+ORTHOLOGY   K13163  male-specific lethal 1
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03041 Spliceosome [BR:hsa03041]
+                339287 (MSL1)
+               03036 Chromosome and associated proteins [BR:hsa03036]
+                339287 (MSL1)
+            Spliceosome [BR:hsa03041]
+             Other splicing related proteins
+              Spliceosome associated proteins (SAPs)
+               hnRNP proteins
+                339287 (MSL1)
+            Chromosome and associated proteins [BR:hsa03036]
+             Eukaryotic type
+              Histone modification proteins
+               HAT complexes
+                MSL complex
+                 339287 (MSL1)
+POSITION    17:40121971..40136917
+MOTIF       Pfam: PEHE tRNA-synt_1c
+DBLINKS     NCBI-GeneID: 339287
+            NCBI-ProteinID: NP_001012241
+            OMIM: 614801
+            HGNC: 27905
+            Ensembl: ENSG00000188895
+            Pharos: Q68DK7(Tbio)
+            UniProt: Q68DK7 B3KWR7
+STRUCTURE   PDB
+AASEQ       351
+            MERRMQLVKKDNEKERHKLFQGYETEEREETELSEKIKLECQPELSETSQTLPPKPFSCG
+            RSGKGHKRKSPFGSTERKTPVKKLAPEFSKVKTKTPKHSPIKEEPCGSLSETVCKRELRS
+            QETPEKPRSSVDTPPRLSTPQKGPSTHPKEKAFSSEIEDLPYLSTTEMYLCRWHQPPPSP
+            LPLRESSPKKEETVARCLMPSSVAGETSVLAVPSWRDHSVEPLRDPNPSDLLENLDDSVF
+            SKRHAKLELDEKRRKRWDIQRIREQRILQRLQLRMYKKKGIQESEPEVTSFFPEPDDVES
+            LMITPFLPVVAFGRPLPKLTPQNFELPWLDERSRCRLEIQKKQTPHRTCRK
+NTSEQ       1056
+            atggaaaggcggatgcagctggtaaagaaggataacgagaaagaaaggcacaagctgttt
+            cagggctatgaaactgaagagagagaggaaacagagctatctgagaaaattaaactggag
+            tgccagccggagctttccgagacatcccagactctgcctcccaagcccttctcatgtggg
+            cggagtggaaagggacataaaaggaaatccccatttggaagtacagaaagaaagactcct
+            gttaaaaagctggctcctgaattttcaaaagtcaaaacaaaaactcctaagcactctcct
+            attaaagaggaaccctgtggttccttatctgaaactgtttgtaaacgtgaattgaggagc
+            caagaaaccccagaaaagccccggtcttcagtggacaccccaccaagactctccactccc
+            caaaagggacccagcacccatcccaaggagaaagccttctcaagtgagatagaagatttg
+            ccgtacctttccaccacagaaatgtatttgtgtcgttggcaccagcctcccccatcaccg
+            ttaccattacgggaatcctctccaaagaaggaggagactgtagcaaggtgtctgatgcca
+            tcaagtgttgcaggagaaacttcagtcttggctgttccttcttggagggaccactcagta
+            gagcctctaagggacccaaatccttcagaccttttggagaacctggatgacagtgtgttt
+            tcgaagcggcatgcaaaactggagctggatgagaagagaaggaaaagatgggatattcag
+            aggatcagggaacaaagaattttacagcgactgcagctcagaatgtataaaaagaaagga
+            attcaggaatctgagcctgaggttacctcatttttccctgagccagatgatgttgaaagt
+            ttgatgattacccccttcttgcctgttgtagcatttggacgaccattaccaaaattaact
+            ccacagaattttgagctaccctggttggatgagcgtagccgatgcagattggagatccag
+            aagaagcaaacacctcaccggacgtgtaggaaatag
+///

@@ -1,0 +1,48 @@
+ENTRY       112950            CDS       T01001
+SYMBOL      MED8, ARC32
+NAME        (RefSeq) mediator complex subunit 8
+ORTHOLOGY   K15129  mediator of RNA polymerase II transcription subunit 8
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                112950 (MED8)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Mediator complex
+                Head
+                 112950 (MED8)
+POSITION    1:complement(43383917..43389800)
+MOTIF       Pfam: Med8 CSN4_RPN5_eIF3a
+DBLINKS     NCBI-GeneID: 112950
+            NCBI-ProteinID: NP_963836
+            OMIM: 607956
+            HGNC: 19971
+            Ensembl: ENSG00000159479
+            Pharos: Q96G25(Tbio)
+            UniProt: Q96G25
+STRUCTURE   PDB
+AASEQ       268
+            MQREEKQLEASLDALLSQVADLKNSLGSFICKLENEYGRLTWPSVLDSFALLSGQLNTLN
+            KVLKHEKTPLFRNQVIIPLVLSPDRDEDLMRQTEGRVPVFSHEVVPDHLRTKPDPEVEEQ
+            EKQLTTDAARIGADAAQKQIQSLNKMCSNLLEKISKEERESESGGLRPNKQTFNPTDTNA
+            LVAAVAFGKGLSNWRPSGSSGPGQAGQPGAGTILAGTSGLQQVQMAGAPSQQQPMLSGVQ
+            MAQAGQPGKMPSGIKTNIKSASMHPYQR
+NTSEQ       807
+            atgcagagagaggagaagcagcttgaggcatcattagatgcactgctgagtcaagtggct
+            gatctgaagaactctctggggagtttcatttgcaagttggagaacgagtatggccggctg
+            acctggccatctgtcctggacagctttgccttgctttctggacagctgaacactctgaac
+            aaggtcttgaagcatgaaaaaacaccgctgttccgtaaccaggtcatcattcctctggtg
+            ttgtctccagaccgagatgaagatctcatgcggcagactgaaggacgggtgcctgttttc
+            agccatgaggtagtccctgaccatctgagaaccaagcctgaccctgaagtggaagaacag
+            gagaagcaactgacgacagatgctgcccgcattggtgcagatgcagcccagaagcagatc
+            cagagcttgaataaaatgtgttcaaaccttctggagaaaatcagcaaagaggagcgagaa
+            tcagagagtggaggtctccggccgaacaagcagacctttaaccctacagacactaatgcc
+            ttggtggcagctgttgcctttgggaaaggactatctaattggagaccttcaggcagcagt
+            ggtcctggccaggcaggccagccaggagctgggacgatccttgcaggaacctcaggatta
+            cagcaggtgcagatggcaggagctccaagccagcagcagccaatgctcagtggggtacaa
+            atggctcaggcaggtcaaccagggaaaatgccaagtggaataaaaaccaacatcaagtcg
+            gcttccatgcatccctaccagcggtga
+///

@@ -1,0 +1,60 @@
+ENTRY       64746             CDS       T01001
+SYMBOL      ACBD3, GCP60, GOCAP1, GOLPH1, PAP7
+NAME        (RefSeq) acyl-CoA binding domain containing 3
+ORTHOLOGY   K23935  golgi resident protein GCP60
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa05132  Salmonella infection
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09171 Infectious disease: bacterial
+               05132 Salmonella infection
+                64746 (ACBD3)
+POSITION    1:complement(226144679..226186741)
+MOTIF       Pfam: GOLD_2 ACBP
+DBLINKS     NCBI-GeneID: 64746
+            NCBI-ProteinID: NP_073572
+            OMIM: 606809
+            HGNC: 15453
+            Ensembl: ENSG00000182827
+            Pharos: Q9H3P7(Tbio)
+            UniProt: Q9H3P7 A0A024R3P9
+STRUCTURE   PDB
+AASEQ       528
+            MAAVLNAERLEVSVDGLTLSPDPEERPGAEGAPLLPPPLPPPSPPGSGRGPGASGEQPEP
+            GEAAAGGAAEEARRLEQRWGFGLEELYGLALRFFKEKDGKAFHPTYEEKLKLVALHKQVL
+            MGPYNPDTCPEVGFFDVLGNDRRREWAALGNMSKEDAMVEFVKLLNRCCHLFSTYVASHK
+            IEKEEQEKKRKEEEERRRREEEERERLQKEEEKRRREEEERLRREEEERRRIEEERLRLE
+            QQKQQIMAALNSQTAVQFQQYAAQQYPGNYEQQQILIRQLQEQHYQQYMQQLYQVQLAQQ
+            QAALQKQQEVVVAGSSLPTSSKVNATVPSNMMSVNGQAKTHTDSSEKELEPEAAEEALEN
+            GPKESLPVIAAPSMWTRPQIKDFKEKIQQDADSVITVGRGEVVTVRVPTHEEGSYLFWEF
+            ATDNYDIGFGVYFEWTDSPNTAVSVHVSESSDDDEEEEENIGCEEKAKKNANKPLLDEIV
+            PVYRRDCHEEVYAGSHQYPGRGVYLLKFDNSYSLWRSKSVYYRVYYTR
+NTSEQ       1587
+            atggcggcggtgctgaacgcagagcgactcgaggtgtccgtcgacggcctcacgctcagc
+            ccggacccggaggagcggcctggggcggagggcgccccgctgctgccgccaccgctgcca
+            ccgccctcgccacctggatccggtcgcggcccgggcgcctcaggggagcagcccgagccc
+            ggggaggcggcggctgggggcgcggcggaggaggcgcggcggctggagcagcgctggggt
+            ttcggcctggaggagttgtacggcctggcactgcgcttcttcaaagaaaaagatggcaaa
+            gcatttcatccaacttatgaagaaaaattgaagcttgtggcactgcataagcaagttctt
+            atgggcccatataatccagacacttgtcctgaggttggattctttgatgtgttggggaat
+            gacaggaggagagaatgggcagccctgggaaacatgtctaaagaggatgccatggtggag
+            tttgtcaagctcttaaataggtgttgccatctcttttcaacatatgttgcgtcccacaaa
+            atagagaaggaagagcaagaaaaaaaaaggaaggaggaagaggagcgaaggcggcgtgaa
+            gaggaagaaagagaacgtctgcaaaaggaggaagagaaacgtaggagagaagaagaggaa
+            aggcttcgacgggaggaagaggaaaggagacggatagaagaagaaaggcttcggttggag
+            cagcaaaagcagcagataatggcagctttaaactcccagactgccgtgcagttccagcag
+            tatgcagcccaacagtatccagggaactacgaacagcagcaaattctcatccgccagttg
+            caggagcaacactatcagcagtacatgcagcagttgtatcaagtccagcttgcacagcaa
+            caggcagcattacagaaacaacaggaagtagtagtggctgggtcttccttgcctacatca
+            tcaaaagtgaatgcaactgtaccaagtaatatgatgtcagttaatggacaggccaaaaca
+            cacactgacagctccgaaaaagaactggaaccagaagctgcagaagaagccctggagaat
+            ggaccaaaagaatctcttccagtaatagcagctccatccatgtggacacgacctcagatc
+            aaagacttcaaagagaagattcagcaggatgcagattccgtgattacagtgggccgagga
+            gaagtggtcactgttcgagtacccacccatgaagaaggatcatatctcttttgggaattt
+            gccacagacaattatgacattgggtttggggtgtattttgaatggacagactctccaaac
+            actgctgtcagcgtgcatgtcagtgagtccagcgatgacgacgaggaggaagaagaaaac
+            atcggttgtgaagagaaagccaaaaagaatgccaacaagcctttgctggatgagattgtg
+            cctgtgtaccgacgggactgtcatgaggaggtgtatgctggcagccatcaatatccaggg
+            agaggagtctatctcctcaagtttgacaactcctactctttgtggcggtcaaaatcagtc
+            tactacagagtctattatactagataa
+///

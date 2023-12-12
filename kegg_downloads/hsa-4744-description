@@ -1,0 +1,107 @@
+ENTRY       4744              CDS       T01001
+SYMBOL      NEFH, CMT2CC, NFH
+NAME        (RefSeq) neurofilament heavy chain
+ORTHOLOGY   K04574  neurofilament heavy polypeptide
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa05014  Amyotrophic lateral sclerosis
+            hsa05022  Pathways of neurodegeneration - multiple diseases
+DISEASE     H00058  Amyotrophic lateral sclerosis (ALS)
+            H00264  Charcot-Marie-Tooth disease
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09164 Neurodegenerative disease
+               05014 Amyotrophic lateral sclerosis
+                4744 (NEFH)
+               05022 Pathways of neurodegeneration - multiple diseases
+                4744 (NEFH)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04812 Cytoskeleton proteins [BR:hsa04812]
+                4744 (NEFH)
+            Cytoskeleton proteins [BR:hsa04812]
+             Eukaryotic cytoskeleton proteins
+              Intermediate filaments
+               Intermediate filaments
+                Type IV
+                 4744 (NEFH)
+POSITION    22:29480218..29491390
+MOTIF       Pfam: Filament DUF1388 RasGAP_C
+DBLINKS     NCBI-GeneID: 4744
+            NCBI-ProteinID: NP_066554
+            OMIM: 162230
+            HGNC: 7737
+            Ensembl: ENSG00000100285
+            Pharos: P12036(Tbio)
+            UniProt: P12036
+AASEQ       1020
+            MMSFGGADALLGAPFAPLHGGGSLHYALARKGGAGGTRSAAGSSSGFHSWTRTSVSSVSA
+            SPSRFRGAGAASSTDSLDTLSNGPEGCMVAVATSRSEKEQLQALNDRFAGYIDKVRQLEA
+            HNRSLEGEAAALRQQQAGRSAMGELYEREVREMRGAVLRLGAARGQLRLEQEHLLEDIAH
+            VRQRLDDEARQREEAEAAARALARFAQEAEAARVDLQKKAQALQEECGYLRRHHQEEVGE
+            LLGQIQGSGAAQAQMQAETRDALKCDVTSALREIRAQLEGHAVQSTLQSEEWFRVRLDRL
+            SEAAKVNTDAMRSAQEEITEYRRQLQARTTELEALKSTKDSLERQRSELEDRHQADIASY
+            QEAIQQLDAELRNTKWEMAAQLREYQDLLNVKMALDIEIAAYRKLLEGEECRIGFGPIPF
+            SLPEGLPKIPSVSTHIKVKSEEKIKVVEKSEKETVIVEEQTEETQVTEEVTEEEEKEAKE
+            EEGKEEEGGEEEEAEGGEEETKSPPAEEAASPEKEAKSPVKEEAKSPAEAKSPEKEEAKS
+            PAEVKSPEKAKSPAKEEAKSPPEAKSPEKEEAKSPAEVKSPEKAKSPAKEEAKSPAEAKS
+            PEKAKSPVKEEAKSPAEAKSPVKEEAKSPAEVKSPEKAKSPTKEEAKSPEKAKSPEKEEA
+            KSPEKAKSPVKAEAKSPEKAKSPVKAEAKSPEKAKSPVKEEAKSPEKAKSPVKEEAKSPE
+            KAKSPVKEEAKTPEKAKSPVKEEAKSPEKAKSPEKAKTLDVKSPEAKTPAKEEARSPADK
+            FPEKAKSPVKEEVKSPEKAKSPLKEDAKAPEKEIPKKEEVKSPVKEEEKPQEVKVKEPPK
+            KAEEEKAPATPKTEEKKDSKKEEAPKKEAPKPKVEEKKEPAVEKPKESKVEAKKEEAEDK
+            KKVPTPEKEAPAKVEVKEDAKPKEKTEVAKKEPDDAKAKEPSKPAEKKEAAPEKKDTKEE
+            KAKKPEEKPKTEAKAKEDDKTLSKEPSKPKAEKAEKSSSTDQKDSKPPEKATEDKAAKGK
+NTSEQ       3063
+            atgatgagcttcggcggcgcggacgcgctgctgggcgccccgttcgcgccgctgcatggc
+            ggcggcagcctccactacgcgctagcccgaaagggtggcgcaggcgggacgcgctccgcc
+            gctggctcctccagcggcttccactcgtggacacggacgtccgtgagctccgtgtccgcc
+            tcgcccagccgcttccgtggcgcaggcgccgcctcaagcaccgactcgctggacacgctg
+            agcaacgggccggagggctgcatggtggcggtggccacctcacgcagtgagaaggagcag
+            ctgcaggcgctgaacgaccgcttcgccgggtacatcgacaaggtgcggcagctggaggcg
+            cacaaccgcagcctggagggcgaggctgcggcgctgcggcagcagcaggcgggccgctcc
+            gctatgggcgagctgtacgagcgcgaggtccgcgagatgcgcggcgcggtgctgcgcctg
+            ggcgcggcgcgcggtcagctacgcctggagcaggagcacctgctcgaggacatcgcgcac
+            gtgcgccagcgcctagacgacgaggcccggcagcgagaggaggccgaggcggcggcccgc
+            gcgctggcgcgcttcgcgcaggaggccgaggcggcgcgcgtggacctgcagaagaaggcg
+            caggcgctgcaggaggagtgcggctacctgcggcgccaccaccaggaagaggtgggcgag
+            ctgctcggccagatccagggctccggcgccgcgcaggcgcagatgcaggccgagacgcgc
+            gacgccctgaagtgcgacgtgacgtcggcgctgcgcgagattcgcgcgcagcttgaaggc
+            cacgcggtgcagagcacgctgcagtccgaggagtggttccgagtgaggctggaccgactg
+            tcggaggcagccaaggtgaacacagacgctatgcgctcagcgcaggaggagataactgag
+            taccggcgtcagctgcaggccaggaccacagagctggaggcactgaaaagcaccaaggac
+            tcactggagaggcagcgctctgagctggaggaccgtcatcaggccgacattgcctcctac
+            caggaagccattcagcagctggacgctgagctgaggaacaccaagtgggagatggccgcc
+            cagctgcgagaataccaggacctgctcaatgtcaagatggctctggatatagagatagcc
+            gcttacagaaaactcctggaaggtgaagagtgtcggattggctttggcccaattcctttc
+            tcgcttccagaaggactccccaaaattccctctgtgtccactcacataaaggtgaaaagc
+            gaagagaagatcaaagtggtggagaagtctgagaaagaaactgtgattgtggaggaacag
+            acagaggagacccaagtgactgaagaagtgactgaagaagaggagaaagaggccaaagag
+            gaggagggcaaggaggaagaagggggtgaagaagaggaggcagaagggggagaagaagaa
+            acaaagtctcccccagcagaagaggctgcatccccagagaaggaagccaagtcaccagta
+            aaggaagaggcaaagtcaccggctgaggccaagtccccagagaaggaggaagcaaaatcc
+            ccagccgaagtcaagtcccctgagaaggccaagtctccagcaaaggaagaggcaaagtca
+            ccgcctgaggccaagtccccagagaaggaggaagcaaaatctccagctgaggtcaagtcc
+            cccgagaaggccaagtccccagcaaaggaagaggcaaagtcaccggctgaggccaagtct
+            ccagagaaggccaagtccccagtgaaggaagaagcaaagtcaccggctgaggccaagtcc
+            ccagtgaaggaagaagcaaaatctccagctgaggtcaagtccccggaaaaggccaagtct
+            ccaacgaaggaggaagcaaagtcccctgagaaggccaagtccccagagaaggaagaggcc
+            aagtcccctgagaaggccaagtccccagtgaaggcagaagcaaagtcccctgagaaggcc
+            aagtccccagtgaaggcagaagcaaagtcccctgagaaggccaagtccccagtgaaggaa
+            gaagcaaagtcccctgagaaggccaagtccccagtgaaggaagaagcaaagtcccctgag
+            aaggccaagtccccagtgaaggaagaagcaaagacccccgagaaggccaagtccccagtg
+            aaggaagaagctaagtccccagagaaggccaagtccccagagaaggccaagactcttgat
+            gtgaagtctccagaagccaagactccagcgaaggaggaagcaaggtcccctgcagacaaa
+            ttccctgaaaaggccaaaagccctgtcaaggaggaggtcaagtccccagagaaggcgaaa
+            tctcccctgaaggaggatgccaaggcccctgagaaggagatcccaaaaaaggaagaggtg
+            aagtccccagtgaaggaggaggagaagccccaggaggtgaaagtcaaagagcccccaaag
+            aaggcagaggaagagaaagcccctgccacaccaaaaacagaggagaagaaggacagcaag
+            aaagaggaggcacccaagaaggaggctccaaagcccaaggtggaggagaagaaggaacct
+            gctgtcgaaaagcccaaagaatccaaagttgaagccaagaaggaagaggctgaagataag
+            aaaaaagtccccaccccagagaaggaggctcctgccaaggtggaggtgaaggaagacgct
+            aaacccaaagaaaagacagaggtagccaagaaggaaccagatgatgccaaggccaaggaa
+            cccagcaaaccagcagagaagaaggaggcagcaccggagaaaaaagacaccaaggaggag
+            aaggccaagaagcctgaggagaaacccaagacagaggccaaagccaaggaagatgacaag
+            accctctcaaaagagcctagcaagcctaaggcagaaaaggctgaaaaatcctccagcaca
+            gaccaaaaagacagcaagcctccagagaaggccacagaagacaaggccgccaaggggaag
+            taa
+///

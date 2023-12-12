@@ -1,0 +1,94 @@
+ENTRY       3162              CDS       T01001
+SYMBOL      HMOX1, HMOX1D, HO-1, HSP32, bK286B10
+NAME        (RefSeq) heme oxygenase 1
+ORTHOLOGY   K00510  heme oxygenase 1 [EC:1.14.14.18]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00860  Porphyrin metabolism
+            hsa01100  Metabolic pathways
+            hsa04066  HIF-1 signaling pathway
+            hsa04216  Ferroptosis
+            hsa04978  Mineral absorption
+            hsa05200  Pathways in cancer
+            hsa05206  MicroRNAs in cancer
+            hsa05208  Chemical carcinogenesis - reactive oxygen species
+            hsa05225  Hepatocellular carcinoma
+            hsa05418  Fluid shear stress and atherosclerosis
+NETWORK     nt06226  KEAP1-NRF2 signaling
+            nt06263  Hepatocellular carcinoma
+            nt06463  Parkinson disease
+  ELEMENT   N00243  KEAP1-NRF2 signaling pathway
+            N00244  Mutation-inactivated KEAP1 to KEAP1-NRF2 signaling pathway
+            N00245  Mutation-activated NRF2 to KEAP1-NRF2 signaling pathway
+            N01413  Metals to KEAP1-NRF2 signalig pathway
+DISEASE     H01714  Chronic obstructive pulmonary disease (COPD)
+DRUG_TARGET Stannsoporfin: D05922
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09108 Metabolism of cofactors and vitamins
+               00860 Porphyrin metabolism
+                3162 (HMOX1)
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04066 HIF-1 signaling pathway
+                3162 (HMOX1)
+             09140 Cellular Processes
+              09143 Cell growth and death
+               04216 Ferroptosis
+                3162 (HMOX1)
+             09150 Organismal Systems
+              09154 Digestive system
+               04978 Mineral absorption
+                3162 (HMOX1)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05200 Pathways in cancer
+                3162 (HMOX1)
+               05206 MicroRNAs in cancer
+                3162 (HMOX1)
+               05208 Chemical carcinogenesis - reactive oxygen species
+                3162 (HMOX1)
+              09162 Cancer: specific types
+               05225 Hepatocellular carcinoma
+                3162 (HMOX1)
+              09166 Cardiovascular disease
+               05418 Fluid shear stress and atherosclerosis
+                3162 (HMOX1)
+            Enzymes [BR:hsa01000]
+             1. Oxidoreductases
+              1.14  Acting on paired donors, with incorporation or reduction of molecular oxygen
+               1.14.14  With reduced flavin or flavoprotein as one donor, and incorporation of one atom of oxygen into the other donor
+                1.14.14.18  heme oxygenase (biliverdin-producing)
+                 3162 (HMOX1)
+POSITION    22:35381096..35394207
+MOTIF       Pfam: Heme_oxygenase REC1
+DBLINKS     NCBI-GeneID: 3162
+            NCBI-ProteinID: NP_002124
+            OMIM: 141250
+            HGNC: 5013
+            Ensembl: ENSG00000100292
+            Pharos: P09601(Tbio)
+            UniProt: P09601 Q6FH11
+STRUCTURE   PDB
+AASEQ       288
+            MERPQPDSMPQDLSEALKEATKEVHTQAENAEFMRNFQKGQVTRDGFKLVMASLYHIYVA
+            LEEEIERNKESPVFAPVYFPEELHRKAALEQDLAFWYGPRWQEVIPYTPAMQRYVKRLHE
+            VGRTEPELLVAHAYTRYLGDLSGGQVLKKIAQKALDLPSSGEGLAFFTFPNIASATKFKQ
+            LYRSRMNSLEMTPAVRQRVIEEAKTAFLLNIQLFEELQELLTHDTKDQSPSRAPGLRQRA
+            SNKVQDSAPVETPRGKPPLNTRSQAPLLRWVLTLSFLVATVAVGLYAM
+NTSEQ       867
+            atggagcgtccgcaacccgacagcatgccccaggatttgtcagaggccctgaaggaggcc
+            accaaggaggtgcacacccaggcagagaatgctgagttcatgaggaactttcagaagggc
+            caggtgacccgagacggcttcaagctggtgatggcctccctgtaccacatctatgtggcc
+            ctggaggaggagattgagcgcaacaaggagagcccagtcttcgcccctgtctacttccca
+            gaagagctgcaccgcaaggctgccctggagcaggacctggccttctggtacgggccccgc
+            tggcaggaggtcatcccctacacaccagccatgcagcgctatgtgaagcggctccacgag
+            gtggggcgcacagagcccgagctgctggtggcccacgcctacacccgctacctgggtgac
+            ctgtctgggggccaggtgctcaaaaagattgcccagaaagccctggacctgcccagctct
+            ggcgagggcctggccttcttcaccttccccaacattgccagtgccaccaagttcaagcag
+            ctctaccgctcccgcatgaactccctggagatgactcccgcagtcaggcagagggtgata
+            gaagaggccaagactgcgttcctgctcaacatccagctctttgaggagttgcaggagctg
+            ctgacccatgacaccaaggaccagagcccctcacgggcaccagggcttcgccagcgggcc
+            agcaacaaagtgcaagattctgcccccgtggagactcccagagggaagcccccactcaac
+            acccgctcccaggctccgcttctccgatgggtccttacactcagctttctggtggcgaca
+            gttgctgtagggctttatgccatgtga
+///

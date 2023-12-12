@@ -1,0 +1,96 @@
+ENTRY       3084              CDS       T01001
+SYMBOL      NRG1, ARIA, GGF, GGF2, HGL, HRG, HRG1, HRGA, MST131, MSTP131, NDF, NRG1-IT2, SMDF
+NAME        (RefSeq) neuregulin 1
+ORTHOLOGY   K05455  neuregulin 1
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa01521  EGFR tyrosine kinase inhibitor resistance
+            hsa04012  ErbB signaling pathway
+            hsa05014  Amyotrophic lateral sclerosis
+NETWORK     nt06415  PI3K signaling
+            nt06464  Amyotrophic lateral sclerosis
+  ELEMENT   N01163  NRG-ERBB4-PI3K signaling pathway
+            N01164  Mutation-inactivated ERBB4 to NRG-ERBB4-PI3K signaling pathway
+DISEASE     H01649  Schizophrenia
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04012 ErbB signaling pathway
+                3084 (NRG1)
+             09160 Human Diseases
+              09164 Neurodegenerative disease
+               05014 Amyotrophic lateral sclerosis
+                3084 (NRG1)
+              09176 Drug resistance: antineoplastic
+               01521 EGFR tyrosine kinase inhibitor resistance
+                3084 (NRG1)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04052 Cytokines and growth factors [BR:hsa04052]
+                3084 (NRG1)
+               00536 Glycosaminoglycan binding proteins [BR:hsa00536]
+                3084 (NRG1)
+            Cytokines and growth factors [BR:hsa04052]
+             Growth factors
+              Growth factors (RTK binding)
+               3084 (NRG1)
+            Glycosaminoglycan binding proteins [BR:hsa00536]
+             Heparan sulfate / Heparin
+              Growth factors/receptors
+               3084 (NRG1)
+POSITION    8:31639245..32774046
+MOTIF       Pfam: Neuregulin I-set Ig_3 ig Ig_2 V-set EGF EGF_2 Ig_6 DUF6377 hEGF Ig_4 BiPBP_C Cyt_b-c1_8 Laminin_EGF
+DBLINKS     NCBI-GeneID: 3084
+            NCBI-ProteinID: NP_039258
+            OMIM: 142445
+            HGNC: 7997
+            Ensembl: ENSG00000157168
+            Pharos: Q02297(Tbio)
+            UniProt: Q02297 Q6PK61
+STRUCTURE   PDB
+AASEQ       640
+            MSERKEGRGKGKGKKKERGSGKKPESAAGSQSPALPPRLKEMKSQESAAGSKLVLRCETS
+            SEYSSLRFKWFKNGNELNRKNKPQNIKIQKKPGKSELRINKASLADSGEYMCKVISKLGN
+            DSASANITIVESNEIITGMPASTEGAYVSSESPIRISVSTEGANTSSSTSTSTTGTSHLV
+            KCAEKEKTFCVNGGECFMVKDLSNPSRYLCKCQPGFTGARCTENVPMKVQNQEKAEELYQ
+            KRVLTITGICIALLVVGIMCVVAYCKTKKQRKKLHDRLRQSLRSERNNMMNIANGPHHPN
+            PPPENVQLVNQYVSKNVISSEHIVEREAETSFSTSHYTSTAHHSTTVTQTPSHSWSNGHT
+            ESILSESHSVIVMSSVENSRHSSPTGGPRGRLNGTGGPRECNSFLRHARETPDSYRDSPH
+            SERYVSAMTTPARMSPVDFHTPSSPKSPPSEMSPPVSSMTVSMPSMAVSPFMEEERPLLL
+            VTPPRLREKKFDHHPQQFSSFHHNPAHDSNSLPASPLRIVEDEEYETTQEYEPAQEPVKK
+            LANSRRAKRTKPNGHIANRLEVDSNTSSQSSNSESETEDERVGEDTPFLGIQNPLAASLE
+            ATPAFRLADSRTNPAGRFSTQEEIQARLSSVIANQDPIAV
+NTSEQ       1923
+            atgtccgagcgcaaagaaggcagaggcaaagggaagggcaagaagaaggagcgaggctcc
+            ggcaagaagccggagtccgcggcgggcagccagagcccagccttgcctccccgattgaaa
+            gagatgaaaagccaggaatcggctgcaggttccaaactagtccttcggtgtgaaaccagt
+            tctgaatactcctctctcagattcaagtggttcaagaatgggaatgaattgaatcgaaaa
+            aacaaaccacaaaatatcaagatacaaaaaaagccagggaagtcagaacttcgcattaac
+            aaagcatcactggctgattctggagagtatatgtgcaaagtgatcagcaaattaggaaat
+            gacagtgcctctgccaatatcaccatcgtggaatcaaacgagatcatcactggtatgcca
+            gcctcaactgaaggagcatatgtgtcttcagagtctcccattagaatatcagtatccaca
+            gaaggagcaaatacttcttcatctacatctacatccaccactgggacaagccatcttgta
+            aaatgtgcggagaaggagaaaactttctgtgtgaatggaggggagtgcttcatggtgaaa
+            gacctttcaaacccctcgagatacttgtgcaagtgccaacctggattcactggagcaaga
+            tgtactgagaatgtgcccatgaaagtccaaaaccaagaaaaggcggaggagctgtaccag
+            aagagagtgctgaccataaccggcatctgcatcgccctccttgtggtcggcatcatgtgt
+            gtggtggcctactgcaaaaccaagaaacagcggaaaaagctgcatgaccgtcttcggcag
+            agccttcggtctgaacgaaacaatatgatgaacattgccaatgggcctcaccatcctaac
+            ccaccccccgagaatgtccagctggtgaatcaatacgtatctaaaaacgtcatctccagt
+            gagcatattgttgagagagaagcagagacatccttttccaccagtcactatacttccaca
+            gcccatcactccactactgtcacccagactcctagccacagctggagcaacggacacact
+            gaaagcatcctttccgaaagccactctgtaatcgtgatgtcatccgtagaaaacagtagg
+            cacagcagcccaactgggggcccaagaggacgtcttaatggcacaggaggccctcgtgaa
+            tgtaacagcttcctcaggcatgccagagaaacccctgattcctaccgagactctcctcat
+            agtgaaaggtatgtgtcagccatgaccaccccggctcgtatgtcacctgtagatttccac
+            acgccaagctcccccaaatcgcccccttcggaaatgtctccacccgtgtccagcatgacg
+            gtgtccatgccttccatggcggtcagccccttcatggaagaagagagacctctacttctc
+            gtgacaccaccaaggctgcgggagaagaagtttgaccatcaccctcagcagttcagctcc
+            ttccaccacaaccccgcgcatgacagtaacagcctccctgctagccccttgaggatagtg
+            gaggatgaggagtatgaaacgacccaagagtacgagccagcccaagagcctgttaagaaa
+            ctcgccaatagccggcgggccaaaagaaccaagcccaatggccacattgctaacagattg
+            gaagtggacagcaacacaagctcccagagcagtaactcagagagtgaaacagaagatgaa
+            agagtaggtgaagatacgcctttcctgggcatacagaaccccctggcagccagtcttgag
+            gcaacacctgccttccgcctggctgacagcaggactaacccagcaggccgcttctcgaca
+            caggaagaaatccaggccaggctgtctagtgtaattgctaaccaagaccctattgctgta
+            taa
+///

@@ -1,0 +1,74 @@
+ENTRY       7027              CDS       T01001
+SYMBOL      TFDP1, DILC, DP1, DRTF1, Dp-1
+NAME        (RefSeq) transcription factor Dp-1
+ORTHOLOGY   K04683  transcription factor Dp-1
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04110  Cell cycle
+            hsa04350  TGF-beta signaling pathway
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04350 TGF-beta signaling pathway
+                7027 (TFDP1)
+             09140 Cellular Processes
+              09143 Cell growth and death
+               04110 Cell cycle
+                7027 (TFDP1)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                7027 (TFDP1)
+               03036 Chromosome and associated proteins [BR:hsa03036]
+                7027 (TFDP1)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Helix-turn-helix
+               Fork head/winged helix cell cycle-controlling factors, DP
+                7027 (TFDP1)
+            Chromosome and associated proteins [BR:hsa03036]
+             Eukaryotic type
+              Histone modification proteins
+               Polycomb repressive complex (PRC) and associated proteins
+                Noncanonical PRC1 (PRC1.6)
+                 7027 (TFDP1)
+POSITION    13:113584688..113641473
+MOTIF       Pfam: DP E2F_TDP
+DBLINKS     NCBI-GeneID: 7027
+            NCBI-ProteinID: NP_009042
+            OMIM: 189902
+            HGNC: 11749
+            Ensembl: ENSG00000198176
+            Pharos: Q14186(Tbio)
+            UniProt: Q14186 A0A024RDY4
+STRUCTURE   PDB
+AASEQ       410
+            MAKDAGLIEANGELKVFIDQNLSPGKGVVSLVAVHPSTVNPLGKQLLPKTFGQSNVNIAQ
+            QVVIGTPQRPAASNTLVVGSPHTPSTHFASQNQPSDSSPWSAGKRNRKGEKNGKGLRHFS
+            MKVCEKVQRKGTTSYNEVADELVAEFSAADNHILPNESAYDQKNIRRRVYDALNVLMAMN
+            IISKEKKEIKWIGLPTNSAQECQNLEVERQRRLERIKQKQSQLQELILQQIAFKNLVQRN
+            RHAEQQASRPPPPNSVIHLPFIIVNTSKKTVIDCSISNDKFEYLFNFDNTFEIHDDIEVL
+            KRMGMACGLESGSCSAEDLKMARSLVPKALEPYVTEMAQGTVGGVFITTAGSTSNGTRFS
+            ASDLTNGADGMLATSSNGSQYSGSRVETPVSYVGEDDEEDDDFNENDEDD
+NTSEQ       1233
+            atggcaaaagatgccggtctaattgaagccaacggagaactcaaggtcttcatagaccag
+            aaccttagtcccgggaaaggcgtggtgtccctcgtggccgttcacccctccaccgtcaac
+            ccgctcgggaagcagctcttgccaaaaacctttggacagtccaatgtcaacattgcccag
+            caagtggtaattggtacgcctcagagaccggcagcgtcaaacaccctggtggtaggaagc
+            ccacacacccccagcactcactttgcctctcagaaccagccttccgactcctcaccttgg
+            tctgccgggaagcgcaacaggaaaggagagaagaatggcaagggcctacggcatttctcc
+            atgaaggtctgcgagaaggtgcagaggaaagggaccacttcctacaacgaagtggcagac
+            gagctggttgcggagttcagtgctgccgacaaccacatcttaccaaacgagtcagcttat
+            gaccagaaaaacataagacggcgcgtctacgatgccttaaacgtgctaatggccatgaac
+            atcatctccaaggagaagaaggagatcaagtggattggtctgcccaccaactcggctcag
+            gaatgtcagaacttagaggtggaaagacagaggagacttgaaagaataaaacagaaacag
+            tctcaacttcaagaacttattctacagcaaattgccttcaagaacctggtgcagagaaac
+            cggcatgcggagcagcaggccagccggccaccgccacccaactcagtcatccacctgccc
+            ttcatcatcgtcaacaccagcaagaagacggtcatcgactgcagcatctccaatgacaaa
+            tttgagtatctgtttaattttgacaacacatttgaaatccacgatgacatagaagtgctg
+            aagcggatgggcatggcttgcgggctggagtcggggagctgctctgccgaagaccttaaa
+            atggccagaagtctggtccccaaggctctggagccatacgtgacagaaatggctcaggga
+            actgttggaggcgtgttcatcacgacggcaggttccacgtctaacggcacaaggttctct
+            gccagtgacctgaccaacggtgcagatgggatgctggccacaagctccaatgggtctcag
+            tacagcggctccagggtggagactccggtgtcctacgtcggggaggacgacgaggaggac
+            gatgacttcaacgagaatgacgaggacgactga
+///

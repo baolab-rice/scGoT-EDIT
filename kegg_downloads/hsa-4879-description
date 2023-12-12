@@ -1,0 +1,44 @@
+ENTRY       4879              CDS       T01001
+SYMBOL      NPPB, BNP, Iso-ANP
+NAME        (RefSeq) natriuretic peptide B
+ORTHOLOGY   K12335  natriuretic peptide B
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04022  cGMP-PKG signaling pathway
+            hsa04270  Vascular smooth muscle contraction
+            hsa04714  Thermogenesis
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04022 cGMP-PKG signaling pathway
+                4879 (NPPB)
+             09150 Organismal Systems
+              09153 Circulatory system
+               04270 Vascular smooth muscle contraction
+                4879 (NPPB)
+              09159 Environmental adaptation
+               04714 Thermogenesis
+                4879 (NPPB)
+POSITION    1:complement(11857464..11858945)
+MOTIF       Pfam: ANP
+DBLINKS     NCBI-GeneID: 4879
+            NCBI-ProteinID: NP_002512
+            OMIM: 600295
+            HGNC: 7940
+            Ensembl: ENSG00000120937
+            Pharos: P16860(Tbio)
+            CPD: C16004
+            UniProt: P16860
+STRUCTURE   PDB
+AASEQ       134
+            MDPQTAPSRALLLLLFLHLAFLGGRSHPLGSPGSASDLETSGLQEQRNHLQGKLSELQVE
+            QTSLEPLQESPRPTGVWKSREVATEGIRGHRKMVLYTLRAPRSPKMVQGSGCFGRKMDRI
+            SSSSGLGCKVLRRH
+NTSEQ       405
+            atggatccccagacagcaccttcccgggcgctcctgctcctgctcttcttgcatctggct
+            ttcctgggaggtcgttcccacccgctgggcagccccggttcagcctcggacttggaaacg
+            tccgggttacaggagcagcgcaaccatttgcagggcaaactgtcggagctgcaggtggag
+            cagacatccctggagcccctccaggagagcccccgtcccacaggtgtctggaagtcccgg
+            gaggtagccaccgagggcatccgtgggcaccgcaaaatggtcctctacaccctgcgggca
+            ccacgaagccccaagatggtgcaagggtctggctgctttgggaggaagatggaccggatc
+            agctcctccagtggcctgggctgcaaagtgctgaggcggcattaa
+///

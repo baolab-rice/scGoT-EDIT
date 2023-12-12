@@ -1,0 +1,45 @@
+ENTRY       100506164         CDS       T01001
+SYMBOL      HSFX1, LW-1
+NAME        (RefSeq) heat shock transcription factor family, X-linked 1
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    X:149774068..149776867
+MOTIF       Pfam: HSF_DNA-bind NAD-GH TaqI_C
+DBLINKS     NCBI-GeneID: 100506164
+            NCBI-ProteinID: NP_057237
+            HGNC: 29603
+            Ensembl: ENSG00000171116
+            Pharos: Q9UBD0(Tdark)
+            UniProt: Q9UBD0 A0A140VK21
+AASEQ       423
+            MEDKRSLSMARCEERNSRGQDHGLERVPFPPQLQSETYLHPADPSPAWDDPGSTGSPNLR
+            LLTEEIAFQPLAEEASFRRPHPDGDVPPQGEDNLLSLPFPQKLWRLVSSNQFSSIWWDDS
+            GACRVINQKLFEKEILKRDVAHKVFATTSIKSFFRQLNLYGFRKRRQCTFRTFTRIFSAK
+            RLVSILNKLEFYCHPYFQRDSPHLLVRMKRRVGVKSAPRHQEEDKPEAAGSCLAPADTEQ
+            QDHTSPNENDQVTPQHREPAGPNTQIRSGSAPPATPVMVPDSAVASDNSPVTQPAGEWSE
+            GSQAHVTPVAAVPGPAALPFLYVPGSPTQMNSYGPVVALPTASRSTLAMDTTGLPAPGML
+            PFCHLWVPVTLVAAGAAQPAASMVMFPHLPALHHHCPHSHRTSQYMPASDGPQAYPDYAD
+            QST
+NTSEQ       1272
+            atggaggacaagcgatcattgagtatggctcgctgtgaagaaagaaattcgagaggacag
+            gatcatggcttggaaagggtgcctttccctccccagttgcagtcagagacctaccttcac
+            ccagcagatccttcccctgcctgggacgacccggggtccactgggagccctaacttgagg
+            ctgctgacagaagaaatcgctttccaacctctggccgaggaagcttcgttcagaaggccg
+            caccctgacggtgacgtcccgccccagggagaagataatctcctctccctcccctttcca
+            cagaaactgtggagactggtcagcagcaaccagttttcgtccatctggtgggatgacagt
+            ggggcttgtagagtgatcaatcaaaaactctttgaaaaggagattctcaaaagggacgtc
+            gcacacaaagtgtttgccacaacttcgataaagagcttcttccgccagctaaacttgtat
+            ggcttccgaaaacggcgtcaatgcactttcaggaccttcacccgcattttctccgcaaaa
+            aggctggtctccatcttgaataagttagagttctactgccatccttactttcaaagagac
+            tcccctcacctcctcgtgaggatgaagagaagagtgggtgtcaagtctgcaccaagacat
+            caggaggaggacaagccagaagctgctggatcctgtctggcaccagcagacactgagcaa
+            caagatcacacgtctccgaatgagaatgaccaggtcacaccgcaacaccgggaaccggcc
+            ggtcccaacacccaaatcaggagtggctctgctccaccagcaactcctgtgatggtgcct
+            gattccgccgtggcgagtgacaacagtccagtgacccagccggccggcgagtggtcagag
+            ggcagccaggctcacgtcactccggtggccgctgtccctgggcctgcagcgctgcccttc
+            ctctatgtccctggatctcccactcagatgaattcttacgggcctgtggtggcccttccc
+            acagcgtcccgtagtacccttgccatggacaccacaggacttcctgcacctggcatgctg
+            cccttttgccatctctgggtaccggtgaccctagtggctgctggggctgcacagcctgct
+            gcctccatggtcatgttcccccatctcccagctctgcaccaccattgcccccacagccac
+            cgcacgtcacagtacatgccagctagcgatgggccccaggcgtacccagactacgcagac
+            cagagcacatag
+///

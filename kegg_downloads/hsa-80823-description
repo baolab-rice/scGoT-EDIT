@@ -1,0 +1,64 @@
+ENTRY       80823             CDS       T01001
+SYMBOL      GPRASP3, BHLHB9, GASP3, p60TRP
+NAME        (RefSeq) G protein-coupled receptor associated sorting protein family member 3
+ORTHOLOGY   K26234  G-protein coupled receptor-associated sorting protein 3
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04990 Domain-containing proteins not elsewhere classified [BR:hsa04990]
+                80823 (GPRASP3)
+            Domain-containing proteins not elsewhere classified [BR:hsa04990]
+             Other domain-containing proteins
+              Armadillo repeat domain-containing proteins
+               80823 (GPRASP3)
+POSITION    X:102720743..102753540
+MOTIF       Pfam: Arm_2
+DBLINKS     NCBI-GeneID: 80823
+            NCBI-ProteinID: NP_001135996
+            OMIM: 300921
+            HGNC: 29353
+            Ensembl: ENSG00000198908
+            Pharos: Q6PI77(Tdark)
+            UniProt: Q6PI77
+AASEQ       547
+            MAGTKNKTRAQAKTEKKAAIQAKAGAEREATGVVRPVAKTRAKAKAKTGSKTDAVAEMKA
+            VSKNKVVAETKEGALSEPKTLGKAMGDFTPKAGNESTSSTCKNEAGTDAWFWAGEEATIN
+            SWFWNGEEAGNSFSTKNDKPEIGAQVCAEELEPAAGADCKPRSGAEEEEEENVIGNWFWE
+            GDDTSFDPNPKPVSRIVKPQPVYEINEKNRPKDWSEVTIWPNAPAVTPAVLGFRSQAPSE
+            ASPPSYIVLASAEENACSLPVATACRPSRNTRSCSQPIPECRFDSDPCIQTIDEIRRQIR
+            IREVNGIKPFACPCKMECYMDSEEFEKLVSLLKSTTDPLIHKIARIAMGVHNVHPFAQEF
+            INEVGVVTLIESLLSFPSPEMRKKTVITLNPPSGDERQRKIELHVKHMCKETMSFPLNSP
+            GQQSGLKILGQLTTDFVHHYIVANYFSELFHLLSSGNCKTRNLVLKLLLNMSENPTAARD
+            MINMKALAALKLIFNQKEAKANLVSGVAIFINIKEHIRKGSIVVVDHLSYNTLMAIFREV
+            KEIIETM
+NTSEQ       1644
+            atggctgggactaagaataagacaagagcccaggccaaaactgaaaaaaaggctgctata
+            caagctaaagctggagcagagagggaggctactggtgttgttaggcctgtagccaagacc
+            agggccaaagcaaaagccaagacagggtctaagacagatgcagtagcagagatgaaggca
+            gtgtctaagaacaaggttgttgctgagacgaaggaaggagctctgtcagagcctaagact
+            ctgggcaaagccatgggagatttcactcccaaggctgggaatgagtccaccagctccaca
+            tgtaaaaatgaggctggtactgatgcctggttctgggctggggaagaggccactatcaat
+            tcctggttctggaatggagaagaggctggtaatagtttcagcactaagaatgataaacct
+            gaaattggtgcccaggtctgtgctgaggagttggaacctgcggctggggccgattgcaaa
+            cctaggtcaggggctgaggaggaggaggaagagaatgttattgggaactggttttgggaa
+            ggagatgatactagttttgaccctaatcctaaacctgtgagcaggatagttaagcctcag
+            cctgtgtatgaaattaatgaaaaaaataggcccaaggactggtctgaggtaactatctgg
+            cccaatgcccctgctgtaactccagctgtgttaggatttagatcccaggcaccatctgag
+            gcaagccctccttcatatattgttctggcctccgctgaagaaaatgcctgttctttgcct
+            gtggcaacagcttgccgcccttctaggaacactcgctcatgctcacagcctatccctgag
+            tgtcgttttgattctgacccctgcatccagaccatagatgagattagacgtcaaatcagg
+            atcagggaggtaaatgggattaagccatttgcttgtccttgcaaaatggaatgctatatg
+            gattctgaggaatttgaaaaacttgttagcttacttaagtcaactactgatcctcttatt
+            cataaaatagcacggattgcaatgggtgtccataatgttcacccatttgcccaagagttt
+            attaacgaagtaggtgtagtgacacttattgaaagcttgctcagttttccttcccctgaa
+            atgagaaaaaagactgtaattactctgaatcctccttctggggatgaaagacaacgcaaa
+            attgaattacatgttaagcatatgtgtaaagaaaccatgtcatttcctttgaactcaccg
+            ggacagcaatctggattaaagatactaggacaactgactactgattttgtccatcactac
+            attgttgccaattacttttcagagcttttccatttgctgtcctcaggaaattgcaaaacc
+            agaaatcttgttttgaaactacttttaaatatgtctgaaaatccaactgcagccagagac
+            atgatcaatatgaaggcattggcagcattaaaactcatctttaaccagaaagaggcaaaa
+            gccaatcttgttagtggtgtggccatatttattaacataaaggagcatatcagaaaaggc
+            tcaattgtagttgttgatcacttgagttataatacactcatggccattttcagggaagtt
+            aaagagattattgaaacaatgtaa
+///

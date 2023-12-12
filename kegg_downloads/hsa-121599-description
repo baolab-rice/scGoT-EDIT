@@ -1,0 +1,45 @@
+ENTRY       121599            CDS       T01001
+SYMBOL      SPIC, SPI-C
+NAME        (RefSeq) Spi-C transcription factor
+ORTHOLOGY   K09440  transcription factor Spi-C
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                121599 (SPIC)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Helix-turn-helix
+               Tryptophan clusters Ets-type
+                121599 (SPIC)
+POSITION    12:101475336..101486997
+MOTIF       Pfam: Ets
+DBLINKS     NCBI-GeneID: 121599
+            NCBI-ProteinID: NP_689536
+            OMIM: 612568
+            HGNC: 29549
+            Ensembl: ENSG00000166211
+            Pharos: Q8N5J4(Tbio)
+            UniProt: Q8N5J4
+AASEQ       248
+            MTCVEQDKLGQAFEDAFEVLRQHSTGDLQYSPDYRNYLALINHRPHVKGNSSCYGVLPTE
+            EPVYNWRTVINSAADFYFEGNIHQSLQNITENQLVQPTLLQQKGGKGRKKLRLFEYLHES
+            LYNPEMASCIQWVDKTKGIFQFVSKNKEKLAELWGKRKGNRKTMTYQKMARALRNYGRSG
+            EITKIRRKLTYQFSEAILQRLSPSYFLGKEIFYSQCVQPDQEYLSLNNWNANYNYTYANY
+            HELNHHDC
+NTSEQ       747
+            atgacgtgtgttgaacaagacaagctgggtcaagcatttgaagatgcttttgaggttctg
+            aggcaacattcaactggagatcttcagtactcgccagattacagaaattacctggcttta
+            atcaaccatcgtcctcatgtcaaaggaaattccagctgctatggagtgttgcctacagag
+            gagcctgtctataattggagaacggtaattaacagtgctgcggacttctattttgaagga
+            aatattcatcaatctctgcagaacataactgaaaaccagctggtacaacccactcttctc
+            cagcaaaaggggggaaaaggcaggaagaagctccgactgtttgaataccttcacgaatcc
+            ctgtataatccggagatggcatcttgtattcagtgggtagataaaaccaaaggcatcttt
+            cagtttgtatcaaaaaacaaagaaaaacttgccgagctttgggggaaaagaaaaggcaac
+            aggaagaccatgacttaccagaaaatggccagggcactcagaaattacggaagaagtggg
+            gaaattaccaaaatccggaggaagctgacttaccagttcagtgaggccattctccaaaga
+            ctctctccatcctatttcctggggaaagagatcttctattcacagtgtgttcaacctgat
+            caagaatatctcagtttaaataactggaatgcaaattataattatacatatgccaattac
+            catgagctaaatcaccatgattgctaa
+///

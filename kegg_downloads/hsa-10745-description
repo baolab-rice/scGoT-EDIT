@@ -1,0 +1,68 @@
+ENTRY       10745             CDS       T01001
+SYMBOL      PHTF1, PHTF
+NAME        (RefSeq) putative homeodomain transcription factor 1
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    1:complement(113696831..113759888)
+MOTIF       Pfam: PHTF1-2_N
+DBLINKS     NCBI-GeneID: 10745
+            NCBI-ProteinID: NP_001309970
+            OMIM: 604950
+            HGNC: 8939
+            Ensembl: ENSG00000116793
+            Pharos: Q9UMS5(Tdark)
+            UniProt: Q9UMS5
+AASEQ       762
+            MASNERDAISWYQKKIGAYDQQIWEKSIEQTQIKGLKNKPKKMGHIKPDLIDVDLIRGST
+            FAKAKPEIPWTSLTRKGLVRVVFFPLFSNWWIQVTSLRIFVWLLLLYFMQVIAIVLYLMM
+            PIVNISEVLGPLCLMLLMGTVHCQIVSTQITRPSGNNGNRRRRKLRKTVNGDGSRENGNN
+            SSDKVRGIETLESVPIIGGFWETIFGNRIKRVKLISNKGTETDNDPSCVHPIIKRRQCRP
+            EIRMWQTREKAKFSDGEKCRREAFRRLGNGVSDDLSSEEDGEARTQMILLRRSVEGASSD
+            NGCEVKNRKSILSRHLNSQVKKTTTRWCHIVRDSDSLAESEFESAAFSQGSRSGVSGGSR
+            SLNMSRRDSESTRHDSETEDMLWDDLLHGPECRSSVTSDSEGAHVNTLHSGTKRDPKEDV
+            FQQNHLFWLQNSSPSSDRVSAIIWEGNECKKMDMSVLEISGIIMSRVNAYQQGVGYQMLG
+            NVVTIGLAFFPFLHRLFREKSLDQLKSISAEEILTLFCGAPPVTPIIVLSIINFFERLCL
+            TWMFFFMMCVAERTYKQRFLFAKLFSHITSARKARKYEIPHFRLKKVENIKIWLSLRSYL
+            KRRGPQRSVDVVVSSVFLLTLSIAFICCAQVLQGHKTFLNDAYNWEFLIWETALLLFLLR
+            LASLGSETNKKYSNVSILLTEQINLYLKMEKKPNKKEQLTLVNNVLKLSTKLLKELDTPF
+            RLYGLTMNPLIYNITRVVILSAVSGVISDLLGFNIRLWKIKS
+NTSEQ       2289
+            atggcctcaaatgagagagatgctatatcgtggtaccaaaagaagattggagcctacgat
+            cagcagatatgggaaaagtcaatcgaacagactcagattaagggtttgaaaaacaaaccg
+            aaaaagatgggccacataaagccagacttgattgacgttgacttaatcagagggtcaaca
+            tttgccaaagcaaaacctgaaattccatggacatctctgactcggaaggggcttgttcga
+            gttgtattttttccattgttcagcaattggtggattcaggttacctctttaagaatcttt
+            gtttggctgttactactttatttcatgcaagttatagcaattgtcttatatttgatgatg
+            cctattgtgaacataagtgaagtacttggacccttgtgccttatgctactcatgggaact
+            gtccactgtcaaattgtgtctactcagataacaagaccatcaggaaacaatggaaatcga
+            agaagaagaaaattacgaaaaactgtaaatggtgatgggagccgagaaaatggaaataac
+            tcctctgataaagtcagaggaatagaaactttggaatctgtacccattattggtggtttt
+            tgggagactatctttggcaacaggattaaaagagtaaaattaatatctaacaaagggact
+            gaaactgacaatgacccaagttgtgtccatcctatcattaagaggagacaatgtcgacca
+            gagattagaatgtggcaaacaagagagaaagcaaaattttcagatggagaaaagtgccgt
+            agggaggcttttaggcgtttgggtaatggggtgtctgatgacctgtcaagtgaagaagat
+            ggtgaagcacggacacagatgatattattgcgtaggagtgtggaaggggcctcaagtgac
+            aatggttgtgaagttaagaatagaaaatcaatactttcaaggcacctaaactctcaggta
+            aagaaaaccactacaaggtggtgtcatattgtgcgggattcagatagtctggctgaatca
+            gaatttgaatcagcagccttcagccagggctctagatcgggtgtgagtggtggctctcga
+            agcctcaacatgtcaagaagagactcagaaagcacccgccatgactcggagactgaggac
+            atgttatgggacgacctgctacatggcccagagtgccggtcatctgtcaccagtgacagt
+            gagggggcccatgtgaatacccttcactcagggaccaaacgtgaccccaaagaggatgtt
+            tttcagcagaatcatttattctggcttcagaattcaagtccttcctctgatcgagttagt
+            gcaataatctgggaggggaatgagtgcaaaaagatggatatgtctgtgttggaaataagt
+            ggcatcatcatgagcagggtcaatgcctatcagcaaggagtaggttatcagatgctggga
+            aatgttgtcactattggattagcattttttccattcttacatcgacttttccgtgagaag
+            agccttgaccaactaaagtccatttcagctgaggagatcttgactctcttttgtggggca
+            ccacctgttacacctattattgttttgtcgataattaatttttttgaaagattgtgtctt
+            acttggatgttttttttcatgatgtgtgtggcagagagaacatataaacagagattttta
+            tttgcaaaactcttcagccatattacttctgccaggaaagctaggaaatatgaaatacct
+            catttcagacttaagaaggtggagaatattaaaatatggttatcactgcgttcctatcta
+            aagagacgggggccacagcgttcagttgatgtggttgtatcctcggttttcctactgaca
+            ctttcgattgctttcatttgttgtgctcaggttctccaaggacataaaactttcctgaat
+            gatgcttataactgggagtttttgatctgggaaacagctttactactttttttattgcgt
+            ctggcctcactggggtctgaaaccaataagaaatacagcaatgtttcaatattacttaca
+            gaacagattaatttatatcttaagatggaaaaaaagccaaataagaaagaacagcttact
+            ctagtaaacaatgtattaaagctgtccaccaagttgttgaaagagctggacacaccattt
+            agactctatggactgacaatgaatcccttaatctacaatatcacaagagtagttatcctt
+            tctgctgtctcaggtgttataagtgatcttctaggatttaatataagactgtggaaaatt
+            aaatcataa
+///

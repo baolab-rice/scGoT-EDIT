@@ -1,0 +1,57 @@
+ENTRY       100996758         CDS       T01001
+SYMBOL      NPY4R2, CH17-360D5.1, NPY4-R, NPY4R, PP1, PPYR1
+NAME        (RefSeq) neuropeptide Y receptor Y4-2
+ORTHOLOGY   K04206  neuropeptide Y receptor type 4
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04080  Neuroactive ligand-receptor interaction
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09133 Signaling molecules and interaction
+               04080 Neuroactive ligand-receptor interaction
+                100996758 (NPY4R2)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04030 G protein-coupled receptors [BR:hsa04030]
+                100996758 (NPY4R2)
+            G protein-coupled receptors [BR:hsa04030]
+             Rhodopsin family
+              Peptide
+               Neuropeptide Y
+                100996758 (NPY4R2)
+POSITION    10:47914243..47923524
+MOTIF       Pfam: 7tm_1 7TM_GPCR_Srsx DUF2298 Piezo_RRas_bdg DUF4790 PsbW
+DBLINKS     NCBI-GeneID: 100996758
+            NCBI-ProteinID: NP_001265724
+            HGNC: 52383
+            Ensembl: ENSG00000264717
+            UniProt: P0DQD5 P50391
+STRUCTURE   PDB
+AASEQ       375
+            MNTSHLLALLLPKSPQGENRSKPLGTPYNFSEHCQDSVDVMVFIVTSYSIETVVGVLGNL
+            CLMCVTVRQKEKANVTNLLIANLAFSDFLMCLLCQPLTAVYTIMDYWIFGETLCKMSAFI
+            QCMSVTVSILSLVLVALERHQLIINPTGWKPSISQAYLGIVLIWVIACVLSLPFLANSIL
+            ENVFHKNHSKALEFLADKVVCTESWPLAHHRTIYTTFLLLFQYCLPLGFILVCYARIYRR
+            LQRQGRVFHKGTYSLRAGHMKQVNVVLVVMVVAFAVLWLPLHVFNSLEDWHHEAIPICHG
+            NLIFLVCHLLAMASTCVNPFIYGFLNTNFKKEIKALVLTCQQSAPLEESEHLPLSTVHTE
+            VSKGSLRLSGRSNPI
+NTSEQ       1128
+            atgaacacctctcacctcctggccttgctgctcccaaaatctccacaaggtgaaaacaga
+            agcaaacccctgggcaccccatacaacttctctgaacattgccaggattccgtggacgtg
+            atggtcttcattgtcacttcctacagcattgagactgtcgtgggggtcctgggtaacctc
+            tgcctgatgtgtgtaactgtgaggcagaaggagaaagccaacgtgaccaacctgcttatc
+            gccaacctggccttctctgacttcctcatgtgcctcctctgccagccgctgaccgccgtc
+            tacaccatcatggactactggatctttggagagaccctctgcaagatgtcggccttcatc
+            cagtgcatgtcggtgacggtctccatcctctcgctcgtcctcgtggccctggagaggcat
+            cagctcatcatcaacccaacaggctggaagcccagcatctcacaggcctacctggggatt
+            gtgctcatctgggtcattgcctgtgtcctctccctgcccttcctggccaacagcatcctg
+            gagaatgtcttccacaagaaccactccaaggctctggagttcctggcggataaggtggtc
+            tgtaccgagtcctggccactggctcaccaccgcaccatctacaccaccttcctgctcctc
+            ttccagtactgcctcccactgggcttcatcttggtctgttatgcacgcatctaccggcgc
+            ctgcagaggcaggggcgcgtgtttcacaagggcacctacagcttgcgagctgggcacatg
+            aagcaggtcaatgtggtgctggtggtgatggtggtggcctttgccgtgctctggctgcct
+            ctgcatgtgttcaacagcctggaagactggcaccatgaggccatccccatctgccatggg
+            aacctcatcttcttagtgtgccacttgcttgccatggcctccacctgtgtcaacccattc
+            atctatggctttctcaacaccaacttcaagaaggagatcaaggccctggtgctgacttgc
+            cagcagagcgcccccctggaggagtcagagcatctgcccctgtccacagtacatacggaa
+            gtctccaaagggtccctgaggctaagtggcaggtccaatcccatttaa
+///

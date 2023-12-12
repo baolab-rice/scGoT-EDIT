@@ -1,0 +1,89 @@
+ENTRY       7090              CDS       T01001
+SYMBOL      TLE3, ESG, ESG3, GRG3, HsT18976
+NAME        (RefSeq) TLE family member 3, transcriptional corepressor
+ORTHOLOGY   K04497  groucho
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04310  Wnt signaling pathway
+            hsa04330  Notch signaling pathway
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04310 Wnt signaling pathway
+                7090 (TLE3)
+               04330 Notch signaling pathway
+                7090 (TLE3)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04812 Cytoskeleton proteins [BR:hsa04812]
+                7090 (TLE3)
+            Cytoskeleton proteins [BR:hsa04812]
+             Eukaryotic cytoskeleton proteins
+              Actin filaments / Microfilaments
+               Actin-binding proteins
+                ADF / Cofilin
+                 SCMC complex
+                  7090 (TLE3)
+POSITION    15:complement(70047790..70097917)
+MOTIF       Pfam: TLE_N WD40 ANAPC4_WD40 NBCH_WD40 HALZ Ribosomal_S18
+DBLINKS     NCBI-GeneID: 7090
+            NCBI-ProteinID: NP_005069
+            OMIM: 600190
+            HGNC: 11839
+            Ensembl: ENSG00000140332
+            Pharos: Q04726(Tbio)
+            UniProt: Q04726
+AASEQ       772
+            MYPQGRHPAPHQPGQPGFKFTVAESCDRIKDEFQFLQAQYHSLKVEYDKLANEKTEMQRH
+            YVMYYEMSYGLNIEMHKQTEIAKRLNTILAQIMPFLSQEHQQQVAQAVERAKQVTMTELN
+            AIIGQQQLQAQHLSHATHGPPVQLPPHPSGLQPPGIPPVTGSSSGLLALGALGSQAHLTV
+            KDEKNHHELDHRERESSANNSVSPSESLRASEKHRGSADYSMEAKKRKAEEKDSLSRYDS
+            DGDKSDDLVVDVSNEDPATPRVSPAHSPPENGLDKARSLKKDAPTSPASVASSSSTPSSK
+            TKDLGHNDKSSTPGLKSNTPTPRNDAPTPGTSTTPGLRSMPGKPPGMDPIGIMASALRTP
+            ISITSSYAAPFAMMSHHEMNGSLTSPGAYAGLHNIPPQMSAAAAAAAAAYGRSPMVSFGA
+            VGFDPHPPMRATGLPSSLASIPGGKPAYSFHVSADGQMQPVPFPHDALAGPGIPRHARQI
+            NTLSHGEVVCAVTISNPTRHVYTGGKGCVKIWDISQPGSKSPISQLDCLNRDNYIRSCKL
+            LPDGRTLIVGGEASTLTIWDLASPTPRIKAELTSSAPACYALAISPDAKVCFSCCSDGNI
+            AVWDLHNQTLVRQFQGHTDGASCIDISHDGTKLWTGGLDNTVRSWDLREGRQLQQHDFTS
+            QIFSLGYCPTGEWLAVGMESSNVEVLHHTKPDKYQLHLHESCVLSLKFAYCGKWFVSTGK
+            DNLLNAWRTPYGASIFQSKESSSVLSCDISADDKYIVTGSGDKKATVYEVIY
+NTSEQ       2319
+            atgtatccgcagggcagacatccggctccccatcaacccgggcagccgggatttaaattc
+            acggtggctgagtcttgtgacaggatcaaagacgaattccagttcctgcaagctcagtat
+            cacagcctcaaagtggagtacgacaagctggcaaacgagaagacggagatgcagcgccat
+            tatgtgatgtactatgagatgtcctatggcttgaacattgaaatgcacaagcagacagag
+            attgcgaagagactgaacacaattttagcacagatcatgcctttcctgtcacaagagcac
+            cagcagcaggtggcgcaggcagtggagcgcgccaagcaggtcaccatgacggagctgaac
+            gccatcatcgggcagcagcagctccaggcgcagcacctctcccatgccacacacggcccc
+            ccggtccagttgccaccccacccgtcaggtctccagcctccaggaatccccccagtgaca
+            gggagcagctccgggctgctggcactgggcgccctgggcagccaggcccatctgacggtg
+            aaggatgagaagaaccaccatgaactcgatcacagagagagagaatccagtgcgaataac
+            tctgtgtcaccctcggaaagcctccgggccagtgagaagcaccggggctctgcggactac
+            agcatggaagccaagaagcggaaggcggaggagaaggacagcttgagccgatacgacagt
+            gatggagacaagagtgatgatctggtggtggatgtttccaatgaggaccccgcaacgccc
+            cgggtcagcccggcacactcccctcctgaaaatgggctggacaaggcccgtagcctgaaa
+            aaagatgcccccaccagccctgcctcggtggcctcttccagtagcacaccttcctccaag
+            accaaagaccttggtcataacgacaaatcctccacccctgggctcaagtccaacacacca
+            accccaaggaacgacgccccaactccaggcaccagcacgaccccagggctcaggtcgatg
+            ccgggtaaacctccgggcatggacccgataggtataatggcctcggctctgcgcacgccc
+            atctccatcaccagctcctatgcggcgcccttcgccatgatgagccaccatgagatgaac
+            ggctccctcaccagtcctggcgcctacgccggcctccacaacatcccaccccagatgagc
+            gccgccgccgctgctgcagccgctgcctatggccgatcgccaatggtgagctttggagct
+            gttggttttgaccctcaccccccgatgcgggccacaggcctcccctcaagcctggcctcc
+            attcctggaggaaaaccagcgtactcattccatgtgagtgctgatgggcagatgcagccc
+            gtgcccttcccccacgacgccctggcaggccccggcatcccgaggcacgcccggcagatc
+            aacacactcagccacggggaggtggtgtgtgccgtgaccatcagcaaccccacgaggcac
+            gtctacacaggtggcaagggctgcgtgaagatctgggacatcagccagccaggcagcaag
+            agccccatctcccagctggactgcctgaacagggacaattacatccgctcctgcaagctg
+            ctccctgatgggcgcacgctcatcgtgggcggcgaggccagcacgctcaccatctgggac
+            ctggcctcgcccacgccccgcatcaaggccgagctgacgtcctcggctcccgcctgttat
+            gccctggccattagccctgacgccaaagtctgcttctcctgctgcagcgatgggaacatt
+            gctgtctgggacctgcacaaccagaccctggtcaggcagttccagggccacacagatggg
+            gccagctgcatagacatctcccatgatggcaccaaactgtggacagggggcctggacaac
+            acggtgcgctcctgggacctgcgggagggccgacagctacagcagcatgacttcacttcc
+            cagatcttctcgctgggctactgccccactggggagtggctggctgtgggcatggagagc
+            agcaacgtggaggtgctgcaccacaccaagcctgacaagtaccagctgcacctgcacgag
+            agctgcgtgctctccctcaagttcgcctactgcggcaagtggttcgtgagcactgggaaa
+            gataaccttctcaacgcctggaggacgccttatggagccagcatattccagtctaaagaa
+            tcctcgtctgtcttgagttgtgacatttcagcggatgacaaatacattgtaacaggctct
+            ggtgacaagaaggccacagtttatgaggtcatctactaa
+///

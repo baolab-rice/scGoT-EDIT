@@ -1,0 +1,23 @@
+ENTRY       102724101         CDS       T01001
+SYMBOL      TP53TG3E, TP53TG3, TP53TG3B, TP53TG3C, TP53TG3D, TP53TG3F
+NAME        (RefSeq) TP53 target 3 family member E
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    16:33302590..33306945
+DBLINKS     NCBI-GeneID: 102724101
+            NCBI-ProteinID: NP_001316990
+            HGNC: 51816
+            Ensembl: ENSG00000275034
+            UniProt: Q9ULZ0
+AASEQ       124
+            MRASPCISQPAASWHPRPSALRPTAGSGPDTRTPGTVEDGSAPCPAFRSPAVSPCGEEPC
+            CFQISPAEETLELGRLVSPGNCDTLSPRAAGFYACHVRSLIPCRSTKGRWPLTASAAGLS
+            SFSG
+NTSEQ       375
+            atgcgcgcctcaccctgcatctcccagcccgcagccagctggcatcctagaccctctgcc
+            ctgcgaccaacagccgggagcggaccagacaccagaactcccggaacggttgaagacggt
+            tccgctccctgtcccgcctttcgcagcccagcagtttcgccctgcggagaggagccttgc
+            tgtttccaaatctctcctgctgaagagacattggagctagggcggctagtttcacctggt
+            aattgtgacaccctgtctcctcgagctgcaggcttttatgcttgtcatgttcgaagtttg
+            ataccttgcagatcaacaaagggccggtggcctctcactgcctccgcggcagggttgtca
+            agtttttcaggttaa
+///

@@ -1,0 +1,40 @@
+ENTRY       155465            CDS       T01001
+SYMBOL      AGR3, AG-3, AG3, BCMP11, HAG3, PDIA18, hAG-3
+NAME        (RefSeq) anterior gradient 3, protein disulphide isomerase family member
+ORTHOLOGY   K20357  anterior gradient protein 3
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                155465 (AGR3)
+            Membrane trafficking [BR:hsa04131]
+             Endoplasmic reticulum (ER) - Golgi transport
+              Forward pathways
+               PDI family proteins
+                155465 (AGR3)
+POSITION    7:complement(16854681..16881983)
+MOTIF       Pfam: Thioredoxin_7 Thioredoxin_2 Thioredox_DsbH DUF2847
+DBLINKS     NCBI-GeneID: 155465
+            NCBI-ProteinID: NP_789783
+            OMIM: 609482
+            HGNC: 24167
+            Ensembl: ENSG00000173467
+            Pharos: Q8TD06(Tbio)
+            UniProt: Q8TD06
+STRUCTURE   PDB
+AASEQ       166
+            MMLHSALGLCLLLVTVSSNLAIAIKKEKRPPQTLSRGWGDDITWVQTYEEGLFYAQKSKK
+            PLMVIHHLEDCQYSQALKKVFAQNEEIQEMAQNKFIMLNLMHETTDKNLSPDGQYVPRIM
+            FVDPSLTVRADIAGRYSNRLYTYEPRDLPLLIENMKKALRLIQSEL
+NTSEQ       501
+            atgatgctacactcagctttgggtctctgcctcttactcgtcacagtttcttccaacctt
+            gccattgcaataaaaaaggaaaagaggcctcctcagacactctcaagaggatggggagat
+            gacatcacttgggtacaaacttatgaagaaggtctcttttatgctcaaaaaagtaagaag
+            ccattaatggttattcatcacctggaggattgtcaatactctcaagcactaaagaaagta
+            tttgcccaaaatgaagaaatacaagaaatggctcagaataagttcatcatgctaaacctt
+            atgcatgaaaccactgataagaatttatcacctgatgggcaatatgtgcctagaatcatg
+            tttgtagacccttctttaacagttagagctgacatagctggaagatactctaacagattg
+            tacacatatgagcctcgggatttacccctattgatagaaaacatgaagaaagcattaaga
+            cttattcagtcagagctataa
+///

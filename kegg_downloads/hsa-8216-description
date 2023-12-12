@@ -1,0 +1,89 @@
+ENTRY       8216              CDS       T01001
+SYMBOL      LZTR1, BTBD29, LZTR-1, NS10, NS2, SWNTS2
+NAME        (RefSeq) leucine zipper like post translational regulator 1
+ORTHOLOGY   K23330  leucine-zipper-like transcriptional regulator 1
+ORGANISM    hsa  Homo sapiens (human)
+NETWORK     nt06526  MAPK signaling
+  ELEMENT   N01596  Regulation of GF-RTK-RAS-ERK signaling, RAS ubiquitination by CUL3 complex
+DISEASE     H00523  Noonan syndrome and related disorders
+            H01738  Noonan syndrome
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04121 Ubiquitin system [BR:hsa04121]
+                8216 (LZTR1)
+            Ubiquitin system [BR:hsa04121]
+             Ubiquitin ligases (E3)
+              Multi subunit Ring-finger type E3
+               Cul3 complex
+                Adoptor and target recognizing subunit (BTB)
+                 8216 (LZTR1)
+POSITION    22:20982297..20999032
+MOTIF       Pfam: Kelch_3 Kelch_4 Kelch_1 BTB Kelch_6 Kelch_5 Kelch_2 BACK RAG2
+DBLINKS     NCBI-GeneID: 8216
+            NCBI-ProteinID: NP_006758
+            OMIM: 600574
+            HGNC: 6742
+            Ensembl: ENSG00000099949
+            Pharos: Q8N653(Tbio)
+            UniProt: Q8N653 A0A384NL67
+AASEQ       840
+            MAGPGSTGGQIGAAALAGGARSKVAPSVDFDHSCSDSVEYLTLNFGPFETVHRWRRLPPC
+            DEFVGARRSKHTVVAYKDAIYVFGGDNGKTMLNDLLRFDVKDCSWCRAFTTGTPPAPRYH
+            HSAVVYGSSMFVFGGYTGDIYSNSNLKNKNDLFEYKFATGQWTEWKIEGRLPVARSAHGA
+            TVYSDKLWIFAGYDGNARLNDMWTIGLQDRELTCWEEVAQSGEIPPSCCNFPVAVCRDKM
+            FVFSGQSGAKITNNLFQFEFKDKTWTRIPTEHLLRGSPPPPQRRYGHTMVAFDRHLYVFG
+            GAADNTLPNELHCYDVDFQTWEVVQPSSDSEVGGAEVPERACASEEVPTLTYEERVGFKK
+            SRDVFGLDFGTTSAKQPTQPASELPSGRLFHAAAVISDAMYIFGGTVDNNIRSGEMYRFQ
+            FSCYPKCTLHEDYGRLWESRQFCDVEFVLGEKEECVQGHVAIVTARSRWLRRKITQARER
+            LAQKLEQEAAPVPREAPGVAAGGARPPLLHVAIREAEARPFEVLMQFLYTDKIKYPRKGH
+            VEDVLLIMDVYKLALSFQLCRLEQLCRQYIEASVDLQNVLVVCESAARLQLSQLKEHCLN
+            FVVKESHFNQVIMMKEFERLSSPLIVEIVRRKQQPPPRTPLDQPVDIGTSLIQDMKAYLE
+            GAGAEFCDITLLLDGHPRPAHKAILAARSSYFEAMFRSFMPEDGQVNISIGEMVPSRQAF
+            ESMLRYIYYGEVNMPPEDSLYLFAAPYYYGFYNNRLQAYCKQNLEMNVTVQNVLQILEAA
+            DKTQALDMKRHCLHIIVHQFTKVSKLPTLRSLSQQLLLDIIDSLASHISDKQCAELGADI
+NTSEQ       2523
+            atggctggaccgggcagcacgggggggcagatcggggctgcggccctggcaggcggcgcg
+            cggtccaaggtagccccgagcgtggacttcgaccatagctgctcggacagtgtcgagtac
+            ctgacgctcaacttcgggcccttcgaaacagtgcatcgctggcggcgcctcccgccctgc
+            gacgagttcgtgggtgcccggcgcagcaagcacacagtggtggcctataaagatgccatt
+            tatgtatttggtggagacaatgggaagaccatgctcaatgacctcctgcggttcgatgtg
+            aaagactgctcctggtgcagggcctttaccactgggaccccaccggccccccgttaccac
+            cactcggccgtcgtctatgggagcagcatgtttgtctttgggggttacactggggacatt
+            tattccaattctaacttgaagaataaaaacgacctctttgaatacaagtttgcaactggc
+            cagtggacggagtggaaaattgaaggacggttgccagtcgctaggtcagcccatggggcc
+            acggtgtacagtgacaagctgtggatctttgctggctatgacggcaacgccaggttgaat
+            gacatgtggacaattggcctccaggaccgagagctcacctgctgggaggaggtggcccag
+            agtggcgagatccccccatcttgctgcaacttccccgtggctgtgtgccgggacaagatg
+            tttgtattctctgggcaaagcggagccaaaataaccaacaacctcttccagtttgaattc
+            aaggacaagacgtggacacgcatcccaactgaacacctgctccggggctccccaccaccc
+            ccgcagcggcgctacgggcataccatggtggcctttgaccgccacctctatgtgtttggg
+            ggtgcggccgacaacacgctgcccaacgagctgcactgctatgacgtggacttccagacc
+            tgggaggtcgtccagcccagctccgacagcgaggttggtggggctgaagtgcccgagcga
+            gcctgtgcttccgaggaggtgcccaccctgacctatgaggagcgggttggcttcaagaag
+            tcccgagatgtgtttggcctggactttggcaccacctcagccaagcagcccacccagcct
+            gcctcggagctgcccagtgggaggctcttccacgcggctgctgtcatctcggacgccatg
+            tacatcttcgggggcacggtggacaacaacatccgcagcggggagatgtacaggttccag
+            ttctcctgttaccctaaatgcacgctgcacgaggactacgggcggctgtgggagagccgc
+            cagttctgcgacgtggagttcgtgctgggtgagaaggaggagtgcgtgcagggccacgta
+            gccattgtcacagcgcggagccgctggcttcgcaggaagatcacgcaggcgcgggagagg
+            ctggcccagaagctggagcaggaggccgccccagttcccagggaggcccccggcgtggct
+            gctggtggggcccggccgcccctgctgcacgtggccatccgggaggccgaggcccggccc
+            ttcgaggtgctcatgcagttcctctacaccgacaagatcaaatacccacggaaaggccat
+            gtggaggatgtgctgctcatcatggatgtgtacaaactggcactgagcttccagttgtgc
+            cgcctggagcagctgtgccgccagtacatcgaggcctccgtggacctgcagaacgtgctg
+            gttgtgtgcgagagtgccgcccggctgcagctgagccaactcaaggagcactgcctgaac
+            ttcgtggtaaaggagtcccacttcaaccaggtgatcatgatgaaggagttcgagcgcctc
+            tcctctccactgatagtggagattgtgcggcggaagcagcagccgccccctcgcactccc
+            ttggaccagccagtggacattggcacatctctgatccaggacatgaaggcatacctggag
+            ggagcgggcgcggaattctgtgacatcactctgttgcttgacgggcacccacggccagcc
+            cacaaggctatcctggccgcccgctccagctactttgaagccatgttccggtccttcatg
+            cccgaagatgggcaggtgaacatctccatcggggagatggtgcccagcaggcaggccttc
+            gagtccatgctgcgctacatctactacggcgaggtcaacatgccgcccgaggactcgctc
+            tacttgtttgcggccccctactactacggcttctacaacaaccggctgcaggcgtactgc
+            aagcagaacctggagatgaacgtgacggtgcagaacgtgctgcagatcctggaggcagct
+            gacaaaacgcaggcactggacatgaagcggcactgcctgcacatcattgtgcaccagttc
+            accaaggtctccaagttgcccaccctgcggtcgctgagccagcagctgctgctggacatc
+            atagactccctggcctcccacatctcagacaagcagtgcgcagagctgggcgccgacatc
+            tga
+///

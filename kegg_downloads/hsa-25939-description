@@ -1,0 +1,97 @@
+ENTRY       25939             CDS       T01001
+SYMBOL      SAMHD1, CHBL2, DCIP, HDDC1, MOP-5, SBBI88, hSAMHD1
+NAME        (RefSeq) SAM and HD domain containing deoxynucleoside triphosphate triphosphohydrolase 1
+ORTHOLOGY   K22544  deoxynucleoside triphosphate triphosphohydrolase SAMHD1 [EC:3.1.5.-]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa03250  Viral life cycle - HIV-1
+            hsa04623  Cytosolic DNA-sensing pathway
+            hsa05170  Human immunodeficiency virus 1 infection
+NETWORK     nt06520  CGAS-STING signaling
+  ELEMENT   N01573  SAMHD1-mediated dNTP degradation
+DISEASE     H00290  Aicardi-Goutieres syndrome
+            H00291  Familial chilblain lupus (FCL)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09125 Information processing in viruses
+               03250 Viral life cycle - HIV-1
+                25939 (SAMHD1)
+             09150 Organismal Systems
+              09151 Immune system
+               04623 Cytosolic DNA-sensing pathway
+                25939 (SAMHD1)
+             09160 Human Diseases
+              09172 Infectious disease: viral
+               05170 Human immunodeficiency virus 1 infection
+                25939 (SAMHD1)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03400 DNA repair and recombination proteins [BR:hsa03400]
+                25939 (SAMHD1)
+            Enzymes [BR:hsa01000]
+             3. Hydrolases
+              3.1  Acting on ester bonds
+               3.1.5  Triphosphoric-monoester hydrolases
+                3.1.5.-
+                 25939 (SAMHD1)
+            DNA repair and recombination proteins [BR:hsa03400]
+             Eukaryotic type
+              DSBR (double strand breaks repair)
+               HR (homologous recombination)
+                Other HR factors
+                 25939 (SAMHD1)
+POSITION    20:complement(36889773..36951708)
+MOTIF       Pfam: HD SAM_2 SAM_1 PDEase_I HD_assoc_2 SAM_Ste50p
+DBLINKS     NCBI-GeneID: 25939
+            NCBI-ProteinID: NP_056289
+            OMIM: 606754
+            HGNC: 15925
+            Ensembl: ENSG00000101347
+            Pharos: Q9Y3Z3(Tbio)
+            UniProt: Q9Y3Z3 Q59H15
+STRUCTURE   PDB
+AASEQ       626
+            MQRADSEQPSKRPRCDDSPRTPSNTPSAEADWSPGLELHPDYKTWGPEQVCSFLRRGGFE
+            EPVLLKNIRENEITGALLPCLDESRFENLGVSSLGERKKLLSYIQRLVQIHVDTMKVIND
+            PIHGHIELHPLLVRIIDTPQFQRLRYIKQLGGGYYVFPGASHNRFEHSLGVGYLAGCLVH
+            ALGEKQPELQISERDVLCVQIAGLCHDLGHGPFSHMFDGRFIPLARPEVKWTHEQGSVMM
+            FEHLINSNGIKPVMEQYGLIPEEDICFIKEQIVGPLESPVEDSLWPYKGRPENKSFLYEI
+            VSNKRNGIDVDKWDYFARDCHHLGIQNNFDYKRFIKFARVCEVDNELRICARDKEVGNLY
+            DMFHTRNSLHRRAYQHKVGNIIDTMITDAFLKADDYIEITGAGGKKYRISTAIDDMEAYT
+            KLTDNIFLEILYSTDPKLKDAREILKQIEYRNLFKYVGETQPTGQIKIKREDYESLPKEV
+            ASAKPKVLLDVKLKAEDFIVDVINMDYGMQEKNPIDHVSFYCKTAPNRAIRITKNQVSQL
+            LPEKFAEQLIRVYCKKVDRKSLYAARQYFVQWCADRNFTKPQDGDVIAPLITPQKKEWND
+            STSVQNPTRLREASKSRVQLFKDDPM
+NTSEQ       1881
+            atgcagcgagccgattccgagcagccctccaagcgtccccgttgcgatgacagcccgaga
+            accccctcaaacaccccttccgcagaggcagactggtccccgggcctggaactccatccc
+            gactacaagacatggggtccggagcaggtgtgctccttcctcaggcgcggtggctttgaa
+            gagccggtgctgctgaagaacatccgagaaaatgaaatcacaggcgcattactgccttgt
+            cttgatgagtctcgttttgaaaatcttggagtaagttccttgggggagaggaagaagctg
+            cttagttatatccagcgattggttcaaatccacgttgatacaatgaaggtaattaatgat
+            cctatccatggccacattgagctccaccctctcctcgtccgaatcattgatacacctcaa
+            tttcaacgtcttcgatacatcaaacagctgggaggtggttactatgtttttccaggagct
+            tcacacaatcgatttgagcatagtctaggggtggggtatctagcaggatgtctagttcac
+            gcactgggtgaaaaacaaccagagctgcagataagtgaacgagatgttctctgtgttcag
+            attgctggactttgtcatgatctcggtcatgggccattttctcacatgtttgatggacga
+            tttattccacttgctcgcccggaggtgaaatggacgcatgaacaaggctcagttatgatg
+            tttgagcaccttattaattctaatggaattaagcctgtcatggaacaatatggtctcatc
+            cctgaagaagatatttgctttataaaggaacaaattgtaggaccacttgaatcacctgtc
+            gaagattcattgtggccatataaagggcgtcctgaaaacaaaagcttcctttatgagata
+            gtatctaataaaagaaatggcattgatgtggacaaatgggattattttgccagggactgc
+            catcatcttggaatccaaaataattttgattacaagcgctttattaagtttgcccgtgtc
+            tgtgaagtagacaatgagttgcgtatttgtgctagagataaggaagttggaaatctgtat
+            gacatgttccacactcgcaactctttacaccgtagagcttatcaacacaaagttggcaac
+            attattgatacaatgattacagatgctttcctcaaagcagatgactacatagagattaca
+            ggtgctggaggaaaaaagtatcgcatttctacagcaattgacgacatggaagcctatact
+            aagctgacagataacatttttctggagattttatactctactgatcccaaattgaaagac
+            gcacgagagattttaaaacaaattgaataccgtaatctattcaagtatgtgggtgagacg
+            cagccaacaggacaaataaagattaaaagggaggactatgaatctcttccaaaagaggtt
+            gccagtgctaaacccaaagtattgctagacgtgaaactgaaggctgaagattttatagtg
+            gatgttatcaacatggattatggaatgcaagaaaagaatccaattgatcatgttagcttc
+            tattgtaagactgcccccaacagagcaatcaggattactaaaaaccaggtttcacaactt
+            ctgccagagaaatttgcagagcagctgattcgagtatattgtaagaaggtggacagaaag
+            agtttgtatgccgcaagacaatattttgttcagtggtgtgcagacagaaatttcaccaag
+            ccgcaggatggcgatgttatagccccactcataacacctcaaaaaaaggaatggaacgac
+            agtacttcagtccaaaatccaactcgcctccgagaagcatccaaaagcagagtccagctt
+            tttaaagatgacccaatgtga
+///

@@ -1,0 +1,77 @@
+ENTRY       23373             CDS       T01001
+SYMBOL      CRTC1, MAML2, MECT1, Mam-2, TORC-1, TORC1, WAMTP1
+NAME        (RefSeq) CREB regulated transcription coactivator 1
+ORTHOLOGY   K15309  CREB-regulated transcription coactivator 1
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa05166  Human T-cell leukemia virus 1 infection
+DISEASE     H01508  Salivary gland cancer
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09172 Infectious disease: viral
+               05166 Human T-cell leukemia virus 1 infection
+                23373 (CRTC1)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03029 Mitochondrial biogenesis [BR:hsa03029]
+                23373 (CRTC1)
+            Mitochondrial biogenesis [BR:hsa03029]
+             Mitochondrial quality control factors
+              Regulator of mitochondrial biogenesis
+               Coactivators
+                23373 (CRTC1)
+POSITION    19:18683680..18782333
+MOTIF       Pfam: TORC_M TORC_C TORC_N ACT_6
+DBLINKS     NCBI-GeneID: 23373
+            NCBI-ProteinID: NP_056136
+            OMIM: 607536
+            HGNC: 16062
+            Ensembl: ENSG00000105662
+            Pharos: Q6UUV9(Tbio)
+            UniProt: Q6UUV9
+STRUCTURE   PDB
+AASEQ       634
+            MATSNNPRKFSEKIALHNQKQAEETAAFEEVMKDLSLTRAARLQLQKSQYLQLGPSRGQY
+            YGGSLPNVNQIGSGTMDLPFQTPFQSSGLDTSRTTRHHGLVDRVYRERGRLGSPHRRPLS
+            VDKHGRQADSCPYGTMYLSPPADTSWRRTNSDSALHQSTMTPTQPESFSSGSQDVHQKRV
+            LLLTVPGMEETTSEADKNLSKQAWDTKKTGSRPKSCEVPGINIFPSADQENTTALIPATH
+            NTGGSLPDLTNIHFPSPLPTPLDPEEPTFPALSSSSSTGNLAANLTHLGIGGAGQGMSTP
+            GSSPQHRPAGVSPLSLSTEARRQQASPTLSPLSPITQAVAMDALSLEQQLPYAFFTQAGS
+            QQPPPQPQPPPPPPPASQQPPPPPPPQAPVRLPPGGPLLPSASLTRGPQPPPLAVTVPSS
+            LPQSPPENPGQPSMGIDIASAPALQQYRTSAGSPANQSPTSPVSNQGFSPGSSPQHTSTL
+            GSVFGDAYYEQQMAARQANALSHQLEQFNMMENAISSSSLYSPGSTLNYSQAAMMGLTGS
+            HGSLPDSQQLGYASHSGIPNIILTVTGESPPSLSKELTSSLAGVGDVSFDSDSQFPLDEL
+            KIDPLTLDGLHMLNDPDMVLADPATEDTFRMDRL
+NTSEQ       1905
+            atggcgacttcgaacaatccgcggaaattcagcgagaagatcgcgctgcacaatcagaag
+            caggcggaggagacggcggccttcgaggaggtcatgaaggacctgagcctgacgcgggcc
+            gcgcggctccagctccagaaatcccagtacctgcaactgggccccagccgaggccagtac
+            tatggcgggtccctgcccaacgtgaaccagatcgggagtggcaccatggacctgcccttc
+            cagacccccttccaatcctcgggcctggacaccagccggaccacccggcaccatgggctg
+            gtggacagggtgtaccgggagcgtggccggctcggctccccacaccgccggcccctgtca
+            gtggacaaacacggacggcaggccgacagctgcccctatggcaccatgtacctctcacca
+            cccgcggacaccagctggagaaggaccaattctgactccgccctgcaccagagcacaatg
+            acgcccacgcagccagaatcctttagcagtgggtcccaggacgtgcaccagaaaagagtc
+            ttactgttaacagtcccaggaatggaagagaccacatcagaggcagacaaaaacctttcc
+            aagcaagcatgggacaccaagaagacggggtccaggcccaagtcctgtgaggtccccgga
+            atcaacatcttcccgtctgccgaccaggaaaacactacagccctgatccccgccacccac
+            aacacaggggggtccctgcccgacctgaccaacatccacttcccctccccgctcccgacc
+            ccgctggaccccgaggagcccaccttccctgcactgagcagctccagcagcaccggcaac
+            ctcgcggccaacctgacgcacctgggcatcggtggcgccggccagggaatgagcacacct
+            ggctcctctccacagcaccgcccagctggcgtcagccccctgtccctgagcacagaggca
+            aggcgtcagcaggcatcgcccaccctgtccccgctgtcacccatcactcaggctgtagcc
+            atggacgccctgtctctggagcagcagctgccctacgccttcttcacccaggcgggctcc
+            cagcagccaccgccgcagccccagcccccgccgcctcctccacccgcgtcccagcagcca
+            ccacccccgccacccccacaggcgcccgtccgcctgccccctggtggccccctgttgccc
+            agcgccagcctgactcgtgggccacagccgcccccgcttgcagtcacggtaccgtcctct
+            ctcccccagtcccccccagagaaccctggccagccatcgatggggatcgacatcgcctcg
+            gcgccggctctgcagcagtaccgcactagcgccggctccccggccaaccagtctcccacc
+            tcgccagtctccaatcaaggcttctccccagggagctccccgcaacacacttccaccctg
+            ggcagcgtgtttggggacgcgtactatgagcagcagatggcggccaggcaggccaatgct
+            ctgtcccaccagctggagcagttcaacatgatggagaacgccatcagctccagcagcctg
+            tacagcccgggctccacactcaactactcgcaggcggccatgatgggcctcacgggcagc
+            cacgggagcctgccggactcgcagcaactgggatacgccagccacagtggcatccccaac
+            atcatcctcacagtgacaggagagtccccccccagcctctctaaagaactgaccagctct
+            ctggccggggtcggcgacgtcagcttcgactccgacagccagtttcccctggacgaactc
+            aagatcgaccccctgaccctcgacggactgcacatgctcaacgaccccgacatggttctg
+            gccgacccagccaccgaggacaccttccggatggaccgcctgtga
+///

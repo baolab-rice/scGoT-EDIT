@@ -1,0 +1,90 @@
+ENTRY       56987             CDS       T01001
+SYMBOL      BBX, ARTC1, HBP2, HSPC339, MDS001
+NAME        (RefSeq) BBX high mobility group box domain containing
+ORTHOLOGY   K21643  HMG box transcription factor BBX
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                56987 (BBX)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              beta-Scaffold factors with minor groove contacts
+               HMG SOX
+                56987 (BBX)
+POSITION    3:107522962..107811339
+MOTIF       Pfam: DUF2028 HMG_box HMG_box_2
+DBLINKS     NCBI-GeneID: 56987
+            NCBI-ProteinID: NP_001136040
+            HGNC: 14422
+            Ensembl: ENSG00000114439
+            Pharos: Q8WY36(Tbio)
+            UniProt: Q8WY36 A8K6U2
+AASEQ       941
+            MKGSNRNKDHSAEGEGVGKRPKRKCLQWHPLLAKKLLDFSEEEEEEDEEEDIDKVQLLGA
+            DGLEQDVGETEDDESPEQRARRPMNAFLLFCKRHRSLVRQEHPRLDNRGATKILADWWAV
+            LDPKEKQKYTDMAKEYKDAFMKANPGYKWCPTTNKPVKSPTPTVNPRKKLWAFPSDSSRD
+            LPSPKKAKTEEMPQLNFGMADPTQMGGLSMLLLAGEHALGTPEVSSGTCRPDVSESPELR
+            QKSPLFQFAEISSSTSHSDASTKQCQTSALFQFAEISSNTSQLGGAEPVKRCGKSALFQL
+            AEMCLASEGMKMEESKLIKAKESDGGRIKELEKGKEEKEIKMEKTDETRLQKEAEFEKSA
+            KENLRDSKELRNFEALQIDDIMAIKMEDPKEIRKEELEEDHKCSHFPDFSYSASSKIIIS
+            DVPSRKDHMCHPHGIMIIEDPAALNKPEKLKKKKKKSKMDRHGNDKSTPKKTCKKRQSSE
+            SDIESVIYTIEAVAKGDWGIEKLGDTPRKKVRTSSSGKGSILDAKPPKKKVKSREKKMSK
+            EKSSDTTKESRPPDFISISASKNISGETPEGIKAEPLTPMEDALPPSLSGQAKPEDSDCH
+            RKIETCGSRKSERSCKGALYKTLVSEGMLTSLRANVDRGKRSSGKGNSSDHEGCWNEESW
+            TFSQSGTSGSKKFKKTKPKEDCLLGSAKLDEEFEKKFNSLPQYSPVTFDRKCVPVPRKKK
+            KTGNVSSEPTKTSKGPFQSQKKNLFHKIVSKYKHKKEKPNVPEKGSGDKWSNKQLFLDAI
+            HPTEAIFSEDRNTMEPVHKVKNIPSIFNTPEPTTTQEPLVGSQKRKARKTKITHLVRTAD
+            GRVSPAGGTLDDKPKEQLQRSLPKATETDCNDKCSHNTEVGETRSSTPEMPAVSAFFSLA
+            ALAEVAAMENVHRGQRSTPLTHDGQPKEMPQAPVLISCADQ
+NTSEQ       2826
+            atgaaaggcagtaatagaaataaggatcattcagcagaaggagaaggggttggaaaacga
+            ccaaaacgaaagtgtcttcagtggcatccattgctagcaaagaaacttcttgatttttca
+            gaagaggaagaagaggaagacgaagaggaggatattgataaggttcaacttcttggggcc
+            gatggcctagagcaagatgttggtgaaactgaagatgatgaatcaccagagcagcgagcc
+            cggagaccaatgaatgcatttcttttattttgcaaacgccatcgctctcttgtacgtcag
+            gaacaccccaggcttgataaccgaggtgctaccaagatactagctgattggtgggctgtt
+            cttgatccaaaggaaaagcagaaatacacagacatggccaaggagtataaggatgcattt
+            atgaaagcaaatcctggctacaaatggtgtcctaccacaaacaagcctgtgaaatcccca
+            acacccactgtcaatccacgaaagaaactttgggccttcccatctgactcttcaagagac
+            ttgccaagccccaagaaagcaaagactgaagaaatgcctcagcttaactttggaatggct
+            gatcctactcaaatgggaggcctgagtatgctgctgttagctggagaacatgctcttggc
+            acaccagaggtatcctctggcacatgcaggcctgatgtttcagaatctcctgaattacgt
+            cagaagtcaccattgtttcagtttgccgagatatcttcaagtacgtcccactctgatgct
+            tctacaaagcagtgtcaaacatctgccttgtttcagtttgcagagatttcttcaaacact
+            tcgcagttgggtggtgctgagcctgtaaaacgctgtggaaagtctgcactctttcaactg
+            gcagagatgtgcctggcatcagaagggatgaaaatggaagaatcaaagctaataaaagca
+            aaagaatccgatggtggaagaattaaagaattagagaagggaaaggaagaaaaagaaatt
+            aaaatggagaaaacagatgaaactaggttacagaaggaagcagaatttgaaaaatcggct
+            aaggaaaatttaagagattctaaggaattgagaaattttgaggcattgcaaatagatgac
+            ataatggctataaaaatggaagatcccaaagaaattagaaaggaagagttagaagaagat
+            cacaaatgtagtcattttcctgatttttcttattctgccagtagcaagataataattagt
+            gatgttcccagtagaaaggatcatatgtgccatcctcatggaattatgatcattgaggat
+            cccgcagcattaaacaagccagaaaagctaaaaaagaaaaagaagaaaagcaaaatggat
+            cgacatggaaatgataaatccacacccaagaagacttgcaaaaagaggcagtcttcggaa
+            tctgacattgagagcgtcatatataccattgaagccgtcgcaaaaggagactggggcata
+            gagaaacttggagatacccctcgcaagaaggtccgcacatcctcaagtggcaagggaagc
+            attttggatgccaagccaccaaagaaaaaagtgaaatcaagagagaagaaaatgtcaaag
+            gagaaatcctcagacaccaccaaagagtcaagacctccagatttcattagtatttctgct
+            agcaagaacatttctggtgagacaccagagggtataaaagcagaaccattgacccctatg
+            gaagatgcactaccacccagcctatcaggacaggccaagcctgaggacagtgactgtcac
+            agaaaaatagaaacttgtggttccaggaaatccgagaggtcttgcaaaggtgctctttat
+            aaaaccctggtgtctgagggcatgctcacctctctgcgagctaatgttgacagaggaaaa
+            cgaagctcaggaaaaggaaactcctctgatcatgaagggtgttggaatgaagaaagctgg
+            acatttagtcagagtgggaccagtgggagcaagaagttcaagaagacaaagccaaaagaa
+            gactgtctccttggctccgcaaagctggatgaagaatttgaaaaaaaattcaacagcctc
+            cctcaatatagtcctgttacatttgaccggaaatgtgtacctgtcccaagaaaaaagaag
+            aagactggaaatgtgtcctcagaaccgactaaaaccagcaaaggtcctttccagtctcag
+            aaaaagaacttattccacaaaattgtcagcaaatataagcacaaaaaggagaagcccaat
+            gttccggaaaaaggaagtggggataaatggtcaaacaagcaactcttcttggatgccatt
+            caccctacagaagccatattttcagaagacagaaacaccatggagcctgttcataaggtt
+            aaaaatatcccatccattttcaacactccagagccaacaacaacgcaagaacctttggtg
+            ggcagccaaaagagaaaagcaaggaaaaccaagattacacaccttgtcaggacagcagat
+            ggccgggtatcaccagcaggaggtactttggatgacaaaccaaaggaacaactgcagagg
+            agtctccctaaagcaactgagacagactgcaatgacaaatgctcacacaacaccgaggtc
+            ggggagacgcggagcagtactccagaaatgcctgccgtgtctgcgttctttagcctcgct
+            gcgctggctgaagtggcagccatggaaaatgtgcacagaggtcagaggtcaactccgctc
+            acccatgatggacagccaaaagaaatgccgcaggctcctgtacttatttcctgcgctgac
+            cagtga
+///

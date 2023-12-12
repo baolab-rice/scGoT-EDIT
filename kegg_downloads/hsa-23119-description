@@ -1,0 +1,70 @@
+ENTRY       23119             CDS       T01001
+SYMBOL      HIC2, HRG22, ZBTB30, ZNF907
+NAME        (RefSeq) HIC ZBTB transcriptional repressor 2
+ORTHOLOGY   K24384  hypermethylated in cancer protein
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                23119 (HIC2)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Zinc finger
+               Cys2His2 BTB-ZF factors
+                23119 (HIC2)
+POSITION    22:21417371..21451463
+MOTIF       Pfam: BTB zf-C2H2 zf-C2H2_4 zf-H2C2_2 zf-C2H2_jaz zf-C2H2_6 zf-met zf-C2H2_3rep zf-C2H2_11 zf-Di19 C1_1
+DBLINKS     NCBI-GeneID: 23119
+            NCBI-ProteinID: NP_055909
+            OMIM: 607712
+            HGNC: 18595
+            Ensembl: ENSG00000169635
+            Pharos: Q96JB3(Tbio)
+            UniProt: Q96JB3
+STRUCTURE   PDB
+AASEQ       615
+            MVSGPLALRWCAWAGRGDMGPDMELPSHSKQLLLQLNQQRTKGFLCDVIIMVENSIFRAH
+            KNVLAASSIYFKSLVLHDNLINLDTDMVSSTVFQQILDFIYTGKLLPSDQPAEPNFSTLL
+            TAASYLQLPELAALCRRKLKRAGKPFGSGRAGSTGMGRPPRSQRLSTASVIQARYQGLVD
+            GRKGAHAPQELPQAKGSDDELFLGGSNQDSVQGLGRAVCPAGGEAGLGGCSSSTNGSSGG
+            CEQELGLDLSKKSPPLPPATPGPHLTPDDAAQLSDSQHGSPPAASAPPVANSASYSELGG
+            TPDEPMDLEGAEDNHLSLLEAPGGQPRKSLRHSTRKKEWGKKEPVAGSPFERREAGPKGP
+            CPGEEGEGVGDRVPNGILASGAGPSGPYGEPPYPCKEEEENGKDASEDSAQSGSEGGSGH
+            ASAHYMYRQEGYETVSYGDNLYVCIPCAKGFPSSEQLNAHVETHTEEELFIKEEGAYETG
+            SGGAEEEAEDLSAPSAAYTAEPRPFKCSVCEKTYKDPATLRQHEKTHWLTRPFPCNICGK
+            MFTQRGTMTRHMRSHLGLKPFACDECGMRFTRQYRLTEHMRVHSGEKPYECQLCGGKFTQ
+            QRNLISHLRMHTSPS
+NTSEQ       1848
+            atggtgtctgggcccttggcactccggtggtgcgcgtgggcagggcgcggggacatgggg
+            cccgacatggagctgcccagccactcgaagcagctcctgctgcagctgaaccagcagagg
+            accaagggcttcctgtgtgacgtcatcatcatggtggagaactccatcttccgggcccac
+            aagaacgtcctagccgccagcagcatctatttcaagtccctggtcctgcacgacaacctc
+            atcaacctggacacagacatggtcagctccacagtgttccagcagatcttggacttcatc
+            tacacaggcaagctgctgcccagcgaccagccagccgagcccaacttcagcaccctcctc
+            actgccgccagctacctccagctgcccgagttggcagccctctgccgccgcaaactcaag
+            cgagccggcaagccctttggctctgggagggcggggtccactggcatggggcggcccccc
+            cgcagccagcggctgtccacggcctctgtcatccaagctcggtatcaggggctcgtggat
+            gggcgcaagggggcccacgccccccaggagctcccccaagccaaaggctcagacgatgaa
+            ctctttcttggtggctctaaccaggatagcgtgcaaggtctgggccgggctgtctgccca
+            gctggcggggaggcgggtctggggggctgcagcagcagcaccaacgggagcagcgggggc
+            tgcgagcaggagctgggcttggacctgtccaagaaaagcccacccttgccccctgccacc
+            ccaggtccccacctcactcccgatgacgcagcccagctgagcgacagccaacatggctcg
+            ccccctgcggcctctgctcctcccgttgccaacagtgcctcttattctgagctggggggc
+            acccctgatgagcccatggatctggagggggccgaggacaaccacctgagcctgctggag
+            gcgcctggtgggcagcctcggaagagcctccggcactccactcggaagaaggagtggggc
+            aagaaggagcctgtggctggctccccctttgagcggagagaagcagggcccaagggtccc
+            tgcccgggagaggagggtgagggggtcggggacagggttcccaatggcatcctggctagt
+            ggggctggccctagcgggccctatggggagcccccctacccctgcaaggaggaggaggag
+            aacggcaaggatgcaagtgaagacagtgcgcagagcgggagcgaggggggcagcggccat
+            gccagcgcccactacatgtaccggcaggagggctacgagacggtgtcctacggggacaac
+            ttgtatgtgtgcattccctgcgccaagggcttccccagctctgagcagctcaatgcgcac
+            gtggagactcacacggaggaagagctgttcatcaaggaagagggggcctacgagacaggc
+            agtgggggtgccgaggaggaggccgaggacctgtcagcacccagtgcggcctacacggct
+            gagccccggcccttcaagtgttcggtctgcgagaagacctacaaggacccagccacgctg
+            cggcagcacgagaagacgcactggctgacacggcccttcccctgcaacatctgtggcaaa
+            atgttcacgcagcgcggcaccatgacgcgtcacatgcggagccacctgggcctgaagccc
+            ttcgcctgcgatgagtgtggcatgcgcttcacccgtcagtaccgcctcacggagcacatg
+            cgtgtgcactcgggcgagaaaccttacgagtgccagctgtgcgggggcaagttcacccag
+            cagcgcaacctcatcagccacctgcgcatgcacacctccccctcctag
+///

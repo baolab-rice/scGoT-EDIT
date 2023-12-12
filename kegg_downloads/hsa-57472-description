@@ -1,0 +1,80 @@
+ENTRY       57472             CDS       T01001
+SYMBOL      CNOT6, CCR4, Ccr4a
+NAME        (RefSeq) CCR4-NOT transcription complex subunit 6
+ORTHOLOGY   K12603  CCR4-NOT transcription complex subunit 6 [EC:3.1.13.4]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa03018  RNA degradation
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09123 Folding, sorting and degradation
+               03018 RNA degradation
+                57472 (CNOT6)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03019 Messenger RNA biogenesis [BR:hsa03019]
+                57472 (CNOT6)
+            Enzymes [BR:hsa01000]
+             3. Hydrolases
+              3.1  Acting on ester bonds
+               3.1.13  Exoribonucleases producing 5'-phosphomonoesters
+                3.1.13.4  poly(A)-specific ribonuclease
+                 57472 (CNOT6)
+            Messenger RNA biogenesis [BR:hsa03019]
+             Eukaryotic type
+              mRNA surveillance and transport factors
+               mRNA cycle factors
+                P-body specific factors
+                 57472 (CNOT6)
+              mRNA degradation factors
+               3'-5' decay
+                Ccr4-NOT complex
+                 57472 (CNOT6)
+POSITION    5:180494379..180578358
+MOTIF       Pfam: Exo_endo_phos LRR_4 LRR_8
+DBLINKS     NCBI-GeneID: 57472
+            NCBI-ProteinID: NP_001357401
+            OMIM: 608951
+            HGNC: 14099
+            Ensembl: ENSG00000113300
+            Pharos: Q9ULM6(Tbio)
+AASEQ       557
+            MPKEKYEPPDPRRMYTIMSSEEAANGKKSHWAELEISGKVRSLSASLWSLTHLTALHLSD
+            NSLSRIPSDIAKLHNLVYLDLSSNKIRSLPAELGNMVSLRELHLNNNLLRVLPFELGKLF
+            QLQTLGLKGNPLTQDILNLYQEPDGTRRLLNYLLDNLSGTAKRITTEQPPPRSWIMLQEP
+            DRTRPTALFSVMCYNVLCDKYATRQLYGYCPSWALNWDYRKKAIIQEILSCNADIVSLQE
+            VETEQYYSFFLVELKERGYNGFFSPKSRARTMSEQERKHVDGCAIFFKTEKFTLVQKHTV
+            EFNQLAMANSEGSEAMLNRVMTKDNIGVAVLLELRKESIEMPSGKPHLGTEKQLILVANA
+            HMHWDPEYSDVKLVQTMMFLSEVKNIIDKASRNLKSSVLGEFGTIPLVLCADLNSLPDSG
+            VVEYLSTGGVETNHKDFKELRYNESLTNFSCHGKNGTTNGRITHGFKLQSAYESGLMPYT
+            NYTFDFKGIIDYIFYSKPQLNTLGILGPLDHHWLVENNISGCPHPLIPSDHFSLFAQLEL
+            LLPFLPQVNGIHLPGRR
+NTSEQ       1674
+            atgcccaaagaaaaatacgagccccctgaccctcggaggatgtatacaattatgtcttct
+            gaggaagcagcaaatggaaagaaatcccactgggcagagcttgaaataagtggaaaagta
+            agaagcttaagcgcatctttgtggtcactaactcacctgacagctttgcatttgagtgac
+            aattccctgtcccgaattccttcagacattgccaagcttcacaatctggtgtatttggac
+            ctgtcatctaataaaattcgtagcttacccgcagaactcggaaacatggtatcactcagg
+            gagctccatttaaataacaacctgttacgagttctaccttttgagctgggaaaactgttt
+            cagttgcagactttaggcctgaaaggaaatccccttacccaggatatattgaacctttat
+            caggaaccagatggaacaagacggctgctgaactatttgcttgataatttgtcaggtact
+            gcaaaaagaattacaacagaacaaccacctccaaggtcttggattatgttacaagaacca
+            gataggacaaggccaactgccttgttttctgtcatgtgctataatgttctttgtgataaa
+            tatgcgacccggcagttatacggctactgtccatcatgggcgctaaactgggactacagg
+            aaaaaggccattattcaagaaatcttgagctgcaatgctgatatcgtaagtcttcaggag
+            gttgaaacggaacagtattacagtttttttctggtagagctgaaagaacgtggctataat
+            ggattcttcagtcctaagtctagagctaggacaatgtcagaacaagaaaggaaacatgtt
+            gatggctgtgcaatattcttcaagacagaaaaatttactttggttcagaaacacactgtt
+            gaatttaatcagctagccatggcaaattctgaggggtctgaagctatgctgaacagagtc
+            atgacaaaagataacattggggttgcagtactgctagaacttcggaaggaatcgattgaa
+            atgccgtccggaaagccacatcttggaacagaaaaacaacttattcttgtggctaacgcc
+            cacatgcattgggaccctgaatactctgatgtgaagttggtacaaactatgatgttcctc
+            tcagaagtgaagaacattattgataaagcctctcgcaacctcaaatccagtgttttggga
+            gaatttggaactattccacttgtgttatgtgcagatcttaattctttgccagactctggt
+            gttgtagaatatttgagcacaggtggagtagaaacaaatcacaaagactttaaggagttg
+            aggtataatgaaagtctcacaaacttcagctgtcatgggaagaatggaaccaccaatgga
+            aggatcactcatggtttcaagttacagagtgcctatgagagtggcctgatgccttacacg
+            aattacacatttgatttcaagggtataatagactacattttctattctaaacctcagctg
+            aacaccttaggcatcctgggccctctggaccaccactggctggttgagaataacatcagt
+            ggctgcccgcaccccctcatcccctctgaccacttctcactttttgcacaactggagctc
+            ttactgcctttcctgccccaagtcaacggcatccaccttcctggcaggaggtag
+///

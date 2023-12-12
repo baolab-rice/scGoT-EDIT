@@ -1,0 +1,69 @@
+ENTRY       79990             CDS       T01001
+SYMBOL      PLEKHH3
+NAME        (RefSeq) pleckstrin homology, MyTH4 and FERM domain containing H3
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    17:complement(42667914..42676994)
+MOTIF       Pfam: MyTH4 FERM_M RA PH
+DBLINKS     NCBI-GeneID: 79990
+            NCBI-ProteinID: NP_079203
+            HGNC: 26105
+            Ensembl: ENSG00000068137
+            Pharos: Q7Z736(Tdark)
+            UniProt: Q7Z736
+AASEQ       793
+            MPLPGGLWWLLCCRRGFTLLHRDYGDGELSGDGDEDEDEETFELRTPSPAGGGRGPLEVT
+            LTQPVRSGPVSNRLQSWEETWSLIPEKGLPEDDPDIVVKGWLYREPRGGGARPWLPPRRA
+            WFVLTRDSLDQFSSSGKGARRLGSLVLTSLCSVTGPERRRKETGLWSVTVSGRKHSVRLC
+            SPRQAEAERWGVALREVIASKAPLETPTQLLLRDIQESCGDPEAVALIYLRNPILRHTSG
+            ALYAPLLPLPYGVSAPGPGYAPLREEAVRLFLALQALEGARRPGPLMQGVLQTCRDLPAL
+            RDELFLQLAKQTSGPAGPPGLPATQDPAALRYWQLLTCMSCTFRPGGAVRGHLLGHLERT
+            EQALPDSELAEYARFIRKALGRTRGRELVPSLAEISALSQRQELLCTVHCPGAGACAVAI
+            DSHTTAGEVARELVGRLGLARSRNAFALYEQRGAQERALAGGTLVADVLTRFENLAAEEA
+            GLEDSPDSGWRLCLRLHGPLHPEGLSPDGHELPFLFEQAHALLLRGRPPPPDDTLRALAA
+            LRLQSLQRDFSPRVPLPRLDRLLPPPAPPREDPPRPTPRPPPSAALLAGALWSPGLAKRR
+            AERARRGGAGRTAGSIAREGGGGAGTAAAVLGGWKRLRGMGRAEAMAAYLALAAQCPGFG
+            AARYDVLELSTEPGRGAPQKLCLGLGAKAMSLSRPGETEPIHSVSYGHVAACQLMGPHTL
+            ALRVGESQLLLQSPQVEEIMQLVNAYLANPSPERPCSSSSPPCQDLPDTSPPSQRPGLDE
+            PQGQSGCLGQLQD
+NTSEQ       2382
+            atgcctctccccgggggactatggtggcttctctgctgccgtcgaggcttcactcttctg
+            caccgggactacggggacggcgagcttagcggggacggggacgaggacgaggacgaggaa
+            acctttgagctgcggaccccgagtccagcgggcggcgggaggggtcccctggaagtgacg
+            ctgactcagccagtgaggagcgggcctgtctccaacaggctgcagagctgggaggagact
+            tggagcctcatcccggagaaagggctgccggaggacgacccggacatcgttgtgaaaggt
+            tggctgtaccgggagccccgcggaggaggggcgcggccctggctgcccccgcgccgagcc
+            tggtttgtgctcacgcgggactccctggatcagttcagcagcagcgggaaaggggcgcgg
+            cgtctcgggagcctcgtgctcaccagcctgtgctcggtgaccggcccagagcgcaggcgt
+            aaggagacaggtctgtggtcagtgactgtgtctggtcggaaacacagtgtccgcctctgc
+            tccccacgccaggcagaggctgagcgctggggggtggcattgcgggaagtgatcgcctcc
+            aaggcacccctggagacccccacccagctactgctcagggacatacaggaaagttgcggg
+            gacccagaggccgttgccctcatttacctgaggaacccgattctgagacacactagtgga
+            gccttgtatgccccactcctgcccctgccctatggagtcagcgccccaggtccgggctat
+            gcacccctgcgcgaggaggcggtgcggctgttcttggcgctgcaggcgctggagggggcg
+            cggcgccccgggcccttgatgcagggtgtgctccaaacctgccgggacttgcccgcgctc
+            cgggatgaactcttcctgcagctggctaagcagacctcgggccctgcaggtccccccggg
+            ctcccggctacccaagaccctgcggccctgcggtactggcaactcctcacctgcatgagc
+            tgcaccttccgacctgggggagctgtgcgggggcacctcctggggcacttggagaggacc
+            gagcaggcactcccggactcggaactggcggaatatgcgcgcttcatccggaaagcgctg
+            ggccggacgcgcggcagagagctggtgccctcgctggcggagatttccgcgttgagccaa
+            cggcaggagctgctgtgtaccgtgcactgtccgggggctggtgcctgtgctgtggccatc
+            gactcccacaccacggcgggggaggtggctcgagagctggtggggcggctgggcttggcc
+            cggagccgcaacgcattcgcgctgtacgagcagcgaggggcccaggagcgagccctggct
+            ggggggaccctcgtggccgacgtgctcaccaggtttgagaacttggccgcggaggaagct
+            gggttggaggactcgcccgactccgggtggagactatgtctgcgtcttcacggacctctg
+            caccctgaggggctgtccccagacggtcacgaactgcctttcctctttgagcaggctcac
+            gctctgctgctgcggggccggccgcccccacccgacgacacgctgcgcgccctggcggcg
+            ctgcgcctgcagagcctgcagcgggacttctctccgcgggtgcccctgccccgcctggac
+            cgcctgctcccgcccccggccccgccgcgcgaagacccgccccgcccgacccccaggccg
+            cccccttccgctgccctgctggccggggcgctctggagcccgggcctggccaagaggcgg
+            gcggagcgggcccggcgcggcggggccggccgcactgcgggaagcattgcccgcgaggga
+            ggaggcggcgccggcacggcagctgccgtgctgggcggctggaagcggctacggggcatg
+            ggccgagctgaggccatggccgcctacctggccctggcggcgcagtgtccggggttcggc
+            gctgctcggtatgacgttctggagctgagcacggagcctggtcggggtgctccacagaag
+            ctgtgcctgggcttgggagccaaggccatgtccctctcccggccaggggagacggagccc
+            atccacagtgtcagctatggccatgtggccgcctgccagctaatgggcccccacaccctg
+            gccttgagggtgggagagagccagctcctcctgcagagcccccaggtggaagagatcatg
+            cagctggtgaatgcctacttggccaacccctcccccgagaggccctgcagcagctcttct
+            cctccatgccaagacctgccagacacctcccctcccagccagcgcccgggcctggacgag
+            ccccagggacagtctggctgcttggggcagctgcaggactga
+///

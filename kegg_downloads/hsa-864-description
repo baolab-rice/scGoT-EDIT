@@ -1,0 +1,69 @@
+ENTRY       864               CDS       T01001
+SYMBOL      RUNX3, AML2, CBFA3, PEBP2aC
+NAME        (RefSeq) RUNX family transcription factor 3
+ORTHOLOGY   K09279  runt-related transcription factor 3
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04658  Th1 and Th2 cell differentiation
+            hsa05169  Epstein-Barr virus infection
+NETWORK     nt06140  Transcription (viruses)
+            nt06165  Epstein-Barr virus (EBV)
+  ELEMENT   N00225  EBV EBNA2 to RBP-Jk-mediated transcription
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09150 Organismal Systems
+              09151 Immune system
+               04658 Th1 and Th2 cell differentiation
+                864 (RUNX3)
+             09160 Human Diseases
+              09172 Infectious disease: viral
+               05169 Epstein-Barr virus infection
+                864 (RUNX3)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                864 (RUNX3)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              beta-Scaffold factors with minor groove contacts
+               Runt
+                864 (RUNX3)
+POSITION    1:complement(24899511..24965138)
+MOTIF       Pfam: Runt RunxI PKD_5
+DBLINKS     NCBI-GeneID: 864
+            NCBI-ProteinID: NP_004341
+            OMIM: 600210
+            HGNC: 10473
+            Ensembl: ENSG00000020633
+            Pharos: Q13761(Tbio)
+            UniProt: Q13761
+STRUCTURE   PDB
+AASEQ       415
+            MRIPVDPSTSRRFTPPSPAFPCGGGGGKMGENSGALSAQAAVGPGGRARPEVRSMVDVLA
+            DHAGELVRTDSPNFLCSVLPSHWRCNKTLPVAFKVVALGDVPDGTVVTVMAGNDENYSAE
+            LRNASAVMKNQVARFNDLRFVGRSGRGKSFTLTITVFTNPTQVATYHRAIKVTVDGPREP
+            RRHRQKLEDQTKPFPDRFGDLERLRMRVTPSTPSPRGSLSTTSHFSSQPQTPIQGTSELN
+            PFSDPRQFDRSFPTLPTLTESRFPDPRMHYPGAMSAAFPYSATPSGTSISSLSVAGMPAT
+            SRFHHTYLPPPYPGAPQNQSGPFQANPSPYHLYYGTSSGSYQFSMVAGSSSGGDRSPTRM
+            LASCTSSAASVAAGNLMNPSLGGQSDGVEADGSHSNSPTALSTPGRMDEAVWRPY
+NTSEQ       1248
+            atgcgtattcccgtagacccaagcaccagccgccgcttcacacctccctccccggccttc
+            ccctgcggcggcggcggcggcaagatgggcgagaacagcggcgcgctgagcgcgcaggcg
+            gccgtggggcccggagggcgcgcccggcccgaggtgcgctcgatggtggacgtgctggcg
+            gaccacgcaggcgagctcgtgcgcaccgacagccccaacttcctctgctccgtgctgccc
+            tcgcactggcgctgcaacaagacgctgcccgtcgccttcaaggtggtggcattgggggac
+            gtgccggatggtacggtggtgactgtgatggcaggcaatgacgagaactactccgctgag
+            ctgcgcaatgcctcggccgtcatgaagaaccaggtggccaggttcaacgaccttcgcttc
+            gtgggccgcagtgggcgagggaagagtttcaccctgaccatcactgtgttcaccaacccc
+            acccaagtggcgacctaccaccgagccatcaaggtgaccgtggacggaccccgggagccc
+            agacggcaccggcagaagctggaggaccagaccaagccgttccctgaccgctttggggac
+            ctggaacggctgcgcatgcgggtgacaccgagcacacccagcccccgaggctcactcagc
+            accacaagccacttcagcagccagccccagaccccaatccaaggcacctcggaactgaac
+            ccattctccgacccccgccagtttgaccgctccttccccacgctgccaaccctcacggag
+            agccgcttcccagaccccaggatgcattatcccggggccatgtcagctgccttcccctac
+            agcgccacgccctcgggcacgagcatcagcagcctcagcgtggcgggcatgccggccacc
+            agccgcttccaccatacctacctcccgccaccctacccgggggccccgcagaaccagagc
+            gggcccttccaggccaacccgtccccctaccacctctactacgggacatcctctggctcc
+            taccagttctccatggtggccggcagcagcagtgggggcgaccgctcacctacccgcatg
+            ctggcctcttgcaccagcagcgctgcctctgtcgccgccggcaacctcatgaaccccagc
+            ctgggcggccagagtgatggcgtggaggccgacggcagccacagcaactcacccacggcc
+            ctgagcacgccaggccgcatggatgaggccgtgtggcggccctactga
+///

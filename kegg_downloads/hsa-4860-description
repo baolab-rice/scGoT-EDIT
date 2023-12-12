@@ -1,0 +1,65 @@
+ENTRY       4860              CDS       T01001
+SYMBOL      PNP, NP, PRO1837, PUNP
+NAME        (RefSeq) purine nucleoside phosphorylase
+ORTHOLOGY   K03783  purine-nucleoside phosphorylase [EC:2.4.2.1]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00230  Purine metabolism
+            hsa00760  Nicotinate and nicotinamide metabolism
+            hsa01100  Metabolic pathways
+            hsa01232  Nucleotide metabolism
+MODULE      hsa_M00958  Adenine ribonucleotide degradation, AMP => Urate
+            hsa_M00959  Guanine ribonucleotide degradation, GMP => Urate
+NETWORK     nt06027  Purine salvage pathway
+  ELEMENT   N01418  Purine salvage pathway, adenine to AMP
+            N01421  Purine salvage pathway, hypoxanthine/guanine to IMP/GMP
+DISEASE     H00093  Combined immunodeficiency
+DRUG_TARGET Forodesine (DG01392): D04245<JP> D06596
+            Peldesine: D05396
+            Ulodesine (DG01881): D10431 D10432
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09104 Nucleotide metabolism
+               00230 Purine metabolism
+                4860 (PNP)
+              09108 Metabolism of cofactors and vitamins
+               00760 Nicotinate and nicotinamide metabolism
+                4860 (PNP)
+            Enzymes [BR:hsa01000]
+             2. Transferases
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.1  purine-nucleoside phosphorylase
+                 4860 (PNP)
+POSITION    14:20469406..20477089
+MOTIF       Pfam: PNP_UDP_1
+DBLINKS     NCBI-GeneID: 4860
+            NCBI-ProteinID: NP_000261
+            OMIM: 164050
+            HGNC: 7892
+            Ensembl: ENSG00000198805
+            Pharos: P00491(Tchem)
+            UniProt: P00491 V9HWH6
+STRUCTURE   PDB
+AASEQ       289
+            MENGYTYEDYKNTAEWLLSHTKHRPQVAIICGSGLGGLTDKLTQAQIFDYGEIPNFPRST
+            VPGHAGRLVFGFLNGRACVMMQGRFHMYEGYPLWKVTFPVRVFHLLGVDTLVVTNAAGGL
+            NPKFEVGDIMLIRDHINLPGFSGQNPLRGPNDERFGDRFPAMSDAYDRTMRQRALSTWKQ
+            MGEQRELQEGTYVMVAGPSFETVAECRVLQKLGADAVGMSTVPEVIVARHCGLRVFGFSL
+            ITNKVIMDYESLEKANHEEVLAAGKQAAQKLEQFVSILMASIPLPDKAS
+NTSEQ       870
+            atggagaacggatacacctatgaagattataagaacactgcagaatggcttctgtctcac
+            actaagcaccgacctcaagttgcaataatctgtggttctggattaggaggtctgactgat
+            aaattaactcaggcccagatctttgactacggtgaaatccccaactttccccgaagtaca
+            gtgccaggtcatgctggccgactggtgtttgggttcctgaatggcagggcctgtgtgatg
+            atgcagggcaggttccacatgtatgaagggtacccactctggaaggtgacattcccagtg
+            agggttttccaccttctgggtgtggacaccctggtagtcaccaatgcagcaggagggctg
+            aaccccaagtttgaggttggagatatcatgctgatccgtgaccatatcaacctacctggt
+            ttcagtggtcagaaccctctcagagggcccaatgatgaaaggtttggagatcgtttccct
+            gccatgtctgatgcctacgaccggactatgaggcagagggctctcagtacctggaaacaa
+            atgggggagcaacgtgagctacaggaaggcacctatgtgatggtggcaggccccagcttt
+            gagactgtggcagaatgtcgtgtgctgcagaagctgggagcagacgctgttggcatgagt
+            acagtaccagaagttatcgttgcacggcactgtggacttcgagtctttggcttctcactc
+            atcactaacaaggtcatcatggattatgaaagcctggagaaggccaaccatgaagaagtc
+            ttagcagctggcaaacaagctgcacagaaattggaacagtttgtctccattcttatggcc
+            agcattccactccctgacaaagccagttga
+///

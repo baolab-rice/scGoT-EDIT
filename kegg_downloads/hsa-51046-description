@@ -1,0 +1,60 @@
+ENTRY       51046             CDS       T01001
+SYMBOL      ST8SIA3, SIAT8C, ST8SiaIII
+NAME        (RefSeq) ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase 3
+ORTHOLOGY   K06613  alpha-N-acetyl-neuraminate alpha-2,8-sialyltransferase (sialyltransferase 8C) [EC:2.4.3.-]
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09181 Protein families: metabolism
+               01003 Glycosyltransferases [BR:hsa01003]
+                51046 (ST8SIA3)
+            Enzymes [BR:hsa01000]
+             2. Transferases
+              2.4  Glycosyltransferases
+               2.4.3  Sialyltransferases
+                2.4.3.-
+                 51046 (ST8SIA3)
+            Glycosyltransferases [BR:hsa01003]
+             Terminal extension
+              Sialyltransferase
+               51046 (ST8SIA3)
+POSITION    18:57352557..57368931
+MOTIF       Pfam: Glyco_transf_29
+DBLINKS     NCBI-GeneID: 51046
+            NCBI-ProteinID: NP_056963
+            OMIM: 609478
+            HGNC: 14269
+            Ensembl: ENSG00000177511
+            Pharos: O43173(Tbio)
+            UniProt: O43173 Q59GW3
+STRUCTURE   PDB
+AASEQ       380
+            MRNCKMARVASVLGLVMLSVALLILSLISYVSLKKENIFTTPKYASPGAPRMYMFHAGFR
+            SQFALKFLDPSFVPITNSLTQELQEKPSKWKFNRTAFLHQRQEILQHVDVIKNFSLTKNS
+            VRIGQLMHYDYSSHKYVFSISNNFRSLLPDVSPIMNKHYNICAVVGNSGILTGSQCGQEI
+            DKSDFVFRCNFAPTEAFQRDVGRKTNLTTFNPSILEKYYNNLLTIQDRNNFFLSLKKLDG
+            AILWIPAFFFHTSATVTRTLVDFFVEHRGQLKVQLAWPGNIMQHVNRYWKNKHLSPKRLS
+            TGILMYTLASAICEEIHLYGFWPFGFDPNTREDLPYHYYDKKGTKFTTKWQESHQLPAEF
+            QLLYRMHGEGLTKLTLSHCA
+NTSEQ       1143
+            atgagaaactgcaaaatggcccgggtcgccagtgtgctggggctggtcatgctcagcgtc
+            gccctgctgattttatcgctcatcagctacgtgtccctgaaaaaggagaacatcttcacc
+            actcccaagtacgccagcccgggggcgccccgaatgtacatgttccacgcgggattccgg
+            tcacaatttgcgctgaagtttctagacccgtcattcgtgcccattacgaattctctcacc
+            caggaactccaagagaaaccttctaagtggaaatttaatcggacagcgtttttacatcaa
+            aggcaagaaattcttcagcatgtcgatgtaataaaaaatttttctttgaccaagaatagt
+            gttcggattggacaactgatgcactatgattattccagccataaatatgttttctctatt
+            agcaataacttccggtcacttcttccagatgtgtcacccattatgaacaagcattataat
+            atttgtgctgtggttggaaatagtgggatcctgacagggagccagtgtggacaagaaata
+            gataaatcagattttgttttccgttgcaatttcgcccctacggaggctttccaaagagat
+            gttggaagaaaaaccaatcttaccaccttcaaccccagcatcctggaaaaatattacaac
+            aatctcttgactattcaggaccgtaacaactttttcctcagtttaaaaaagcttgacggg
+            gccattctttggatccctgcatttttcttccacacttcagcaactgtgaccaggacatta
+            gttgacttttttgttgaacacagaggtcagttaaaagtccaactggcttggccgggaaat
+            ataatgcaacatgtcaacaggtactggaaaaacaaacatttgtcacctaaacggctgagc
+            acaggtattcttatgtacacccttgcatcagcaatatgtgaagagatccacttgtatgga
+            ttttggccgtttggatttgaccccaacacaagggaagatcttccataccattactatgac
+            aaaaaaggaaccaaatttaccaccaagtggcaggagtcccaccagctgcctgctgagttt
+            cagctgctgtaccgaatgcatggggaagggctcaccaagctgactctgtcacactgtgcc
+            taa
+///

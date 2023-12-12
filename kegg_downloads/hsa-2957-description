@@ -1,0 +1,65 @@
+ENTRY       2957              CDS       T01001
+SYMBOL      GTF2A1, TF2A1, TFIIA, TFIIA-42, TFIIAL
+NAME        (RefSeq) general transcription factor IIA subunit 1
+ORTHOLOGY   K03122  transcription initiation factor TFIIA large subunit
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa03022  Basal transcription factors
+            hsa05203  Viral carcinogenesis
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09121 Transcription
+               03022 Basal transcription factors
+                2957 (GTF2A1)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05203 Viral carcinogenesis
+                2957 (GTF2A1)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                2957 (GTF2A1)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Basal transcription factors
+                TFIIA
+                 2957 (GTF2A1)
+POSITION    14:complement(81175452..81221390)
+MOTIF       Pfam: TFIIA DUF4746
+DBLINKS     NCBI-GeneID: 2957
+            NCBI-ProteinID: NP_056943
+            OMIM: 600520
+            HGNC: 4646
+            Ensembl: ENSG00000165417
+            Pharos: P52655(Tbio)
+            UniProt: P52655
+STRUCTURE   PDB
+AASEQ       376
+            MANSANTNTVPKLYRSVIEDVINDVRDIFLDDGVDEQVLMELKTLWENKLMQSRAVDGFH
+            SEEQQLLLQVQQQHQPQQQQHHHHHHHQQAQPQQTVPQQAQTQQVLIPASQQATAPQVIV
+            PDSKLIQHMNASNMSAAATAATLALPAGVTPVQQILTNSGQLLQVVRAANGAQYIFQPQQ
+            SVVLQQQVIPQMQPGGVQAPVIQQVLAPLPGGISPQTGVIIQPQQILFTGNKTQVIPTTV
+            AAPTPAQAQITATGQQQPQAQPAQTQAPLVLQVDGTGDTSSEEDEDEEEDYDDDEEEDKE
+            KDGAEDGQVEEEPLNSEDDVSDEEGQELFDTENVVVCQYDKIHRSKNKWKFHLKDGIMNL
+            NGRDYIFSKAIGDAEW
+NTSEQ       1131
+            atggcgaactcggcaaatacaaacaccgtgcctaaattatacagatctgtgattgaagat
+            gtcattaatgatgtgagagacatctttctggatgatggagtggatgaacaagtactgatg
+            gaactaaaaactttatgggaaaacaaactaatgcagtccagggcagtagatggatttcat
+            tcagaagagcagcagcttctactgcaagttcaacagcagcatcaaccccagcagcagcag
+            catcaccaccatcaccatcatcagcaagctcagcctcagcagacagtacctcagcaagcg
+            cagacccagcaggttcttattcctgcatcacagcaagccacagcaccacaagttattgtt
+            ccagattctaagttgatacagcatatgaatgcatcaaacatgagtgctgctgctacagct
+            gctaccttagcactccctgcaggtgtgactcctgttcagcagatattaacaaattcaggc
+            cagcttcttcaggtggtcagagcagccaatggtgcccaatatatctttcagcctcagcag
+            tcagtggttctacaacaacaggttataccacaaatgcagcctggtggagtacaagctcct
+            gttatacagcaggtgctggctcctcttcctggagggatttcaccacagacaggtgtcatc
+            atccagcctcagcaaatcttatttacaggaaataagactcaagttatacctacgacagtg
+            gcagcacctacaccagcccaagcacagataactgcaactggccagcagcaaccgcaggcc
+            cagcctgctcaaacacaagctccattggtcttacaagttgatggaactggggatacatca
+            tctgaagaagatgaagatgaagaagaagactatgatgatgatgaggaggaagacaaagag
+            aaagatggagctgaagatgggcaggtggaagaagagcccctcaatagtgaagatgatgtg
+            agtgatgaggaaggacaggaactctttgacacagaaaatgttgttgtatgccaatatgat
+            aagatacacagaagtaaaaacaaatggaaatttcatctcaaggatggcattatgaatctt
+            aatggaagagattatatattttccaaagccattggagatgcagaatggtga
+///

@@ -1,0 +1,39 @@
+ENTRY       220202            CDS       T01001
+SYMBOL      ATOH7, Math5, NCRNA, PHPVAR, RNANC, bHLHa13
+NAME        (RefSeq) atonal bHLH transcription factor 7
+ORTHOLOGY   K09083  atonal protein 1/7
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H02112  Persistent hyperplastic primary vitreous
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                220202 (ATOH7)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Basic helix-loop-helix (bHLH)
+               Tal/Twist/Atonal/Hen, Atonal
+                220202 (ATOH7)
+POSITION    10:complement(68230595..68232113)
+MOTIF       Pfam: HLH
+DBLINKS     NCBI-GeneID: 220202
+            NCBI-ProteinID: NP_660161
+            OMIM: 609875
+            HGNC: 13907
+            Ensembl: ENSG00000179774
+            Pharos: Q8N100(Tbio)
+            UniProt: Q8N100 F1T0H4
+AASEQ       152
+            MKSCKPSGPPAGARVAPPCAGGTECAGTCAGAGRLESAARRRLAANARERRRMQGLNTAF
+            DRLRRVVPQWGQDKKLSKYETLQMALSYIMALTRILAEAERFGSERDWVGLHCEHFGRDH
+            YLPFPGAKLPGESELYSQRLFGFQPEPFQMAT
+NTSEQ       459
+            atgaagtcctgcaagcccagcggcccgccggcgggagcgcgcgttgcacccccgtgcgcg
+            ggcggcaccgagtgcgcgggcacgtgcgccggggccgggcggctggagagcgcggcgcgc
+            aggcgcctggcggccaacgcgcgcgagcgccgccgcatgcaggggctcaacactgccttc
+            gaccgcttacgcagggtggttccccagtggggccaggataaaaagctgtccaagtacgag
+            accctgcagatggccctgagctacatcatggctctgacccggatcctggccgaggccgag
+            cgattcggctcggagcgggactgggtgggtctccactgtgagcacttcggccgcgaccac
+            tacctcccgttcccgggcgcgaagctgccgggcgagagcgagctgtacagccagagactc
+            ttcggcttccagcccgagcccttccagatggccacctag
+///

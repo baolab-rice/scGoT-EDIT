@@ -1,0 +1,518 @@
+hsa:219790	RTKN2, PLEKHK1, bA531F24.1; rhotekin 2
+hsa:6242	RTKN; rhotekin
+ptr:459334	RTKN; rhotekin isoform X1
+ptr:466285	RTKN2; rhotekin-2 isoform X1
+pps:100987848	RTKN; rhotekin isoform X1
+pps:100992169	RTKN2; rhotekin-2 isoform X2
+ggo:101147184	RTKN; rhotekin isoform X1
+ggo:101136421	RTKN2; rhotekin-2 isoform X1
+pon:100455723	RTKN; rhotekin isoform X2
+pon:100455564	RTKN2; rhotekin-2 isoform X1
+nle:100583117	RTKN2; rhotekin-2
+nle:100586729	RTKN; rhotekin isoform X1
+hmh:116458471	RTKN2; rhotekin-2
+hmh:116483879	RTKN; rhotekin isoform X1
+mcc:708722	RTKN; rhotekin
+mcc:698515	RTKN2; rhotekin-2 isoform X1
+mcf:102117431	RTKN2; rhotekin-2 isoform X1
+mcf:102133681	RTKN; rhotekin isoform X2
+mni:105465290	RTKN; rhotekin isoform X1
+mni:105466167	RTKN2; rhotekin-2 isoform X1
+csab:103216136	RTKN2; rhotekin 2
+csab:103220030	RTKN; rhotekin
+caty:105581498	RTKN2; rhotekin-2 isoform X1
+caty:105596859	RTKN; rhotekin isoform X1
+panu:101017665	RTKN; rhotekin isoform X2
+panu:101023300	RTKN2; rhotekin-2 isoform X1
+tge:112604895	RTKN; rhotekin isoform X1
+tge:112632190	RTKN2; rhotekin-2
+mleu:105540193	RTKN; rhotekin isoform X1
+mleu:105545403	RTKN2; rhotekin-2
+rro:104674812	RTKN; rhotekin isoform X4
+rro:104665696	RTKN2; rhotekin-2
+rbb:108517524	RTKN2; rhotekin-2 isoform X1
+rbb:108520676	RTKN; rhotekin isoform X1
+tfn:117062054	RTKN; rhotekin isoform X1
+tfn:117081983	RTKN2; rhotekin-2 isoform X1
+pteh:111523420	RTKN; rhotekin
+cang:105513258	RTKN2; rhotekin-2
+cang:105514597	RTKN; rhotekin isoform X1
+cjc:100406644	RTKN2; rhotekin 2
+cjc:100400941	RTKN; rhotekin
+sbq:101050385	RTKN; rhotekin isoform X1
+sbq:101034008	RTKN2; rhotekin-2 isoform X1
+cimi:108289306	RTKN; rhotekin isoform X1
+cimi:108313776	RTKN2; rhotekin-2 isoform X1
+csyr:103255959	RTKN2; rhotekin-2
+csyr:103266734	RTKN; rhotekin
+mmur:105870257	RTKN2; rhotekin-2
+mmur:105884585	RTKN; rhotekin isoform X1
+lcat:123637078	RTKN; rhotekin isoform X1
+lcat:123649930	RTKN2; rhotekin-2 isoform X1
+pcoq:105820858	RTKN2; rhotekin-2
+pcoq:105821484	RTKN; rhotekin isoform X1
+oga:100944356	RTKN2; rhotekin-2
+oga:100942310	RTKN; rhotekin isoform X1
+mmu:170799	Rtkn2, B130039D23Rik, Mbf, Plekhk1; rhotekin 2
+mmu:20166	Rtkn; rhotekin
+mcal:110296671	Rtkn; rhotekin isoform X2
+mcal:110303749	Rtkn2; rhotekin-2
+mpah:110316374	Rtkn; rhotekin isoform X1
+mpah:110326796	Rtkn2; rhotekin-2 isoform X1
+rno:309729	Rtkn2; rhotekin-2
+rno:297383	Rtkn; rhotekin
+mcoc:116075184	Rtkn2; rhotekin-2 isoform X1
+mcoc:116099132	Rtkn; rhotekin isoform X1
+anu:117715595	Rtkn; rhotekin isoform X1
+anu:117724604	Rtkn2; rhotekin-2 isoform X1
+mun:110547598	Rtkn2; rhotekin-2
+mun:110559336	Rtkn; rhotekin isoform X1
+cge:100755093	Rtkn2; rhotekin-2 isoform X1
+cge:100762847	Rtkn; rhotekin isoform X1
+maua:101836730	Rtkn; rhotekin isoform X1
+maua:101833498	Rtkn2; rhotekin-2 isoform X1
+prob:127224068	Rtkn2; rhotekin-2 isoform X1
+prob:127235587	Rtkn; rhotekin isoform X1
+pleu:114694417	Rtkn; rhotekin isoform X1
+pleu:114698527	Rtkn2; rhotekin-2
+morg:121437337	Rtkn; rhotekin isoform X1
+morg:121450958	Rtkn2; rhotekin-2
+aamp:119823280	Rtkn2; rhotekin-2 isoform X1
+aamp:119807485	Rtkn; LOW QUALITY PROTEIN: rhotekin
+ngi:103737473	Rtkn2; rhotekin 2
+ngi:103726997	Rtkn; rhotekin
+hgl:101701939	Rtkn; rhotekin
+hgl:101713754	Rtkn2, Rhotekin-2; rhotekin 2
+cpoc:100713192	Rtkn; rhotekin isoform X3
+cpoc:100713949	Rtkn2; LOW QUALITY PROTEIN: rhotekin-2
+ccan:109692433	Rtkn; rhotekin isoform X1
+dord:105986235	Rtkn2; rhotekin-2
+dord:105999565	Rtkn; rhotekin isoform X1
+dsp:122122337	Rtkn2; rhotekin-2
+dsp:122125208	Rtkn; rhotekin isoform X1
+plop:125343259	Rtkn2; rhotekin-2
+plop:125356367	Rtkn; rhotekin isoform X1
+opi:101535550	RTKN; rhotekin isoform X1
+opi:101534789	RTKN2; rhotekin-2
+tup:102494871	RTKN2; rhotekin 2
+tup:102470986	RTKN; rhotekin
+gvr:103586232	RTKN2; rhotekin-2
+gvr:103593859	RTKN; rhotekin isoform X1
+cfa:479218	RTKN2; rhotekin-2 isoform X1
+cfa:475788	RTKN; rhotekin isoform X1
+clud:112651288	RTKN2; rhotekin-2 isoform X1
+clud:112664240	RTKN; rhotekin isoform X1
+vvp:112916722	RTKN; rhotekin isoform X1
+vvp:112931070	RTKN2; rhotekin-2
+vlg:121488035	RTKN2; rhotekin-2
+vlg:121491352	RTKN; rhotekin isoform X1
+aml:100479055	RTKN2; rhotekin-2 isoform X1
+aml:100474465	RTKN; rhotekin isoform X1
+umr:103667748	RTKN2; rhotekin 2
+umr:103671411	RTKN; rhotekin
+uah:113243549	RTKN; rhotekin isoform X1
+uar:123782932	RTKN2; rhotekin-2
+uar:123786073	RTKN; rhotekin isoform X1
+mpuf:101675861	RTKN; rhotekin isoform X1
+mpuf:101678810	RTKN2; rhotekin-2 isoform X4
+nvs:122900709	RTKN2; rhotekin-2 isoform X1
+nvs:122915007	RTKN; rhotekin isoform X1
+oro:101378044	RTKN; rhotekin isoform X1
+oro:101371804	RTKN2; rhotekin-2
+eju:114218939	RTKN; rhotekin isoform X1
+eju:114224772	RTKN2; rhotekin-2
+zca:113923872	RTKN2; rhotekin-2 isoform X1
+zca:113937509	RTKN; LOW QUALITY PROTEIN: rhotekin
+mlx:118007956	RTKN; rhotekin isoform X1
+nsu:110588703	RTKN; rhotekin isoform X1
+nsu:110589461	RTKN2; rhotekin-2
+lww:102727512	RTKN; rhotekin isoform X1
+lww:102746603	RTKN2; rhotekin-2
+fca:101085365	RTKN; rhotekin isoform X3
+fca:101084576	RTKN2; rhotekin-2 isoform X1
+pyu:121019229	RTKN; rhotekin isoform X1
+pyu:121036674	RTKN2; rhotekin-2 isoform X1
+pcoo:112854785	RTKN2; rhotekin-2
+pcoo:112869184	RTKN; rhotekin isoform X1
+pbg:122492791	RTKN2; rhotekin-2 isoform X1
+pbg:122497038	RTKN; rhotekin isoform X1
+ptg:102963946	RTKN; rhotekin
+ptg:102959180	RTKN2; rhotekin 2
+ppad:109263079	RTKN; rhotekin isoform X1
+ppad:109264303	RTKN2; rhotekin-2 isoform X1
+hhv:120237007	RTKN; rhotekin isoform X1
+hhv:120247455	RTKN2; rhotekin-2
+bta:539691	RTKN; rhotekin
+bta:539797	RTKN2; rhotekin-2
+bom:102274476	RTKN2, Rhotekin-2; rhotekin 2
+bom:102268293	RTKN; rhotekin
+biu:109553953	RTKN2; rhotekin-2
+biu:109565913	RTKN; rhotekin isoform X1
+bbub:102392894	RTKN2; rhotekin-2 isoform X2
+bbub:102394499	RTKN; rhotekin isoform X3
+bbis:104980889	RTKN; rhotekin isoform X1
+bbis:105001237	RTKN2; rhotekin-2 isoform X1
+chx:102174092	RTKN2; rhotekin-2
+chx:102172270	RTKN; rhotekin isoform X1
+oas:101117148	RTKN; rhotekin isoform X1
+oas:101121313	RTKN2; rhotekin-2 isoform X1
+btax:128048715	RTKN2; rhotekin-2
+btax:128056504	RTKN; rhotekin
+oda:120851241	RTKN; rhotekin isoform X1
+oda:120865234	RTKN2; rhotekin-2
+ccad:122441485	RTKN; rhotekin isoform X1
+ccad:122446524	RTKN2; rhotekin-2 isoform X1
+ssc:100157770	RTKN2; rhotekin-2 isoform X1
+ssc:100518548	RTKN; rhotekin isoform X1
+cfr:102516578	RTKN2; rhotekin-2 isoform X1
+cfr:102503930	RTKN; rhotekin isoform X1
+cbai:105071320	RTKN2; rhotekin-2
+cbai:105078085	RTKN; rhotekin
+cdk:105093857	RTKN2; rhotekin-2 isoform X2
+cdk:105105963	RTKN; rhotekin isoform X1
+vpc:102527233	RTKN2; rhotekin-2 isoform X1
+vpc:102539888	RTKN; rhotekin
+bacu:103016562	RTKN2; rhotekin 2
+bacu:102997894	RTKN; rhotekin
+lve:103086854	RTKN2; rhotekin-2
+lve:103082859	RTKN; rhotekin isoform X1
+oor:101273652	RTKN; rhotekin isoform X1
+oor:101276791	RTKN2; rhotekin-2
+dle:111167624	RTKN2; rhotekin-2 isoform X1
+dle:111169097	RTKN; rhotekin isoform X1
+pcad:102974190	RTKN; rhotekin isoform X2
+pcad:102988818	RTKN2; rhotekin-2 isoform X1
+psiu:116741181	RTKN2; rhotekin-2
+psiu:116764328	RTKN; LOW QUALITY PROTEIN: rhotekin
+nasi:112413302	RTKN2; rhotekin-2
+nasi:112413640	RTKN; rhotekin isoform X1
+ecb:100053888	RTKN; rhotekin isoform X2
+ecb:100072391	RTKN2; rhotekin-2 isoform X1
+epz:103548680	RTKN2; rhotekin 2
+epz:103557693	RTKN; rhotekin
+eai:106823858	RTKN; rhotekin isoform X1
+eai:106826180	RTKN2; rhotekin-2 isoform X1
+myb:102249619	RTKN2, Rhotekin-2; rhotekin 2
+myb:102261889	RTKN; rhotekin
+myd:102762999	RTKN2, Rhotekin-2; rhotekin 2
+myd:102751700	RTKN; rhotekin
+mmyo:118668832	RTKN; rhotekin isoform X1
+mmyo:118670045	RTKN2; rhotekin-2 isoform X1
+mlf:102417498	RTKN2; rhotekin-2
+mlf:102428400	RTKN; rhotekin isoform X1
+mna:107529259	RTKN; rhotekin isoform X1
+mna:107543327	RTKN2; rhotekin-2
+pkl:118717556	RTKN; rhotekin isoform X1
+pkl:118719211	RTKN2; rhotekin-2 isoform X1
+hai:109371200	RTKN; rhotekin isoform X1
+hai:109380644	RTKN2; rhotekin-2 isoform X1
+dro:112303042	RTKN; rhotekin isoform X1
+dro:112305640	RTKN2; rhotekin-2
+shon:118998499	RTKN2; rhotekin-2
+shon:119000088	RTKN; rhotekin isoform X1
+ajm:119038404	RTKN; rhotekin isoform X1
+ajm:119055717	RTKN2; rhotekin-2
+pdic:114497681	RTKN2; rhotekin-2 isoform X2
+pdic:114499300	RTKN; rhotekin isoform X1
+phas:123811491	RTKN; rhotekin isoform X1
+phas:123820833	RTKN2; rhotekin-2
+mmf:118630782	RTKN; rhotekin isoform X1
+mmf:118632712	RTKN2; rhotekin-2
+rfq:117033248	RTKN; rhotekin isoform X1
+rfq:117036137	RTKN2; rhotekin-2 isoform X1
+pale:102886288	RTKN; rhotekin isoform X1
+pale:102883665	RTKN2; rhotekin-2 isoform X1
+pgig:120594557	RTKN; rhotekin isoform X1
+pgig:120609410	RTKN2; rhotekin-2 isoform X1
+pvp:105290740	RTKN; rhotekin isoform X1
+pvp:105298809	RTKN2; rhotekin-2 isoform X1
+ray:107502901	RTKN; rhotekin isoform X1
+ray:107517967	RTKN2; rhotekin-2
+mjv:108402283	RTKN; rhotekin isoform X1
+mjv:108405917	RTKN2; LOW QUALITY PROTEIN: rhotekin-2
+tod:119233499	RTKN2; rhotekin-2
+tod:119259089	RTKN; rhotekin isoform X1
+sara:101547618	RTKN2; rhotekin-2
+sara:101559324	RTKN; rhotekin
+lav:100670609	RTKN2; LOW QUALITY PROTEIN: rhotekin-2
+lav:100656880	RTKN; rhotekin isoform X1
+etf:101642705	RTKN; rhotekin isoform X2
+etf:101650733	RTKN2; rhotekin-2
+dnm:101430099	RTKN; rhotekin isoform X3
+dnm:101430383	RTKN2; rhotekin-2 isoform X1
+mdo:100017880	RTKN2; rhotekin 2
+mdo:100026167	RTKN; rhotekin
+gas:123236532	RTKN2; rhotekin-2
+gas:123250972	RTKN; rhotekin isoform X1
+shr:100926593	RTKN; rhotekin isoform X3
+shr:100924857	RTKN2; rhotekin-2
+pcw:110216429	RTKN2; LOW QUALITY PROTEIN: rhotekin-2
+pcw:110220997	RTKN; rhotekin isoform X1
+oaa:100079243	RTKN2; rhotekin-2
+oaa:114811205	RTKN; rhotekin isoform X1
+gga:423660	RTKN2; rhotekin-2
+gga:107056271	RTKN; rhotekin isoform X1
+pcoc:116225624	RTKN; rhotekin
+pcoc:116226898	RTKN2; LOW QUALITY PROTEIN: rhotekin-2
+mgp:100550343	RTKN2; rhotekin-2
+cjo:107306840	RTKN; rhotekin isoform X1
+cjo:107315675	RTKN2; rhotekin-2 isoform X1
+tpai:128071981	RTKN; LOW QUALITY PROTEIN: rhotekin
+tpai:128077460	RTKN2; rhotekin-2 isoform X1
+nmel:110399946	RTKN2; rhotekin-2 isoform X1
+apla:101801636	RTKN2; rhotekin-2 isoform X1
+acyg:106031323	RTKN2; rhotekin-2 isoform X2
+acyg:125180663	RTKN; rhotekin isoform X1
+aful:116489156	RTKN; rhotekin isoform X1
+aful:116491496	RTKN2; rhotekin-2 isoform X1
+tgu:100229838	RTKN2; rhotekin-2 isoform X2
+tgu:115494812	RTKN; LOW QUALITY PROTEIN: rhotekin
+lsr:110468731	RTKN; rhotekin
+lsr:110473117	RTKN2; rhotekin-2
+scan:103814061	RTKN2; rhotekin-2
+pmoa:120507238	RTKN2; rhotekin-2
+pmoa:120509160	RTKN; rhotekin
+otc:121335240	RTKN; rhotekin
+otc:121336093	RTKN2; rhotekin-2 isoform X1
+pruf:121356945	RTKN; rhotekin
+pruf:121358284	RTKN2; rhotekin-2
+gfr:102033389	RTKN2; rhotekin 2
+fab:101820144	RTKN2; rhotekin 2
+phi:102104266	RTKN2; rhotekin-2 isoform X1
+phi:102102002	RTKN; rhotekin
+pmaj:107206610	RTKN2; LOW QUALITY PROTEIN: rhotekin-2
+ccae:111931541	RTKN2; rhotekin-2
+ccw:104690166	RTKN2; rhotekin-2 isoform X2
+ccw:120409926	RTKN; LOW QUALITY PROTEIN: rhotekin
+cbrc:103623640	RTKN2; rhotekin-2 isoform X1
+etl:114063885	RTKN2; rhotekin-2 isoform X1
+zab:102072356	RTKN2; rhotekin-2 isoform X1
+achl:103799061	RTKN2; rhotekin-2
+svg:106853102	RTKN; rhotekin
+svg:106856743	RTKN2; LOW QUALITY PROTEIN: rhotekin-2
+fpg:101914008	RTKN2; rhotekin 2
+fpg:101925013	RTKN; rhotekin
+fch:102059159	RTKN2; rhotekin-2 isoform X1
+clv:102084819	RTKN2; rhotekin-2
+egz:104124640	RTKN2; rhotekin-2
+nni:104013467	RTKN2; rhotekin-2
+pcri:104029978	RTKN2; rhotekin-2
+pcao:104042412	RTKN2; rhotekin-2 isoform X1
+acun:113481893	RTKN2; rhotekin-2
+tala:104357601	RTKN2; rhotekin-2
+padl:103918501	RTKN2; rhotekin-2
+afor:103908184	RTKN2; rhotekin-2
+achc:115348359	RTKN2; rhotekin-2
+hald:104319852	RTKN2; rhotekin-2
+hle:104832008	RTKN2; rhotekin-2
+hle:104832349	RTKN; rhotekin
+ccri:104164858	RTKN2; rhotekin-2 isoform X1
+csti:104563853	RTKN2; rhotekin-2
+cmac:104483219	RTKN2; rhotekin-2
+mui:104537145	RTKN2; LOW QUALITY PROTEIN: rhotekin-2
+fga:104074677	RTKN2; rhotekin-2
+gste:104256851	RTKN2; rhotekin-2
+mnb:103773885	RTKN2; rhotekin-2
+oha:104329927	RTKN2; rhotekin-2
+nnt:104401931	RTKN2; rhotekin-2 isoform X1
+shab:115609050	RTKN2; rhotekin-2 isoform X1
+dpub:104305270	RTKN2; rhotekin-2
+dpub:104308867	RTKN; rhotekin
+acar:104532458	RTKN2; rhotekin-2
+cpea:104386293	RTKN2; LOW QUALITY PROTEIN: rhotekin-2
+avit:104270574	RTKN2; rhotekin-2
+cvf:104290678	RTKN2; rhotekin-2
+cuca:104054337	RTKN2; rhotekin-2 isoform X1
+teo:104379649	RTKN2; rhotekin-2 isoform X1
+brhi:104495124	RTKN2; rhotekin-2
+aam:106486980	RTKN2; rhotekin 2
+arow:112965506	RTKN; LOW QUALITY PROTEIN: rhotekin
+arow:112968082	RTKN2; rhotekin-2
+npd:112950460	RTKN2; rhotekin-2
+npd:112957242	RTKN; rhotekin isoform X1
+tgt:104568329	RTKN2; LOW QUALITY PROTEIN: rhotekin-2
+dne:112996733	RTKN2; rhotekin-2 isoform X1
+scam:104141187	RTKN2; rhotekin-2
+asn:102388097	RTKN2; LOW QUALITY PROTEIN: rhotekin-2
+asn:102375490	RTKN; rhotekin
+amj:109285403	RTKN; rhotekin
+amj:102563764	RTKN2; rhotekin 2
+cpoo:109312549	RTKN2; LOW QUALITY PROTEIN: rhotekin-2
+ggn:109290922	RTKN2; LOW QUALITY PROTEIN: rhotekin-2
+pss:102445361	RTKN2; rhotekin-2
+cmy:102941906	RTKN; rhotekin isoform X3
+cmy:102939108	RTKN2; rhotekin-2 isoform X1
+cpic:101953428	RTKN2; rhotekin-2 isoform X1
+cpic:101939286	RTKN; rhotekin
+tst:117878270	RTKN; rhotekin
+tst:117881062	RTKN2; rhotekin-2
+cabi:116827153	RTKN2; rhotekin-2
+cabi:116829270	RTKN; LOW QUALITY PROTEIN: rhotekin
+mrv:120368960	RTKN2; rhotekin-2 isoform X1
+mrv:120407165	RTKN; rhotekin isoform X1
+acs:100565975	rtkn2; rhotekin 2
+pvt:110078750	RTKN2; rhotekin-2
+pvt:110079800	RTKN; rhotekin
+sund:121926430	RTKN2; rhotekin-2
+sund:121930508	RTKN; rhotekin isoform X1
+pbi:103051699	RTKN; rhotekin isoform X1
+pbi:103054172	RTKN2; rhotekin-2 isoform X2
+pmur:107287905	RTKN2; rhotekin-2
+pmur:107292510	RTKN; rhotekin
+ctig:120303914	RTKN; rhotekin isoform X1
+ctig:120306428	RTKN2; rhotekin-2 isoform X1
+tsr:106556572	RTKN; rhotekin
+pgut:117670710	RTKN; rhotekin isoform X1
+pgut:117676139	RTKN2; rhotekin-2 isoform X1
+vko:123018209	RTKN2; rhotekin-2
+vko:123022538	RTKN; rhotekin isoform X1
+pmua:114597165	RTKN2; rhotekin-2 isoform X1
+pmua:114604472	RTKN; rhotekin isoform X1
+zvi:118094296	RTKN; rhotekin isoform X1
+zvi:118096354	RTKN2; rhotekin-2
+hcg:128326849	RTKN; rhotekin isoform X1
+hcg:128350471	RTKN2; rhotekin-2 isoform X1
+gja:107110063	RTKN2; rhotekin 2
+gja:107117634	RTKN; rhotekin
+stow:125438318	RTKN2; rhotekin-2 isoform X1
+stow:125439667	RTKN; rhotekin
+xla:495119	rtkn2.L, plekhk1, rtkn2; rhotekin-2
+xla:108703858	rtkn.S; LOW QUALITY PROTEIN: rhotekin
+xtr:100124981	rtkn; rhotekin
+xtr:100145618	rtkn2; rhotekin-2
+npr:108803965	RTKN; rhotekin
+npr:108804788	RTKN2; LOW QUALITY PROTEIN: rhotekin-2
+rtem:120917510	RTKN; rhotekin isoform X1
+rtem:120947055	RTKN2; rhotekin-2
+bbuf:120990573	RTKN; rhotekin isoform X1
+bbuf:121003951	RTKN2; rhotekin-2
+bgar:122923743	RTKN; rhotekin isoform X1
+bgar:122941163	RTKN2; rhotekin-2
+dre:447899	rtknb; rhotekin 2b
+dre:449666	rtkn2a; rhotekin-2
+dre:564545	rtkna; rhotekin
+sgh:107553604	rtkn; rhotekin isoform X1
+ptet:122326792	rtknb; rhotekin 2b isoform X1
+ptet:122345059	rtkna; rhotekin isoform X1
+ptet:122361468	rtkn2; rhotekin-2 isoform X1
+pprm:120475784	rtkn2a; rhotekin-2 isoform X1
+pprm:120490862	rtkn2b; rhotekin 2b
+pprm:120491562	rtkn; rhotekin
+mamb:125252093	rtknb; rhotekin 2b isoform X1
+mamb:125267421	rtkna; rhotekin isoform X1
+mamb:125268983	rtkn2; rhotekin-2 isoform X1
+ipu:108255778	rtkna; rhotekin isoform X1
+ipu:108269925	rtkn2; rhotekin-2 isoform X1
+phyp:113537198	rtkn; rhotekin isoform X1
+phyp:113539007	rtkn2; rhotekin-2
+smeo:124380335	rtkna; rhotekin isoform X1
+smeo:124389802	rtkn2; rhotekin-2
+tfd:113637725	rtkna; rhotekin isoform X1
+tfd:113659423	rtkn2; rhotekin-2
+amex:103028392	rtkn; rhotekin isoform X1
+eee:113580488	rtkn; LOW QUALITY PROTEIN: rhotekin
+eee:113583316	rtkn2; rhotekin-2
+tru:101076609	rtkn; rhotekin isoform X2
+lco:104922819	rtkn; rhotekin isoform X1
+cgob:115013301	rtkn; rhotekin isoform X1
+ely:117247976	rtkn2a; rhotekin-2 isoform X1
+ely:117252750	rtkn; rhotekin isoform X1
+efo:125889788	rtkna; rhotekin isoform X1
+efo:125903195	rtkn2; rhotekin-2
+efo:125905547	rtknb; rhotekin 2b
+plep:121944249	rtkna; rhotekin isoform X1
+plep:121954228	rtkn2; rhotekin-2
+plep:121960080	rtknb; rhotekin 2b
+sluc:116053956	rtkn; rhotekin isoform X1
+sluc:116056631	rtkn2a; rhotekin-2 isoform X1
+ecra:117944445	rtkn; rhotekin isoform X1
+ecra:117960073	rtkn2a; rhotekin-2
+esp:116690187	rtkn; rhotekin isoform X1
+pflv:114555512	rtkn; rhotekin isoform X1
+gat:120820676	rtkn2a; rhotekin-2 isoform X1
+gat:120830566	rtkn; rhotekin isoform X1
+ppug:119214475	rtkn2a; rhotekin-2
+ppug:119225311	rtkn; rhotekin isoform X1
+msam:119892270	rtkn; rhotekin isoform X1
+schu:122876997	rtkna; rhotekin isoform X1
+schu:122884047	rtkn2; rhotekin-2
+cud:121509826	rtkn; rhotekin isoform X1
+cud:121510746	rtkn2a; rhotekin-2 isoform X1
+alat:119020177	rtkn; rhotekin isoform X1
+alat:119033363	rtkn2a; rhotekin-2
+mze:101479678	rtkn; rhotekin isoform X1
+oau:116313909	rtkn; rhotekin isoform X4
+oau:116325786	rtkn2a; rhotekin-2
+ola:101170102	rtkn; rhotekin isoform X1
+oml:112148016	rtkn; rhotekin isoform X1
+oml:112162140	rtkn2a; rhotekin-2
+xma:102217368	rtkn; rhotekin isoform X1
+xco:114154553	rtkn; rhotekin isoform X1
+xhe:116730070	rtkn; rhotekin isoform X1
+pret:103470479	rtkn; rhotekin isoform X1
+pfor:103145464	rtkn; rhotekin isoform X1
+plai:106941685	rtkn; rhotekin isoform X1
+pmei:106918720	rtkn; rhotekin isoform X1
+gaf:122828876	rtkna; rhotekin isoform X1
+gaf:122842078	rtkn2; rhotekin-2
+cvg:107083828	rtkn; rhotekin isoform X1
+ctul:119771932	rtkn; rhotekin isoform X1
+ctul:119793155	rtkn2a; rhotekin-2 isoform X1
+gmu:124859658	rtkn2; rhotekin-2 isoform X1
+gmu:124877984	rtkna; rhotekin isoform X1
+nfu:107393794	rtkn; rhotekin isoform X1
+kmr:108236579	rtkn; rhotekin isoform X1
+kmr:108243107	rtkn2a; rhotekin-2
+alim:106520434	rtkn; rhotekin
+nwh:119412543	rtkn2; rhotekin-2
+nwh:119413451	rtkna; rhotekin
+aoce:111570787	rtkn; rhotekin isoform X1
+mcep:125012235	rtkna; rhotekin isoform X1
+mcep:125018460	rtkn2; rhotekin-2 isoform X1
+csem:103398255	rtkn; rhotekin isoform X3
+pov:109633757	rtkn; rhotekin isoform X1
+ssen:122769555	rtkna; rhotekin isoform X1
+ssen:122782103	rtkn2; rhotekin-2
+hhip:117767488	rtkn; rhotekin isoform X1
+hhip:117775229	rtkn2a; rhotekin-2
+hsp:118114585	rtkna; rhotekin isoform X1
+hsp:118118711	rtkn2; rhotekin-2
+lcf:108878278	rtkna; rhotekin isoform X1
+lcf:108897405	rtkn2; rhotekin-2
+sdu:111228627	rtkn; rhotekin isoform X1
+slal:111663906	rtkn; rhotekin isoform X1
+xgl:120796941	rtkn2a; rhotekin-2
+xgl:120805473	rtkn; rhotekin isoform X1
+hcq:109530698	rtkn; rhotekin isoform X1
+bpec:110156938	rtkn2; rhotekin-2
+bpec:110169869	rtkn; rhotekin isoform X1
+malb:109956978	rtkn; rhotekin isoform X1
+bspl:114842015	rtkn2a; rhotekin-2
+bspl:114862778	rtkn; rhotekin isoform X1
+sasa:106585807	rtkn; rhotekin
+sasa:100196320	rtkn2; rhotekin 2
+otw:112246879	rtkna; rhotekin isoform X8
+otw:112253106	rtkn2; rhotekin-2
+omy:110525283	rtkn; rhotekin isoform X1
+omy:110529914	rtkn2a; rhotekin-2
+ogo:124034613	rtkna; rhotekin isoform X1
+ogo:124041192	rtkn2; rhotekin-2
+snh:120017694	rtkn2a; rhotekin-2 isoform X1
+cclu:121553578	rtkn2; rhotekin-2 isoform X1
+cclu:121584426	rtkna; rhotekin isoform X1
+els:105010539	rtkn2; rhotekin-2 isoform X1
+els:105006362	rtkn; rhotekin isoform X1
+sfm:108925054	rtkn; rhotekin isoform X1
+sfm:108932785	rtkn2; rhotekin-2
+pki:111847071	rtkn; rhotekin isoform X1
+aang:118206324	rtkn; rhotekin isoform X1
+aang:118217712	rtkn2a; rhotekin-2 isoform X1
+loc:102688034	rtkn2; rhotekin-2
+loc:102685230	rtkn; LOW QUALITY PROTEIN: rhotekin
+pspa:121325453	rtkn2a; rhotekin-2
+psex:120540436	rtkn2a; rhotekin-2
+lcm:102350795	RTKN2; rhotekin 2
+lcm:102347778	RTKN; rhotekin
+cmk:103181021	rtkn2; rhotekin-2 isoform X1
+cpla:122561025	rtkn2; rhotekin-2 isoform X1
+shx:MS3_00005092	RTKN2; rhotekin

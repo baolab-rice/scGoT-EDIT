@@ -1,0 +1,29 @@
+ENTRY       54942             CDS       T01001
+SYMBOL      ABITRAM, C9orf6, CG-8, FAM206A, Simiate
+NAME        (RefSeq) actin binding transcription modulator
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    9:108934400..108950744
+MOTIF       Pfam: GCV_H
+DBLINKS     NCBI-GeneID: 54942
+            NCBI-ProteinID: NP_060302
+            HGNC: 1364
+            Ensembl: ENSG00000119328
+            Pharos: Q9NX38(Tdark)
+            UniProt: Q9NX38
+AASEQ       181
+            MATEPEAAEPVVPSLVDRYFTRWYKPDVKGKFCEDHCILQHSNRICVITLAESHPVLQSG
+            KTIKSISYQISTNCSRLQNKVSGKFKRGAQFLTELAPLCKIYCSDGEEYTVSSCVRGRLM
+            EVNENILHKPSILQEKPSTEGYIAVVLPKFEESKSITEGLLTQKQYEEVMVKRINATTAT
+            S
+NTSEQ       546
+            atggctaccgagcccgaagccgcggagccggtggtgccttcgctcgtggatcgatacttc
+            actcgctggtacaaaccggatgtcaaaggaaaattttgtgaggaccactgtatactacag
+            cactctaaccgaatatgtgtcatcacattggcagaatctcatccagttcttcaaagtgga
+            aaaacaattaaaagcatttcctatcagatcagtaccaactgtagcagacttcagaacaag
+            gtctctgggaaatttaagcggggggcacagtttctaacagagcttgcacctctctgtaag
+            atttactgctcagatggtgaagaatatactgtgtctagttgtgttagaggacgtttgatg
+            gaagtgaatgaaaacatcctccataagccatctattcttcaagaaaagccatctactgaa
+            ggctacattgcagttgtgttacccaaatttgaagaaagtaaaagcataacagaagggtta
+            ctgacacaaaaacaatatgaagaagtcatggtgaaacgcattaatgccacaacagctacg
+            tcatga
+///

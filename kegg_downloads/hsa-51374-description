@@ -1,0 +1,32 @@
+ENTRY       51374             CDS       T01001
+SYMBOL      ATRAID, APR--3, APR-3, APR3, C2orf28, HSPC013, PRO240, p18
+NAME        (RefSeq) all-trans retinoic acid induced differentiation factor
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    2:27212041..27217183
+MOTIF       Pfam: hEGF
+DBLINKS     NCBI-GeneID: 51374
+            NCBI-ProteinID: NP_001164266
+            OMIM: 619682
+            HGNC: 24090
+            Ensembl: ENSG00000138085
+            Pharos: Q6UW56(Tbio)
+            UniProt: Q6UW56
+AASEQ       229
+            MAPHDPGSLTTLVPWAAALLLALGVERALALPEICTQCPGSVQNLSKVAFYCKTTRELML
+            HARCCLNQKGTILGLDLQNCSLEDPGPNFHQAHTTVIIDLQANPLKGDLANTFRGFTQLQ
+            TLILPQHVNCPGGINAWNTITSYIDNQICQGQKNLCNNTGDPEMCPENGSCVPDGPGLLQ
+            CVCADGFHGYKCMRQGSFSLLMFFGILGATTLSVSILLWATQRRKAKTS
+NTSEQ       690
+            atggcgcctcacgacccgggtagtcttacgaccctggtgccctgggctgccgccctgctc
+            ctcgctctgggcgtggaaagggctctggcgctacccgagatatgcacccaatgtccaggg
+            agcgtgcaaaatttgtcaaaagtggccttttattgtaaaacgacacgagagctaatgctg
+            catgcccgttgctgcctgaatcagaagggcaccatcttggggctggatctccagaactgt
+            tctctggaggaccctggtccaaactttcatcaggcacataccactgtcatcatagacctg
+            caagcaaaccccctcaaaggtgacttggccaacaccttccgtggctttactcagctccag
+            actctgatactgccacaacatgtcaactgtcctggaggaattaatgcctggaatactatc
+            acctcttatatagacaaccaaatctgtcaagggcaaaagaacctttgcaataacactggg
+            gacccagaaatgtgtcctgagaatggatcttgtgtacctgatggtccaggtcttttgcag
+            tgtgtttgtgctgatggtttccatggatacaagtgtatgcgccagggctcgttctcactg
+            cttatgttcttcgggattctgggagccaccactctatccgtctccattctgctttgggcg
+            acccagcgccgaaaagccaagacttcatga
+///

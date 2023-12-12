@@ -1,0 +1,26 @@
+ENTRY       23484             CDS       T01001
+SYMBOL      LEPROTL1, HSPC112, Vps55, my047
+NAME        (RefSeq) leptin receptor overlapping transcript like 1
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    8:30095408..30138348
+MOTIF       Pfam: Vps55 YwiC
+DBLINKS     NCBI-GeneID: 23484
+            NCBI-ProteinID: NP_056159
+            OMIM: 607338
+            HGNC: 6555
+            Ensembl: ENSG00000104660
+            Pharos: O95214(Tdark)
+            UniProt: O95214 Q6FHL7
+AASEQ       131
+            MAGIKALISLSFGGAIGLMFLMLGCALPIYNKYWPLFVLFFYILSPIPYCIARRLVDDTD
+            AMSNACKELAIFLTTGIVVSAFGLPIVFARAHLIEWGACALVLTGNTVIFATILGFFLVF
+            GSNDDFSWQQW
+NTSEQ       396
+            atggcaggcatcaaagctttgattagtttgtcctttggaggagcaatcggactgatgttt
+            ttgatgcttggatgtgcccttccaatatacaacaaatactggcccctctttgttctattt
+            ttttacatcctttcacctattccatactgcatagcaagaagattagtggatgatacagat
+            gctatgagtaacgcttgtaaggaacttgccatctttcttacaacgggcattgtcgtgtca
+            gcttttggactccctattgtatttgccagagcacatctgattgagtggggagcttgtgca
+            cttgttctcacaggaaacacagtcatctttgcaactatactaggctttttcttggtcttt
+            ggaagcaatgacgacttcagctggcagcagtggtga
+///

@@ -1,0 +1,45 @@
+ENTRY       124904532         CDS       T01001
+NAME        (RefSeq) nascent polypeptide-associated complex subunit alpha, muscle-specific form-like
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    1:227969805..227971926
+MOTIF       Pfam: DUF4705
+DBLINKS     NCBI-GeneID: 124904532
+            NCBI-ProteinID: XP_047295075
+AASEQ       517
+            MPHSTLSRLSISFCASSPSPELTPVGLSRPSSPSQWPLQAKIVLRSASPGPTPSYRWLLQ
+            AKIDLKSASSHPALASEWPLQEQNFLKSASPGPASCFPRACTGPASASQQTLHTQLFPVC
+            GLSSPKLLLPFGSLYRPSSSLTVASFGPTHASCNVPKCQLLPHTGLLRPSSCLSWPQRAH
+            PLPVGGLYRPGLYLTVGSPGPPLPHRGLLGQCSSLSGASVGPAPASQWPLLAKPVPQGSL
+            SRPSVCCFASSPGPGLPPVGLSRPSSSSRRPLQAQTVVKSACPGPAPASRRPLQAQVVLK
+            LASPGPATASRRPFRVQKFLESASPGPAPPASQWPLSAQPSSCLPAAFPGPAFDFRWPLQ
+            ASTRPGLLPPKGLHRPSLCLTADSPRPASSRLTAASRVQSSCLSAASAGPAPACQWPLQA
+            HGAHSSQRPFQAQFFPSGGLSGPRTSSSRPLQTHLQPPGVLSGPSSSSRLLSRPDSCLST
+            TFLDSVPTHLLAALVGPQLPQAKLPRPRSGLTVASPG
+NTSEQ       1554
+            atgcctcacagcacactttccaggctgagcatttccttttgtgcatcctctccaagccct
+            gaacttactccagttggcctctccagaccaagctctccctcccagtggcctctacaggcc
+            aaaattgtcctcaggtcagcctctccagggccaactcctagctaccggtggcttctgcag
+            gccaaaatcgacctcaagtcagcctcttcacacccagctcttgcctctgagtggcctctc
+            caggagcaaaactttctcaagtcggcctctccaggcccagcctcctgcttcccgagggca
+            tgtacaggcccagcctctgcctcacagcagactcttcacacccagctcttccctgtctgc
+            ggcctctccagtccaaagctgctcctgccttttggcagcttgtacaggcccagctcctcc
+            ctcacggtggcctctttcggcccaactcatgcctcttgcaacgtgcccaagtgtcagctc
+            ctgcctcacactggcctgttgaggcccagctcatgcctctcgtggcctcaacgggcccat
+            cccctgcctgtcggcggcctctacaggcccggcctctacctcacagtgggctctccaggc
+            ccacctcttcctcaccgtggcctcctggggcaatgctcctccctctcgggagcctctgtg
+            ggcccagctcctgcctcccagtggcctctgctggccaagcccgtgcctcagggcagcctt
+            tccaggcctagcgtttgctgctttgcatcctctccaggccctggacttcctccagtcggc
+            ctctccaggcccagctcttcctctcggcggcctctgcaggcccagactgtcgtcaagtcg
+            gcctgtccagggccagctcctgcctcccggcggcctctgcaggcccaagtcgtcctcaag
+            ttggcctccccaggcccagcaacggcctctcggcggcctttccgggtgcaaaagttcctc
+            gagtcagcctctccaggcccagctcctcctgcctcccagtggcctctttcggcccagccc
+            agctcatgcctcccggcggccttcccaggccctgcttttgactttcggtggcctctgcag
+            gcctcgacaaggccaggcctcctgcctcccaaaggcctgcacaggcccagcctctgcctc
+            acagcagactctccacgcccagctagctctcgcctcactgcggcttcccgagtccaaagc
+            tcctgcctctcagccgcttcggcaggcccagctcccgcctgccagtggcctcttcaggcc
+            catggggctcattcctcacaacggcctttccaggcccagtttttcccttccggcggcctc
+            tccgggcccagaacctcctcaagtcggcctctccagacccacttgcagcctccgggcgtc
+            ctctctgggcccagctcttcctcccggctgctctccaggcccgactcctgcctctcaaca
+            acctttttggactcagtgcctacccatctcctggcggccttggtcggcccacagcttcct
+            caagccaagctccccaggcccaggtcaggcctcacggtggcctctccaggatga
+///

@@ -1,0 +1,53 @@
+ENTRY       80714             CDS       T01001
+SYMBOL      PBX4
+NAME        (RefSeq) PBX homeobox 4
+ORTHOLOGY   K15611  pre-B-cell leukemia transcription factor 4
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                80714 (PBX4)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Helix-turn-helix
+               Homeo domain TALE
+                80714 (PBX4)
+POSITION    19:complement(19561713..19618687)
+MOTIF       Pfam: PBC Homeodomain Homeobox_KN Sec15
+DBLINKS     NCBI-GeneID: 80714
+            NCBI-ProteinID: NP_079521
+            OMIM: 608127
+            HGNC: 13403
+            Ensembl: ENSG00000105717
+            Pharos: Q9BYU1(Tbio)
+            UniProt: Q9BYU1
+AASEQ       374
+            MAAPPRPAPSPPAPRRLDTSDVLQQIMAITDQSLDEAQARKHALNCHRMKPALFSVLCEI
+            KEKTVVSIRGIQDEDPPDAQLLRLDNMLLAEGVCRPEKRGRGGAVARAGTATPGGCPNDN
+            SIEHSDYRAKLSQIRQIYHSELEKYEQACREFTTHVTNLLQEQSRMRPVSPKEIERMVGA
+            IHGKFSAIQMQLKQSTCEAVMTLRSRLLDARRKRRNFSKQATEVLNEYFYSHLNNPYPSE
+            EAKEELARKGGLTISQVSNWFGNKRIRYKKNMGKFQEEATIYTGKTAVDTTEVGVPGNHA
+            SCLSTPSSGSSGPFPLPSAGDAFLTLRTLASLQPPPGGGCLQSQAQGSWQGATPQPATAS
+            PAGDPGSINSSTSN
+NTSEQ       1125
+            atggccgccccgccgcgccccgcgccatcgccccccgccccgcggcgcctcgacacgagc
+            gacgtcctgcagcagatcatggccatcaccgaccagagcctggacgaggcacaggccaga
+            aagcatgctctgaattgccatcggatgaagcctgctctgttcagcgtgctctgtgagatc
+            aaggaaaagacagtggtaagcatccgtggcattcaagacgaagatccccctgacgcccag
+            ctcctgaggctggataacatgctgctggctgagggcgtgtgcaggcccgagaagagagga
+            agaggaggagcggtggccagggccggcacagcaacaccaggtggctgtccaaatgacaat
+            agcattgagcactctgactacagggccaagctgtcccagatccgacagatttaccactct
+            gagctagagaaatatgaacaggcctgtcgtgagttcaccacgcacgtcaccaacctcctc
+            caggagcagagcaggatgaggcctgtctcccctaaggagattgagcgcatggtcggcgcc
+            attcacggcaagttcagcgccatccagatgcagttgaagcagagcacctgtgaggcagtg
+            atgaccctgcgttcgcggctgctcgatgccaggcgcaagcggcggaatttcagcaagcag
+            gcgacggaagtgctgaatgagtatttttactcccatctgaacaacccttaccccagcgaa
+            gaagccaaagaagagctggccaggaagggcggcctcaccatctcccaggtctctaactgg
+            tttggcaacaaaagaatccggtataaaaagaacatggggaagtttcaagaagaggctacc
+            atttacacgggtaaaacggctgtggataccacggaagttggggtcccagggaaccacgcc
+            agctgcctgtcaacacctagctccggctcctctggacccttcccgctgcccagcgctggg
+            gacgccttcctcaccctgcggactctggcctctctccagcctcctcctgggggaggctgc
+            ctgcagtcccaggcccagggtagctggcagggggccaccccccaacctgcaactgcctca
+            cctgctggagaccctggcagcatcaactccagtacatctaattaa
+///

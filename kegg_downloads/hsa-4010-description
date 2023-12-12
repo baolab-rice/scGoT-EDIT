@@ -1,0 +1,57 @@
+ENTRY       4010              CDS       T01001
+SYMBOL      LMX1B, FSGS10, LMX1.2, NPS1
+NAME        (RefSeq) LIM homeobox transcription factor 1 beta
+ORTHOLOGY   K09371  LIM homeobox transcription factor 1
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00464  Nail-patella syndrome
+            H00626  Focal segmental glomerulosclerosis
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                4010 (LMX1B)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Helix-turn-helix
+               Homeo domain LIM
+                4010 (LMX1B)
+POSITION    9:126613928..126701032
+MOTIF       Pfam: LIM Homeodomain Homeobox_KN Dppa2_A
+DBLINKS     NCBI-GeneID: 4010
+            NCBI-ProteinID: NP_001167618
+            OMIM: 602575
+            HGNC: 6654
+            Ensembl: ENSG00000136944
+            Pharos: O60663(Tbio)
+            UniProt: O60663 Q6ISE0
+AASEQ       402
+            MDIATGPESLERCFPRGQTDCAKMLDGIKMEEHALRPGPATLGVLLGSDCPHPAVCEGCQ
+            RPISDRFLMRVNESSWHEECLQCAACQQALTTSCYFRDRKLYCKQDYQQLFAAKCSGCME
+            KIAPTEFVMRALECVYHLGCFCCCVCERQLRKGDEFVLKEGQLLCKGDYEKEKDLLSSVS
+            PDESDSVKSEDEDGDMKPAKGQGSQSKGSGDDGKDPRRPKRPRTILTTQQRRAFKASFEV
+            SSKPCRKVRETLAAETGLSVRVVQVWFQNQRAKMKKLARRHQQQQEQQNSQRLGQEVLSS
+            RMEGMMASYTPLAPPQQQIVAMEQSPYGSSDPFQQGLTPPQMPGDHMNPYGNDSIFHDID
+            SDTSLTSLSDCFLGSSDVGSLQARVGNPIDRLYSMQSSYFAS
+NTSEQ       1209
+            atggatatagcaacaggtcccgagtcgctggagaggtgcttccctcgcgggcagacggac
+            tgcgccaagatgttggacggcatcaagatggaggagcacgccctgcgccccgggcccgcc
+            actctgggggtgctgctgggctccgactgcccgcatcccgccgtctgcgagggctgccag
+            cggcccatctccgaccgcttcctgatgcgagtcaacgagtcgtcctggcacgaggagtgt
+            ttgcagtgcgcggcgtgtcagcaagccctcaccaccagctgctacttccgggatcggaaa
+            ctgtactgcaaacaagactaccaacagctcttcgcggccaagtgcagcggctgcatggag
+            aagatcgcccccaccgagttcgtgatgcgggcgctggagtgcgtgtaccacctgggctgc
+            ttctgctgctgcgtgtgtgaacggcagctacgcaagggcgacgaattcgtgctcaaggag
+            ggccagctgctgtgcaagggtgactacgagaaggagaaggacctgctcagctccgtgagc
+            cccgacgagtccgactccgtgaagagcgaggatgaagatggggacatgaagccggccaag
+            gggcagggcagtcagagcaagggcagcggggatgacgggaaggacccgcggaggcccaag
+            cgaccccggaccatcctcaccacgcagcagcgaagagccttcaaggcctccttcgaggtc
+            tcgtcgaagccttgccgaaaggtccgagagacactggcagctgagacgggcctcagtgtg
+            cgcgtggtccaggtctggtttcagaaccaaagagcaaagatgaagaagctggcgcggcgg
+            caccagcagcagcaggagcagcagaactcccagcggctgggccaggaggtcctgtccagc
+            cgcatggagggcatgatggcttcctacacgccgctggccccaccacagcagcagatcgtg
+            gccatggaacagagcccctacggcagcagcgaccccttccagcagggcctcacgccgccc
+            caaatgccaggtgaccacatgaacccctatgggaacgactccatcttccatgacatcgac
+            agcgatacctccttaaccagcctcagcgactgcttcctcggctcctcagacgtgggctcc
+            ctgcaggcccgcgtggggaaccccatcgaccggctctactccatgcagagttcctacttc
+            gcctcctga
+///

@@ -1,0 +1,108 @@
+ENTRY       285973            CDS       T01001
+SYMBOL      ATG9B, APG9L2, NOS3AS, SONE
+NAME        (RefSeq) autophagy related 9B
+ORTHOLOGY   K17907  autophagy-related protein 9
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04136  Autophagy - other
+            hsa04137  Mitophagy - animal
+            hsa04140  Autophagy - animal
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09140 Cellular Processes
+              09141 Transport and catabolism
+               04140 Autophagy - animal
+                285973 (ATG9B)
+               04136 Autophagy - other
+                285973 (ATG9B)
+               04137 Mitophagy - animal
+                285973 (ATG9B)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                285973 (ATG9B)
+               03029 Mitochondrial biogenesis [BR:hsa03029]
+                285973 (ATG9B)
+            Membrane trafficking [BR:hsa04131]
+             Autophagy
+              Autophagosome formation proteins
+               ATG9 transmembrane protein
+                285973 (ATG9B)
+            Mitochondrial biogenesis [BR:hsa03029]
+             Mitochondrial quality control factors
+              Mitophagy factors
+               Autophagy-related proteins
+                285973 (ATG9B)
+POSITION    7:complement(151012209..151024499)
+MOTIF       Pfam: ATG9
+DBLINKS     NCBI-GeneID: 285973
+            NCBI-ProteinID: NP_001303985
+            OMIM: 612205
+            HGNC: 21899
+            Ensembl: ENSG00000181652
+            Pharos: Q674R7(Tbio)
+            UniProt: Q674R7
+AASEQ       924
+            MVSRMGWGGRRRRLGRWGDLGPGSVPLLPMPLPPPPPPSCRGPGGGRISIFSLSPAPHTR
+            SSPSSFSPPTAGPPCSVLQGTGASQSCHSALPIPATPPTQAQPAMTPASASPSWGSHSTP
+            PLAPATPTPSQQCPQDSPGLRVGPLIPEQDYERLEDCDPEGSQDSPIHGEEQQPLLHVPE
+            GLRGSWHHIQNLDSFFTKIYSYHQRNGFACILLEDVFQLGQFIFIVTFTTFLLRCVDYNV
+            LFANQPSNHTRPGPFHSKVTLSDAILPSAQCAERIRSSPLLVLLLVLAAGFWLVQLLRSV
+            CNLFSYWDIQVFYREALHIPPEELSSVPWAEVQSRLLALQRSGGLCVQPRPLTELDIHHR
+            ILRYTNYQVALANKGLLPARCPLPWGGSAAFLSRGLALNVDLLLFRGPFSLFRGGWELPH
+            AYKRSDQRGALAARWGRTVLLLAALNLALSPLVLAWQVLHVFYSHVELLRREPGALGARG
+            WSRLARLQLRHFNELPHELRARLARAYRPAAAFLRTAAPPAPLRTLLARQLVFFAGALFA
+            ALLVLTVYDEDVLAVEHVLTAMTALGVTATVARSFIPEEQCQGRAPQLLLQTALAHMHYL
+            PEEPGPGGRDRAYRQMAQLLQYRAVSLLEELLSPLLTPLFLLFWFRPRALEIIDFFHHFT
+            VDVAGVGDICSFALMDVKRHGHPQWLSAGQTEASLSQRAEDGKTELSLMRFSLAHPLWRP
+            PGHSSKFLGHLWGRVQQDAAAWGATSARGPSTPGVLSNCTSPLPEAFLANLFVHPLLPPR
+            DLSPTAPCPAAATASLLASISRIAQDPSSVSPGGTGGQKLAQLPELASAEMSLHVIYLHQ
+            LHQQQQQQEPWGEAAASILSRPCSSPSQPPSPDEEKPSWSSDGSSPASSPRQQWGTQKAR
+            NLFPGGFQVTTDTQKEPDRASCTD
+NTSEQ       2775
+            atggtgagccgaatgggctggggggggagaagaaggcggctggggcggtggggagatctg
+            gggcccggatcggtgcccctcctccccatgccactgccacctcctcctcctccttcatgc
+            cggggacctgggggagggaggatctccatcttctctctgtcccctgcccctcatacaaga
+            agctccccctcctcattttcccctcccaccgcagggcccccttgctcagtgctacagggg
+            acaggggcttctcagtcttgccacagtgctctccctatcccagccacccccccaacacag
+            gctcaacctgcaatgacacctgcctctgcatctccctcctggggatcccactccacccca
+            cccctggccccggcaacccccactccctcacagcagtgcccccaggactctcctgggctg
+            cgggtaggccctttgatccctgaacaggattatgagcggctggaggactgtgaccctgag
+            gggtcccaagactcacccatccacggggaggagcagcaacccctgcttcatgtccctgaa
+            gggctccgaggctcctggcatcacatccagaacctggacagtttcttcaccaagatctac
+            agctaccaccagcggaatggctttgcctgcatcttgctggaggatgtcttccagctggga
+            caatttattttcattgtcaccttcacaaccttcctccttcgatgcgtggattacaatgtt
+            ctctttgccaaccaaccaagtaaccataccagacctgggccgttccacagcaaagtgacc
+            ctgtcagatgccatcctaccctcagcccagtgtgctgagaggatccgctccagcccgctg
+            ctggtcctcctcctggtcctggctgccggcttctggctggtccaactgcttcgctcagtc
+            tgcaacctcttcagctactgggacatccaggtgttttacagggaggccctgcacatcccc
+            ccggaggagctgagctcggttccctgggcagaggtgcagtcccgcctcttggcactgcag
+            cggagcgggggcctgtgcgtgcagccgcggcccctgacggagctggacatccaccaccgc
+            atcctgcgctacaccaactaccaggtggcgctggccaacaaaggcctgctgccggcccgc
+            tgcccgctgccctggggaggcagtgcggctttcctcagccgcggcctggcgctcaatgtc
+            gacctgctgctcttccgcggtcccttctcgctcttccgcgggggctgggagctgccgcac
+            gcctacaagcgcagcgaccagcggggcgccctagcagcgcgctgggggcgcacagtgctg
+            ctgctggccgccctgaacctggcgctgagcccgctggtgctggcctggcaggttctgcac
+            gtcttctatagccacgtggagctgctgcggcgcgagcctggcgcgctgggggcgcgcggc
+            tggtcccgcctggcgcgcttgcagctgcgccacttcaacgagctgccgcacgagctgcgc
+            gcgcgcctggcccgcgcctaccgccccgccgccgccttcctgcgcaccgctgcgcccccc
+            gcgcccctgcgcacgctgctggcccgccagctcgttttcttcgcgggtgcactcttcgcc
+            gcgctgcttgtgctcaccgtctacgacgaggacgtgctagccgtggagcacgtgctcacc
+            gccatgaccgcgctcggggtcaccgccaccgtcgccaggtctttcattccggaagagcag
+            tgccagggtcgtgcgccgcagctcctgctgcagacagccctggcccacatgcactacctc
+            ccggaggagcccggccccggcggcagggaccgcgcctaccggcagatggcgcagctgctg
+            cagtaccgagcggtctccctcctggaggagctcctgtccccgctcctcaccccgctgttt
+            ctgcttttctggttccgccctcgtgccctggagattatcgacttttttcatcacttcact
+            gtggatgtggctggggttggggacatctgttcctttgcccttatggatgtgaagcgccac
+            ggacaccctcagtggctctcggcgggacagactgaggcctcgctgtctcagcgtgcggag
+            gacggcaagactgagctttctttgatgcggttctccctggcgcatccactctggcgcccc
+            ccagggcacagctctaagtttcttgggcacctctggggccgagtacaacaagatgcagct
+            gcctggggtgccacctcggctcgcggcccctccaccccgggggtgctcagcaactgcacc
+            tcgcccctgcctgaggccttcctggccaacctcttcgtgcaccctctcctgcctccgaga
+            gatctgagcccgacagccccctgtccagctgcggccacagccagcctccttgcctccatt
+            tcccgaattgcccaggaccccagctctgtgtccccaggaggcactgggggccagaagctg
+            gcccagctcccagaacttgcttctgccgagatgagtctccatgtcatctacctgcaccag
+            cttcaccagcagcagcagcagcaggagccgtggggtgaggctgcagcctccatcctgtcc
+            aggccctgctccagcccctcacagccaccctcgcctgatgaggagaagccatcctggtca
+            agtgacggctccagtcctgcctctagccccagacaacagtggggaacccagaaggcccgg
+            aatctgttccccggagggtttcaggtgaccacagacacccagaaggagcctgaccgggcc
+            tcttgcactgactga
+///

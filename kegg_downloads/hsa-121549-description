@@ -1,0 +1,39 @@
+ENTRY       121549            CDS       T01001
+SYMBOL      ASCL4, ASH-4, HASH4, bHLHa44
+NAME        (RefSeq) achaete-scute family bHLH transcription factor 4
+ORTHOLOGY   K09067  achaete-scute complex protein
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                121549 (ASCL4)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Basic helix-loop-helix (bHLH)
+               Achaete-Scute
+                121549 (ASCL4)
+POSITION    12:107774704..107776644
+MOTIF       Pfam: HLH Cas9-BH
+DBLINKS     NCBI-GeneID: 121549
+            NCBI-ProteinID: NP_982260
+            OMIM: 609155
+            HGNC: 24311
+            Ensembl: ENSG00000187855
+            Pharos: Q6XD76(Tdark)
+            UniProt: Q6XD76
+AASEQ       172
+            METRKPAERLALPYSLRTAPLGVPGTLPGLPRRDPLRVALRLDAACWEWARSGCARGWQY
+            LPVPLDSAFEPAFLRKRNERERQRVRCVNEGYARLRDHLPRELADKRLSKVETLRAAIDY
+            IKHLQELLERQAWGLEGAAGAVPQRRAECNSDGESKASSAPSPSSEPEEGGS
+NTSEQ       519
+            atggagacgcgtaaaccggcggaacggctggccttgccatactcgctgcgcaccgcgccc
+            ctgggcgttccggggaccctgcccggactcccgcggagggaccccctcagggtcgccctg
+            cgtctggacgccgcgtgctgggagtgggcgcgcagcggctgcgcacggggatggcagtac
+            ttgcccgtgccgctggacagcgccttcgagcccgccttcctccgcaagcgcaacgagcgc
+            gagcggcagcgggtgcgctgcgtgaacgagggctatgcgcgcctccgagaccacctgccc
+            cgggagctggcagacaagcgcctcagcaaagtggagacgctccgcgctgccatcgactac
+            atcaagcacctgcaggagctgctggagcgccaggcctgggggctcgagggcgcggccggc
+            gccgtcccccagcgcagggcggaatgcaacagcgacggggagtccaaggcctcttcggcg
+            ccttcgcccagcagcgagcccgaggaggggggcagctag
+///

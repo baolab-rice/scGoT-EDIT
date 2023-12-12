@@ -1,0 +1,58 @@
+ENTRY       2779              CDS       T01001
+SYMBOL      GNAT1, CSNB1G, CSNBAD3, GBT1, GNATR, HG1F
+NAME        (RefSeq) G protein subunit alpha transducin 1
+ORTHOLOGY   K04631  guanine nucleotide-binding protein G(t) subunit alpha 1/2
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04744  Phototransduction
+DISEASE     H00787  Congenital stationary night blindness
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09150 Organismal Systems
+              09157 Sensory system
+               04744 Phototransduction
+                2779 (GNAT1)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04031 GTP-binding proteins [BR:hsa04031]
+                2779 (GNAT1)
+            GTP-binding proteins [BR:hsa04031]
+             Heterotrimeric G-proteins
+              Alpha Subunits
+               Alpha type 1 (Gi/o) [OT]
+                2779 (GNAT1)
+POSITION    3:50191610..50197696
+MOTIF       Pfam: G-alpha Arf Gtr1_RagA TniB AAA_29 DAP3
+DBLINKS     NCBI-GeneID: 2779
+            NCBI-ProteinID: NP_000163
+            OMIM: 139330
+            HGNC: 4393
+            Ensembl: ENSG00000114349
+            Pharos: P11488(Tbio)
+            UniProt: P11488 A1LQ23
+STRUCTURE   PDB
+AASEQ       350
+            MGAGASAEEKHSRELEKKLKEDAEKDARTVKLLLLGAGESGKSTIVKQMKIIHQDGYSLE
+            ECLEFIAIIYGNTLQSILAIVRAMTTLNIQYGDSARQDDARKLMHMADTIEEGTMPKEMS
+            DIIQRLWKDSGIQACFERASEYQLNDSAGYYLSDLERLVTPGYVPTEQDVLRSRVKTTGI
+            IETQFSFKDLNFRMFDVGGQRSERKKWIHCFEGVTCIIFIAALSAYDMVLVEDDEVNRMH
+            ESLHLFNSICNHRYFATTSIVLFLNKKDVFFEKIKKAHLSICFPDYDGPNTYEDAGNYIK
+            VQFLELNMRRDVKEIYSHMTCATDTQNVKFVFDAVTDIIIKENLKDCGLF
+NTSEQ       1053
+            atgggggctggggccagtgctgaggagaagcactccagggagctggaaaagaagctgaaa
+            gaggacgctgagaaggatgctcgaaccgtgaagctgctgcttctgggtgccggtgagtcc
+            gggaagagcaccatcgtcaagcagatgaagattatccaccaggacgggtactcgctggaa
+            gagtgcctcgagtttatcgccatcatctacggcaacacgttgcagtccatcctggccatc
+            gtacgcgccatgaccacactcaacatccagtacggagactctgcacgccaggacgacgcc
+            cggaagctgatgcacatggcagacactatcgaggagggcacgatgcccaaggagatgtcg
+            gacatcatccagcggctgtggaaggactccggtatccaggcctgttttgagcgcgcctcg
+            gagtaccagctcaacgactcggcgggctactacctctccgacctggagcgcctggtaacc
+            ccgggctacgtgcccaccgagcaggacgtgctgcgctcgcgagtcaagaccactggcatc
+            atcgagacgcagttctccttcaaggatctcaacttccggatgttcgatgtgggcgggcag
+            cgctcggagcgcaagaagtggatccactgcttcgagggcgtgacctgcatcatcttcatc
+            gcggcgctgagcgcctacgacatggtgctagtggaggacgacgaagtgaaccgcatgcac
+            gagagcctgcacctgttcaacagcatctgcaaccaccgctacttcgccacgacgtccatc
+            gtgctcttccttaacaagaaggacgtcttcttcgagaagatcaagaaggcgcacctcagc
+            atctgtttcccggactacgatggacccaacacctacgaggacgccggcaactacatcaag
+            gtgcagttcctcgagctcaacatgcggcgcgacgtgaaggagatctattcccacatgacg
+            tgcgccaccgacacgcagaacgtcaaatttgtcttcgacgctgtcaccgacatcatcatc
+            aaggagaacctcaaagactgtggcctcttctga
+///

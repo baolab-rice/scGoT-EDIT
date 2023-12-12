@@ -1,0 +1,53 @@
+ENTRY       11077             CDS       T01001
+SYMBOL      HSF2BP, MEILB2, POF19
+NAME        (RefSeq) heat shock transcription factor 2 binding protein
+ORTHOLOGY   K25791  heat shock factor 2-binding protein
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00627  Premature ovarian failure
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03400 DNA repair and recombination proteins [BR:hsa03400]
+                11077 (HSF2BP)
+            DNA repair and recombination proteins [BR:hsa03400]
+             Eukaryotic type
+              DSBR (double strand breaks repair)
+               HR (homologous recombination)
+                Other HR factors
+                 11077 (HSF2BP)
+POSITION    21:complement(43444972..43659488)
+MOTIF       Pfam: DUF383 Exonuc_VII_L MutS_III
+DBLINKS     NCBI-GeneID: 11077
+            NCBI-ProteinID: NP_008962
+            OMIM: 604554
+            HGNC: 5226
+            Ensembl: ENSG00000160207
+            Pharos: O75031(Tdark)
+            UniProt: O75031 Q6IAT7
+STRUCTURE   PDB
+AASEQ       334
+            MGEAGAAEEACRHMGTKEEFVKVRKKDLERLTTEVMQIRDFLPRILNGEVLESFQKLKIV
+            EKNLERKEQELEQLKMDCEHFKARLETVQADNIREKKEKLALRQQLNEAKQQLLQQAEYC
+            TEMGAAACTLLWGVSSSEEVVKAILGGDKALKFFSITGQTMESFVKSLDGDVQELDSDES
+            QFVFALAGIVTNVAAIACGREFLVNSSRVLLDTILQLLGDLKPGQCTKLKVLMLMSLYNV
+            SINLKGLKYISESPGFIPLLWWLLSDPDAEVCLHVLRLVQSVVLEPEVFSKSASEFRSSL
+            PLQRILAMSKSRNPRLQTAAQELLEDLRTLEHNV
+NTSEQ       1005
+            atgggcgaagcgggcgccgctgaggaggcctgccggcacatgggaactaaagaggaattt
+            gttaaagtcagaaagaaggatctggaacggctgacaactgaagtgatgcaaatacgggac
+            ttcttacccagaatactaaatggggaggtgctggagagcttccagaaattaaagattgta
+            gaaaaaaacctggaaaggaaagagcaagaattagagcagctgaaaatggattgtgagcac
+            tttaaagcccgcctggaaaccgtgcaggccgacaacataagagagaagaaggagaaactg
+            gctcttcgacagcagttgaatgaagcgaagcagcaactcctgcagcaggcagagtattgt
+            acagaaatgggagcagcagcgtgtaccctcttgtggggtgtctccagcagtgaggaagtc
+            gtcaaggccattttgggaggagataaagctttgaagtttttcagcatcactggtcaaaca
+            atggagagttttgtgaagtcgttagacggtgatgtccaggagctggattcggatgaaagt
+            cagtttgttttcgctctggctggaattgtcacgaatgttgctgctatagcatgtggtcgt
+            gaattcttggttaattcaagccgggtgctcttggacaccatattgcagcttctgggagac
+            ttgaagccaggacagtgtaccaaactcaaagtgctaatgctgatgtccctatacaatgta
+            agcatcaatttgaaaggcttgaaatacatcagcgagagtccaggattcatccctttgctg
+            tggtggcttttgagtgatccagatgcagaggtgtgccttcatgtactgaggcttgtccag
+            tctgtggttctggaacctgaagtcttctccaagtcggcctctgagttccggagctccctg
+            cccctgcaacgcatcctggcaatgtccaagagccgcaacccccgcctgcaaaccgcagcc
+            caggagctcctggaagatctccgcactctggagcataatgtgtag
+///

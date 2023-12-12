@@ -1,0 +1,13 @@
+/path/to/cellranger-6.0.2/bin/bcl2fastq --use-bases-mask=Y28n*,I10,I10,Y90n* \
+      --create-fastq-for-index-reads \
+      --minimum-trimmed-read-length=8 \
+      --mask-short-adapter-reads=8 \
+      --ignore-missing-positions \
+      --ignore-missing-controls \
+      --ignore-missing-filter \
+      --ignore-missing-bcls \
+      -r 6 -w 6 \
+      -R /path/to/run/named/something/like/211029_NB501662_0315_AH75CJAFX3 \
+      -o /output/file/destination \
+      --interop-dir=/path/to/interop/folder \
+      --sample-sheet=/path/to/SampleSheet.csv

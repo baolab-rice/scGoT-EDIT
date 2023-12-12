@@ -1,0 +1,95 @@
+ENTRY       348980            CDS       T01001
+SYMBOL      HCN1, BCNG-1, BCNG1, DEE24, EIEE24, GEFSP10, HAC-2
+NAME        (RefSeq) hyperpolarization activated cyclic nucleotide gated potassium channel 1
+ORTHOLOGY   K04954  hyperpolarization activated cyclic nucleotide-gated potassium channel 1
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04929  GnRH secretion
+DISEASE     H00606  Early infantile epileptic encephalopathy
+            H02564  Generalized epilepsy with febrile seizures plus
+DRUG_TARGET Ivabradine (DG00246): D07165 D08095<JP/US>
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09150 Organismal Systems
+              09152 Endocrine system
+               04929 GnRH secretion
+                348980 (HCN1)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04040 Ion channels [BR:hsa04040]
+                348980 (HCN1)
+            Ion channels [BR:hsa04040]
+             Voltage-gated cation channels
+              Cyclic nucleotide-gated channel (HCN)
+               348980 (HCN1)
+POSITION    5:complement(45254948..45696380)
+MOTIF       Pfam: Ion_trans_N Ion_trans cNMP_binding Ion_trans_2 DUF1759
+DBLINKS     NCBI-GeneID: 348980
+            NCBI-ProteinID: NP_066550
+            OMIM: 602780
+            HGNC: 4845
+            Ensembl: ENSG00000164588
+            Pharos: O60741(Tclin)
+            UniProt: O60741 Q86WJ6
+STRUCTURE   PDB
+AASEQ       890
+            MEGGGKPNSSSNSRDDGNSVFPAKASATGAGPAAAEKRLGTPPGGGGAGAKEHGNSVCFK
+            VDGGGGGGGGGGGGEEPAGGFEDAEGPRRQYGFMQRQFTSMLQPGVNKFSLRMFGSQKAV
+            EKEQERVKTAGFWIIHPYSDFRFYWDLIMLIMMVGNLVIIPVGITFFTEQTTTPWIIFNV
+            ASDTVFLLDLIMNFRTGTVNEDSSEIILDPKVIKMNYLKSWFVVDFISSIPVDYIFLIVE
+            KGMDSEVYKTARALRIVRFTKILSLLRLLRLSRLIRYIHQWEEIFHMTYDLASAVVRIFN
+            LIGMMLLLCHWDGCLQFLVPLLQDFPPDCWVSLNEMVNDSWGKQYSYALFKAMSHMLCIG
+            YGAQAPVSMSDLWITMLSMIVGATCYAMFVGHATALIQSLDSSRRQYQEKYKQVEQYMSF
+            HKLPADMRQKIHDYYEHRYQGKIFDEENILNELNDPLREEIVNFNCRKLVATMPLFANAD
+            PNFVTAMLSKLRFEVFQPGDYIIREGAVGKKMYFIQHGVAGVITKSSKEMKLTDGSYFGE
+            ICLLTKGRRTASVRADTYCRLYSLSVDNFNEVLEEYPMMRRAFETVAIDRLDRIGKKNSI
+            LLQKFQKDLNTGVFNNQENEILKQIVKHDREMVQAIAPINYPQMTTLNSTSSTTTPTSRM
+            RTQSPPVYTATSLSHSNLHSPSPSTQTPQPSAILSPCSYTTAVCSPPVQSPLAARTFHYA
+            SPTASQLSLMQQQPQQQVQQSQPPQTQPQQPSPQPQTPGSSTPKNEVHKSTQALHNTNLT
+            REVRPLSASQPSLPHEVSTLISRPHPTVGESLASIPQPVTAVPGTGLQAGGRSTVPQRVT
+            LFRQMSSGAIPPNRGVPPAPPPPAAALPRESSSVLNTDPDAEKPRFASNL
+NTSEQ       2673
+            atggaaggaggcggcaagcccaactcttcgtctaacagccgggacgatggcaacagcgtc
+            ttccccgccaaggcgtccgcgacgggcgcggggccggccgcggccgagaagcgcctgggc
+            accccgccggggggcggcggggccggcgcgaaggagcacggcaactccgtgtgcttcaag
+            gtggacggcggtggcggcggtggcggcggcggcggcggcggcgaggagccggcggggggc
+            ttcgaagacgccgaggggccccggcggcagtacggcttcatgcagaggcagttcacctcc
+            atgctgcagcccggggtcaacaaattctccctccgcatgtttgggagccagaaggcggtg
+            gaaaaggagcaggaaagggttaaaactgcaggcttctggattatccacccttacagtgat
+            ttcaggttttactgggatttaataatgcttataatgatggttggaaatctagtcatcata
+            ccagttggaatcacattctttacagagcaaacaacaacaccatggattattttcaatgtg
+            gcatcagatacagttttcctattggacctgatcatgaattttaggactgggactgtcaat
+            gaagacagttctgaaatcatcctggaccccaaagtgatcaagatgaattatttaaaaagc
+            tggtttgtggttgacttcatctcatccatcccagtggattatatctttcttattgtagaa
+            aaaggaatggattctgaagtttacaagacagccagggcacttcgcattgtgaggtttaca
+            aaaattctcagtctcttgcgtttattacgactttcaaggttaattagatacatacatcaa
+            tgggaagagatattccacatgacatatgatctcgccagtgcagtggtgagaatttttaat
+            ctcatcggcatgatgctgctcctgtgccactgggatggttgtcttcagttcttagtacca
+            ctactgcaggacttcccaccagattgctgggtgtctttaaatgaaatggttaatgattct
+            tggggaaagcagtattcatacgcactcttcaaagctatgagtcacatgctgtgcattggg
+            tatggagcccaagccccagtcagcatgtctgacctctggattaccatgctgagcatgatc
+            gtcggggccacctgctatgccatgtttgtcggccatgccaccgctttaatccagtctctg
+            gattcttcgaggcggcagtatcaagagaagtataagcaagtggaacaatacatgtcattc
+            cataagttaccagctgatatgcgtcagaagatacatgattactatgaacacagataccaa
+            ggcaaaatctttgatgaggaaaatattctcaatgaactcaatgatcctctgagagaggag
+            atagtcaacttcaactgtcggaaactggtggctacaatgcctttatttgctaatgcggat
+            cctaattttgtgactgccatgctgagcaagttgagatttgaggtgtttcaacctggagat
+            tatatcatacgagaaggagccgtgggtaaaaaaatgtatttcattcaacacggtgttgct
+            ggtgtcattacaaaatccagtaaagaaatgaagctgacagatggctcttactttggagag
+            atttgcctgctgaccaaaggacgtcgtactgccagtgttcgagctgatacatattgtcgt
+            ctttactcactttccgtggacaatttcaacgaggtcctggaggaatatccaatgatgagg
+            agagcctttgagacagttgccattgaccgactagatcgaataggaaagaaaaattcaatt
+            cttctgcaaaagttccagaaggatctgaacactggtgttttcaacaatcaggagaacgaa
+            atcctcaagcagattgtgaaacatgacagggagatggtgcaggcaatcgctcccatcaat
+            tatcctcaaatgacaaccctgaattccacatcgtctactacgaccccgacctcccgcatg
+            aggacacaatctccaccggtgtacacagcgaccagcctgtctcacagcaacctgcactcc
+            cccagtcccagcacacagaccccccagccatcagccatcctgtcaccctgctcctacacc
+            accgcggtctgcagccctcctgtacagagccctctggccgctcgaactttccactatgcc
+            tcccccaccgcctcccagctgtcactcatgcaacagcagccgcagcagcaggtacagcag
+            tcccagccgccgcagactcagccacagcagccgtccccgcagccacagacacctggcagc
+            tccacgccgaaaaatgaagtgcacaagagcacgcaggcgcttcacaacaccaacctgacc
+            cgggaagtcaggccactctccgcctcgcagccctcgctgccccatgaggtgtccactctg
+            atttccagacctcatcccactgtgggcgagtccctggcctccatccctcaacccgtgacg
+            gcggtccccggaacgggccttcaggcagggggcaggagcactgtcccgcagcgcgtcacc
+            ctcttccgacagatgtcgtcgggagccatccccccgaaccgaggagtccctccagcaccc
+            cctccaccagcagctgctcttccaagagaatcttcctcagtcttaaacacagacccagac
+            gcagaaaagccacgatttgcttcaaatttatga
+///

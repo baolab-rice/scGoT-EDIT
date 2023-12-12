@@ -1,0 +1,84 @@
+ENTRY       5087              CDS       T01001
+SYMBOL      PBX1, CAKUHED
+NAME        (RefSeq) PBX homeobox 1
+ORTHOLOGY   K09355  pre-B-cell leukemia transcription factor 1
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04927  Cortisol synthesis and secretion
+            hsa04934  Cushing syndrome
+            hsa05202  Transcriptional misregulation in cancer
+NETWORK     nt06240  Transcription
+            nt06310  CRH-ACTH-cortisol signaling
+            nt06360  Cushing syndrome
+  ELEMENT   N00117  E2A-PBX1 fusion to transcriptional activation
+            N00297  ACTH-cortisol signaling pathway
+            N00298  CYP11B1-CYP11B2 fusion to ACTH-cortisol signaling pathway
+            N00320  Mutation-activated PRKACA to ACTH-cortisol signaling pathway
+            N00321  Mutation-activated GNAS to ACTH-cortisol signaling pathway
+            N00322  Mutation-inactivated PRKAR1A to ACTH-cortisol signaling pathway
+            N00323  Mutation-inactivated PDE11A/PDE8B to ACTH-cortisol signaling pathway
+DISEASE     H00001  B-cell acute lymphoblastic leukemia
+            H01867  Congenital anomalies of kidney and urinary tract
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09150 Organismal Systems
+              09152 Endocrine system
+               04927 Cortisol synthesis and secretion
+                5087 (PBX1)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05202 Transcriptional misregulation in cancer
+                5087 (PBX1)
+              09167 Endocrine and metabolic disease
+               04934 Cushing syndrome
+                5087 (PBX1)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                5087 (PBX1)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Helix-turn-helix
+               Homeo domain TALE
+                5087 (PBX1)
+POSITION    1:164559184..164886047
+MOTIF       Pfam: PBC Homeodomain Homeobox_KN YdaS_antitoxin HTH_3 Sec15 LZ3wCH
+DBLINKS     NCBI-GeneID: 5087
+            NCBI-ProteinID: NP_002576
+            OMIM: 176310
+            HGNC: 8632
+            Ensembl: ENSG00000185630
+            Pharos: P40424(Tbio)
+            UniProt: P40424 A1MJ41 A8K5V0
+STRUCTURE   PDB
+AASEQ       430
+            MDEQPRLMHSHAGVGMAGHPGLSQHLQDGAGGTEGEGGRKQDIGDILQQIMTITDQSLDE
+            AQARKHALNCHRMKPALFNVLCEIKEKTVLSIRGAQEEEPTDPQLMRLDNMLLAEGVAGP
+            EKGGGSAAAAAAAAASGGAGSDNSVEHSDYRAKLSQIRQIYHTELEKYEQACNEFTTHVM
+            NLLREQSRTRPISPKEIERMVSIIHRKFSSIQMQLKQSTCEAVMILRSRFLDARRKRRNF
+            NKQATEILNEYFYSHLSNPYPSEEAKEELAKKCGITVSQVSNWFGNKRIRYKKNIGKFQE
+            EANIYAAKTAVTATNVSAHGSQANSPSTPNSAGSSSSFNMSNSGDLFMSVQSLNGDSYQG
+            AQVGANVQSQVDTLRHVISQTGGYSDGLAASQMYSPQGISANGGWQDATTPSSVTSPTEG
+            PGSVHSDTSN
+NTSEQ       1293
+            atggacgagcagcccaggctgatgcattcccatgctggggtcgggatggccggacacccc
+            ggcctgtcccagcacttgcaggatggggccggagggaccgagggggagggcgggaggaag
+            caggacattggagacattttacagcaaattatgaccatcacagaccagagtttggatgag
+            gcgcaggccagaaaacatgctttaaactgccacagaatgaagcctgccttgtttaatgtg
+            ttgtgtgaaatcaaagaaaaaacagttttgagtatccgaggagcccaggaggaggaaccc
+            acagacccccagctgatgcggctggacaacatgctgttagcggaaggcgtggcggggcct
+            gagaagggcggagggtcggcggcagcggcggcagcggcggcggcttctggaggggcaggt
+            tcagacaactcagtggagcattcagattacagagccaaactctcacagatcagacaaatc
+            taccatacggagctggagaaatacgagcaggcctgcaacgagttcaccacccacgtgatg
+            aatctcctgcgagagcaaagccggaccaggcccatctccccaaaggagattgagcggatg
+            gtcagcatcatccaccgcaagttcagctccatccagatgcagctcaagcagagcacgtgc
+            gaggcggtgatgatcctgcgttcccgatttctggatgcgcggcggaagagacggaatttc
+            aacaagcaagcgacagaaatcctgaatgaatatttctattcccatctcagcaacccttac
+            cccagtgaggaagccaaagaggagttagccaagaagtgtggcatcacagtctcccaggta
+            tcaaactggtttggaaataagcgaatccggtacaagaagaacataggtaaatttcaagag
+            gaagccaatatttatgctgccaaaacagctgtcactgctaccaatgtgtcagcccatgga
+            agccaagctaactcgccctcaactcccaactcggctggttcttccagttcttttaacatg
+            tcaaactctggagatttgttcatgagcgtgcagtcactcaatggggattcttaccaaggg
+            gcccaggttggagccaacgtgcaatcacaggtggatacccttcgccatgttatcagccag
+            acaggaggatacagtgatggactcgcagccagtcagatgtacagtccgcagggcatcagt
+            gctaatggaggttggcaggatgctactaccccttcatcagtgacctcccctacagaaggc
+            cctggcagtgttcactctgatacctccaactga
+///

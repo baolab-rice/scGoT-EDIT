@@ -1,0 +1,153 @@
+ENTRY       55023             CDS       T01001
+SYMBOL      PHIP, BRWD2, CHUJANS, DCAF14, DIDOD, WDR11, ndrp
+NAME        (RefSeq) pleckstrin homology domain interacting protein
+ORTHOLOGY   K11797  PH-interacting protein
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H02463  Syndromic intellectual developmental disorder
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04121 Ubiquitin system [BR:hsa04121]
+                55023 (PHIP)
+            Ubiquitin system [BR:hsa04121]
+             Ubiquitin ligases (E3)
+              Multi subunit Ring-finger type E3
+               Cul4 complex
+                Target recognizing subunit (DCAF)
+                 55023 (PHIP)
+POSITION    6:complement(78934419..79078254)
+MOTIF       Pfam: Bromodomain WD40 NBCH_WD40 ANAPC4_WD40 McrBC E7
+DBLINKS     NCBI-GeneID: 55023
+            NCBI-ProteinID: NP_060404
+            OMIM: 612870
+            HGNC: 15673
+            Ensembl: ENSG00000146247
+            Pharos: Q8WWQ0(Tbio)
+            UniProt: Q8WWQ0
+STRUCTURE   PDB
+AASEQ       1821
+            MSCERKGLSELRSELYFLIARFLEDGPCQQAAQVLIREVAEKELLPRRTDWTGKEHPRTY
+            QNLVKYYRHLAPDHLLQICHRLGPLLEQEIPQSVPGVQTLLGAGRQSLLRTNKSCKHVVW
+            KGSALAALHCGRPPESPVNYGSPPSIADTLFSRKLNGKYRLERLVPTAVYQHMKMHKRIL
+            GHLSSVYCVTFDRTGRRIFTGSDDCLVKIWATDDGRLLATLRGHAAEISDMAVNYENTMI
+            AAGSCDKMIRVWCLRTCAPLAVLQGHSASITSLQFSPLCSGSKRYLSSTGADGTICFWLW
+            DAGTLKINPRPAKFTERPRPGVQMICSSFSAGGMFLATGSTDHIIRVYFFGSGQPEKISE
+            LEFHTDKVDSIQFSNTSNRFVSGSRDGTARIWQFKRREWKSILLDMATRPAGQNLQGIED
+            KITKMKVTMVAWDRHDNTVITAVNNMTLKVWNSYTGQLIHVLMGHEDEVFVLEPHPFDPR
+            VLFSAGHDGNVIVWDLARGVKIRSYFNMIEGQGHGAVFDCKCSPDGQHFACTDSHGHLLI
+            FGFGSSSKYDKIADQMFFHSDYRPLIRDANNFVLDEQTQQAPHLMPPPFLVDVDGNPHPS
+            RYQRLVPGRENCREEQLIPQMGVTSSGLNQVLSQQANQEISPLDSMIQRLQQEQDLRRSG
+            EAVISNTSRLSRGSISSTSEVHSPPNVGLRRSGQIEGVRQMHSNAPRSEIATERDLVAWS
+            RRVVVPELSAGVASRQEEWRTAKGEEEIKTYRSEEKRKHLTVPKENKIPTVSKNHAHEHF
+            LDLGESKKQQTNQHNYRTRSALEETPRPSEEIENGSSSSDEGEVVAVSGGTSEEEERAWH
+            SDGSSSDYSSDYSDWTADAGINLQPPKKVPKNKTKKAESSSDEEEESEKQKQKQIKKEKK
+            KVNEEKDGPISPKKKKPKERKQKRLAVGELTENGLTLEEWLPSTWITDTIPRRCPFVPQM
+            GDEVYYFRQGHEAYVEMARKNKIYSINPKKQPWHKMELREQELMKIVGIKYEVGLPTLCC
+            LKLAFLDPDTGKLTGGSFTMKYHDMPDVIDFLVLRQQFDDAKYRRWNIGDRFRSVIDDAW
+            WFGTIESQEPLQLEYPDSLFQCYNVCWDNGDTEKMSPWDMELIPNNAVFPEELGTSVPLT
+            DGECRSLIYKPLDGEWGTNPRDEECERIVAGINQLMTLDIASAFVAPVDLQAYPMYCTVV
+            AYPTDLSTIKQRLENRFYRRVSSLMWEVRYIEHNTRTFNEPGSPIVKSAKFVTDLLLHFI
+            KDQTCYNIIPLYNSMKKKVLSDSEDEEKDADVPGTSTRKRKDHQPRRRLRNRAQSYDIQA
+            WKKQCEELLNLIFQCEDSEPFRQPVDLLEYPDYRDIIDTPMDFATVRETLEAGNYESPME
+            LCKDVRLIFSNSKAYTPSKRSRIYSMSLRLSAFFEEHISSVLSDYKSALRFHKRNTITKR
+            RKKRNRSSSVSSSAASSPERKKRILKPQLKSESSTSAFSTPTRSIPPRHNAAQINGKTES
+            SSVVRTRSNRVVVDPVVTEQPSTSSAAKTFITKANASAIPGKTILENSVKHSKALNTLSS
+            PGQSSFSHGTRNNSAKENMEKEKPVKRKMKSSVLPKASTLSKSSAVIEQGDCKNNALVPG
+            TIQVNGHGGQPSKLVKRGPGRKPKVEVNTNSGEIIHKKRGRKPKKLQYAKPEDLEQNNVH
+            PIRDEVLPSSTCNFLSETNNVKEDLLQKKNRGGRKPKRKMKTQKLDADLLVPASVKVLRR
+            SNRKKIDDPIDEEEEFEELKGSEPHMRTRNQGRRTAFYNEDDSEEEQRQLLFEDTSLTFG
+            TSSRGRVRKLTEKAKANLIGW
+NTSEQ       5466
+            atgtcttgtgagaggaaaggcctctcggagctgcgatcggagctctacttcctcatcgcc
+            cggttcctggaagatggaccctgtcagcaggcggctcaggtgctgatccgcgaggtggcc
+            gagaaggagctgctgccccggcgcaccgactggaccgggaaggagcatcccaggacctac
+            cagaatctggtgaagtattacagacacttagcacctgatcacttgctgcaaatatgtcat
+            cgactaggacctcttcttgaacaagaaattcctcaaagtgttcctggagtacaaacttta
+            ttaggagctggaagacagtctttactacgcacaaataaaagctgcaagcatgttgtgtgg
+            aaaggatctgctctggctgcgttgcactgtggaagaccacctgagtcaccagttaactat
+            ggtagcccacccagcattgcggatactctgttttcaaggaagctgaatgggaaatacaga
+            cttgagcgacttgttccaactgcagtgtatcagcacatgaaaatgcataaacgaattctt
+            ggacacttgtcatctgtgtactgtgtaacttttgatcgaactggcagacggatatttact
+            ggttctgatgactgtcttgtgaaaatatgggcaacagatgatgggaggttgttagctacc
+            ttaagaggacatgctgctgaaatatcagacatggctgtaaactatgagaataccatgata
+            gcagctggaagttgtgataaaatgatccgagtctggtgtcttcgaacctgtgcacctttg
+            gctgttcttcagggccatagtgcatctattacatcactacagttctcaccattgtgcagt
+            ggctcaaagagatatctatcttctactggggcagatggcactatttgtttttggctctgg
+            gatgctggaacccttaaaataaacccaagacctgcaaaatttacagagcgccctcggcct
+            ggagttcaaatgatctgttcttcttttagtgctggtggaatgtttctggcgacgggaagc
+            acagatcatattattcgggtttatttttttggatcaggtcagccagagaaaatatcagaa
+            ttggagtttcatactgacaaagttgacagtatccagttttccaacactagtaacaggttt
+            gtaagtggcagtcgtgatgggacagcacgtatttggcaatttaaacgaagagagtggaag
+            agcattttgttggatatggctactcgtccagcaggccaaaaccttcaaggaatagaagat
+            aaaatcacaaaaatgaaggttactatggtagcttgggatcgacatgacaatacagttata
+            actgcagttaataacatgactctgaaagtttggaattcttacactggtcaactaattcat
+            gtcctgatgggtcatgaagatgaggtatttgttcttgaaccacacccgttcgatcctaga
+            gttctcttttctgctggtcatgatggaaacgtgatagtgtgggatctggcaagaggagtc
+            aaaatacgatcttatttcaatatgattgaaggccaaggacatggcgcagtatttgactgc
+            aaatgctctcctgatggtcagcattttgcatgcacagactctcatggacatcttttaatt
+            tttggctttgggtccagtagcaaatatgacaagatagcagatcagatgttctttcatagt
+            gattatcggccacttattcgtgatgccaacaattttgtattagatgaacagactcagcaa
+            gcacctcatcttatgcctcccccttttttggttgatgttgatggtaaccctcatccatca
+            agatatcaaagattagttcctggccgtgaaaattgcagggaggagcaactcatccctcag
+            atgggagtaacttcctcaggactgaatcaagttttaagtcagcaagcaaaccaggagatc
+            agcccactggacagcatgattcaaagactacaacaggagcaagacctgagacgttctggt
+            gaagcagttatcagtaataccagccgtttaagtagaggctccataagttctacctcagag
+            gttcattcaccaccaaacgtaggactaagacgtagtggacaaattgaaggtgtacggcaa
+            atgcacagcaacgcaccaagaagtgaaatagccacagagcgggatctggtagcttggagt
+            cgaagggtggtagtacccgagctatcagctggtgtagccagtaggcaagaagaatggaga
+            actgcaaagggagaagaagaaataaagacttacaggtcagaagagaaaagaaaacactta
+            actgttccaaaagagaataaaatacccactgtctcaaagaatcatgctcatgagcatttc
+            ctggatcttggagaatccaaaaagcaacagacaaatcaacacaattatcgtacaagatct
+            gcattggaagagactcctagaccctcagaagagatagaaaatggcagtagttcttcagat
+            gaaggcgaagtagttgctgtcagtggtggaacatccgaagaagaagagagagcatggcac
+            agtgatggcagttctagtgactactccagtgattactctgactggacagcagatgcagga
+            attaatctgcagccaccaaagaaagttcctaagaataaaaccaagaaagcagaaagcagt
+            tcagatgaagaagaagaatctgaaaaacagaagcaaaaacagattaaaaaggaaaagaaa
+            aaagtaaatgaagaaaaagatggaccaatatcaccaaagaaaaagaagcccaaagaaaga
+            aaacaaaagagattggctgtgggagaactaactgaaaatggtttgacattagaagaatgg
+            ttgccatcaacatggattacagataccattccccgaagatgtccatttgtgccacagatg
+            ggtgatgaggtttattatttccgacaaggacatgaagcctatgtcgaaatggcccggaaa
+            aataaaatatatagtatcaatcccaaaaaacaaccatggcataaaatggagctacgggaa
+            caagaacttatgaaaatagttggcataaagtatgaagtgggattacctaccctttgctgc
+            cttaaacttgcttttctagatcctgatactggtaaactgactggcggatcatttaccatg
+            aaataccatgatatgcctgacgttatagatttcctagtcttgagacaacaatttgatgat
+            gcaaaatacaggcgatggaatataggtgaccgcttcaggtctgtcatagatgatgcctgg
+            tggtttggaacaatcgaaagccaggaacctcttcaacttgagtaccctgatagtctgttt
+            caatgctacaatgtttgctgggacaatggagatacagaaaagatgagtccttgggatatg
+            gagcttatacctaataatgctgtatttcctgaagaactaggtaccagtgttcctttaact
+            gatggtgagtgcagatcactaatctataaacctcttgatggagaatggggtaccaatccc
+            agggatgaagaatgtgaaagaattgtggcaggaataaaccagttgatgacactagatatt
+            gcctcagcatttgtggcccccgtggatctgcaagcctatcccatgtattgcacagtagtg
+            gcatatccaacggatctaagtacaattaaacaaagactggaaaacaggttttacaggcgg
+            gtttcttccctaatgtgggaagttcgatatatagagcataatacacgaacatttaatgag
+            cctggaagccctattgtgaaatctgctaaattcgtgactgatcttcttctacattttata
+            aaggatcagacttgttataacataattccactttataattcaatgaagaagaaagttttg
+            tctgattctgaggatgaagagaaagatgctgatgtgccaggaacttctactcgaaaaagg
+            aaggaccatcagcctagaagaagattacgtaatagagcccagtcttacgatattcaagca
+            tggaagaaacagtgtgaagaattgttaaatctcatatttcaatgtgaagattcagagcct
+            ttccgtcagccggtagatctccttgaatatccagactacagagacatcattgacactcca
+            atggattttgctaccgttagagaaactttagaggctgggaattatgagtcaccaatggag
+            ttatgtaaagatgtcagacttattttcagtaattccaaagcatatacaccaagcaaaaga
+            tcaaggatttacagcatgagtttgcgcctgtctgctttctttgaagaacacattagttca
+            gttttatcagattataaatctgctcttcgttttcataaaagaaataccataaccaaaagg
+            aggaagaaaagaaacagaagcagctctgtttccagtagtgctgcatcaagccctgaaagg
+            aaaaaaaggatcttaaaaccccagctaaaatcagaaagctctacctctgcattctctaca
+            cctacacgatcaataccgccaagacacaatgctgctcagataaacggtaaaacagaatct
+            agttctgtggttcgaaccagaagcaaccgagtggttgtagatccagttgtcactgagcaa
+            ccatctacttcttcagctgcaaagacttttattacaaaagctaatgcatctgcaatacca
+            gggaaaacaatactagagaattctgtgaaacattccaaagctttgaatactctttccagt
+            cctggtcaatccagttttagtcatggcactaggaataattctgcaaaagaaaacatggaa
+            aaggaaaagccagtcaaacgtaaaatgaagtcatctgtactcccaaaggcgtccactctt
+            tcaaagtcatcagctgtcattgagcaaggagattgtaagaacaacgctcttgtaccagga
+            accattcaagtaaatggccatggaggacagccatcaaaacttgtgaagaggggacctgga
+            aggaaacctaaagtagaagttaataccaatagtggtgaaattatacacaagaaaaggggt
+            agaaagcccaaaaagctacagtatgcaaagccagaagatttagagcaaaataatgtgcat
+            cccatcagagatgaagtacttccttcttcaacatgcaattttctttctgaaactaataat
+            gtaaaggaagatttgttacagaaaaagaatcgtggaggtaggaagcccaaaaggaagatg
+            aagacacaaaaattagatgcagatctcctagtccctgcaagtgtcaaagtgttaaggaga
+            agtaaccgaaaaaagatagatgatcctatagatgaggaagaagagtttgaagaactcaaa
+            ggctctgaaccccacatgagaactagaaatcaaggtcgaaggacagctttctataatgag
+            gatgactctgaagaggagcaaaggcagctgttgttcgaagacacctctttaacttttgga
+            acttctagtagaggacgagtccgaaagttgactgaaaaagcaaaagctaatttaattggt
+            tggtaa
+///

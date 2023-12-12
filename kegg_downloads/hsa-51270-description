@@ -1,0 +1,55 @@
+ENTRY       51270             CDS       T01001
+SYMBOL      TFDP3, CT30, DP4, HCA661
+NAME        (RefSeq) transcription factor Dp family member 3
+ORTHOLOGY   K09393  transcription factor Dp-3
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                51270 (TFDP3)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Helix-turn-helix
+               Fork head/winged helix cell cycle-controlling factors, DP
+                51270 (TFDP3)
+POSITION    X:complement(133216662..133218354)
+MOTIF       Pfam: DP E2F_TDP
+DBLINKS     NCBI-GeneID: 51270
+            NCBI-ProteinID: NP_057605
+            OMIM: 300772
+            HGNC: 24603
+            Ensembl: ENSG00000183434
+            Pharos: Q5H9I0(Tbio)
+            UniProt: Q5H9I0
+AASEQ       405
+            MAKYVSLTEANEELKVLMDENQTSRPVAVHTSTVNPLGKQLLPKTFGQSSVNIDQQVVIG
+            MPQRPAASNIPVVGSPNPPSTHFASQNQHSYSSPPWAGQHNRKGEKNGMGLCRLSMKVWE
+            TVQRKGTTSCQEVVGELVAKFRAASNHASPNESAYDVKNIKRRTYDALNVLMAMNIISRE
+            KKKIKWIGLTTNSAQNCQNLRVERQKRLERIKQKQSELQQLILQQIAFKNLVLRNQYVEE
+            QVSQRPLPNSVIHVPFIIISSSKKTVINCSISDDKSEYLFKFNSSFEIHDDTEVLMWMGM
+            TFGLESGSCSAEDLKMARNLVPKALEPYVTEMAQGTFGGVFTTAGSRSNGTWLSASDLTN
+            IAIGMLATSSGGSQYSGSRVETPAVEEEEEEDNNDDDLSENDEDD
+NTSEQ       1218
+            atggcaaaatatgtcagtctcactgaagctaacgaagaactcaaggtcttaatggacgag
+            aaccagaccagccgccccgtggccgttcacacctccaccgtgaacccgctcgggaagcag
+            ctcttgccgaaaacctttggacagtccagtgtcaacattgaccagcaagtggtaattggt
+            atgcctcagagaccagcagcatcaaacatccctgtggtaggaagcccaaacccacccagc
+            actcactttgcctctcagaaccagcattcctactcctcacctccttgggccgggcagcac
+            aacaggaaaggagagaagaatggcatgggcctgtgccgtctttccatgaaggtctgggag
+            acggtgcagaggaaagggaccacttcctgccaggaagtggtgggcgagctggtcgccaag
+            ttcagagctgccagcaaccacgcctcaccaaacgagtcagcttatgacgtgaaaaacata
+            aaacggcgcacctacgatgccttaaacgtgctgatggccatgaatatcatctccagggag
+            aaaaagaagatcaagtggattggtctgaccaccaactcggctcagaactgtcagaactta
+            cgggtggaaagacagaagagacttgaaagaataaagcagaaacagtctgaacttcaacaa
+            cttattctacagcaaattgctttcaagaacctggtgctgagaaaccagtatgtggaggag
+            caggtcagccagcggccgctgcccaactcagtcatccacgtgcccttcatcatcatcagc
+            agtagcaagaagaccgtcatcaactgcagcatctccgacgacaaatcagaatatctgttt
+            aagtttaacagctcctttgaaatccacgatgacacagaagtgctgatgtggatgggcatg
+            acttttgggctagagtccgggagctgctctgccgaagaccttaaaatggccagaaatttg
+            gtcccaaaggctctggagccgtacgtgacagaaatggctcagggaacttttggaggtgtg
+            ttcacgacggcaggttccaggtctaatggcacgtggctttctgccagtgacctgaccaac
+            attgcgattgggatgctggccacaagctccggtggatctcagtacagtggctccagggtg
+            gagaccccagcagtcgaggaggaagaggaggaggacaacaacgatgacgacctcagtgag
+            aatgacgaggatgactga
+///

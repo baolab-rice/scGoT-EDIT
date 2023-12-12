@@ -1,0 +1,76 @@
+ENTRY       57459             CDS       T01001
+SYMBOL      GATAD2B, GANDS, MRD18, P66beta, p68
+NAME        (RefSeq) GATA zinc finger domain containing 2B
+ORTHOLOGY   K23194  transcriptional repressor p66
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00773  Autosomal dominant intellectual developmental disorder
+            H02616  Neurodevelopmental disorder with macrocephaly
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                57459 (GATAD2B)
+               03036 Chromosome and associated proteins [BR:hsa03036]
+                57459 (GATAD2B)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Zinc finger
+               Cys4 GATA-factors
+                57459 (GATAD2B)
+            Chromosome and associated proteins [BR:hsa03036]
+             Eukaryotic type
+              Chromatin remodeling factors
+               NuRD complex
+                57459 (GATAD2B)
+POSITION    1:complement(153804725..153922972)
+MOTIF       Pfam: P66_CC GATA LIM FAM76 DUF4004 DUF4603 DZR DUF1178
+DBLINKS     NCBI-GeneID: 57459
+            NCBI-ProteinID: NP_065750
+            OMIM: 614998
+            HGNC: 30778
+            Ensembl: ENSG00000143614
+            Pharos: Q8WXI9(Tbio)
+            UniProt: Q8WXI9
+AASEQ       593
+            MDRMTEDALRLNLLKRSLDPADERDDVLAKRLKMEGHEAMERLKMLALLKRKDLANLEVP
+            HELPTKQDGSGVKGYEEKLNGNLRPHGDNRTAGRPGKENINDEPVDMSARRSEPERGRLT
+            PSPDIIVLSDNEASSPRSSSRMEERLKAANLEMFKGKGIEERQQLIKQLRDELRLEEARL
+            VLLKKLRQSQLQKENVVQKTPVVQNAASIVQPSPAHVGQQGLSKLPSRPGAQGVEPQNLR
+            TLQGHSVIRSATNTTLPHMLMSQRVIAPNPAQLQGQRGPPKPGLVRTTTPNMNPAINYQP
+            QSSSSVPCQRTTSSAIYMNLASHIQPGTVNRVSSPLPSPSAMTDAANSQAAAKLALRKQL
+            EKTLLEIPPPKPPAPLLHFLPSAANSEFIYMVGLEEVVQSVIDSQGKSCASLLRVEPFVC
+            AQCRTDFTPHWKQEKNGKILCEQCMTSNQKKALKAEHTNRLKNAFVKALQQEQEIEQRLQ
+            QQAALSPTTAPAVSSVSKQETIMRHHTLRQAPQPQSSLQRGIPTSARSMLSNFAQAPQLS
+            VPGGLLGMPGVNIAYLNTGIGGHKGPSLADRQREYLLDMIPPRSISQSISGQK
+NTSEQ       1782
+            atggatagaatgacagaagatgctcttcgcttgaatctgttgaagcggagcttggaccca
+            gcagatgagcgagatgatgtcctggcaaagcgactcaaaatggaggggcatgaggccatg
+            gaacgtctgaaaatgttggcattgctcaaaaggaaggatttggcaaatcttgaggtgcca
+            catgagttacccaccaaacaggatggcagtggtgtcaagggctatgaagaaaaacttaac
+            gggaatctcaggcctcatggagacaacaggactgctggaaggccaggcaaagaaaacatc
+            aatgatgagcctgtggatatgagtgctagacggagtgagccagagcgaggaaggctaact
+            ccctcaccagacatcattgttttgtctgacaatgaggcttccagtccccgttccagttcc
+            agaatggaagaaagactcaaagcagccaacttagagatgtttaaggggaaaggcattgag
+            gagcggcagcagcttatcaagcagctgagggatgagctacgattggaagaagcccgactg
+            gtcctgttaaagaaactgagacagagtcagctacagaaagagaatgtggtccagaagact
+            ccagttgtacagaatgcagcatctattgttcagccatctcctgcccatgtgggacagcag
+            ggcctatctaagcttccctctcggcctggggcccaaggggttgaacctcaaaatttgaga
+            acattacagggtcacagtgtcatccgttcagctaccaataccacccttccacacatgttg
+            atgtctcaacgtgttattgcaccaaacccagcccagctacagggtcagcggggcccgcct
+            aagcctggccttgtacgcaccacaacacccaacatgaatcccgccatcaattatcaaccg
+            cagtcaagttcttctgttccatgtcagcgtacaacatcctctgccatctatatgaacctt
+            gcttctcatatccagccagggacggtgaacagagtgtcctcgccacttcctagccccagc
+            gccatgactgatgctgccaactcacaggctgcagccaaattggctcttcgcaaacagctg
+            gaaaagacactcctggagatcccaccccctaaacctcctgctcccttacttcatttcttg
+            cctagtgcagccaatagcgagttcatctacatggtaggcttggaagaagtcgtacagagt
+            gtcattgacagccaaggcaaaagctgtgcctcacttctgcgggttgaaccctttgtatgt
+            gcccagtgccgcacagatttcacccctcactggaagcaagaaaagaatggtaagattcta
+            tgtgagcagtgtatgacctccaaccagaaaaaggctctaaaagctgaacacaccaaccgg
+            ctgaaaaatgcatttgtgaaagccctacagcaggaacaggaaattgaacagcgattacag
+            cagcaggcagccctctcccccactacggctccagctgtgtccagtgtcagtaaacaagag
+            accatcatgagacatcatacgcttcggcaggctccacagccccagagcagcctccagcgt
+            ggcatacccacatctgcccgctccatgctttcaaactttgcacaggcaccccagttgtct
+            gtgccaggtggcctccttggtatgccaggtgtcaacattgcatacttgaatactggcatc
+            ggaggacacaaaggccccagtttggcagaccgacagcgtgaataccttttagacatgatc
+            cctccccggtctatatcgcagtccatcagtggacagaaataa
+///

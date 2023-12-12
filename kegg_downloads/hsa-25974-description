@@ -1,0 +1,57 @@
+ENTRY       25974             CDS       T01001
+SYMBOL      MMACHC, cblC
+NAME        (RefSeq) metabolism of cobalamin associated C
+ORTHOLOGY   K14618  cyanocobalamin reductase (cyanide-eliminating) / alkylcobalamin dealkylase [EC:1.16.1.6 2.5.1.151]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04977  Vitamin digestion and absorption
+DISEASE     H00174  Methylmalonic aciduria
+            H02221  Methylmalonic aciduria and homocystinuria
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09150 Organismal Systems
+              09154 Digestive system
+               04977 Vitamin digestion and absorption
+                25974 (MMACHC)
+            Enzymes [BR:hsa01000]
+             1. Oxidoreductases
+              1.16  Oxidizing metal ions
+               1.16.1  With NAD+ or NADP+ as acceptor
+                1.16.1.6  cyanocobalamin reductase
+                 25974 (MMACHC)
+             2. Transferases
+              2.5  Transferring alkyl or aryl groups, other than methyl groups
+               2.5.1  Transferring alkyl or aryl groups, other than methyl groups (only sub-subclass identified to date)
+                2.5.1.151  alkylcobalamin dealkylase
+                 25974 (MMACHC)
+POSITION    1:45500300..45513382
+MOTIF       Pfam: MMACHC
+DBLINKS     NCBI-GeneID: 25974
+            NCBI-ProteinID: NP_056321
+            OMIM: 609831
+            HGNC: 24525
+            Ensembl: ENSG00000132763
+            Pharos: Q9Y4U1(Tbio)
+            UniProt: Q9Y4U1
+STRUCTURE   PDB
+AASEQ       282
+            MEPKVAELKQKIEDTLCPFGFEVYPFQVAWYNELLPPAFHLPLPGPTLAFLVLSTPAMFD
+            RALKPFLQSCHLRMLTDPVDQCVAYHLGRVRESLPELQIEIIADYEVHPNRRPKILAQTA
+            AHVAGAAYYYQRQDVEADPWGNQRISGVCIHPRFGGWFAIRGVVLLPGIEVPDLPPRKPH
+            DCVPTRADRIALLEGFNFHWRDWTYRDAVTPQERYSEEQKAYFSTPPAQRLALLGLAQPS
+            EKPSSPSPDLPFTTPAPKKPGNPSRARSWLSPRVSPPASPGP
+NTSEQ       849
+            atggagccgaaagtcgcagagctgaagcagaagatcgaggacacgctatgtccttttggc
+            ttcgaggtttaccccttccaggtggcatggtacaatgaactcttgcctccagccttccac
+            ctaccgctgccaggacctaccctggccttcctggtactcagcacgcctgccatgtttgac
+            cgggccctcaagcccttcttgcagagctgccacctccgaatgctgactgacccagtggac
+            cagtgtgtggcctaccatctgggccgtgttagagagagcctcccagagctgcagatagaa
+            atcattgctgactacgaggtgcaccccaaccgacgccccaagatcctggcccagacagca
+            gcccatgtagctggggctgcttactactaccaacgacaagatgtggaggctgacccatgg
+            gggaaccagcgcatatcaggtgtgtgcatacacccccgatttgggggctggtttgccatc
+            cgaggggtagtgctgctgccagggatagaggtgccagatctgccacccagaaaacctcat
+            gactgtgtacctacaagagctgaccgtatcgccctactcgaaggcttcaatttccactgg
+            cgtgattggacttaccgggatgctgtgacaccccaggagcgctactcagaagagcagaag
+            gcctacttctccactccacctgcccaacgattggccctattgggcttggctcagccctca
+            gagaagcctagttctccctccccggaccttccctttaccacacccgcccccaagaagcct
+            gggaatcccagcagagcccggagctggctcagccccagggtctcaccacctgcatcccct
+            ggcccttga
+///

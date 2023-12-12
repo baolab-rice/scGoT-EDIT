@@ -1,0 +1,91 @@
+ENTRY       1233              CDS       T01001
+SYMBOL      CCR4, CC-CKR-4, CD194, CKR4, CMKBR4, ChemR13, HGCN:14099, K5-5
+NAME        (RefSeq) C-C motif chemokine receptor 4
+ORTHOLOGY   K04179  C-C chemokine receptor type 4
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04060  Cytokine-cytokine receptor interaction
+            hsa04061  Viral protein interaction with cytokine and cytokine receptor
+            hsa04062  Chemokine signaling pathway
+            hsa05167  Kaposi sarcoma-associated herpesvirus infection
+            hsa05203  Viral carcinogenesis
+NETWORK     nt06124  Chemokine signaling (viruses)
+            nt06164  Kaposi sarcoma-associated herpesvirus (KSHV)
+            nt06224  CXCR signaling
+  ELEMENT   N00153  CCR/CXCR-GNB/G-PI3K-RAC signaling pathway
+            N00462  KSHV vCCL1/2/3 to CCR signaling pathway
+DRUG_TARGET Mogamulizumab: D09761<JP/US>
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09133 Signaling molecules and interaction
+               04060 Cytokine-cytokine receptor interaction
+                1233 (CCR4)
+               04061 Viral protein interaction with cytokine and cytokine receptor
+                1233 (CCR4)
+             09150 Organismal Systems
+              09151 Immune system
+               04062 Chemokine signaling pathway
+                1233 (CCR4)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05203 Viral carcinogenesis
+                1233 (CCR4)
+              09172 Infectious disease: viral
+               05167 Kaposi sarcoma-associated herpesvirus infection
+                1233 (CCR4)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04030 G protein-coupled receptors [BR:hsa04030]
+                1233 (CCR4)
+               04050 Cytokine receptors [BR:hsa04050]
+                1233 (CCR4)
+               04090 CD molecules [BR:hsa04090]
+                1233 (CCR4)
+            G protein-coupled receptors [BR:hsa04030]
+             Rhodopsin family
+              Chemokine
+               CC Chemokine
+                1233 (CCR4)
+            Cytokine receptors [BR:hsa04050]
+             Chemokine receptors
+              CC Chemokine
+               1233 (CCR4)
+            CD molecules [BR:hsa04090]
+             Proteins
+              1233 (CCR4)
+POSITION    3:32951644..32956349
+MOTIF       Pfam: 7tm_1 7TM_GPCR_Srsx
+DBLINKS     NCBI-GeneID: 1233
+            NCBI-ProteinID: NP_005499
+            OMIM: 604836
+            HGNC: 1605
+            Ensembl: ENSG00000183813
+            Pharos: P51679(Tclin)
+            UniProt: P51679 A0N0Q1
+AASEQ       360
+            MNPTDIADTTLDESIYSNYYLYESIPKPCTKEGIKAFGELFLPPLYSLVFVFGLLGNSVV
+            VLVLFKYKRLRSMTDVYLLNLAISDLLFVFSLPFWGYYAADQWVFGLGLCKMISWMYLVG
+            FYSGIFFVMLMSIDRYLAIVHAVFSLRARTLTYGVITSLATWSVAVFASLPGFLFSTCYT
+            ERNHTYCKTKYSLNSTTWKVLSSLEINILGLVIPLGIMLFCYSMIIRTLQHCKNEKKNKA
+            VKMIFAVVVLFLGFWTPYNIVLFLETLVELEVLQDCTFERYLDYAIQATETLAFVHCCLN
+            PIIYFFLGEKFRKYILQLFKTCRGLFVLCQYCGLLQIYSADTPSSSYTQSTMDHDLHDAL
+NTSEQ       1083
+            atgaaccccacggatatagcagacaccaccctcgatgaaagcatatacagcaattactat
+            ctgtatgaaagtatccccaagccttgcaccaaagaaggcatcaaggcatttggggagctc
+            ttcctgcccccactgtattccttggtttttgtatttggtctgcttggaaattctgtggtg
+            gttctggtcctgttcaaatacaagcggctcaggtccatgactgatgtgtacctgctcaac
+            cttgccatctcggatctgctcttcgtgttttccctccctttttggggctactatgcagca
+            gaccagtgggtttttgggctaggtctgtgcaagatgatttcctggatgtacttggtgggc
+            ttttacagtggcatattctttgtcatgctcatgagcattgatagatacctggcaattgtg
+            cacgcggtgttttccttgagggcaaggaccttgacttatggggtcatcaccagtttggct
+            acatggtcagtggctgtgttcgcctcccttcctggctttctgttcagcacttgttatact
+            gagcgcaaccatacctactgcaaaaccaagtactctctcaactccacgacgtggaaggtt
+            ctcagctccctggaaatcaacattctcggattggtgatccccttagggatcatgctgttt
+            tgctactccatgatcatcaggaccttgcagcattgtaaaaatgagaagaagaacaaggcg
+            gtgaagatgatctttgccgtggtggtcctcttccttgggttctggacaccttacaacata
+            gtgctcttcctagagaccctggtggagctagaagtccttcaggactgcacctttgaaaga
+            tacttggactatgccatccaggccacagaaactctggcttttgttcactgctgccttaat
+            cccatcatctacttttttctgggggagaaatttcgcaagtacatcctacagctcttcaaa
+            acctgcaggggcctttttgtgctctgccaatactgtgggctcctccaaatttactctgct
+            gacacccccagctcatcttacacgcagtccaccatggatcatgatctccatgatgctctg
+            tag
+///

@@ -1,0 +1,79 @@
+ENTRY       144811            CDS       T01001
+SYMBOL      LACC1, C13orf31, FAMIN, JUVAR
+NAME        (RefSeq) laccase domain containing 1
+ORTHOLOGY   K05810  purine-nucleoside/S-methyl-5'-thioadenosine phosphorylase / adenosine deaminase [EC:2.4.2.1 2.4.2.28 3.5.4.4]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00230  Purine metabolism
+            hsa00270  Cysteine and methionine metabolism
+            hsa01100  Metabolic pathways
+            hsa01232  Nucleotide metabolism
+MODULE      hsa_M00034  Methionine salvage pathway
+            hsa_M00958  Adenine ribonucleotide degradation, AMP => Urate
+            hsa_M00959  Guanine ribonucleotide degradation, GMP => Urate
+NETWORK     nt06027  Purine salvage pathway
+  ELEMENT   N01418  Purine salvage pathway, adenine to AMP
+            N01421  Purine salvage pathway, hypoxanthine/guanine to IMP/GMP
+DISEASE     H01672  Juvenile idiopathic arthritis
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09104 Nucleotide metabolism
+               00230 Purine metabolism
+                144811 (LACC1)
+              09105 Amino acid metabolism
+               00270 Cysteine and methionine metabolism
+                144811 (LACC1)
+            Enzymes [BR:hsa01000]
+             2. Transferases
+              2.4  Glycosyltransferases
+               2.4.2  Pentosyltransferases
+                2.4.2.1  purine-nucleoside phosphorylase
+                 144811 (LACC1)
+                2.4.2.28  S-methyl-5'-thioadenosine phosphorylase
+                 144811 (LACC1)
+             3. Hydrolases
+              3.5  Acting on carbon-nitrogen bonds, other than peptide bonds
+               3.5.4  In cyclic amidines
+                3.5.4.4  adenosine deaminase
+                 144811 (LACC1)
+POSITION    13:43879178..43893932
+MOTIF       Pfam: Cu-oxidase_4
+DBLINKS     NCBI-GeneID: 144811
+            NCBI-ProteinID: NP_001121775
+            OMIM: 613409
+            HGNC: 26789
+            Ensembl: ENSG00000179630
+            Pharos: Q8IV20(Tbio)
+            UniProt: Q8IV20
+AASEQ       430
+            MAEAVLIDLFGLKLNSQKNCHQTLLKTLNAVQYHHAAKAKFLCIMCCSNISYERDGEQDN
+            CEIETSNGLSALLEEFEIVSCPSMAATLYTIKQKIDEKNLSSIKVIVPRHRKTLMKAFID
+            QLFTDVYNFEFEDLQVTFRGGLFKQSIEINVITAQELRGIQNEIETFLRSLPALRGKLTI
+            ITSSLIPDIFIHGFTTRTGGISYIPTLSSFNLFSSSKRRDPKVVVQENLRRLANAAGFNV
+            EKFYRIKTHHSNDIWIMGRKEPDSYDGITTNQRGVTIAALGADCIPIVFADPVKKACGVA
+            HAGWKGTLLGVAMATVNAMIAEYGCSLEDIVVVLGPSVGPCCFTLPRESAEAFHNLHPAC
+            VQLFDSPNPCIDIRKATRILLEQGGILPQNIQDQNQDLNLCTSCHPDKFFSHVRDGLNFG
+            TQIGFISIKE
+NTSEQ       1293
+            atggcagaagctgttttgattgatctttttggtttgaaattgaactctcaaaaaaactgc
+            catcagacattactgaagactttgaatgctgtccaataccaccatgctgccaaggccaag
+            tttctctgtataatgtgttgcagtaacatcagctatgaaagggatggagaacaagataat
+            tgtgaaatagaaacaagcaatggattatcagctctcttggaagaatttgagattgttagc
+            tgtcccagcatggctgccactttgtataccattaaacagaaaattgatgaaaaaaatctg
+            agcagcattaaggtaattgtacccaggcacaggaagacattaatgaaagcttttattgat
+            caactcttcactgatgtttacaattttgaatttgaagatttgcaagtgacttttagggga
+            gggctttttaaacagtccattgaaataaacgtaatcacagctcaagaactaagaggaatt
+            cagaatgaaatagaaacatttttgagaagtctgccagcactgagaggaaaattaactatt
+            atcacttcttctttgatcccagatattttcatacatggatttactacaagaacaggtggg
+            atatcttatataccaactcttagctcattcaatctcttcagtagttccaaacggagagat
+            cccaaggtagtggttcaagaaaatctgcgtaggttggcgaatgctgcaggatttaatgtg
+            gagaaattttaccgaataaagactcatcattccaatgacatctggattatgggaagaaag
+            gagcctgactcttatgatggaataaccacaaatcagagaggagtcacaatagcagctctt
+            ggtgcagactgtataccgatagtttttgcagatccagtcaaaaaagcatgtggggttgct
+            cacgctggttggaaaggtactttgttgggtgttgctatggctacagtgaatgctatgata
+            gcagaatatggctgcagtttggaagacattgttgttgtacttggaccttcagtaggacct
+            tgctgttttactcttccaagggaatcagcagaggcatttcataatcttcatcctgcatgt
+            gtacaactatttgattcaccaaatccctgtatcgacatccgtaaagccacaaggattctt
+            ctagaacagggaggaattcttccacagaatattcaggaccagaaccaagatctcaacctc
+            tgtacatcttgccatcctgacaagtttttctcccatgtccgagatggccttaattttggt
+            acacagattggcttcatatcaattaaagaatga
+///

@@ -1,0 +1,69 @@
+ENTRY       84888             CDS       T01001
+SYMBOL      SPPL2A, IMD86, IMP3, PSL2
+NAME        (RefSeq) signal peptide peptidase like 2A
+ORTHOLOGY   K09596  signal peptide peptidase-like 2A [EC:3.4.23.-]
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H02526  Disorders of adaptive immunity
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09181 Protein families: metabolism
+               01002 Peptidases and inhibitors [BR:hsa01002]
+                84888 (SPPL2A)
+            Enzymes [BR:hsa01000]
+             3. Hydrolases
+              3.4  Acting on peptide bonds (peptidases)
+               3.4.23  Aspartic endopeptidases
+                3.4.23.-
+                 84888 (SPPL2A)
+            Peptidases and inhibitors [BR:hsa01002]
+             Aspartic peptidases
+              Family A22: presenilin family
+               84888 (SPPL2A)
+POSITION    15:complement(50702266..50765706)
+MOTIF       Pfam: Peptidase_A22B PA Presenilin
+DBLINKS     NCBI-GeneID: 84888
+            NCBI-ProteinID: NP_116191
+            OMIM: 608238
+            HGNC: 30227
+            Ensembl: ENSG00000138600
+            Pharos: Q8TCT8(Tbio)
+            UniProt: Q8TCT8
+AASEQ       520
+            MGPQRRLSPAGAALLWGFLLQLTAAQEAILHASGNGTTKDYCMLYNPYWTALPSTLENAT
+            SISLMNLTSTPLCNLSDIPPVGIKSKAVVVPWGSCHFLEKARIAQKGGAEAMLVVNNSVL
+            FPPSGNRSEFPDVKILIAFISYKDFRDMNQTLGDNITVKMYSPSWPNFDYTMVVIFVIAV
+            FTVALGGYWSGLVELENLKAVTTEDREMRKKKEEYLTFSPLTVVIFVVICCVMMVLLYFF
+            YKWLVYVMIAIFCIASAMSLYNCLAALIHKIPYGQCTIACRGKNMEVRLIFLSGLCIAVA
+            VVWAVFRNEDRWAWILQDILGIAFCLNLIKTLKLPNFKSCVILLGLLLLYDVFFVFITPF
+            ITKNGESIMVELAAGPFGNNEKLPVVIRVPKLIYFSVMSVCLMPVSILGFGDIIVPGLLI
+            AYCRRFDVQTGSSYIYYVSSTVAYAIGMILTFVVLVLMKKGQPALLYLVPCTLITASVVA
+            WRRKEMKKFWKGNSYQMMDHLDCATNEENPVISGEQIVQQ
+NTSEQ       1563
+            atggggccgcagcggcggctgtcccctgccggggccgccctactctggggcttcctgctc
+            cagctgacagccgctcaggaagcaatcttgcatgcgtctggaaatggcacaaccaaggac
+            tactgcatgctttataacccttattggacagctcttccaagtaccctagaaaatgcaact
+            tccattagtttgatgaatctgacttccacaccactatgcaacctttctgatattcctcct
+            gttggcataaagagcaaagcagttgtggttccatggggaagctgccattttcttgaaaaa
+            gccagaattgcacagaaaggaggtgctgaagcaatgttagttgtcaataacagtgtccta
+            tttcctccctcaggtaacagatctgaatttcctgatgtgaaaatactgattgcatttata
+            agctacaaagactttagagatatgaaccagactctaggagataacattactgtgaaaatg
+            tattctccatcgtggcctaactttgattatactatggtggttatttttgtaattgcggtg
+            ttcactgtggcattaggtggatactggagtggactagttgaattggaaaacttgaaagca
+            gtgacaactgaagatagagaaatgaggaaaaagaaggaagaatatttaacttttagtcct
+            cttacagttgtaatatttgtggtcatctgctgtgttatgatggtcttactttatttcttc
+            tacaaatggttggtttatgttatgatagcaattttctgcatagcatcagcaatgagtctg
+            tacaactgtcttgctgcactaattcataagataccatatggacaatgcacgattgcatgt
+            cgtggcaaaaacatggaagtgagacttatttttctctctggactgtgcatagcagtagct
+            gttgtttgggctgtgtttcgaaatgaagacaggtgggcttggattttacaggatatcttg
+            gggattgctttctgtctgaatttaattaaaacactgaagttgcccaacttcaagtcatgt
+            gtgatacttctaggccttctcctcctctatgatgtattttttgttttcataacaccattc
+            atcacaaagaatggtgagagtatcatggttgaactcgcagctggaccttttggaaataat
+            gaaaagttgccagtagtcatcagagtaccaaaactgatctatttctcagtaatgagtgtg
+            tgcctcatgcctgtttcaatattgggttttggagacattattgtaccaggcctgttgatt
+            gcatactgtagaagatttgatgttcagactggttcttcttacatatactatgtttcgtct
+            acagttgcctatgctattggcatgatacttacatttgttgttctggtgctgatgaaaaag
+            gggcaacctgctctcctctatttagtaccttgcacacttattactgcctcagttgttgcc
+            tggagacgtaaggaaatgaaaaagttctggaaaggtaacagctatcagatgatggaccat
+            ttggattgtgcaacaaatgaagaaaaccctgtgatatctggtgaacagattgtccagcaa
+            taa
+///

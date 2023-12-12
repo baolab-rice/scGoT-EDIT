@@ -1,0 +1,77 @@
+ENTRY       79800             CDS       T01001
+SYMBOL      CARF, ALS2CR8, NYD-SP24
+NAME        (RefSeq) calcium responsive transcription factor
+ORTHOLOGY   K21595  calcium-responsive transcription factor
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                79800 (CARF)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Other transcription factors
+               Others
+                79800 (CARF)
+POSITION    2:202912275..202988263
+MOTIF       Pfam: ALS2CR8
+DBLINKS     NCBI-GeneID: 79800
+            NCBI-ProteinID: NP_001098056
+            OMIM: 607586
+            HGNC: 14435
+            Ensembl: ENSG00000138380
+            Pharos: Q8N187(Tbio)
+            UniProt: Q8N187 A0A024R405
+AASEQ       725
+            MEQSNDSLRVNHNDGEESKTSAQVFEHLICMDSRDSSFGQNDSPTVLPITTREANNSLIS
+            QNIPGPLTQTQTLSAEQFHLVDQNGQAIQYELQSLGESNAQMMIVASPTENGQVLRVIPP
+            TQTGMAQVIIPQGQLVDVNSPRDVPEEKPSNRNLPTVRVDTLADNTSNYILHPQTSFPLP
+            KKSVTGMLEEPLLGPLQPLSSNTPIWACRLRSCEKIGDSYRGYCVSETELESVLTFHKQQ
+            TQSVWGTRQSPSPAKPATRLMWKSQYVPYDGIPFVNAGSRAVVMECQYGPRRKGFQLKKV
+            SEQESRSCQLYKATCPARIYIKKVQKFPEYRVPTDPKIDKKIIRMEQEKAFNMLKKNLVD
+            AGGVLRWYVQLPTQQAHQYHELETPCLTLSPSPFPVSSLEEEETAVRDENCALPSRLHPQ
+            VAHKIQELVSQGIEQVYAVRKQLRKFVERELFKPDEVPERHNLSFFPTVNDIKNHIHEVQ
+            KSLRNGDTVYNSEIIPATLQWTTDSGNILKETMTVTFAEGNSPGESITTKVETNQTRGSL
+            SPEPTHLLSSLSSFQPKIFTQLQGLQLQPRYTSPDESPAVVSVNNQPSSSPSGLLDTIGS
+            AVMNNNSLLLGQSHSLQRDTCLTQNNSTASTMGNLPEPDQNLVAMDELVEVGDVEDTGNL
+            EGTVHRILLGDVQTIPIQIIDNHSALIEENPESTISVSQVKQEPKEPALSMEAKKTVDYK
+            KLSAT
+NTSEQ       2178
+            atggaacaatctaatgattcattaagagtcaaccataatgacggtgaagagtcaaaaacc
+            agtgctcaagtatttgagcatctaatctgtatggactccagggattcttcctttggacaa
+            aatgattctcctacagttttgcccatcactactcgtgaagcaaataattcactcatatca
+            cagaatataccagggcccctgactcagacacagactctttctgcagagcaattccatcta
+            gtggaccaaaatgggcaggctattcaatatgaacttcagtcattgggggaatccaatgca
+            caaatgatgatcgttgccagcccaacagaaaatggacaggtacttcgtgtaattccacct
+            acccagacaggaatggcacaagtgattatacctcaggggcaacttgtggatgtgaatagt
+            cctcgggatgtccctgaagagaaacccagtaacagaaacttaccaactgtaagagtggat
+            actctagcagacaataccagcaattacattcttcatcctcaaacatccttcccattgccc
+            aaaaagtcagtgaccggaatgctggaagaaccccttctggggcctcttcagccactttct
+            tctaatacacctatatgggcctgccgtcttaggagctgtgagaaaattggagattcatac
+            cgtggctactgtgtaagtgagactgaattagaaagtgtcctaacatttcacaagcagcaa
+            acacagagtgtttgggggacccgtcagtctccaagcccagccaagcctgctacacgcttg
+            atgtggaaatcccagtatgttccatatgatggaatcccatttgttaatgcagggagtaga
+            gctgtggtaatggagtgtcagtatgggccaagaagaaaaggtttccagttaaaaaaagtc
+            agtgagcaggaaagcaggtcttgtcagctctacaaagccacttgtccagctcggatttac
+            attaaaaaggtacagaagtttcctgaatatagagttcctacagaccccaaaattgacaag
+            aaaattatcagaatggagcaggagaaagcttttaacatgctaaagaagaacttggtagat
+            gctggtggtgttcttaggtggtatgtacagttacctacacagcaagctcatcagtatcat
+            gaattagagactccctgcctcactttgtcaccttctccttttcctgtgtcttctcttgaa
+            gaagaggaaactgcagttagagatgagaattgtgcattaccctcacgtttacatcctcaa
+            gtagcacataagattcaagaattagtatcacagggaatagaacaagtgtatgcagtaagg
+            aaacagctaagaaaatttgtggaaagggaactgttcaaacccgatgaggtacctgaaaga
+            cataatttatctttttttccaactgtaaatgatataaaaaatcacatccatgaggtacag
+            aaatccttgagaaatggagatacggtatataactcagagattattccagcaacgcttcaa
+            tggactacagacagtgggaatattctcaaagagaccatgacagttacatttgcagaagga
+            aattcaccaggagaatcaattaccaccaaagtggaaacaaatcagaccaggggttctttg
+            tctcctgagccaacccacttgctctcctcactctcctcatttcagcccaaaatatttaca
+            caactacagggtttgcagttacaaccaaggtacacctctcctgatgaatcaccagctgtg
+            gtatcagtaaataaccagccgtcctctagtccttcaggacttctggatacaataggaagt
+            gctgtaatgaataataattctctactgcttggtcaaagtcatagccttcaaagagataca
+            tgcttaacccaaaacaatagtactgcctccaccatgggtaaccttccagaaccagatcaa
+            aatctagttgcaatggacgagctggtagaagttggagatgttgaggatacagggaatctg
+            gaaggaactgttcatcggattctgttgggagatgtgcagactattccaatacagattata
+            gacaaccactcagctcttattgaagaaaatccagaaagtaccatttctgtgagccaagtt
+            aaacaagaacccaaagaaccagcattgtctatggaagcaaaaaaaactgtggactataag
+            aaattatctgctacataa
+///

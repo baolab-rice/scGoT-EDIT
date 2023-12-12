@@ -1,0 +1,29 @@
+ENTRY       440107            CDS       T01001
+SYMBOL      PLEKHG7, C12orf74
+NAME        (RefSeq) pleckstrin homology and RhoGEF domain containing G7
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    12:92702989..92772455
+MOTIF       Pfam: DUF4675
+DBLINKS     NCBI-GeneID: 440107
+            NCBI-ProteinID: NP_001032760
+            HGNC: 33829
+            Ensembl: ENSG00000187510
+            Pharos: Q6ZR37(Tdark)
+            UniProt: Q6ZR37
+AASEQ       190
+            MEKTESFCPEVPPQDCGASPRPSLRSLPKNQGSLLQFDRQAPGRISTSPTLRRLRTRGCG
+            TRQDAWQVTTWGSWGAPVGFPCYLSKSLPGSPKDSSHLLSPLRLHSRLTSEPERALNAAD
+            SLEPQTRPTDKYLPPELQPVNEGSLHQASLRQQEGHFLPSPTLRHPSPQGEELHPSRCVC
+            IYFLRCYDIC
+NTSEQ       573
+            atggagaaaacagagtcattctgtccagaggtgccaccccaagactgtggagcctctcct
+            cggccctcgctgaggagcctgccaaagaaccaggggagtctcctccagtttgaccggcaa
+            gccccaggccgcatctccacctcgcccactttgaggagattaaggacccgtggctgtggg
+            acaaggcaggatgcctggcaggtgaccacctggggaagctggggagctcctgtgggcttc
+            ccatgttacctttcgaagagcctgccaggaagcccaaaggattcttcacacttgctgtca
+            cccttgagactccactcaagattgacctctgaacctgaaagggccctgaatgcagctgac
+            tcactggagccccaaacccggcccactgacaagtatctccctcctgagcttcagcctgtc
+            aatgaagggtcccttcaccaggcctctcttcggcagcaagaaggccacttcctgcccagc
+            cccaccctacgacaccctagtcctcagggagaagaattgcacccatccaggtgtgtatgc
+            atttattttctccggtgctatgacatctgttga
+///

@@ -1,0 +1,63 @@
+ENTRY       136227            CDS       T01001
+SYMBOL      COL26A1, EMI6, EMID2, EMU2, SH2B
+NAME        (RefSeq) collagen type XXVI alpha 1 chain
+ORTHOLOGY   K24358  collagen type XXVI alpha (EMI domain-containing protein 2)
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04974  Protein digestion and absorption
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09150 Organismal Systems
+              09154 Digestive system
+               04974 Protein digestion and absorption
+                136227 (COL26A1)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04990 Domain-containing proteins not elsewhere classified [BR:hsa04990]
+                136227 (COL26A1)
+            Domain-containing proteins not elsewhere classified [BR:hsa04990]
+             C1q domain-containing proteins
+              Emilin / mutimerin group proteins
+               136227 (COL26A1)
+POSITION    7:101362388..101559024
+MOTIF       Pfam: Collagen EMI
+DBLINKS     NCBI-GeneID: 136227
+            NCBI-ProteinID: NP_001265492
+            OMIM: 608927
+            HGNC: 18038
+            Ensembl: ENSG00000160963
+            Pharos: Q96A83(Tdark)
+            UniProt: Q96A83
+STRUCTURE   PDB
+AASEQ       441
+            MKLALLLPWACCCLCGSALATGFLYPFSAAALQQHGYPEPGAGSPGSGYASRRHWCHHTV
+            TRTVSCQVQNGSETVVQRVYQSCRWPGPCANLVSYRTLIRPTYRVSYRTVTVLEWRCCPG
+            FTGSNCDEECMNCTRLSDMSERLTTLEAKVLLLEAAERPSSPDNDLPAPESTPPTWNEDF
+            LPDAIPLAHPVPRQRRPTGPAGPPGQTGPPGPAGPPGSKGDRGQTGEKGPAGPPGLLGPP
+            GPRGLPGEMGRPGPPGPPGPAGNPGPSPNSPQGALYSLQPPTDKDNGDSRLASAIVDTVL
+            AGVPGPRGPPGPPGPPGPRGPPGPPGTPGSQGLAGERGTVGPSGEPGVKGEEGEKAATAE
+            GEGVQQLREALKILAERVLILEHMIGIHDPLASPEGGSGQDAALRANLKMKRGGAQPDGV
+            LAALLGPDPGQKSVDQASSRK
+NTSEQ       1326
+            atgaagctggccctgctcctgccctgggcgtgttgctgcctctgcgggtcggcgctggcc
+            accggcttcctctatcccttctcggccgcagctctgcagcagcacggctaccccgagccc
+            ggcgccggctcccctggcagcggctacgcgagccgccggcactggtgccatcacacagtg
+            acacggacggtgtcctgccaggtgcagaatggctcggagacggtggtccagcgcgtgtac
+            cagagctgccggtggccggggccctgcgccaacctcgtaagttacaggactctgatcaga
+            cccacctacagagtgtcctaccgcacggtgacggtgctggagtggagatgctgccctggc
+            ttcaccgggagcaactgtgatgaggaatgcatgaactgcacccggctcagtgacatgagt
+            gagcgactgaccacactggaggccaaggtcctcctgctagaagcagcagaacggccctcc
+            agcccggacaacgacctgccagcccccgagagcactccgccgacctggaatgaggacttc
+            ctccccgacgccatccctcttgctcaccctgtgccacgacagagaaggcccacgggccca
+            gccgggcccccggggcagacaggaccaccagggcctgcaggcccccccgggtctaaaggt
+            gaccgaggccagacaggagagaagggtccagcggggccgcctgggctcctggggcctcca
+            gggccccgtgggcttcctggagagatggggcgccccggccccccaggaccacccggccca
+            gcaggcaacccaggcccctcaccaaacagcccccagggcgccctctactccctgcagccg
+            cctacagacaaagacaatggagactcaaggctggcctctgccatcgtggacacagtgctg
+            gcaggtgtcccaggaccccggggtccccctggtccaccaggtccccctgggcctcgaggt
+            cccccaggacccccaggaacacctggatcccagggcctggctggagagcgaggcacagtg
+            gggccgtccggtgaacctggcgtgaagggggaagaaggagagaaagccgccactgcagag
+            ggcgagggggtgcagcagctgagagaggccctgaagatcctggcagagcgagtcctcatc
+            ctggagcacatgattgggatccacgatcccctggcctccccagagggaggttctggccag
+            gatgctgccctgagagccaacctcaagatgaagaggggtggcgcccaacccgatggggtc
+            cttgctgccctgcttgggcccgaccctggacagaagagcgtggaccaggccagcagcagg
+            aagtga
+///

@@ -1,0 +1,966 @@
+hsa:26097	CHTOP, C10orf77, C1orf77, FL-SRAG, FOP, SRAG, SRAG-3, SRAG-5, pp7704; chromatin target of PRMT1
+hsa:26267	FBXO10, FBX10, PRMT11; F-box protein 10
+hsa:90826	PRMT9, PRMT10; protein arginine methyltransferase 9
+hsa:3276	PRMT1, ANM1, HCP1, HRMT1L2, IR1B4; protein arginine methyltransferase 1
+ptr:738288	CHTOP; chromatin target of PRMT1 protein isoform X1
+ptr:456214	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+pps:100978572	PRMT1; protein arginine N-methyltransferase 1 isoform X2
+pps:100985663	CHTOP; chromatin target of PRMT1 protein isoform X1
+ggo:101142690	CHTOP; chromatin target of PRMT1 protein isoform X1
+ggo:101145809	PRMT1; protein arginine N-methyltransferase 1 isoform X2
+pon:100173232	PRMT1; protein arginine N-methyltransferase 1
+pon:100445383	CHTOP; chromatin target of PRMT1 protein isoform X1
+nle:100596048	CHTOP; chromatin target of PRMT1 protein isoform X2
+nle:100586063	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+hmh:116469387	CHTOP; chromatin target of PRMT1 protein isoform X1
+hmh:116478200	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+mcc:715501	CHTOP; chromatin target of PRMT1 protein
+mcc:719419	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+mcf:101865206	chromatin target of PRMT1 protein isoform X1
+mcf:101926598	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+mthb:126934516	chromatin target of PRMT1 protein isoform X1
+mni:105497185	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+mni:105497942	CHTOP; chromatin target of PRMT1 protein isoform X1
+csab:103235542	PRMT1; protein arginine methyltransferase 1
+csab:103223954	CHTOP; chromatin target of PRMT1
+caty:105593465	CHTOP; chromatin target of PRMT1 protein isoform X1
+caty:105595302	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+panu:101011708	CHTOP; chromatin target of PRMT1 protein isoform X3
+panu:101015356	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+tge:112612900	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+tge:112632872	CHTOP; chromatin target of PRMT1 protein isoform X1
+mleu:105528975	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+mleu:105530593	CHTOP; chromatin target of PRMT1 protein isoform X1
+rro:104663526	CHTOP; chromatin target of PRMT1 protein isoform X1
+rro:104667208	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+rbb:108518832	CHTOP; chromatin target of PRMT1 protein isoform X1
+rbb:108535823	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+tfn:117091592	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+pteh:111519960	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+pteh:111543692	CHTOP; chromatin target of PRMT1 protein isoform X1
+cang:105501972	CHTOP; chromatin target of PRMT1 protein isoform X1
+cang:105514761	PRMT1; LOW QUALITY PROTEIN: protein arginine N-methyltransferase 1
+cjc:100415438	CHTOP; chromatin target of PRMT1
+cjc:100390972	PRMT1; protein arginine methyltransferase 1
+cjc:100408126	PRMT9, PRMT10; protein arginine methyltransferase 9
+sbq:101033444	PRMT1; protein arginine N-methyltransferase 1 isoform X2
+sbq:101045221	CHTOP; chromatin target of PRMT1 protein isoform X1
+cimi:108292425	chromatin target of PRMT1 protein isoform X1
+cimi:108298393	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+csyr:103249776	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+csyr:103253941	chromatin target of PRMT1 protein isoform X2
+csyr:103260367	chromatin target of PRMT1 protein
+mmur:105865648	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+mmur:105885923	CHTOP; chromatin target of PRMT1 protein isoform X1
+lcat:123623810	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+lcat:123632803	chromatin target of PRMT1 protein isoform X1
+lcat:123633994	chromatin target of PRMT1 protein isoform X1
+pcoq:105809373	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+pcoq:105821857	CHTOP; chromatin target of PRMT1 protein isoform X1
+oga:100947418	PRMT1; protein arginine N-methyltransferase 1 isoform X2
+oga:100958406	chromatin target of PRMT1 protein
+oga:111722385	CHTOP; chromatin target of PRMT1 protein
+mmu:66511	Chtop, 2500003M10Rik, Fop, Srag; chromatin target of PRMT1
+mmu:15469	Prmt1, 6720434D09Rik, Hrmt1l2, Mrmt1; protein arginine N-methyltransferase 1
+mmu:102182	Prmt9, Prmt10; protein arginine methyltransferase 9
+mcal:110290623	Chtop; chromatin target of PRMT1 protein isoform X1
+mcal:110297761	Prmt1; protein arginine N-methyltransferase 1 isoform X1
+mpah:110318685	Prmt1; protein arginine N-methyltransferase 1 isoform X1
+mpah:110319961	Chtop; chromatin target of PRMT1 protein isoform X1
+rno:361990	Chtop; chromatin target of PRMT1 protein
+rno:60421	Prmt1; protein arginine N-methyltransferase 1
+rno:500378	Chtopl1; chromatin target of PRMT1 protein isoform X1
+mcoc:116093222	Chtop; chromatin target of PRMT1 protein isoform X1
+mcoc:116101220	Prmt1; protein arginine N-methyltransferase 1
+anu:117706727	Chtop; chromatin target of PRMT1 protein isoform X1
+anu:117713805	Prmt1; protein arginine N-methyltransferase 1 isoform X1
+mun:110554235	Chtop; chromatin target of PRMT1 protein isoform X1
+cge:100769194	Chtop; chromatin target of PRMT1 protein isoform X1
+cge:100765197	Prmt1; protein arginine N-methyltransferase 1 isoform X3
+cge:113838831	chromatin target of PRMT1 protein-like isoform X1
+cge:113838832	chromatin target of PRMT1 protein-like isoform X1
+cge:113837936	chromatin target of PRMT1 protein-like
+cge:100764236	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein-like isoform X2
+cge:100756127	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein-like isoform X2
+cge:100763179	chromatin target of PRMT1 protein-like isoform X2
+cge:100770987	chromatin target of PRMT1 protein isoform X2
+maua:101828237	Prmt1; protein arginine N-methyltransferase 1 isoform X1
+maua:101827613	chromatin target of PRMT1 protein isoform X1
+prob:127213732	Prmt1; protein arginine N-methyltransferase 1 isoform X1
+prob:127233033	Chtop; chromatin target of PRMT1 protein isoform X1
+pleu:114684354	Prmt1; protein arginine N-methyltransferase 1 isoform X1
+pleu:114707862	chromatin target of PRMT1 protein isoform X1
+pleu:114689367	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein-like
+pleu:114689369	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein-like
+pleu:114701585	chromatin target of PRMT1 protein-like
+pleu:114689368	chromatin target of PRMT1 protein-like
+morg:121443347	chromatin target of PRMT1 protein-like
+morg:121443348	chromatin target of PRMT1 protein-like
+morg:121443350	chromatin target of PRMT1 protein-like
+morg:121443351	chromatin target of PRMT1 protein-like
+morg:121443352	chromatin target of PRMT1 protein-like
+morg:121443353	chromatin target of PRMT1 protein-like
+morg:121443354	chromatin target of PRMT1 protein-like
+morg:121446863	Prmt1; protein arginine N-methyltransferase 1 isoform X1
+morg:121450507	chromatin target of PRMT1 protein isoform X1
+morg:121453205	chromatin target of PRMT1 protein-like
+morg:121453206	chromatin target of PRMT1 protein-like
+morg:121453207	chromatin target of PRMT1 protein-like
+morg:121453208	chromatin target of PRMT1 protein-like
+morg:121453209	chromatin target of PRMT1 protein-like
+morg:121453210	chromatin target of PRMT1 protein-like
+morg:121453213	chromatin target of PRMT1 protein-like
+morg:121453215	chromatin target of PRMT1 protein-like
+morg:121453216	chromatin target of PRMT1 protein-like
+morg:121453217	chromatin target of PRMT1 protein-like
+morg:121453218	chromatin target of PRMT1 protein-like
+morg:121453219	chromatin target of PRMT1 protein-like
+morg:121453221	chromatin target of PRMT1 protein-like
+mfot:126502963	chromatin target of PRMT1 protein-like isoform X1
+mfot:126506444	chromatin target of PRMT1 protein-like
+mfot:126506445	chromatin target of PRMT1 protein-like
+mfot:126514882	chromatin target of PRMT1 protein-like
+mfot:126516168	chromatin target of PRMT1 protein isoform X1
+aamp:119800998	chromatin target of PRMT1 protein isoform X1
+aamp:119802993	Prmt1; protein arginine N-methyltransferase 1 isoform X1
+aamp:119808142	chromatin target of PRMT1 protein-like isoform X2
+aamp:119808145	chromatin target of PRMT1 protein-like isoform X2
+aamp:119808146	chromatin target of PRMT1 protein-like isoform X2
+aamp:119808147	chromatin target of PRMT1 protein-like isoform X2
+aamp:119817407	chromatin target of PRMT1 protein-like isoform X1
+aamp:119817705	chromatin target of PRMT1 protein-like isoform X1
+aamp:119817709	chromatin target of PRMT1 protein-like isoform X1
+aamp:119817710	chromatin target of PRMT1 protein-like isoform X1
+aamp:119808137	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein-like
+ngi:103743675	Prmt1; protein arginine methyltransferase 1
+ngi:103751807	Chtop; chromatin target of PRMT1
+hgl:101721462	Prmt1; protein arginine methyltransferase 1
+hgl:101715719	Chtop; chromatin target of PRMT1
+hgl:101724582	Prmt9, Prmt10; protein arginine methyltransferase 9
+cpoc:100724273	Prmt1; protein arginine N-methyltransferase 1 isoform X2
+cpoc:100725767	Chtop; chromatin target of PRMT1 protein isoform X3
+ccan:109683906	Prmt1; protein arginine N-methyltransferase 1 isoform X1
+ccan:109688058	Chtop; chromatin target of PRMT1 protein isoform X1
+dord:105984884	Chtop; chromatin target of PRMT1 protein
+dord:105994274	Prmt1; protein arginine N-methyltransferase 1 isoform X1
+dord:106002297	chromatin target of PRMT1 protein-like
+dsp:122109331	chromatin target of PRMT1 protein isoform X1
+dsp:122125871	Prmt1; protein arginine N-methyltransferase 1 isoform X1
+plop:125338473	Prmt1; protein arginine N-methyltransferase 1 isoform X1
+plop:125359021	chromatin target of PRMT1 protein isoform X1
+ncar:124963377	chromatin target of PRMT1 protein-like
+ncar:124979445	chromatin target of PRMT1 protein isoform X1
+ocu:108175362	chromatin target of PRMT1 protein isoform X2
+ocu:100344922	chromatin target of PRMT1 protein isoform X1
+opi:101519782	chromatin target of PRMT1 protein isoform X1
+opi:101521348	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+tup:102499108	CHTOP; chromatin target of PRMT1
+tup:102489423	PRMT1; protein arginine methyltransferase 1
+gvr:103586359	CHTOP; chromatin target of PRMT1 protein isoform X1
+gvr:103592595	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+cfa:476411	PRMT1; protein arginine N-methyltransferase 1 isoform X3
+cfa:480140	CHTOP; chromatin target of PRMT1 protein isoform X4
+clud:112645136	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+clud:112647754	chromatin target of PRMT1 protein isoform X1
+vvp:112918859	CHTOP; chromatin target of PRMT1 protein isoform X1
+vvp:112931339	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+vlg:121485334	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+vlg:121489498	chromatin target of PRMT1 protein isoform X1
+vlg:121497718	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein-like
+aml:100464588	CHTOP; chromatin target of PRMT1 protein isoform X1
+aml:100470762	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+umr:103657133	PRMT1; protein arginine methyltransferase 1
+umr:103668420	CHTOP; chromatin target of PRMT1
+uah:113243287	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+uah:113245336	CHTOP; chromatin target of PRMT1 protein isoform X1
+uar:123776322	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+uar:123783243	chromatin target of PRMT1 protein isoform X1
+elk:111138899	chromatin target of PRMT1 protein isoform X1
+llv:125085460	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein-like
+mpuf:101691915	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+mpuf:101691053	CHTOP; chromatin target of PRMT1 protein isoform X1
+nvs:122911810	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+nvs:122912770	chromatin target of PRMT1 protein-like
+nvs:122918209	chromatin target of PRMT1 protein isoform X1
+oro:101384626	CHTOP; chromatin target of PRMT1 protein
+oro:101362171	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+oro:101372619	chromatin target of PRMT1 protein-like isoform X1
+eju:114198713	CHTOP; chromatin target of PRMT1 protein isoform X1
+eju:114199640	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+zca:113932361	chromatin target of PRMT1 protein isoform X1
+zca:113934487	chromatin target of PRMT1 protein isoform X1
+zca:113936566	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+mlx:117998306	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+mlx:118013815	CHTOP; chromatin target of PRMT1 protein isoform X1
+mlx:118015551	chromatin target of PRMT1 protein-like
+nsu:110572884	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+nsu:110573583	chromatin target of PRMT1 protein isoform X1
+lww:102731904	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+lww:102747825	CHTOP; chromatin target of PRMT1 protein isoform X3
+fca:101095389	PRMT1; protein arginine N-methyltransferase 1 isoform X3
+fca:101081438	CHTOP; chromatin target of PRMT1 protein isoform X3
+pyu:121015699	chromatin target of PRMT1 protein isoform X1
+pcoo:112850812	PRMT1; protein arginine N-methyltransferase 1
+pcoo:112851613	CHTOP; chromatin target of PRMT1 protein isoform X1
+pbg:122493851	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+pbg:122475669	chromatin target of PRMT1 protein isoform X1
+lruf:124521868	chromatin target of PRMT1 protein isoform X1
+ptg:102968901	PRMT1; protein arginine methyltransferase 1
+ptg:102956390	CHTOP; chromatin target of PRMT1
+ppad:109256263	CHTOP; chromatin target of PRMT1 protein isoform X1
+puc:125925764	chromatin target of PRMT1 protein isoform X1
+aju:106987248	chromatin target of PRMT1 protein isoform X3
+hhv:120221490	chromatin target of PRMT1 protein isoform X1
+hhv:120244106	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+bta:520388	PRMT1; protein arginine N-methyltransferase 1
+bta:616638	CHTOP; chromatin target of PRMT1 protein
+bom:102280048	PRMT1; protein arginine methyltransferase 1
+bom:102265210	PRMT9, PRMT10; protein arginine methyltransferase 9
+bom:102278592	CHTOP; chromatin target of PRMT1
+biu:109554573	CHTOP; chromatin target of PRMT1 protein isoform X1
+biu:109556730	chromatin target of PRMT1 protein-like
+biu:109572778	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+bbub:102408329	chromatin target of PRMT1 protein isoform X3
+bbub:102395749	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+bbis:104987458	CHTOP; chromatin target of PRMT1 protein isoform X1
+bbis:104995668	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+chx:102187280	CHTOP; chromatin target of PRMT1 protein isoform X1
+chx:102172751	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+oas:101106216	chromatin target of PRMT1 protein isoform X1
+oas:100037687	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+btax:128044448	CHTOP; chromatin target of PRMT1 protein isoform X1
+btax:128063019	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+oda:120855786	chromatin target of PRMT1 protein isoform X1
+oda:120872122	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+ccad:122433391	chromatin target of PRMT1 protein isoform X1
+ccad:122420954	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+ssc:100153064	CHTOP; chromatin target of PRMT1 protein
+ssc:100286877	PRMT1; protein arginine N-methyltransferase 1 isoform X2
+cfr:102513472	CHTOP; chromatin target of PRMT1 protein isoform X3
+cfr:102516985	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+cbai:105062769	PRMT1; protein arginine N-methyltransferase 1
+cbai:105068208	CHTOP; chromatin target of PRMT1 protein isoform X1
+cdk:105089455	CHTOP; chromatin target of PRMT1 protein isoform X1
+cdk:105100196	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+vpc:102538382	CHTOP; chromatin target of PRMT1 protein isoform X3
+vpc:102535594	PRMT1; LOW QUALITY PROTEIN: protein arginine N-methyltransferase 1
+bacu:103008737	CHTOP; chromatin target of PRMT1
+bacu:103004247	PRMT1; protein arginine methyltransferase 1
+lve:103089036	chromatin target of PRMT1 protein-like
+lve:103072057	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+lve:103070863	CHTOP; chromatin target of PRMT1 protein isoform X1
+oor:101289776	CHTOP; chromatin target of PRMT1 protein isoform X1
+oor:101271584	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+dle:111167032	CHTOP; chromatin target of PRMT1 protein isoform X1
+dle:111180608	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+pcad:102987597	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+pcad:102980479	CHTOP; chromatin target of PRMT1 protein isoform X1
+psiu:116744396	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+psiu:116755763	CHTOP; chromatin target of PRMT1 protein isoform X1
+nasi:112401722	CHTOP; chromatin target of PRMT1 protein isoform X1
+nasi:112415635	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+ecb:100056390	CHTOP; chromatin target of PRMT1 protein isoform X2
+ecb:100052097	PRMT1; protein arginine N-methyltransferase 1 isoform X3
+epz:103566728	CHTOP; chromatin target of PRMT1
+epz:103541758	PRMT1; protein arginine methyltransferase 1
+eai:106846261	chromatin target of PRMT1 protein isoform X1
+eai:106824164	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+eai:106841257	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein-like
+myb:102254189	CHTOP; chromatin target of PRMT1
+myb:102263319	chromatin target of PRMT1 protein
+myb:102247375	PRMT9, PRMT10; protein arginine methyltransferase 9
+myb:102242315	PRMT1; protein arginine methyltransferase 1
+myd:102759875	PRMT1; protein arginine methyltransferase 1
+myd:102768499	CHTOP; chromatin target of PRMT1
+mmyo:118654073	chromatin target of PRMT1 protein-like
+mmyo:118655403	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+mmyo:118672837	chromatin target of PRMT1 protein isoform X1
+mmyo:118676949	chromatin target of PRMT1 protein-like
+mlf:102419843	CHTOP; chromatin target of PRMT1 protein isoform X4
+mlf:102436870	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+mna:107531879	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+mna:107543862	CHTOP; LOW QUALITY PROTEIN: chromatin target of PRMT1 protein
+pkl:118712205	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+pkl:118721125	chromatin target of PRMT1 protein isoform X1
+hai:109373507	CHTOP; chromatin target of PRMT1 protein isoform X1
+hai:109391077	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+dro:112310057	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+dro:112316263	CHTOP; chromatin target of PRMT1 protein isoform X1
+shon:118978957	chromatin target of PRMT1 protein-like
+shon:118990213	chromatin target of PRMT1 protein isoform X1
+ajm:119039956	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein-like
+ajm:119045995	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+ajm:119061779	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein
+pdic:114489090	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein
+pdic:114511501	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+phas:123804339	chromatin target of PRMT1 protein isoform X1
+phas:123830277	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+mmf:118637251	chromatin target of PRMT1 protein isoform X1
+mmf:118638880	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+rfq:117015445	CHTOP; chromatin target of PRMT1 protein isoform X1
+rfq:117034815	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+pale:102878450	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+pale:102880810	CHTOP; chromatin target of PRMT1 protein isoform X1
+pgig:120592245	chromatin target of PRMT1 protein isoform X1
+pgig:120615542	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+pvp:105301732	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+pvp:105306152	CHTOP; chromatin target of PRMT1 protein isoform X2
+ray:107498861	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+ray:107509053	CHTOP; chromatin target of PRMT1 protein isoform X1
+mjv:108397233	CHTOP; chromatin target of PRMT1 protein isoform X1
+mjv:108400330	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+tod:119235692	chromatin target of PRMT1 protein isoform X1
+tod:119249595	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+sara:101547099	CHTOP; chromatin target of PRMT1 protein isoform X2
+sara:101547192	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+lav:100677716	PRMT1; protein arginine N-methyltransferase 1 isoform X2
+lav:100671389	CHTOP; chromatin target of PRMT1 protein isoform X1
+tmu:101346958	chromatin target of PRMT1 protein isoform X3
+etf:101652312	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+etf:101651316	chromatin target of PRMT1 protein isoform X2
+dnm:101415086	PRMT1; LOW QUALITY PROTEIN: protein arginine N-methyltransferase 1
+dnm:101435146	CHTOP; chromatin target of PRMT1 protein isoform X1
+dnm:101425231	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein-like
+mdo:100019676	CHTOP; chromatin target of PRMT1
+mdo:100030232	PRMT1; protein arginine methyltransferase 1
+mdo:100025895	PRMT9, PRMT10; protein arginine methyltransferase 9
+gas:123244024	chromatin target of PRMT1 protein isoform X1
+gas:123253675	chromatin target of PRMT1 protein-like
+gas:123256099	PRMT1; protein arginine N-methyltransferase 1
+shr:100920597	chromatin target of PRMT1 protein-like isoform X1
+shr:100933135	PRMT1; LOW QUALITY PROTEIN: protein arginine N-methyltransferase 1
+shr:100914052	CHTOP; chromatin target of PRMT1 protein isoform X1
+afz:127542817	chromatin target of PRMT1 protein-like
+afz:127559888	chromatin target of PRMT1 protein isoform X1
+pcw:110212002	CHTOP; chromatin target of PRMT1 protein isoform X1
+pcw:110219915	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+oaa:114808161	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein
+oaa:114814623	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+gga:426357	CHTOP; chromatin target of PRMT1 protein isoform X2
+pcoc:116239562	CHTOP; chromatin target of PRMT1 protein isoform X1
+mgp:100544483	CHTOP; chromatin target of PRMT1 protein isoform X1
+cjo:107324414	CHTOP; chromatin target of PRMT1 protein isoform X1
+tpai:128090582	CHTOP; chromatin target of PRMT1 protein isoform X1
+nmel:110387966	CHTOP; chromatin target of PRMT1 protein isoform X1
+acyg:106049122	chromatin target of PRMT1 protein isoform X1
+aful:116499627	CHTOP; chromatin target of PRMT1 protein isoform X1
+tgu:100228810	CHTOP; chromatin target of PRMT1 protein isoform X1
+lsr:110476816	CHTOP; chromatin target of PRMT1 protein
+scan:103825005	CHTOP; chromatin target of PRMT1 protein isoform X1
+pmoa:120501867	chromatin target of PRMT1 protein isoform X1
+otc:121335624	chromatin target of PRMT1 protein isoform X1
+pruf:121353515	chromatin target of PRMT1 protein isoform X1
+gfr:102038881	PRMT9, PRMT10; protein arginine methyltransferase 9
+gfr:102035719	CHTOP; chromatin target of PRMT1
+fab:101808587	CHTOP; chromatin target of PRMT1
+fab:101819740	PRMT9, PRMT10; protein arginine methyltransferase 9
+phi:102112036	CHTOP; chromatin target of PRMT1 protein
+pmaj:107214666	CHTOP; chromatin target of PRMT1 protein isoform X2
+ccae:111922445	PRMT1; protein arginine N-methyltransferase 1
+ccae:111939485	CHTOP; LOW QUALITY PROTEIN: chromatin target of PRMT1 protein
+cbrc:103619613	CHTOP; chromatin target of PRMT1 protein
+etl:114073217	CHTOP; chromatin target of PRMT1 protein isoform X1
+zab:102069801	CHTOP; chromatin target of PRMT1 protein
+achl:103799226	CHTOP; chromatin target of PRMT1 protein
+svg:106862374	CHTOP; chromatin target of PRMT1 protein isoform X1
+fpg:101919633	PRMT1; protein arginine methyltransferase 1
+fpg:101921624	CHTOP; chromatin target of PRMT1
+fpg:101918237	PRMT9, PRMT10; protein arginine methyltransferase 9
+fch:102048468	PRMT1; protein arginine N-methyltransferase 1
+fch:102046750	CHTOP; chromatin target of PRMT1 protein isoform X1
+clv:102091872	CHTOP; chromatin target of PRMT1 protein isoform X1
+egz:104122800	CHTOP; LOW QUALITY PROTEIN: chromatin target of PRMT1 protein
+nni:104018253	CHTOP; chromatin target of PRMT1 protein isoform X1
+plet:104620387	CHTOP; chromatin target of PRMT1 protein isoform X1
+pcri:104025949	CHTOP; chromatin target of PRMT1 protein isoform X1
+pcao:104050533	CHTOP; chromatin target of PRMT1 protein
+acun:113488683	CHTOP; chromatin target of PRMT1 protein isoform X1
+tala:104359414	chromatin target of PRMT1 protein isoform X1
+padl:103915412	CHTOP; chromatin target of PRMT1 protein
+afor:103893451	CHTOP; chromatin target of PRMT1 protein isoform X1
+achc:115345302	chromatin target of PRMT1 protein isoform X1
+hald:104312251	CHTOP; chromatin target of PRMT1 protein isoform X1
+hle:104830561	CHTOP; chromatin target of PRMT1 protein isoform X1
+agen:126040581	chromatin target of PRMT1 protein isoform X1
+gcl:127026919	chromatin target of PRMT1 protein
+ccri:104167466	CHTOP; chromatin target of PRMT1 protein isoform X1
+csti:104551387	CHTOP; chromatin target of PRMT1 protein isoform X1
+ehs:104512717	CHTOP; chromatin target of PRMT1 protein isoform X1
+cmac:104478182	CHTOP; chromatin target of PRMT1 protein
+mui:104541987	CHTOP; chromatin target of PRMT1 protein
+fga:104069942	CHTOP; chromatin target of PRMT1 protein isoform X1
+gste:104264721	CHTOP; chromatin target of PRMT1 protein isoform X1
+ldi:104349910	CHTOP; chromatin target of PRMT1 protein isoform X1
+mnb:103767990	CHTOP; chromatin target of PRMT1 protein
+oha:104329728	CHTOP; chromatin target of PRMT1 protein isoform X1
+nnt:104400803	CHTOP; chromatin target of PRMT1 protein
+shab:115602756	CHTOP; chromatin target of PRMT1 protein isoform X1
+dpub:104305796	CHTOP; chromatin target of PRMT1 protein isoform X1
+pguu:104470469	CHTOP; chromatin target of PRMT1 protein
+acar:104519264	CHTOP; chromatin target of PRMT1 protein
+cpea:104394213	CHTOP; chromatin target of PRMT1 protein isoform X1
+avit:104278683	CHTOP; chromatin target of PRMT1 protein
+cvf:104291226	CHTOP; chromatin target of PRMT1 protein isoform X1
+cuca:104056835	CHTOP; chromatin target of PRMT1 protein isoform X1
+teo:104371310	chromatin target of PRMT1 protein-like
+teo:104383157	chromatin target of PRMT1 protein
+brhi:104499861	CHTOP; chromatin target of PRMT1 protein
+aam:106484294	CHTOP; chromatin target of PRMT1
+arow:112973223	CHTOP; chromatin target of PRMT1 protein isoform X1
+npd:112954110	CHTOP; chromatin target of PRMT1 protein
+tgt:104569577	CHTOP; chromatin target of PRMT1 protein isoform X1
+dne:112994014	CHTOP; chromatin target of PRMT1 protein isoform X1
+scam:104141354	CHTOP; chromatin target of PRMT1 protein isoform X1
+asn:102381914	CHTOP; chromatin target of PRMT1 protein isoform X1
+asn:102368991	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+amj:102562001	CHTOP; chromatin target of PRMT1
+amj:102567905	PRMT9, PRMT10; protein arginine methyltransferase 9
+amj:102560275	PRMT1; protein arginine methyltransferase 1
+cpoo:109324729	CHTOP; chromatin target of PRMT1 protein isoform X1
+ggn:109301150	CHTOP; chromatin target of PRMT1 protein isoform X1
+pss:102454090	CHTOP; chromatin target of PRMT1 protein isoform X1
+cmy:102938129	chromatin target of PRMT1 protein isoform X2
+cmy:102929956	PRMT1; protein arginine N-methyltransferase 1 isoform X2
+cpic:101944588	chromatin target of PRMT1 protein isoform X1
+cpic:101942145	PRMT1; protein arginine N-methyltransferase 1
+tst:117888560	CHTOP; chromatin target of PRMT1 protein isoform X1
+cabi:116817978	PRMT1; LOW QUALITY PROTEIN: protein arginine N-methyltransferase 1
+cabi:116832716	CHTOP; chromatin target of PRMT1 protein isoform X1
+mrv:120388302	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+mrv:120390260	chromatin target of PRMT1 protein isoform X1
+acs:100554121	prmt1; protein arginine methyltransferase 1
+acs:100555768	chtop; chromatin target of PRMT1
+acs:100566556	prmt9, prmt10; protein arginine methyltransferase 9
+pvt:110078497	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+pvt:110088472	CHTOP; chromatin target of PRMT1 protein isoform X1
+sund:121915822	chromatin target of PRMT1 protein isoform X1
+sund:121934260	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+pbi:103048251	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+pbi:103055793	CHTOP; chromatin target of PRMT1 protein isoform X1
+pmur:107285223	CHTOP; chromatin target of PRMT1 protein isoform X1
+ctig:120304543	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+ctig:120316977	chromatin target of PRMT1 protein isoform X1
+tsr:106537561	chromatin target of PRMT1 protein-like
+tsr:106537562	CHTOP; chromatin target of PRMT1 protein
+tsr:106546578	PRMT1; protein arginine N-methyltransferase 1
+pgut:117659322	chromatin target of PRMT1 protein-like isoform X1
+pgut:117659338	chromatin target of PRMT1 protein-like
+pgut:117659773	chromatin target of PRMT1 protein-like isoform X1
+pgut:117669127	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+vko:123019732	chromatin target of PRMT1 protein isoform X1
+vko:123032321	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+vko:123032669	chromatin target of PRMT1 protein isoform X1
+pmua:114582286	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+pmua:114586225	CHTOP; chromatin target of PRMT1 protein isoform X1
+zvi:118075995	CHTOP; chromatin target of PRMT1 protein isoform X1
+zvi:118094481	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+hcg:128332098	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+hcg:128337204	CHTOP; chromatin target of PRMT1 protein isoform X1
+gja:107110903	CHTOP; chromatin target of PRMT1
+gja:107116592	PRMT1; protein arginine methyltransferase 1
+stow:125440241	chromatin target of PRMT1 protein isoform X1
+stow:125444647	PRMT1; protein arginine N-methyltransferase 1
+xla:379302	chtop.S, c1orf77, chtop, fop, pp7704, srag; chromatin target of PRMT1 S homeolog
+xla:398716	prmt1.L, 3E10, anm1, hcp1, hrmt1l2, ir1b4, prmt1, prmt1-a, prmt1-b, prmt1.S, prmt1b, xprmt1, xPRMT1b; protein arginine N-methyltransferase 1-B
+xla:399121	prmt1.S, 3E10, anm1, hcp1, Hrmt1l2, ir1b4, prmt1, prmt1-a, prmt1-b, prmt1.L, xPRMT1, xPRMT1b; protein arginine N-methyltransferase 1-A
+xla:779342	prmt9.L, prmt10, prmt9; protein arginine N-methyltransferase 9
+xla:108699638	chtop.L; chromatin target of PRMT1 protein
+xtr:448086	prmt1; protein arginine N-methyltransferase 1
+xtr:496726	chtop; chromatin target of PRMT1 protein
+npr:108800081	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+npr:108803066	CHTOP; LOW QUALITY PROTEIN: chromatin target of PRMT1 protein
+rtem:120916509	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+rtem:120920395	chromatin target of PRMT1 protein
+bbuf:120982557	chromatin target of PRMT1 protein
+bbuf:121002438	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+bgar:122921487	chromatin target of PRMT1 protein
+bgar:122928600	PRMT1; protein arginine N-methyltransferase 1 isoform X1
+dre:321974	prmt1; protein arginine N-methyltransferase 1
+dre:321491	chtopa; chromatin target of PRMT1a
+dre:768163	chtopb; chromatin target of PRMT1b
+srx:107717806	chromatin target of PRMT1 protein-like
+srx:107741780	chromatin target of PRMT1 protein-like
+srx:107745049	chromatin target of PRMT1 protein-like
+srx:107748352	chromatin target of PRMT1 protein-like
+sanh:107672843	chromatin target of PRMT1 protein-like
+sanh:107689911	chromatin target of PRMT1 protein-like
+sanh:107698644	chromatin target of PRMT1 protein-like isoform X1
+sgh:107549221	chromatin target of PRMT1 protein-like isoform X1
+sgh:107550064	chromatin target of PRMT1 protein-like
+sgh:107563917	chromatin target of PRMT1 protein-like isoform X1
+sgh:107583019	prmt1; protein arginine N-methyltransferase 1
+ccar:109049240	chromatin target of PRMT1 protein-like
+ccar:109049242	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein-like
+ccar:109053850	chromatin target of PRMT1 protein-like isoform X1
+ccar:109104070	chromatin target of PRMT1 protein-like isoform X1
+caua:113059651	chromatin target of PRMT1 protein-like isoform X1
+caua:113068264	chromatin target of PRMT1 protein-like isoform X1
+caua:113116862	chromatin target of PRMT1 protein-like isoform X1
+caua:113119203	chromatin target of PRMT1 protein-like isoform X1
+cgib:127935434	chromatin target of PRMT1a isoform X1
+cgib:127975177	chromatin target of PRMT1b isoform X1
+cgib:127979566	chromatin target of PRMT1 protein-like isoform X1
+cgib:128031053	chromatin target of PRMT1 protein-like
+ptet:122323699	chromatin target of PRMT1 protein-like
+ptet:122341975	prmt1; protein arginine N-methyltransferase 1
+ptet:122360678	chtopb; chromatin target of PRMT1b
+pprm:120484420	chtopb; chromatin target of PRMT1b isoform X1
+pprm:120485164	chtopa; chromatin target of PRMT1a isoform X1
+mamb:125243587	chtopb; chromatin target of PRMT1b
+mamb:125275166	chtopa; chromatin target of PRMT1a isoform X1
+mamb:125277253	prmt1; protein arginine N-methyltransferase 1
+cide:127497212	chromatin target of PRMT1b
+cide:127500572	chromatin target of PRMT1a isoform X1
+masi:127420764	chromatin target of PRMT1 protein-like
+masi:127424857	chromatin target of PRMT1 protein-like isoform X1
+masi:127453408	chromatin target of PRMT1b
+ipu:100862737	prmt1; protein arginine N-methyltransferase 1
+ipu:108258844	chtopb; chromatin target of PRMT1b isoform X1
+ipu:108272657	chtopa; chromatin target of PRMT1a isoform X2
+phyp:113524998	prmt1; protein arginine N-methyltransferase 1
+phyp:113542495	chromatin target of PRMT1 protein-like isoform X1
+phyp:113543781	chtop; chromatin target of PRMT1 protein isoform X1
+smeo:124382128	chtopa; chromatin target of PRMT1a
+smeo:124384558	chtopb; chromatin target of PRMT1b
+smeo:124396810	prmt1; protein arginine N-methyltransferase 1 isoform X1
+tfd:113644557	chtopb; chromatin target of PRMT1b isoform X1
+tfd:113648531	prmt1; protein arginine N-methyltransferase 1 isoform X1
+tfd:113662774	chtopa; chromatin target of PRMT1a isoform X1
+amex:103021619	chromatin target of PRMT1 protein-like
+amex:103022674	prmt1; protein arginine N-methyltransferase 1
+amex:103034402	chtop; chromatin target of PRMT1 protein
+amex:111196717	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein-like
+eee:113571164	chromatin target of PRMT1 protein-like
+eee:113580282	prmt1; protein arginine N-methyltransferase 1 isoform X1
+eee:113590438	chtop; chromatin target of PRMT1 protein isoform X1
+tru:101063315	prmt1; protein arginine N-methyltransferase 1 isoform X2
+tru:101075640	chtop; chromatin target of PRMT1 protein isoform X1
+lco:104933063	chtop; chromatin target of PRMT1 protein
+ncc:104961820	chtop; chromatin target of PRMT1 protein isoform X1
+cgob:115012391	prmt1; protein arginine N-methyltransferase 1 isoform X1
+cgob:115015368	chtop; chromatin target of PRMT1 protein
+ely:117263478	chtopa; chromatin target of PRMT1a
+ely:117268768	prmt1; protein arginine N-methyltransferase 1 isoform X1
+efo:125878854	prmt1; protein arginine N-methyltransferase 1 isoform X1
+efo:125904470	chtopa; chromatin target of PRMT1a
+plep:121956499	prmt1; protein arginine N-methyltransferase 1 isoform X1
+plep:121957651	chtopa; chromatin target of PRMT1a
+sluc:116035470	chtopa; chromatin target of PRMT1a isoform X1
+sluc:116045048	prmt1; protein arginine N-methyltransferase 1 isoform X1
+sluc:116062594	chromatin target of PRMT1 protein-like isoform X1
+ecra:117956394	chtopa; chromatin target of PRMT1a isoform X1
+ecra:117958556	prmt1; protein arginine N-methyltransferase 1 isoform X1
+esp:116702158	chtop; chromatin target of PRMT1 protein isoform X1
+esp:116703536	prmt1; protein arginine N-methyltransferase 1 isoform X1
+pflv:114567844	chtop; chromatin target of PRMT1 protein isoform X1
+pflv:114570031	prmt1; protein arginine N-methyltransferase 1 isoform X1
+gat:120826727	chtopa; chromatin target of PRMT1a isoform X1
+gat:120827712	prmt1; protein arginine N-methyltransferase 1 isoform X1
+ppug:119218816	chtopa; chromatin target of PRMT1a isoform X1
+ppug:119220676	prmt1; protein arginine N-methyltransferase 1 isoform X1
+msam:119907300	chtopa; chromatin target of PRMT1a
+msam:119919128	prmt1; protein arginine N-methyltransferase 1 isoform X1
+schu:122863800	chtopa; chromatin target of PRMT1a
+schu:122869586	prmt1; protein arginine N-methyltransferase 1 isoform X1
+schu:122881069	chromatin target of PRMT1 protein-like isoform X1
+cud:121514005	chromatin target of PRMT1 protein-like isoform X1
+cud:121523267	chtopa; chromatin target of PRMT1a
+cud:121529369	prmt1; protein arginine N-methyltransferase 1 isoform X1
+alat:119006145	chromatin target of PRMT1 protein-like isoform X1
+alat:119015528	prmt1; protein arginine N-methyltransferase 1 isoform X1
+alat:119017209	chtopa; chromatin target of PRMT1a
+mze:101485100	chtop; chromatin target of PRMT1 protein
+mze:101469066	prmt1; protein arginine N-methyltransferase 1 isoform X1
+onl:100699510	chtop; chromatin target of PRMT1 protein
+onl:100700512	prmt1; protein arginine N-methyltransferase 1 isoform X2
+oau:116322109	chtopa; chromatin target of PRMT1a
+oau:116332734	prmt1; protein arginine N-methyltransferase 1 isoform X1
+ola:101173551	prmt1; protein arginine N-methyltransferase 1 isoform X1
+ola:101174604	chtop; chromatin target of PRMT1 protein isoform X2
+oml:112146013	prmt1; protein arginine N-methyltransferase 1 isoform X1
+oml:112162460	chtopa; chromatin target of PRMT1a
+xma:102231985	chtop; chromatin target of PRMT1 protein isoform X1
+xco:114148191	prmt1; protein arginine N-methyltransferase 1 isoform X1
+xco:114156063	chtop; chromatin target of PRMT1 protein isoform X1
+xhe:116731884	chtop; chromatin target of PRMT1 protein isoform X1
+xhe:116735587	prmt1; protein arginine N-methyltransferase 1 isoform X1
+pret:103468145	prmt1; protein arginine N-methyltransferase 1 isoform X1
+pret:103472152	chtop; chromatin target of PRMT1 protein isoform X1
+pfor:103130660	chtop; chromatin target of PRMT1 protein isoform X1
+plai:106935249	chtop; chromatin target of PRMT1 protein isoform X1
+pmei:106909008	chtop; chromatin target of PRMT1 protein isoform X1
+gaf:122821250	prmt1; protein arginine N-methyltransferase 1 isoform X1
+gaf:122830891	chromatin target of PRMT1 protein-like isoform X1
+gaf:122843975	chtopa; chromatin target of PRMT1a isoform X1
+cvg:107084723	prmt1; protein arginine N-methyltransferase 1 isoform X1
+cvg:107087970	chtop; chromatin target of PRMT1 protein
+ctul:119778564	prmt1; protein arginine N-methyltransferase 1 isoform X1
+ctul:119795814	chtopa; chromatin target of PRMT1a
+gmu:124879127	chtopa; chromatin target of PRMT1a
+nfu:107383226	chtop; chromatin target of PRMT1 protein isoform X1
+nfu:107391805	prmt1; protein arginine N-methyltransferase 1 isoform X1
+kmr:108244461	chtopa; chromatin target of PRMT1a
+kmr:108249758	prmt1; protein arginine N-methyltransferase 1 isoform X1
+alim:106515191	chtop; chromatin target of PRMT1 protein isoform X1
+nwh:119422032	prmt1; protein arginine N-methyltransferase 1 isoform X1
+nwh:119425975	chtopa; chromatin target of PRMT1a
+aoce:111579426	prmt1; protein arginine N-methyltransferase 1 isoform X1
+aoce:111580943	chtop; chromatin target of PRMT1 protein
+mcep:124997759	prmt1; protein arginine N-methyltransferase 1 isoform X1
+mcep:125019995	chtopa; chromatin target of PRMT1a isoform X1
+csem:103393509	prmt1; protein arginine N-methyltransferase 1 isoform X1
+csem:103394306	chtop; chromatin target of PRMT1 protein
+pov:109639479	prmt1; protein arginine N-methyltransferase 1 isoform X1
+pov:109640999	chtop; chromatin target of PRMT1 protein
+ssen:122785750	prmt1; protein arginine N-methyltransferase 1 isoform X1
+ssen:122786439	chtopa; chromatin target of PRMT1a
+hhip:117767014	prmt1; protein arginine N-methyltransferase 1 isoform X1
+hhip:117771137	chtopa; chromatin target of PRMT1a isoform X1
+hsp:118123497	prmt1; protein arginine N-methyltransferase 1 isoform X1
+hsp:118124499	chtopa; chromatin target of PRMT1a
+lcf:108896344	chtopa; chromatin target of PRMT1a
+sdu:111227942	prmt1; protein arginine N-methyltransferase 1 isoform X1
+sdu:111230598	chtop; chromatin target of PRMT1 protein isoform X1
+slal:111655625	prmt1; protein arginine N-methyltransferase 1 isoform X1
+slal:111669188	chtop; chromatin target of PRMT1 protein
+xgl:120785346	prmt1; protein arginine N-methyltransferase 1 isoform X1
+xgl:120786355	chtopa; chromatin target of PRMT1a
+hcq:109515163	chtop; chromatin target of PRMT1 protein
+hcq:109524756	prmt1; protein arginine N-methyltransferase 1 isoform X1
+sscv:125987173	chromatin target of PRMT1a
+bpec:110167781	prmt1; protein arginine N-methyltransferase 1
+bpec:110167918	chtop; chromatin target of PRMT1 protein isoform X1
+malb:109964749	prmt1; protein arginine N-methyltransferase 1 isoform X1
+malb:109974572	chtop; chromatin target of PRMT1 protein isoform X1
+bspl:114860393	prmt1; protein arginine N-methyltransferase 1 isoform X1
+bspl:114865576	chtopa; chromatin target of PRMT1a isoform X1
+sasa:106573598	chromatin target of PRMT1 protein-like
+sasa:106569886	chromatin target of PRMT1 protein-like
+sasa:106588320	chromatin target of PRMT1 protein-like
+sasa:100194598	prmt1; protein arginine methyltransferase 1
+stru:115170756	prmt1; protein arginine N-methyltransferase 1 isoform X1
+stru:115173626	chromatin target of PRMT1 protein-like isoform X1
+stru:115175838	chromatin target of PRMT1 protein-like isoform X1
+stru:115176702	chromatin target of PRMT1 protein-like isoform X1
+stru:115184963	chromatin target of PRMT1 protein-like isoform X1
+otw:112229750	chromatin target of PRMT1 protein isoform X1
+otw:112239640	chromatin target of PRMT1 protein isoform X1
+otw:112264721	chromatin target of PRMT1 protein-like isoform X2
+omy:110488286	chromatin target of PRMT1 protein isoform X1
+omy:110496300	chromatin target of PRMT1 protein isoform X1
+omy:110507612	chromatin target of PRMT1 protein isoform X1
+omy:118936613	chromatin target of PRMT1 protein-like isoform X1
+ogo:124000375	prmt1; protein arginine N-methyltransferase 1 isoform X1
+ogo:124006052	chromatin target of PRMT1 protein-like isoform X1
+ogo:124013131	chromatin target of PRMT1 protein-like
+ogo:124043469	chromatin target of PRMT1 protein-like isoform X1
+one:115117264	chromatin target of PRMT1 protein-like isoform X1
+one:115128454	chromatin target of PRMT1 protein-like isoform X1
+one:115131546	chromatin target of PRMT1 protein-like
+salp:111955290	chromatin target of PRMT1 protein isoform X1
+salp:111956139	chromatin target of PRMT1 protein isoform X1
+snh:120021971	chromatin target of PRMT1 protein-like isoform X1
+snh:120027526	chromatin target of PRMT1 protein-like isoform X1
+snh:120030959	chromatin target of PRMT1 protein-like
+snh:120052738	prmt1; protein arginine N-methyltransferase 1 isoform X1
+cclu:121542320	chromatin target of PRMT1 protein
+cclu:121543292	chromatin target of PRMT1 protein
+cclu:121571775	chromatin target of PRMT1 protein isoform X1
+cclu:121586906	chromatin target of PRMT1 protein isoform X1
+cclu:123491233	prmt1; protein arginine N-methyltransferase 1 isoform X1
+els:105018878	chromatin target of PRMT1 protein
+els:105012679	chtop; chromatin target of PRMT1 protein
+sfm:108941864	chromatin target of PRMT1 protein-like
+sfm:108942521	chromatin target of PRMT1 protein-like isoform X1
+pki:111838419	chromatin target of PRMT1 protein-like
+pki:111842852	chromatin target of PRMT1 protein-like
+aang:118216902	prmt1; protein arginine N-methyltransferase 1 isoform X1
+aang:118233602	chtopa; chromatin target of PRMT1a
+aang:118236722	chtopb; chromatin target of PRMT1b
+pspa:121305987	prmt1; protein arginine N-methyltransferase 1
+pspa:121306936	chromatin target of PRMT1 protein-like
+pspa:121309922	chromatin target of PRMT1 protein-like
+arut:117395586	chromatin target of PRMT1 protein
+arut:117965147	chromatin target of PRMT1 protein-like
+psex:120538202	chtopa; chromatin target of PRMT1a isoform X1
+psex:120542198	prmt1; protein arginine N-methyltransferase 1
+lcm:102359562	PRMT1; protein arginine methyltransferase 1
+lcm:102356690	PRMT9, PRMT10; protein arginine methyltransferase 9
+lcm:102359984	CHTOP; chromatin target of PRMT1
+cmk:121849209	chtopa; chromatin target of PRMT1a
+cmk:103173029	prmt1; protein arginine N-methyltransferase 1 isoform X1
+rtp:109934225	prmt1; protein arginine N-methyltransferase 1
+rtp:109939140	chtop; chromatin target of PRMT1 protein isoform X1
+cpla:122542126	prmt1; protein arginine N-methyltransferase 1
+cpla:122544740	chtopa; chromatin target of PRMT1a isoform X1
+bfo:118412451	chromatin target of PRMT1 protein-like isoform X1
+bbel:109468949	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein-like
+cin:100187277	chromatin target of PRMT1 protein
+sclv:120325438	chromatin target of PRMT1 protein-like
+sclv:120342097	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein-like
+sclv:120346185	chromatin target of PRMT1 protein-like
+sclv:120347509	chromatin target of PRMT1 protein-like
+spu:115926567	chromatin target of PRMT1 protein-like
+spu:115917966	chromatin target of PRMT1 protein-like isoform X1
+spu:583887	chromatin target of PRMT1 protein
+aplc:110979376	chromatin target of PRMT1 protein-like
+ajc:117110723	chromatin target of PRMT1 protein-like
+ajc:117123646	chromatin target of PRMT1 protein-like
+sko:100369544	chromatin target of PRMT1 protein-like
+dpe:6588389	chromatin target of PRMT1 protein isoform X1
+his:119659673	chromatin target of PRMT1 protein
+aag:5580265	chromatin target of PRMT1 protein
+aalb:109419228	chromatin target of PRMT1 protein-like isoform X1
+bmor:101745284	chromatin target of PRMT1 protein
+msex:115444337	chromatin target of PRMT1 protein
+bany:112057713	chromatin target of PRMT1 protein
+niq:126776521	chromatin target of PRMT1 protein-like
+pmac:106710356	chromatin target of PRMT1 protein-like
+ppot:106110128	chromatin target of PRMT1 protein-like
+pxu:106121890	chromatin target of PRMT1 protein-like
+prap:110998624	chromatin target of PRMT1 protein
+pbx:123710271	chromatin target of PRMT1 protein-like
+pnap:125053785	chromatin target of PRMT1 protein-like
+zce:119839092	chromatin target of PRMT1 protein-like
+ccrc:123700903	chromatin target of PRMT1 protein-like isoform X1
+haw:110376778	chromatin target of PRMT1 protein isoform X1
+hze:124640576	chromatin target of PRMT1 protein-like
+tnl:113501907	chromatin target of PRMT1 protein-like
+sliu:111348732	chromatin target of PRMT1 protein-like
+ofu:114359834	chromatin target of PRMT1 protein isoform X1
+ofu:114366593	chromatin target of PRMT1 protein-like
+cfel:113377860	chromatin target of PRMT1 protein
+clec:106661978	chromatin target of PRMT1 protein-like
+hhal:106677296	chromatin target of PRMT1 protein-like isoform X1
+nlu:111059986	chromatin target of PRMT1 protein-like
+foc:113202681	chromatin target of PRMT1 protein
+tpal:117641696	chromatin target of PRMT1 protein-like
+zne:110830434	chromatin target of PRMT1 protein-like isoform X1
+csec:111863982	chromatin target of PRMT1 protein isoform X1
+sgre:126364849	chromatin target of PRMT1 protein-like isoform X1
+dmk:116931613	chromatin target of PRMT1 protein
+dpz:124343741	chromatin target of PRMT1 protein-like
+pvm:113826183	chromatin target of PRMT1 protein-like
+pja:122253289	chromatin target of PRMT1 protein-like
+pchn:125030339	chromatin target of PRMT1 protein-like
+pmoo:119576220	chromatin target of PRMT1 protein-like
+pmoo:119576221	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein-like
+pmoo:119598912	chromatin target of PRMT1 protein-like
+hame:121859094	chromatin target of PRMT1 protein-like isoform X1
+pcla:123754131	chromatin target of PRMT1 protein-like
+ptru:123514590	chromatin target of PRMT1 protein-like
+esn:126995566	chromatin target of PRMT1 protein-like
+hazt:108668200	chromatin target of PRMT1 protein isoform X2
+eaf:111712717	chromatin target of PRMT1 protein-like isoform X1
+lsm:121117574	chromatin target of PRMT1 protein-like
+ppoi:119098687	chromatin target of PRMT1 protein-like
+ppoi:119111236	chromatin target of PRMT1 protein-like
+isc:IscW_ISCW023973	protein arginine N-methyltransferase PRMT1, putative
+isc:IscW_ISCW001549	protein arginine N-methyltransferase PRMT1, putative
+isc:IscW_ISCW000176	protein arginine N-methyltransferase PRMT1, putative
+dsv:119456487	chromatin target of PRMT1 protein
+rsan:119393192	chromatin target of PRMT1 protein
+rmp:119171600	chromatin target of PRMT1 protein-like
+cscu:111631372	chromatin target of PRMT1 protein-like
+ptep:107456228	chromatin target of PRMT1 protein
+sdm:118189748	chromatin target of PRMT1 protein-like
+lpol:106475410	chromatin target of PRMT1 protein-like isoform X1
+pcan:112557330	chromatin target of PRMT1 protein-like isoform X1
+bgt:106070558	chromatin target of PRMT1 protein-like isoform X1
+gae:121373363	chromatin target of PRMT1 protein-like isoform X1
+hrf:124120999	chromatin target of PRMT1 protein-like isoform X1
+hrj:124263485	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein-like
+hrj:124274633	chromatin target of PRMT1 protein-like
+crg:109620248	chromatin target of PRMT1 protein-like isoform X1
+myi:110462607	chromatin target of PRMT1 protein-like isoform X1
+pmax:117315021	chromatin target of PRMT1 protein-like isoform X1
+mcaf:127721279	chromatin target of PRMT1 protein-like isoform X1
+mmer:123534806	chromatin target of PRMT1 protein-like isoform X1
+dpol:127834618	chromatin target of PRMT1 protein-like isoform X1
+obi:106870582	chromatin target of PRMT1 protein
+osn:115226566	chromatin target of PRMT1 protein isoform X1
+lak:106157593	chromatin target of PRMT1 protein isoform X1
+shx:MS3_00005050	PRMT1_1; Protein arginine N-methyltransferase 1, variant 2
+nve:5504630	chromatin target of PRMT1 protein
+epa:110234846	chromatin target of PRMT1 protein
+aten:116298924	chromatin target of PRMT1 protein-like
+adf:107347260	chromatin target of PRMT1 protein-like
+amil:114975946	chromatin target of PRMT1 protein-like isoform X1
+pdam:113685023	chromatin target of PRMT1 protein-like isoform X1
+spis:111334352	chromatin target of PRMT1 protein-like
+dgt:114522877	chromatin target of PRMT1 protein-like
+xen:124450767	LOW QUALITY PROTEIN: chromatin target of PRMT1 protein-like
+hmg:100212435	chromatin target of PRMT1 protein
+ath:AT1G04870	PRMT10; protein arginine methyltransferase 10
+ath:AT2G19670	PRMT1A; protein arginine methyltransferase 1A
+ath:AT4G29510	PRMT11; arginine methyltransferase 11
+aly:9328310	protein arginine N-methyltransferase PRMT10
+crb:17899382	protein arginine N-methyltransferase PRMT10
+csat:104739013	protein arginine N-methyltransferase PRMT10
+csat:104754630	protein arginine N-methyltransferase PRMT10
+csat:104762697	protein arginine N-methyltransferase PRMT10-like
+brp:103851966	protein arginine N-methyltransferase PRMT10
+brp:103840976	LOW QUALITY PROTEIN: protein arginine N-methyltransferase PRMT10
+bna:106345790	protein arginine N-methyltransferase PRMT10 isoform X1
+bna:106390107	protein arginine N-methyltransferase PRMT10
+bna:106390109	protein arginine N-methyltransferase PRMT10-like
+boe:106315533	LOW QUALITY PROTEIN: protein arginine N-methyltransferase PRMT10-like
+boe:106324819	protein arginine N-methyltransferase PRMT10-like
+rsz:108824878	protein arginine N-methyltransferase PRMT10
+rsz:108825646	protein arginine N-methyltransferase PRMT10-like
+rsz:108831400	protein arginine N-methyltransferase PRMT10-like
+thj:104809006	protein arginine N-methyltransferase PRMT10
+cpap:110812707	protein arginine N-methyltransferase PRMT10
+cit:102614156	protein arginine N-methyltransferase PRMT10
+pvy:116109494	protein arginine N-methyltransferase PRMT10-like
+pvy:116137467	protein arginine N-methyltransferase PRMT10-like
+minc:123193974	protein arginine N-methyltransferase PRMT10-like
+minc:123199980	protein arginine N-methyltransferase PRMT10-like
+tcc:18588705	protein arginine N-methyltransferase PRMT10
+gra:105770018	protein arginine N-methyltransferase PRMT10
+ghi:107907258	protein arginine N-methyltransferase PRMT10
+ghi:107907441	protein arginine N-methyltransferase PRMT10
+gab:108454237	protein arginine N-methyltransferase PRMT10
+dzi:111285062	protein arginine N-methyltransferase PRMT10-like
+dzi:111299062	protein arginine N-methyltransferase PRMT10-like isoform X1
+egr:104436649	protein arginine N-methyltransferase PRMT10
+gmx:100795134	protein arginine N-methyltransferase PRMT10
+gsj:114409590	protein arginine N-methyltransferase PRMT10-like
+gsj:114416705	protein arginine N-methyltransferase PRMT10-like
+vra:106754683	protein arginine N-methyltransferase PRMT10-like isoform X1
+vra:106777191	protein arginine N-methyltransferase PRMT10
+var:108330022	protein arginine N-methyltransferase PRMT10
+vun:114195938	protein arginine N-methyltransferase PRMT10
+ccaj:109809575	protein arginine N-methyltransferase PRMT10
+aprc:113852593	protein arginine N-methyltransferase PRMT10
+mtr:25486757	protein arginine N-methyltransferase PRMT10
+tpra:123915671	protein arginine N-methyltransferase PRMT10
+cam:101489289	protein arginine N-methyltransferase PRMT10
+psat:127095162	protein arginine N-methyltransferase PRMT10
+adu:107491327	protein arginine N-methyltransferase PRMT10
+aip:107643882	protein arginine N-methyltransferase PRMT10 isoform X1
+ahf:112750617	protein arginine N-methyltransferase PRMT10
+ahf:112802628	protein arginine N-methyltransferase PRMT10 isoform X1
+lang:109339153	protein arginine N-methyltransferase PRMT10-like
+lang:109336017	protein arginine N-methyltransferase PRMT10-like
+fve:101309863	protein arginine N-methyltransferase PRMT10
+rcn:112183482	protein arginine N-methyltransferase PRMT10
+pper:18770150	protein arginine N-methyltransferase PRMT10
+pmum:103341021	protein arginine N-methyltransferase PRMT10
+pavi:110759972	protein arginine N-methyltransferase PRMT10
+pdul:117635804	protein arginine N-methyltransferase PRMT10
+mdm:103400460	protein arginine N-methyltransferase PRMT10-like
+mdm:103448368	protein arginine N-methyltransferase PRMT10-like
+zju:107432436	protein arginine N-methyltransferase PRMT10
+mnt:21408336	protein arginine N-methyltransferase PRMT10
+csav:115706212	protein arginine N-methyltransferase PRMT10
+csv:101210794	protein arginine N-methyltransferase PRMT10
+csv:105436012	chromatin target of PRMT1 protein
+cmo:103502733	protein arginine N-methyltransferase PRMT10
+bhj:120071762	protein arginine N-methyltransferase PRMT10
+mcha:111014571	protein arginine N-methyltransferase PRMT10
+cmax:111485212	protein arginine N-methyltransferase PRMT10
+cmos:111461802	protein arginine N-methyltransferase PRMT10
+cpep:111780621	protein arginine N-methyltransferase PRMT10
+rcu:8269552	protein arginine N-methyltransferase PRMT10
+jcu:105639318	protein arginine N-methyltransferase PRMT10
+hbr:110636049	protein arginine N-methyltransferase PRMT10
+mesc:110600161	protein arginine N-methyltransferase PRMT10
+pop:18107646	protein arginine N-methyltransferase PRMT10
+peu:105116652	protein arginine N-methyltransferase PRMT10
+palz:118054183	protein arginine N-methyltransferase PRMT10
+jre:109006274	protein arginine N-methyltransferase PRMT10-like
+jre:109009771	protein arginine N-methyltransferase PRMT10-like isoform X1
+cill:122305100	protein arginine N-methyltransferase PRMT10-like
+cill:122306567	protein arginine N-methyltransferase PRMT10-like
+qsu:112002648	protein arginine N-methyltransferase PRMT10-like
+qsu:112032753	protein arginine N-methyltransferase PRMT10-like
+qsu:112032754	protein arginine N-methyltransferase PRMT10-like
+qlo:115977028	protein arginine N-methyltransferase PRMT10
+twl:119993324	protein arginine N-methyltransferase PRMT10-like
+twl:119997962	protein arginine N-methyltransferase PRMT10-like
+vvi:100262845	protein arginine N-methyltransferase PRMT10
+vri:117925344	protein arginine N-methyltransferase PRMT10
+sly:101263337	protein arginine N-methyltransferase PRMT10
+spen:107029038	protein arginine N-methyltransferase PRMT10
+sot:102597513	protein arginine N-methyltransferase PRMT10
+sstn:125842391	protein arginine N-methyltransferase PRMT10
+cann:107839052	protein arginine N-methyltransferase PRMT10 isoform X1
+nta:107785769	protein arginine N-methyltransferase PRMT10-like
+nta:107800790	protein arginine N-methyltransferase PRMT10-like
+nsy:104229054	protein arginine N-methyltransferase PRMT10
+nto:104090585	protein arginine N-methyltransferase PRMT10
+nau:109228777	protein arginine N-methyltransferase PRMT10
+ini:109186542	protein arginine N-methyltransferase PRMT10
+ini:109154956	chromatin target of PRMT1 protein-like
+ini:109168242	chromatin target of PRMT1 protein-like
+itr:116011937	protein arginine N-methyltransferase PRMT10
+sind:105162103	protein arginine N-methyltransferase PRMT10
+oeu:111384203	protein arginine N-methyltransferase PRMT10
+egt:105974123	protein arginine N-methyltransferase PRMT10
+sspl:121805958	protein arginine N-methyltransferase PRMT10-like
+sspl:121807269	protein arginine N-methyltransferase PRMT10-like
+apan:127239572	protein arginine N-methyltransferase PRMT10
+han:110886806	protein arginine N-methyltransferase PRMT10
+han:110893862	protein arginine N-methyltransferase PRMT10
+han:110881047	protein arginine N-methyltransferase PRMT10-like
+ecad:122595721	protein arginine N-methyltransferase PRMT10
+lsv:111887201	protein arginine N-methyltransferase PRMT10
+lsv:111906126	protein arginine N-methyltransferase PRMT10
+ccav:112517476	protein arginine N-methyltransferase PRMT10
+dcr:108211212	protein arginine N-methyltransferase PRMT10
+csin:114276079	protein arginine N-methyltransferase PRMT10-like isoform X1
+csin:114307230	protein arginine N-methyltransferase PRMT10-like isoform X1
+bvg:104902100	protein arginine N-methyltransferase PRMT10
+soe:110800706	protein arginine N-methyltransferase PRMT10 isoform X1
+cqi:110707882	protein arginine N-methyltransferase PRMT10-like
+cqi:110729129	protein arginine N-methyltransferase PRMT10-like
+nnu:104595331	protein arginine N-methyltransferase PRMT10
+ming:122072780	protein arginine N-methyltransferase PRMT10
+tss:122648424	protein arginine N-methyltransferase PRMT10-like
+tss:122653195	protein arginine N-methyltransferase PRMT10-like
+psom:113340902	protein arginine N-methyltransferase PRMT10-like
+psom:113355689	protein arginine N-methyltransferase PRMT10-like
+osa:4340089	protein arginine N-methyltransferase PRMT10
+obr:102714837	protein arginine N-methyltransferase PRMT10
+ogl:127776130	protein arginine N-methyltransferase PRMT10
+bdi:100826165	protein arginine N-methyltransferase PRMT10
+ats:109743552	protein arginine N-methyltransferase PRMT10-like
+ats:109748022	protein arginine N-methyltransferase PRMT10
+ats:109748266	chromatin target of PRMT1 protein-like
+tdc:119287790	protein arginine N-methyltransferase PRMT10
+tdc:119331874	protein arginine N-methyltransferase PRMT10-like
+taes:123088001	protein arginine N-methyltransferase PRMT10
+taes:123151859	protein arginine N-methyltransferase PRMT10
+taes:123168447	protein arginine N-methyltransferase PRMT10-like
+tua:125520054	protein arginine N-methyltransferase PRMT10
+lper:127311333	protein arginine N-methyltransferase PRMT10
+sbi:8068760	protein arginine N-methyltransferase PRMT10
+sita:101753793	protein arginine N-methyltransferase PRMT10
+svs:117851276	protein arginine N-methyltransferase PRMT10
+pvir:120669012	protein arginine N-methyltransferase PRMT10
+pvir:120702567	protein arginine N-methyltransferase PRMT10-like
+phai:112889558	protein arginine N-methyltransferase PRMT10
+pda:103703948	protein arginine N-methyltransferase PRMT10
+egu:105047845	protein arginine N-methyltransferase PRMT10
+mus:103969353	protein arginine N-methyltransferase PRMT10
+zof:121980203	protein arginine N-methyltransferase PRMT10-like
+zof:121984120	protein arginine N-methyltransferase PRMT10-like
+dct:110101927	protein arginine N-methyltransferase PRMT10
+peq:110031509	protein arginine N-methyltransferase PRMT10
+peq:110035758	protein arginine N-methyltransferase PRMT10-like
+aof:109828764	protein arginine N-methyltransferase PRMT10
+ncol:116247787	protein arginine N-methyltransferase PRMT10
+atr:18431737	protein arginine N-methyltransferase PRMT10
+ppp:112286337	protein arginine N-methyltransferase PRMT10-like
+ppp:112292838	protein arginine N-methyltransferase PRMT10-like
+apro:F751_3638	Protein arginine N-methyltransferase PRMT10
+aor:AO090001000430	unnamed protein product; protein arginine N-methyltransferase PRMT1 and related enzymes
+lbc:LACBIDRAFT_245232	PRMT16201; protein arginine N-methyltransferase
+lbc:LACBIDRAFT_189321	PRMT16202; protein arginine N-methyltransferase
+ddi:DDB_G0291556	prmt1; protein arginine methyltransferase
+dfa:DFA_01982	prmt1; protein arginine methyltransferase
+bbo:BBOV_II002665	C-terminal duplication domain of Friend of PRMT1 (FoP) family protein
+tgo:TGME49_219520	PRMT1; histone arginine methyltransferase PRMT1
+aaf:AURANDRAFT_1146	PRMT1; hypothetical protein
+smal:SMALA_6707	protein arginine N-methyltransferase PRMT1-related enzyme

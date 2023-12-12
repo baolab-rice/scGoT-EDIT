@@ -1,0 +1,272 @@
+ENTRY       2776              CDS       T01001
+SYMBOL      GNAQ, CMAL, CMC1, G-ALPHA-q, GAQ, SWS
+NAME        (RefSeq) G protein subunit alpha q
+ORTHOLOGY   K04634  guanine nucleotide-binding protein G(q) subunit alpha
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04015  Rap1 signaling pathway
+            hsa04020  Calcium signaling pathway
+            hsa04022  cGMP-PKG signaling pathway
+            hsa04062  Chemokine signaling pathway
+            hsa04071  Sphingolipid signaling pathway
+            hsa04261  Adrenergic signaling in cardiomyocytes
+            hsa04270  Vascular smooth muscle contraction
+            hsa04371  Apelin signaling pathway
+            hsa04540  Gap junction
+            hsa04611  Platelet activation
+            hsa04713  Circadian entrainment
+            hsa04720  Long-term potentiation
+            hsa04723  Retrograde endocannabinoid signaling
+            hsa04724  Glutamatergic synapse
+            hsa04725  Cholinergic synapse
+            hsa04726  Serotonergic synapse
+            hsa04728  Dopaminergic synapse
+            hsa04730  Long-term depression
+            hsa04750  Inflammatory mediator regulation of TRP channels
+            hsa04911  Insulin secretion
+            hsa04912  GnRH signaling pathway
+            hsa04915  Estrogen signaling pathway
+            hsa04916  Melanogenesis
+            hsa04918  Thyroid hormone synthesis
+            hsa04921  Oxytocin signaling pathway
+            hsa04922  Glucagon signaling pathway
+            hsa04924  Renin secretion
+            hsa04925  Aldosterone synthesis and secretion
+            hsa04927  Cortisol synthesis and secretion
+            hsa04928  Parathyroid hormone synthesis, secretion and action
+            hsa04929  GnRH secretion
+            hsa04934  Cushing syndrome
+            hsa04935  Growth hormone synthesis, secretion and action
+            hsa04961  Endocrine and other factor-regulated calcium reabsorption
+            hsa04970  Salivary secretion
+            hsa04971  Gastric acid secretion
+            hsa04972  Pancreatic secretion
+            hsa05010  Alzheimer disease
+            hsa05016  Huntington disease
+            hsa05017  Spinocerebellar ataxia
+            hsa05022  Pathways of neurodegeneration - multiple diseases
+            hsa05135  Yersinia infection
+            hsa05142  Chagas disease
+            hsa05143  African trypanosomiasis
+            hsa05146  Amoebiasis
+            hsa05163  Human cytomegalovirus infection
+            hsa05170  Human immunodeficiency virus 1 infection
+            hsa05200  Pathways in cancer
+NETWORK     nt06124  Chemokine signaling (viruses)
+            nt06135  Cytoskeletal regulation (viruses and bacteria)
+            nt06161  Human immunodeficiency virus type 1 (HIV-1)
+            nt06162  Hepatitis B virus (HBV)
+            nt06167  Human cytomegalovirus (HCMV)
+            nt06263  Hepatocellular carcinoma
+            nt06316  Angiotensin-aldosterone signaling
+            nt06318  CaSR-PTH signaling
+            nt06322  TRH-TSH-TH signaling
+            nt06323  KISS1-GnRH-LH/FSH-E2 signaling
+            nt06361  Hypogonadotropic hypogonadism
+            nt06410  Calcium signaling
+            nt06460  Alzheimer disease
+            nt06461  Huntington disease
+            nt06462  Spinocerebellar ataxia
+            nt06463  Parkinson disease
+            nt06464  Amyotrophic lateral sclerosis
+            nt06465  Prion disease
+  ELEMENT   N00291  CaSR-PTH signaling pathway
+            N00301  Angiotensin-aldosterone signaling pathway
+            N00401  CXCR4-GNAQ-PLCB/G-calcineurin signaling pathway
+            N00402  HCMV US28 to GNAQ-PLCB/G-calcineurin signaling pathway
+            N00407  HCMV UL33 to GNAQ-PLCB/G-calcineurin signaling pathway
+            N00432  HIV gp120 to CXCR4-GNAQ-PLCB/G-calcineurin
+            N00546  CXCL12-CXCR4-PKC-ERK signaling pathaway
+            N00793  TSH-DUOX2-TG signaling pathway
+            N00869  KISS1-KISS1R-PLCB-PKC signaling pathway
+            N00870  Mutation-inactivated KISS1 to KISS1-KISS1R-PLCB-PKC signaling pathway
+            N00871  Mutation-inactivated KISS1R to KISS1-KISS1R-PLCB-PKC signaling pathway
+            N00873  GnRH-GnRHR-PLCB-PKC signaling pathway
+            N00875  Mutation-inactivated GnRHR to GnRH-GnRHR-PLCB-PKC signaling pathway
+            N00882  TAC3-TACR3-PLC-PKC signaling pathway
+            N00884  Mutation-inactivated TACR3 to TAC3-TACR3-PLC-PKC signaling pathway
+            N00918  TRH-TRHR-PLCB-PKC signaling pathway
+            N00953  mGluR1-TRPC3 signaling pathway
+            N00954  Mutation-activated GRM1 to mGluR1-TRPC3 signaling pathway
+            N00955  Mutation-inactivated PRKCG to mGluR1-TRPC3 signaling pathway
+            N00956  Mutation-activated PRKCG to mGluR1-TRPC3 signaling pathway
+            N00957  Mutation-caused abberant ATXN2/3 to mGluR5-Ca2+ -apoptotic pathway
+            N00958  Mutation-activated ITPR1 to mGluR1-TRPC3 signaling pathway
+            N00959  ITPR1-reduced expression to mGluR1-TRPC3 signaling pathway
+            N00960  Mutation-caused aberrant SPTBN2 to mGluR1-TRPC3 signaling pathway
+            N00984  mGluR5-Ca2+ -apoptotic pathway
+            N00985  Mutation-caused aberrant Htt to mGluR5-Ca2+ -apoptotic pathway
+            N01000  mAChR-Ca2+ -apoptotic pathway
+            N01001  Mutation-caused aberrant Abeta to mAchR-Ca2+ -apoptotic pathway
+            N01002  Mutation-caused aberrant Abeta to mGluR5-Ca2+ -apoptotic pathway
+            N01104  LPA-GNAQ/11-RhoA signaling pathway
+            N01105  Yersinia YpkA to LPA-GNAQ-RhoA signaling pathway
+DISEASE     H01809  Sturge-Weber syndrome
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04015 Rap1 signaling pathway
+                2776 (GNAQ)
+               04371 Apelin signaling pathway
+                2776 (GNAQ)
+               04020 Calcium signaling pathway
+                2776 (GNAQ)
+               04071 Sphingolipid signaling pathway
+                2776 (GNAQ)
+               04022 cGMP-PKG signaling pathway
+                2776 (GNAQ)
+             09140 Cellular Processes
+              09144 Cellular community - eukaryotes
+               04540 Gap junction
+                2776 (GNAQ)
+             09150 Organismal Systems
+              09151 Immune system
+               04611 Platelet activation
+                2776 (GNAQ)
+               04062 Chemokine signaling pathway
+                2776 (GNAQ)
+              09152 Endocrine system
+               04911 Insulin secretion
+                2776 (GNAQ)
+               04922 Glucagon signaling pathway
+                2776 (GNAQ)
+               04929 GnRH secretion
+                2776 (GNAQ)
+               04912 GnRH signaling pathway
+                2776 (GNAQ)
+               04915 Estrogen signaling pathway
+                2776 (GNAQ)
+               04921 Oxytocin signaling pathway
+                2776 (GNAQ)
+               04935 Growth hormone synthesis, secretion and action
+                2776 (GNAQ)
+               04918 Thyroid hormone synthesis
+                2776 (GNAQ)
+               04928 Parathyroid hormone synthesis, secretion and action
+                2776 (GNAQ)
+               04916 Melanogenesis
+                2776 (GNAQ)
+               04924 Renin secretion
+                2776 (GNAQ)
+               04925 Aldosterone synthesis and secretion
+                2776 (GNAQ)
+               04927 Cortisol synthesis and secretion
+                2776 (GNAQ)
+              09153 Circulatory system
+               04261 Adrenergic signaling in cardiomyocytes
+                2776 (GNAQ)
+               04270 Vascular smooth muscle contraction
+                2776 (GNAQ)
+              09154 Digestive system
+               04970 Salivary secretion
+                2776 (GNAQ)
+               04971 Gastric acid secretion
+                2776 (GNAQ)
+               04972 Pancreatic secretion
+                2776 (GNAQ)
+              09155 Excretory system
+               04961 Endocrine and other factor-regulated calcium reabsorption
+                2776 (GNAQ)
+              09156 Nervous system
+               04724 Glutamatergic synapse
+                2776 (GNAQ)
+               04725 Cholinergic synapse
+                2776 (GNAQ)
+               04728 Dopaminergic synapse
+                2776 (GNAQ)
+               04726 Serotonergic synapse
+                2776 (GNAQ)
+               04720 Long-term potentiation
+                2776 (GNAQ)
+               04730 Long-term depression
+                2776 (GNAQ)
+               04723 Retrograde endocannabinoid signaling
+                2776 (GNAQ)
+              09157 Sensory system
+               04750 Inflammatory mediator regulation of TRP channels
+                2776 (GNAQ)
+              09159 Environmental adaptation
+               04713 Circadian entrainment
+                2776 (GNAQ)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05200 Pathways in cancer
+                2776 (GNAQ)
+              09172 Infectious disease: viral
+               05170 Human immunodeficiency virus 1 infection
+                2776 (GNAQ)
+               05163 Human cytomegalovirus infection
+                2776 (GNAQ)
+              09171 Infectious disease: bacterial
+               05135 Yersinia infection
+                2776 (GNAQ)
+              09174 Infectious disease: parasitic
+               05146 Amoebiasis
+                2776 (GNAQ)
+               05142 Chagas disease
+                2776 (GNAQ)
+               05143 African trypanosomiasis
+                2776 (GNAQ)
+              09164 Neurodegenerative disease
+               05010 Alzheimer disease
+                2776 (GNAQ)
+               05016 Huntington disease
+                2776 (GNAQ)
+               05017 Spinocerebellar ataxia
+                2776 (GNAQ)
+               05022 Pathways of neurodegeneration - multiple diseases
+                2776 (GNAQ)
+              09167 Endocrine and metabolic disease
+               04934 Cushing syndrome
+                2776 (GNAQ)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04147 Exosome [BR:hsa04147]
+                2776 (GNAQ)
+               04031 GTP-binding proteins [BR:hsa04031]
+                2776 (GNAQ)
+            Exosome [BR:hsa04147]
+             Exosomal proteins
+              Exosomal proteins of other body fluids (saliva and urine)
+               2776 (GNAQ)
+            GTP-binding proteins [BR:hsa04031]
+             Heterotrimeric G-proteins
+              Alpha Subunits
+               Alpha type 3 (Gq/11) [OT]
+                2776 (GNAQ)
+POSITION    9:complement(77716097..78031811)
+MOTIF       Pfam: G-alpha Arf Gtr1_RagA TniB AAA_29
+DBLINKS     NCBI-GeneID: 2776
+            NCBI-ProteinID: NP_002063
+            OMIM: 600998
+            HGNC: 4390
+            Ensembl: ENSG00000156052
+            Pharos: P50148(Tbio)
+            UniProt: P50148 A0A024R240
+STRUCTURE   PDB
+AASEQ       359
+            MTLESIMACCLSEEAKEARRINDEIERQLRRDKRDARRELKLLLLGTGESGKSTFIKQMR
+            IIHGSGYSDEDKRGFTKLVYQNIFTAMQAMIRAMDTLKIPYKYEHNKAHAQLVREVDVEK
+            VSAFENPYVDAIKSLWNDPGIQECYDRRREYQLSDSTKYYLNDLDRVADPAYLPTQQDVL
+            RVRVPTTGIIEYPFDLQSVIFRMVDVGGQRSERRKWIHCFENVTSIMFLVALSEYDQVLV
+            ESDNENRMEESKALFRTIITYPWFQNSSVILFLNKKDLLEEKIMYSHLVDYFPEYDGPQR
+            DAQAAREFILKMFVDLNPDSDKIIYSHFTCATDTENIRFVFAAVKDTILQLNLKEYNLV
+NTSEQ       1080
+            atgactctggagtccatcatggcgtgctgcctgagcgaggaggccaaggaagcccggcgg
+            atcaacgacgagatcgagcggcagctccgcagggacaagcgggacgcccgccgggagctc
+            aagctgctgctgctcgggacaggagagagtggcaagagtacgtttatcaagcagatgaga
+            atcatccatgggtcaggatactctgatgaagataaaaggggcttcaccaagctggtgtat
+            cagaacatcttcacggccatgcaggccatgatcagagccatggacacactcaagatccca
+            tacaagtatgagcacaataaggctcatgcacaattagttcgagaagttgatgtggagaag
+            gtgtctgcttttgagaatccatatgtagatgcaataaagagtttatggaatgatcctgga
+            atccaggaatgctatgatagacgacgagaatatcaattatctgactctaccaaatactat
+            cttaatgacttggaccgcgtagctgaccctgcctacctgcctacgcaacaagatgtgctt
+            agagttcgagtccccaccacagggatcatcgaatacccctttgacttacaaagtgtcatt
+            ttcagaatggtcgatgtagggggccaaaggtcagagagaagaaaatggatacactgcttt
+            gaaaatgtcacctctatcatgtttctagtagcgcttagtgaatatgatcaagttctcgtg
+            gagtcagacaatgagaaccgaatggaggaaagcaaggctctctttagaacaattatcaca
+            tacccctggttccagaactcctcggttattctgttcttaaacaagaaagatcttctagag
+            gagaaaatcatgtattcccatctagtcgactacttcccagaatatgatggaccccagaga
+            gatgcccaggcagcccgagaattcattctgaagatgttcgtggacctgaacccagacagt
+            gacaaaattatctactcccacttcacgtgcgccacagacaccgagaatatccgctttgtc
+            tttgctgccgtcaaggacaccatcctccagttgaacctgaaggagtacaatctggtctaa
+///

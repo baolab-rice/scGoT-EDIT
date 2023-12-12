@@ -1,0 +1,48 @@
+ENTRY       79003             CDS       T01001
+SYMBOL      MIS12, 2510025F08Rik, KNTC2AP, MTW1, hMis12
+NAME        (RefSeq) MIS12 kinetochore complex component
+ORTHOLOGY   K11543  kinetochore-associated protein MIS12
+ORGANISM    hsa  Homo sapiens (human)
+NETWORK     nt06515  Regulation of kinetochore-microtubule interactions
+  ELEMENT   N01526  Organization of the outer kinetochore
+            N01532  Kinetochore targeting of MAD1-MAD2
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03036 Chromosome and associated proteins [BR:hsa03036]
+                79003 (MIS12)
+            Chromosome and associated proteins [BR:hsa03036]
+             Eukaryotic type
+              Centromeric chromatin formation proteins
+               Kinetochore proteins
+                KMN network proteins
+                 MIS12 complex
+                  79003 (MIS12)
+POSITION    17:5486374..5490811
+MOTIF       Pfam: Mis12 SpecificRecomb DUF349 60KD_IMP
+DBLINKS     NCBI-GeneID: 79003
+            NCBI-ProteinID: NP_001245146
+            OMIM: 609178
+            HGNC: 24967
+            Ensembl: ENSG00000167842
+            Pharos: Q9H081(Tbio)
+            UniProt: Q9H081
+STRUCTURE   PDB
+AASEQ       205
+            MSVDPMTYEAQFFGFTPQTCMLRIYIAFQDYLFEVMQAVEQVILKKLDGIPDCDISPVQI
+            RKCTEKFLCFMKGHFDNLFSKMEQLFLQLILRIPSNILLPEDKCKETPYSEEDFQHLQKE
+            IEQLQEKYKTELCTKQALLAELEEQKIVQAKLKQTLTFFDELHNVGRDHGTSDFRESLVS
+            LVQNSRKLQNIRDNVEKESKRLKIS
+NTSEQ       618
+            atgtctgtggatccaatgacctacgaggcccagttctttggcttcacgccacaaacgtgc
+            atgcttcggatctacattgcatttcaagactacctatttgaagtgatgcaggccgttgaa
+            caggttattctgaagaagctggatggcatcccagactgtgacattagcccagtgcagatt
+            cgcaaatgcacagagaagtttctttgcttcatgaaaggacattttgataacctttttagc
+            aaaatggagcaactgtttttgcagctgattttacgtattccctcaaacatcttgcttcct
+            gaagataaatgtaaggagacaccttatagtgaggaagattttcagcatctccagaaagaa
+            attgaacagttacaggagaagtacaagactgaattatgtactaagcaggcccttcttgca
+            gaattagaagagcaaaaaattgttcaggccaaactcaaacagacgttgactttctttgat
+            gagcttcataatgttggcagagatcatgggactagtgattttagggagagtttagtatcc
+            ctggttcagaactccagaaaactacagaacattagagacaatgtggaaaaggaatcgaaa
+            cgactgaaaatatcttaa
+///

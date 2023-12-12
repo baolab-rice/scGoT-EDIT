@@ -1,0 +1,118 @@
+ENTRY       5137              CDS       T01001
+SYMBOL      PDE1C, DFNA74, Hcam3, cam-PDE_1C, hCam-3
+NAME        (RefSeq) phosphodiesterase 1C
+ORTHOLOGY   K13755  calcium/calmodulin-dependent 3',5'-cyclic nucleotide phosphodiesterase [EC:3.1.4.17]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00230  Purine metabolism
+            hsa01100  Metabolic pathways
+            hsa04020  Calcium signaling pathway
+            hsa04740  Olfactory transduction
+            hsa04742  Taste transduction
+            hsa04924  Renin secretion
+            hsa05032  Morphine addiction
+DISEASE     H00604  Deafness, autosomal dominant
+DRUG_TARGET Aminophylline (DG01062): D00227 D05429<JP> D11630<US>
+            Bemoradan: D03075
+            Bucladesine (DG00230): D01238<JP> D07546
+            Choline theophyllinate: D02017
+            Diprophylline: D00691<JP>
+            Enprofylline: D04006
+            Flavoxate (DG00477): D00718<JP/US> D07961
+            Lenrispodun (DG03118): D11883 D11884
+            Moxaverine (DG00045): D07089 D08238
+            Oxagrelate: D05278
+            Papaverine (DG00043): D02218<JP> D07425 D07439
+            Prinoxodan: D05612
+            Proxyphylline: D01771<JP>
+            Theophylline (DG01061): D00371<JP/US> D01712 D06103 D06104
+            Theosalicin: D09822
+            Tibenelast sodium: D06132
+            Trapidil: D01220<JP>
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09104 Nucleotide metabolism
+               00230 Purine metabolism
+                5137 (PDE1C)
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04020 Calcium signaling pathway
+                5137 (PDE1C)
+             09150 Organismal Systems
+              09152 Endocrine system
+               04924 Renin secretion
+                5137 (PDE1C)
+              09157 Sensory system
+               04740 Olfactory transduction
+                5137 (PDE1C)
+               04742 Taste transduction
+                5137 (PDE1C)
+             09160 Human Diseases
+              09165 Substance dependence
+               05032 Morphine addiction
+                5137 (PDE1C)
+            Enzymes [BR:hsa01000]
+             3. Hydrolases
+              3.1  Acting on ester bonds
+               3.1.4  Phosphoric-diester hydrolases
+                3.1.4.17  3',5'-cyclic-nucleotide phosphodiesterase
+                 5137 (PDE1C)
+POSITION    7:complement(31616777..32428224)
+MOTIF       Pfam: PDEase_I PDEase_I_N
+DBLINKS     NCBI-GeneID: 5137
+            NCBI-ProteinID: NP_001177986
+            OMIM: 602987
+            HGNC: 8776
+            Ensembl: ENSG00000154678
+            Pharos: Q14123(Tclin)
+            UniProt: Q14123
+AASEQ       709
+            MESPTKEIEEFESNSLKYLQPEQIEKIWLRLRGLRKYKKTSQRLRSLVKQLERGEASVVD
+            LKKNLEYAATVLESVYIDETRRLLDTEDELSDIQSDAVPSEVRDWLASTFTRQMGMMLRR
+            SDEKPRFKSIVHAVQAGIFVERMYRRTSNMVGLSYPPAVIEALKDVDKWSFDVFSLNEAS
+            GDHALKFIFYELLTRYDLISRFKIPISALVSFVEALEVGYSKHKNPYHNLMHAADVTQTV
+            HYLLYKTGVANWLTELEIFAIIFSAAIHDYEHTGTTNNFHIQTRSDPAILYNDRSVLENH
+            HLSAAYRLLQDDEEMNILINLSKDDWREFRTLVIEMVMATDMSCHFQQIKAMKTALQQPE
+            AIEKPKALSLMLHTADISHPAKAWDLHHRWTMSLLEEFFRQGDREAELGLPFSPLCDRKS
+            TMVAQSQVGFIDFIVEPTFTVLTDMTEKIVSPLIDETSQTGGTGQRRSSLNSISSSDAKR
+            SGVKTSGSEGSAPINNSVISVDYKSFKATWTEVVHINRERWRAKVPKEEKAKKEAEEKAR
+            LAAEEQQKEMEAKSQAEEGASGKAEKKTSGETKNQVNGTRANKSDNPRGKNSKAEKSSGE
+            QQQNGDFKDGKNKTDKKDHSNIGNDSKKTDGTKQRSHGSPAPSTSSTCRLTLPVIKPPLR
+            HFKRPAYASSSYAPSVSKKTDEHPARYKMLDQRIKMKKIQNISHNWNRK
+NTSEQ       2130
+            atggagtcgccaaccaaggagattgaagaatttgagagcaactctctgaaatacctgcaa
+            ccggaacagatcgagaaaatctggcttcggctccgcgggctgaggaaatataagaaaacg
+            tcccagagattacggtctttggtcaaacaattagagagaggggaagcttcagtggtagat
+            cttaagaagaatttggaatatgcagccacagtgcttgaatctgtgtatattgatgaaaca
+            aggagactcctggatacagaggatgagctcagtgacattcagtcagatgctgtgccttct
+            gaggtccgagactggctggcctccaccttcacgcggcagatggggatgatgctcaggagg
+            agcgacgagaagccccggttcaagagcatcgttcacgcagtgcaggctgggatatttgtg
+            gagagaatgtatagacggacatcaaacatggttggactgagctatccaccagctgttatt
+            gaggcattaaaggatgtggacaagtggtcctttgacgtcttttccctcaatgaggccagt
+            ggggatcatgcactgaaatttattttctatgaactactcacacgttatgatctgatcagc
+            cgtttcaagatccccatttctgcacttgtctcatttgtggaggccctggaagtgggatac
+            agcaagcacaaaaatccttaccataacttaatgcacgctgccgatgttacacagacagtg
+            cattacctcctctataagacaggagtggcgaactggctgacggagctggagatctttgct
+            ataatcttctcagctgccatccatgactacgagcataccggaaccaccaacaatttccac
+            attcagactcggtctgatccagctattctgtataatgacagatctgtactggagaatcac
+            catttaagtgcagcttatcgccttctgcaagatgacgaggaaatgaatattttgattaac
+            ctctcaaaggatgactggagggagtttcgaaccttggtaattgaaatggtgatggccaca
+            gatatgtcttgtcacttccaacaaatcaaagcaatgaagactgctctgcagcagccagaa
+            gccattgaaaagccaaaagccttatcccttatgctgcatacagcagatattagccatcca
+            gcaaaagcatgggacctccatcatcgctggacaatgtcactcctggaggagttcttcaga
+            cagggtgacagagaagcagagctggggctgcctttttctcctctgtgtgaccgaaagtcc
+            actatggttgctcagtcacaagtaggtttcattgatttcatcgtggaacccaccttcact
+            gtgcttacggacatgaccgagaagattgtgagtccattaatcgatgaaacctctcaaact
+            ggtgggacaggacagaggcgttcgagtttgaatagcatcagctcgtcagatgccaagcga
+            tcaggtgtcaagacctctggttcagagggaagtgccccgatcaacaattctgtcatctcc
+            gttgactataagagctttaaagctacttggacggaagtggtgcacatcaatcgggagaga
+            tggagggccaaggtacccaaagaggagaaggccaagaaggaagcagaggaaaaggctcgc
+            ctggccgcagaggagcagcaaaaggaaatggaagccaaaagccaggctgaagaaggcgca
+            tctggcaaagctgagaaaaagacgtctggagaaactaagaatcaagtcaatggaacacgg
+            gcaaacaaaagtgacaaccctcgtgggaaaaactccaaagccgagaagtcatcaggagaa
+            cagcaacagaatggtgacttcaaagatggtaaaaataagacagacaagaaggatcactct
+            aacatcggaaatgattcaaagaaaacagatggcacaaaacagcgttctcacggctcacca
+            gccccaagcaccagctccacgtgtcgccttacgttgccagtcatcaagcctcctttgcgt
+            cattttaaacgccctgcttacgcatctagctcctatgcaccttcagtctcaaagaaaact
+            gatgagcatcctgcaaggtacaagatgctggatcagaggatcaaaatgaaaaagattcag
+            aacatctcacataactggaacagaaaatag
+///

@@ -1,0 +1,34 @@
+ENTRY       8721              CDS       T01001
+SYMBOL      EDF1, CFAP280, EDF-1, MBF1
+NAME        (RefSeq) endothelial differentiation related factor 1
+ORTHOLOGY   K03627  putative transcription factor
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09190 Not Included in Pathway or Brite
+              09192 Unclassified: genetic information processing
+               99973 Transcription
+                8721 (EDF1)
+POSITION    9:complement(136862119..136866308)
+MOTIF       Pfam: MBF1 HTH_3 HTH_31 HTH_19 DUF6318
+DBLINKS     NCBI-GeneID: 8721
+            NCBI-ProteinID: NP_003783
+            OMIM: 605107
+            HGNC: 3164
+            Ensembl: ENSG00000107223
+            Pharos: O60869(Tbio)
+            UniProt: O60869
+STRUCTURE   PDB
+AASEQ       148
+            MAESDWDTVTVLRKKGPTAAQAKSKQAILAAQRRGEDVETSKKWAAGQNKQHSITKNTAK
+            LDRETEELHHDRVTLEVGKVIQQGRQSKGLTQKDLATKINEKPQVIADYESGRAIPNNQV
+            LGKIERAIGLKLRGKDIGKPIEKGPRAK
+NTSEQ       447
+            atggccgagagcgactgggacacggtgacggtgctgcgcaagaagggccctacggccgcc
+            caggccaaatccaagcaggctatcttagcggcacagagacgaggagaagatgtggagact
+            tccaagaaatgggctgctggccagaacaaacaacattctattaccaagaacacggccaag
+            ctggaccgggagacagaggagctgcaccatgacagggtgaccctggaggtgggcaaggtg
+            atccagcaaggtcggcagagcaaggggcttacgcagaaggacctggccacgaaaatcaat
+            gagaagccacaggtgatcgcggactatgagagcggacgggccatacccaataaccaggtg
+            cttggcaaaatcgagcgggccattggcctcaagctccggggaaaggacattggaaagccc
+            atcgagaaggggcctagggcgaaatga
+///

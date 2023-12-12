@@ -1,0 +1,51 @@
+ENTRY       6917              CDS       T01001
+SYMBOL      TCEA1, GTF2S, SII, TCEA, TF2S, TFIIS
+NAME        (RefSeq) transcription elongation factor A1
+ORTHOLOGY   K03145  transcription elongation factor S-II
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                6917 (TCEA1)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Other transcription-related factors
+                Transcription elongation factors
+                 6917 (TCEA1)
+POSITION    8:complement(53966556..54022448)
+MOTIF       Pfam: TFIIS_M TFIIS_C Med26 DBD_Tnp_Mut
+DBLINKS     NCBI-GeneID: 6917
+            NCBI-ProteinID: NP_006747
+            OMIM: 601425
+            HGNC: 11612
+            Ensembl: ENSG00000187735
+            Pharos: P23193(Tbio)
+            UniProt: P23193 A0A384MTX4
+STRUCTURE   PDB
+AASEQ       301
+            MEDEVVRFAKKMDKMVQKKNAAGALDLLKELKNIPMTLELLQSTRIGMSVNAIRKQSTDE
+            EVTSLAKSLIKSWKKLLDGPSTEKDLDEKKKEPAITSQNSPEAREESTSSGNVSNRKDET
+            NARDTYVSSFPRAPSTSDSVRLKCREMLAAALRTGDDYIAIGADEEELGSQIEEAIYQEI
+            RNTDMKYKNRVRSRISNLKDAKNPNLRKNVLCGNIPPDLFARMTAEEMASDELKEMRKNL
+            TKEAIREHQMAKTGGTQTDLFTCGKCKKKNCTYTQVQTRSADEPMTTFVVCNECGNRWKF
+            C
+NTSEQ       906
+            atggaggacgaagtggtccgctttgccaagaagatggacaagatggtgcagaagaagaac
+            gcggctggagcattggatttgctaaaggagcttaagaatattcctatgaccctggaatta
+            ctgcagtccacaagaatcggaatgtcagttaatgctattcgcaagcagagtacagatgag
+            gaagttacatctttggcaaagtctctcatcaaatcctggaaaaaattattagatgggcca
+            tcaactgagaaagaccttgacgaaaagaagaaagaacctgcaattacatcgcagaacagc
+            cctgaggcaagagaagaaagtacttccagcggcaatgtaagcaacagaaaggatgagaca
+            aatgctcgagatacttatgtttcatcctttcctcgggcaccaagcacttctgattctgtg
+            cggttgaagtgtagggagatgcttgctgcagctcttcgaacaggggatgactacattgca
+            attggagctgatgaggaagaattaggatctcaaattgaagaagctatatatcaagaaata
+            aggaatacagacatgaaatacaaaaatagagtacgaagtaggatatcaaatcttaaagat
+            gcaaaaaatccaaatttaaggaaaaatgtcctctgtgggaatattcctcctgacttattt
+            gctagaatgacagcagaggaaatggctagtgatgagctgaaagagatgcggaaaaacttg
+            accaaagaagccatcagagagcatcagatggccaagactggtgggacccagactgacttg
+            ttcacatgtggcaaatgtaaaaagaagaattgcacttacacacaggtacaaacccgtagt
+            gctgatgaaccaatgacaacatttgttgtctgtaatgaatgtggaaatcgatggaagttc
+            tgttga
+///

@@ -1,0 +1,84 @@
+ENTRY       4747              CDS       T01001
+SYMBOL      NEFL, CMT1F, CMT2E, CMTDIG, NF-L, NF68, NFL, PPP1R110
+NAME        (RefSeq) neurofilament light chain
+ORTHOLOGY   K04572  neurofilament light polypeptide
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa05014  Amyotrophic lateral sclerosis
+            hsa05022  Pathways of neurodegeneration - multiple diseases
+DISEASE     H00264  Charcot-Marie-Tooth disease
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09164 Neurodegenerative disease
+               05014 Amyotrophic lateral sclerosis
+                4747 (NEFL)
+               05022 Pathways of neurodegeneration - multiple diseases
+                4747 (NEFL)
+             09180 Brite Hierarchies
+              09181 Protein families: metabolism
+               01009 Protein phosphatases and associated proteins [BR:hsa01009]
+                4747 (NEFL)
+              09183 Protein families: signaling and cellular processes
+               04812 Cytoskeleton proteins [BR:hsa04812]
+                4747 (NEFL)
+            Protein phosphatases and associated proteins [BR:hsa01009]
+             Protein serine/threonine phosphatases
+              Phosphoprotein phosphatases (PPPs)
+               Protein phosphatase-1
+                PP1-interacting proteins (PIPs)
+                 4747 (NEFL)
+            Cytoskeleton proteins [BR:hsa04812]
+             Eukaryotic cytoskeleton proteins
+              Intermediate filaments
+               Intermediate filaments
+                Type IV
+                 4747 (NEFL)
+POSITION    8:complement(24950955..24956612)
+MOTIF       Pfam: Filament Filament_head DUF1664 TPR_MLP1_2 DUF573
+DBLINKS     NCBI-GeneID: 4747
+            NCBI-ProteinID: NP_006149
+            OMIM: 162280
+            HGNC: 7739
+            Ensembl: ENSG00000277586
+            Pharos: P07196(Tbio)
+            UniProt: P07196
+AASEQ       543
+            MSSFSYEPYYSTSYKRRYVETPRVHISSVRSGYSTARSAYSSYSAPVSSSLSVRRSYSSS
+            SGSLMPSLENLDLSQVAAISNDLKSIRTQEKAQLQDLNDRFASFIERVHELEQQNKVLEA
+            ELLVLRQKHSEPSRFRALYEQEIRDLRLAAEDATNEKQALQGEREGLEETLRNLQARYEE
+            EVLSREDAEGRLMEARKGADEAALARAELEKRIDSLMDEISFLKKVHEEEIAELQAQIQY
+            AQISVEMDVTKPDLSAALKDIRAQYEKLAAKNMQNAEEWFKSRFTVLTESAAKNTDAVRA
+            AKDEVSESRRLLKAKTLEIEACRGMNEALEKQLQELEDKQNADISAMQDTINKLENELRT
+            TKSEMARYLKEYQDLLNVKMALDIEIAAYRKLLEGEETRLSFTSVGSITSGYSQSSQVFG
+            RSAYGGLQTSSYLMSTRSFPSYYTSHVQEEQIEVEETIEAAKAEEAKDEPPSEGEAEEEE
+            KDKEEAEEEEAAEEEEAAKEESEEAKEEEEGGEGEEGEETKEAEEEEKKVEGAGEEQAAK
+            KKD
+NTSEQ       1632
+            atgagttccttcagctacgagccgtactactcgacctcctacaagcggcgctacgtggag
+            acgccccgggtgcacatctccagcgtgcgcagcggctacagcaccgcacgctcagcttac
+            tccagctactcggcgccggtgtcttcctcgctgtccgtgcgccgcagctactcctccagc
+            tctggatcgttgatgcccagtctggagaacctcgacctgagccaggtagccgccatcagc
+            aacgacctcaagtccatccgcacgcaggagaaggcgcagctccaggacctcaatgaccgc
+            ttcgccagcttcatcgagcgcgtgcacgagctggagcagcagaacaaggtcctggaagcc
+            gagctgctggtgctgcgccagaagcactccgagccatcccgcttccgggcgctgtacgag
+            caggagatccgcgacctgcgcctggcggcggaagatgccaccaacgagaagcaggcgctc
+            cagggcgagcgcgaagggctggaggagaccctgcgcaacctgcaggcgcgctatgaagag
+            gaggtgctgagccgcgaggacgccgagggccggctgatggaagcgcgcaaaggcgccgac
+            gaggcggcgctcgctcgcgccgagctcgagaagcgcatcgacagcttgatggacgaaatc
+            tcttttctgaagaaagtgcacgaagaggagatcgccgaactgcaggcgcagatccagtac
+            gcgcagatctccgtggagatggacgtgaccaagcccgacctttccgccgcgctcaaggac
+            atccgcgcgcagtacgagaagctggccgccaagaacatgcagaacgctgaggaatggttc
+            aagagccgcttcaccgtgctgaccgagagcgccgccaagaacaccgacgccgtgcgcgcc
+            gccaaggacgaggtgtccgagagccgtcgtctgctcaaggccaagaccctggaaatcgaa
+            gcatgccggggcatgaatgaagcgctggagaagcagctgcaggagctggaggacaagcag
+            aacgccgacatcagcgctatgcaggacacgatcaacaaattagaaaatgaattgaggacc
+            acaaagagtgaaatggcacgatacctaaaagaataccaagacctcctcaacgtgaagatg
+            gctttggatattgagattgcagcttacaggaaactcttggaaggcgaggagacccgactc
+            agtttcaccagcgtgggaagcataaccagtggctactcccagagctcccaggtctttggc
+            cgatctgcctacggcggtttacagaccagctcctatctgatgtccacccgctccttcccg
+            tcctactacaccagccatgtccaagaggagcagatcgaagtggaggaaaccattgaggct
+            gccaaggctgaggaagccaaggatgagcccccctctgaaggagaagccgaggaggaggag
+            aaggacaaggaagaggccgaggaagaggaggcagctgaagaggaagaagctgccaaggaa
+            gagtctgaagaagcaaaagaagaagaagaaggaggtgaaggtgaagaaggagaggaaacc
+            aaagaagctgaagaggaggagaagaaagttgaaggtgctggggaggaacaagcagctaag
+            aagaaagattga
+///

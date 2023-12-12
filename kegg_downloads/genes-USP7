@@ -1,0 +1,581 @@
+hsa:7874	USP7, C16DELp13.2, DEL16P13.2, HAFOUS, HAUSP, TEF1; ubiquitin specific peptidase 7
+hsa:1849	DUSP7, MKPX, PYST2; dual specificity phosphatase 7
+ptr:470826	DUSP7; dual specificity protein phosphatase 7
+ptr:453907	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X2
+pps:100988699	DUSP7; dual specificity protein phosphatase 7
+pps:100979081	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ggo:101152862	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X2
+ggo:101137316	DUSP7; dual specificity protein phosphatase 7
+pon:100437824	USP7; ubiquitin carboxyl-terminal hydrolase 7
+pon:112132767	DUSP7; dual specificity protein phosphatase 7
+nle:100583734	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+nle:100598626	DUSP7; dual specificity protein phosphatase 7
+hmh:116462225	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+hmh:116473412	DUSP7; dual specificity protein phosphatase 7
+mcc:698473	DUSP7; dual specificity protein phosphatase 7
+mcc:714625	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X2
+mcf:102139955	DUSP7; dual specificity protein phosphatase 7
+mcf:101926240	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+mni:105467794	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+mni:105480531	DUSP7; dual specificity protein phosphatase 7
+csab:103228044	USP7; ubiquitin specific peptidase 7
+csab:103227714	DUSP7; dual specificity phosphatase 7
+caty:105572150	USP7; LOW QUALITY PROTEIN: ubiquitin carboxyl-terminal hydrolase 7
+caty:105585544	DUSP7; dual specificity protein phosphatase 7
+panu:101019110	DUSP7; dual specificity protein phosphatase 7
+panu:100998724	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+tge:112614054	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+tge:112619787	DUSP7; dual specificity protein phosphatase 7 isoform X1
+mleu:105542598	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+mleu:105544020	DUSP7; dual specificity protein phosphatase 7
+rro:104663719	DUSP7; dual specificity protein phosphatase 7
+rro:104678381	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+rbb:108522360	DUSP7; dual specificity protein phosphatase 7
+rbb:108531140	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+tfn:117082610	DUSP7; dual specificity protein phosphatase 7
+tfn:117097671	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pteh:111528768	DUSP7; dual specificity protein phosphatase 7
+pteh:111551658	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+cang:105523819	DUSP7; dual specificity protein phosphatase 7
+cang:105525661	USP7; ubiquitin carboxyl-terminal hydrolase 7
+cjc:100410859	USP7; ubiquitin specific peptidase 7
+cjc:100387312	DUSP7; dual specificity phosphatase 7
+sbq:101038759	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+sbq:101037946	DUSP7; dual specificity protein phosphatase 7
+cimi:108308030	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+cimi:108316059	DUSP7; dual specificity protein phosphatase 7
+csyr:103260144	DUSP7; dual specificity protein phosphatase 7 isoform X1
+csyr:103262979	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+mmur:105875037	DUSP7; dual specificity protein phosphatase 7
+mmur:105882650	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+lcat:123623206	DUSP7; dual specificity protein phosphatase 7
+lcat:123632364	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pcoq:105811730	DUSP7; dual specificity protein phosphatase 7
+pcoq:105813076	USP7; ubiquitin carboxyl-terminal hydrolase 7
+oga:100945252	DUSP7; dual specificity protein phosphatase 7
+oga:100946169	USP7; ubiquitin carboxyl-terminal hydrolase 7
+mmu:252870	Usp7, 2210010O09Rik, Hausp; ubiquitin specific peptidase 7
+mmu:235584	Dusp7, Mkpx, Pyst2; dual specificity phosphatase 7
+mcal:110301891	Dusp7; dual specificity protein phosphatase 7
+mcal:110312081	Usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X2
+mpah:110327524	Dusp7; dual specificity protein phosphatase 7
+mpah:110329340	Usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+rno:360471	Usp7; ubiquitin carboxyl-terminal hydrolase 7
+rno:300980	Dusp7; dual specificity protein phosphatase 7
+mcoc:116073078	Dusp7; dual specificity protein phosphatase 7
+mcoc:116084844	Usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+anu:117693535	Dusp7; dual specificity protein phosphatase 7
+anu:117710204	Usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+mun:110550185	Dusp7; dual specificity protein phosphatase 7
+mun:110553202	Usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+cge:100765417	Dusp7; LOW QUALITY PROTEIN: dual specificity protein phosphatase 7 isoform X2
+cge:100769056	Usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X3
+maua:101822393	Dusp7; dual specificity protein phosphatase 7
+maua:101830474	Usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+prob:127219655	Usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+prob:127237235	Dusp7; dual specificity protein phosphatase 7
+pleu:114695529	Usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pleu:114710975	Dusp7; dual specificity protein phosphatase 7
+morg:121463667	Usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+morg:121464449	Dusp7; dual specificity protein phosphatase 7
+aamp:119810710	Dusp7; dual specificity protein phosphatase 7
+aamp:119811912	Usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ngi:103747440	Dusp7; dual specificity phosphatase 7
+ngi:103731591	Usp7; ubiquitin specific peptidase 7
+hgl:101699953	Dusp7; dual specificity phosphatase 7
+hgl:101715332	Usp7; ubiquitin specific peptidase 7
+cpoc:100723574	Dusp7; dual specificity protein phosphatase 7
+cpoc:100726431	Usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ccan:109685355	Dusp7; dual specificity protein phosphatase 7
+ccan:109695879	Usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+dord:105981866	Usp7; ubiquitin carboxyl-terminal hydrolase 7
+dord:105994535	Dusp7; dual specificity protein phosphatase 7
+dsp:122095746	Dusp7; LOW QUALITY PROTEIN: dual specificity protein phosphatase 7
+dsp:122123776	Usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+plop:125340325	Usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+plop:125342697	Dusp7; dual specificity protein phosphatase 7
+opi:101517636	DUSP7; dual specificity protein phosphatase 7
+opi:101517653	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+tup:102486409	USP7; ubiquitin specific peptidase 7
+tup:102488964	DUSP7; dual specificity phosphatase 7
+gvr:103583886	USP7; ubiquitin carboxyl-terminal hydrolase 7
+gvr:103600714	DUSP7; dual specificity protein phosphatase 7
+cfa:479854	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X2
+cfa:484742	DUSP7; dual specificity protein phosphatase 7
+clud:112640391	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+clud:112665872	DUSP7; dual specificity protein phosphatase 7
+vvp:112910673	DUSP7; dual specificity protein phosphatase 7
+vvp:112923306	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+vlg:121486920	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+vlg:121495887	DUSP7; dual specificity protein phosphatase 7
+aml:100468835	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+aml:100479162	DUSP7; dual specificity protein phosphatase 7
+umr:103668586	USP7; ubiquitin specific peptidase 7
+umr:103675073	DUSP7; dual specificity phosphatase 7
+uah:113256941	DUSP7; dual specificity protein phosphatase 7
+uah:113270814	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+uar:123783212	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+uar:123798722	DUSP7; dual specificity protein phosphatase 7
+mpuf:101672974	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X2
+mpuf:101678164	DUSP7; dual specificity protein phosphatase 7
+nvs:122895985	USP7; ubiquitin carboxyl-terminal hydrolase 7
+nvs:122909369	DUSP7; dual specificity protein phosphatase 7
+oro:101379726	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X2
+oro:101371435	DUSP7; dual specificity protein phosphatase 7 isoform X2
+eju:114219854	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+eju:114225054	DUSP7; dual specificity protein phosphatase 7
+zca:113917773	DUSP7; dual specificity protein phosphatase 7
+zca:113932039	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+mlx:118004868	DUSP7; dual specificity protein phosphatase 7
+mlx:118021818	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+nsu:110585062	DUSP7; dual specificity protein phosphatase 7 isoform X1
+nsu:110588043	USP7; ubiquitin carboxyl-terminal hydrolase 7
+lww:102727080	DUSP7; dual specificity protein phosphatase 7
+lww:102733330	USP7; ubiquitin carboxyl-terminal hydrolase 7
+fca:101101624	DUSP7; dual specificity protein phosphatase 7
+fca:101088134	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pyu:121019544	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pyu:121025147	DUSP7; dual specificity protein phosphatase 7
+pcoo:112852469	DUSP7; dual specificity protein phosphatase 7
+pcoo:112853157	USP7; LOW QUALITY PROTEIN: ubiquitin carboxyl-terminal hydrolase 7
+pbg:122487294	DUSP7; dual specificity protein phosphatase 7
+pbg:122471683	USP7; LOW QUALITY PROTEIN: ubiquitin carboxyl-terminal hydrolase 7
+ptg:102950246	USP7; ubiquitin specific peptidase 7
+ptg:102960345	DUSP7; dual specificity phosphatase 7
+ppad:109247889	DUSP7; dual specificity protein phosphatase 7
+ppad:109278301	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+hhv:120239434	DUSP7; dual specificity protein phosphatase 7
+hhv:120239827	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+bta:785016	DUSP7; dual specificity protein phosphatase 7
+bta:514813	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X2
+bom:102264982	USP7; ubiquitin specific peptidase 7
+bom:102275116	DUSP7; dual specificity phosphatase 7
+biu:109576294	DUSP7; dual specificity protein phosphatase 7
+biu:109578469	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+bbub:102410328	DUSP7; dual specificity protein phosphatase 7
+bbub:102408990	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+bbis:104988951	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+bbis:104997273	DUSP7; dual specificity protein phosphatase 7
+chx:102173698	DUSP7; dual specificity protein phosphatase 7
+chx:102188997	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+oas:101106735	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X2
+oas:101112604	DUSP7; dual specificity protein phosphatase 7
+btax:128043968	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+btax:128046209	DUSP7; dual specificity protein phosphatase 7
+oda:120855595	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+oda:120868345	DUSP7; dual specificity protein phosphatase 7
+ccad:122424283	DUSP7; dual specificity protein phosphatase 7
+ccad:122432951	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ssc:100190899	USP7; ubiquitin carboxyl-terminal hydrolase 7
+ssc:100521473	DUSP7; dual specificity protein phosphatase 7
+cfr:102504036	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+cfr:102520352	DUSP7; dual specificity protein phosphatase 7
+cbai:105074103	USP7; ubiquitin carboxyl-terminal hydrolase 7
+cbai:105080190	DUSP7; dual specificity protein phosphatase 7
+cdk:105093526	DUSP7; dual specificity protein phosphatase 7
+cdk:105098596	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+vpc:102526577	DUSP7; dual specificity protein phosphatase 7
+vpc:102528254	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+bacu:103009109	DUSP7; dual specificity phosphatase 7
+bacu:103006618	USP7; ubiquitin specific peptidase 7
+lve:103083844	DUSP7; dual specificity protein phosphatase 7
+lve:103075423	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+oor:101288049	DUSP7; dual specificity protein phosphatase 7
+oor:101271260	USP7; ubiquitin carboxyl-terminal hydrolase 7
+dle:111163479	USP7; LOW QUALITY PROTEIN: ubiquitin carboxyl-terminal hydrolase 7
+dle:111174324	DUSP7; dual specificity protein phosphatase 7
+pcad:102985798	DUSP7; dual specificity protein phosphatase 7
+pcad:102996770	USP7; ubiquitin carboxyl-terminal hydrolase 7
+psiu:116740062	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+psiu:116761883	DUSP7; dual specificity protein phosphatase 7
+nasi:112400527	DUSP7; dual specificity protein phosphatase 7
+nasi:112409381	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ecb:100057484	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ecb:100060559	DUSP7; dual specificity protein phosphatase 7
+epz:103546486	DUSP7; dual specificity phosphatase 7
+epz:103556240	USP7; ubiquitin specific peptidase 7
+eai:106821751	DUSP7; dual specificity protein phosphatase 7
+eai:106836766	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X3
+myb:102244142	USP7; ubiquitin specific peptidase 7
+myb:102254748	DUSP7; dual specificity phosphatase 7
+myd:102765208	USP7; ubiquitin specific peptidase 7
+myd:102753896	DUSP7; dual specificity phosphatase 7
+mmyo:118656774	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+mmyo:118668419	DUSP7; dual specificity protein phosphatase 7
+mlf:102429475	DUSP7; dual specificity protein phosphatase 7
+mlf:102438206	USP7; ubiquitin carboxyl-terminal hydrolase 7
+mna:107526815	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+mna:107529155	DUSP7; dual specificity protein phosphatase 7
+pkl:118702775	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pkl:118715611	DUSP7; dual specificity protein phosphatase 7
+hai:109375840	DUSP7; dual specificity protein phosphatase 7
+hai:109395275	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+dro:112309704	DUSP7; dual specificity protein phosphatase 7
+dro:112315029	USP7; ubiquitin carboxyl-terminal hydrolase 7
+shon:118989415	DUSP7; dual specificity protein phosphatase 7
+ajm:119036684	DUSP7; dual specificity protein phosphatase 7
+pdic:114491290	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pdic:114502056	DUSP7; dual specificity protein phosphatase 7
+phas:123815473	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+phas:123830816	DUSP7; dual specificity protein phosphatase 7
+mmf:118633605	DUSP7; dual specificity protein phosphatase 7
+mmf:118642827	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+rfq:117019566	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+rfq:117037194	DUSP7; dual specificity protein phosphatase 7
+pale:102893973	DUSP7; dual specificity protein phosphatase 7
+pale:102897683	USP7; ubiquitin carboxyl-terminal hydrolase 7
+pgig:120582418	DUSP7; dual specificity protein phosphatase 7
+pgig:120620375	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pvp:105290919	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pvp:105295122	DUSP7; LOW QUALITY PROTEIN: dual specificity protein phosphatase 7
+ray:107504174	DUSP7; dual specificity protein phosphatase 7
+ray:107515372	USP7; LOW QUALITY PROTEIN: ubiquitin carboxyl-terminal hydrolase 7
+mjv:108398942	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+mjv:108404435	DUSP7; dual specificity protein phosphatase 7
+tod:119241943	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+tod:119260955	DUSP7; dual specificity protein phosphatase 7
+sara:101553060	USP7; ubiquitin carboxyl-terminal hydrolase 7
+sara:101552208	DUSP7; dual specificity protein phosphatase 7
+lav:100662664	DUSP7; LOW QUALITY PROTEIN: dual specificity protein phosphatase 7
+lav:100665823	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+etf:101647943	USP7; ubiquitin carboxyl-terminal hydrolase 7
+etf:101643140	DUSP7; dual specificity protein phosphatase 7
+dnm:101410635	DUSP7; dual specificity protein phosphatase 7
+dnm:101412053	USP7; LOW QUALITY PROTEIN: ubiquitin carboxyl-terminal hydrolase 7
+mdo:100018496	USP7; ubiquitin specific peptidase 7
+mdo:100031101	DUSP7; dual specificity phosphatase 7
+gas:123230760	DUSP7; dual specificity protein phosphatase 7
+gas:123232903	USP7; ubiquitin carboxyl-terminal hydrolase 7
+shr:100921052	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+shr:100934414	DUSP7; dual specificity protein phosphatase 7
+pcw:110198581	USP7; ubiquitin carboxyl-terminal hydrolase 7
+oaa:100074749	DUSP7; dual specificity protein phosphatase 7 isoform X1
+oaa:100074824	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+gga:415891	DUSP7; dual specificity protein phosphatase 7
+gga:395126	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform 2
+pcoc:116237532	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pcoc:116239324	DUSP7; dual specificity protein phosphatase 7
+mgp:100540603	DUSP7; dual specificity protein phosphatase 7
+cjo:107319551	DUSP7; dual specificity protein phosphatase 7
+cjo:107320832	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+tpai:128078774	DUSP7; dual specificity protein phosphatase 7
+tpai:128079196	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+nmel:110405717	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+apla:101789752	USP7; ubiquitin carboxyl-terminal hydrolase 7
+apla:101802321	DUSP7; dual specificity protein phosphatase 7
+acyg:106041212	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+acyg:106042791	DUSP7; dual specificity protein phosphatase 7
+aful:116492999	DUSP7; dual specificity protein phosphatase 7
+aful:116495116	USP7; ubiquitin carboxyl-terminal hydrolase 7
+tgu:100229727	DUSP7; dual specificity protein phosphatase 7
+tgu:100221531	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X2
+lsr:110472205	DUSP7; dual specificity protein phosphatase 7
+lsr:110475648	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+scan:103817734	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X2
+scan:103824279	DUSP7; dual specificity protein phosphatase 7
+pmoa:120512951	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pmoa:120514154	DUSP7; dual specificity protein phosphatase 7
+otc:121334358	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+otc:121347288	DUSP7; dual specificity protein phosphatase 7
+pruf:121350599	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pruf:121351564	DUSP7; dual specificity protein phosphatase 7
+gfr:102042457	USP7; ubiquitin specific peptidase 7
+gfr:102032382	DUSP7; dual specificity phosphatase 7
+fab:101813908	DUSP7; dual specificity phosphatase 7
+fab:101807896	USP7; ubiquitin specific peptidase 7
+phi:102108932	DUSP7; dual specificity protein phosphatase 7
+phi:102113371	USP7; ubiquitin carboxyl-terminal hydrolase 7
+pmaj:107210476	DUSP7; dual specificity protein phosphatase 7
+pmaj:107211224	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ccae:111935318	DUSP7; dual specificity protein phosphatase 7
+ccae:111935927	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ccw:104683441	DUSP7; dual specificity protein phosphatase 7
+ccw:104684700	USP7; ubiquitin carboxyl-terminal hydrolase 7
+cbrc:103614376	DUSP7; dual specificity protein phosphatase 7
+cbrc:103615350	USP7; ubiquitin carboxyl-terminal hydrolase 7
+etl:114058633	USP7; ubiquitin carboxyl-terminal hydrolase 7
+etl:114061283	DUSP7; dual specificity protein phosphatase 7
+zab:102069157	DUSP7; dual specificity protein phosphatase 7
+zab:102072130	USP7; ubiquitin carboxyl-terminal hydrolase 7
+achl:103799604	DUSP7; dual specificity protein phosphatase 7
+achl:103806734	USP7; ubiquitin carboxyl-terminal hydrolase 7
+svg:106849196	DUSP7; dual specificity protein phosphatase 7
+svg:106864864	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+fpg:101922767	DUSP7; dual specificity phosphatase 7
+fpg:101912182	USP7; ubiquitin specific peptidase 7
+fch:102057901	DUSP7; dual specificity protein phosphatase 7
+fch:102048670	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+clv:102097347	USP7; ubiquitin carboxyl-terminal hydrolase 7
+clv:102092913	DUSP7; dual specificity protein phosphatase 7
+egz:104126677	DUSP7; dual specificity protein phosphatase 7
+egz:104127642	USP7; ubiquitin carboxyl-terminal hydrolase 7
+nni:104008738	DUSP7; dual specificity protein phosphatase 7
+nni:104023443	USP7; ubiquitin carboxyl-terminal hydrolase 7
+plet:104620955	USP7; ubiquitin carboxyl-terminal hydrolase 7
+plet:104624721	DUSP7; dual specificity protein phosphatase 7
+pcri:104024312	USP7; ubiquitin carboxyl-terminal hydrolase 7
+pcao:104040989	USP7; ubiquitin carboxyl-terminal hydrolase 7
+pcao:104043882	DUSP7; dual specificity protein phosphatase 7
+acun:113484908	DUSP7; dual specificity protein phosphatase 7
+acun:113485557	USP7; ubiquitin carboxyl-terminal hydrolase 7
+tala:104358035	DUSP7; dual specificity protein phosphatase 7
+tala:104358891	USP7; ubiquitin carboxyl-terminal hydrolase 7
+padl:103915089	DUSP7; dual specificity protein phosphatase 7
+padl:103917559	USP7; ubiquitin carboxyl-terminal hydrolase 7
+afor:103895168	DUSP7; dual specificity protein phosphatase 7
+afor:103897909	USP7; ubiquitin carboxyl-terminal hydrolase 7
+achc:115333267	DUSP7; dual specificity protein phosphatase 7 isoform X1
+achc:115335642	USP7; ubiquitin carboxyl-terminal hydrolase 7
+hald:104317247	USP7; ubiquitin carboxyl-terminal hydrolase 7
+hle:104835202	DUSP7; dual specificity protein phosphatase 7
+hle:104838606	USP7; ubiquitin carboxyl-terminal hydrolase 7
+ccri:104156703	DUSP7; dual specificity protein phosphatase 7
+ccri:104163127	USP7; ubiquitin carboxyl-terminal hydrolase 7
+csti:104555900	DUSP7; dual specificity protein phosphatase 7
+csti:104550218	USP7; ubiquitin carboxyl-terminal hydrolase 7
+ehs:104506688	DUSP7; dual specificity protein phosphatase 7
+ehs:104506941	USP7; ubiquitin carboxyl-terminal hydrolase 7
+cmac:104477222	DUSP7; dual specificity protein phosphatase 7
+cmac:104478367	USP7; ubiquitin carboxyl-terminal hydrolase 7
+mui:104537769	DUSP7; dual specificity protein phosphatase 7
+mui:104540015	USP7; ubiquitin carboxyl-terminal hydrolase 7
+fga:104069625	USP7; ubiquitin carboxyl-terminal hydrolase 7
+fga:104078295	DUSP7; dual specificity protein phosphatase 7
+gste:104250967	USP7; ubiquitin carboxyl-terminal hydrolase 7
+gste:104256495	DUSP7; dual specificity protein phosphatase 7
+ldi:104340219	USP7; ubiquitin carboxyl-terminal hydrolase 7
+ldi:104353980	DUSP7; dual specificity protein phosphatase 7
+mnb:103775667	DUSP7; dual specificity protein phosphatase 7
+mnb:103781614	USP7; ubiquitin carboxyl-terminal hydrolase 7
+oha:104330993	USP7; ubiquitin carboxyl-terminal hydrolase 7
+oha:104336637	DUSP7; dual specificity protein phosphatase 7
+nnt:104409218	USP7; ubiquitin carboxyl-terminal hydrolase 7
+nnt:104410534	DUSP7; dual specificity protein phosphatase 7
+shab:115606103	USP7; ubiquitin carboxyl-terminal hydrolase 7
+shab:115614882	DUSP7; dual specificity protein phosphatase 7
+dpub:104298730	USP7; ubiquitin carboxyl-terminal hydrolase 7
+dpub:104305441	DUSP7; dual specificity protein phosphatase 7
+pguu:104460275	DUSP7; dual specificity protein phosphatase 7
+pguu:104468803	USP7; ubiquitin carboxyl-terminal hydrolase 7
+acar:104518066	USP7; ubiquitin carboxyl-terminal hydrolase 7
+cpea:104386834	USP7; ubiquitin carboxyl-terminal hydrolase 7
+cpea:104387145	DUSP7; dual specificity protein phosphatase 7
+avit:104269621	DUSP7; dual specificity protein phosphatase 7
+avit:104274961	USP7; ubiquitin carboxyl-terminal hydrolase 7
+cvf:104284553	USP7; ubiquitin carboxyl-terminal hydrolase 7
+cvf:104291971	DUSP7; dual specificity protein phosphatase 7
+cuca:104056325	USP7; ubiquitin carboxyl-terminal hydrolase 7
+cuca:104066735	DUSP7; dual specificity protein phosphatase 7
+teo:104376768	USP7; ubiquitin carboxyl-terminal hydrolase 7
+teo:104381004	DUSP7; dual specificity protein phosphatase 7
+brhi:104495882	DUSP7; dual specificity protein phosphatase 7
+brhi:104498772	USP7; ubiquitin carboxyl-terminal hydrolase 7
+aam:106482615	USP7; ubiquitin specific peptidase 7
+aam:106487045	DUSP7; dual specificity phosphatase 7
+arow:112967398	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+arow:112968829	DUSP7; dual specificity protein phosphatase 7
+npd:112953115	DUSP7; dual specificity protein phosphatase 7
+npd:112955737	USP7; ubiquitin carboxyl-terminal hydrolase 7
+tgt:104566500	USP7; ubiquitin carboxyl-terminal hydrolase 7
+dne:112981018	USP7; ubiquitin carboxyl-terminal hydrolase 7
+dne:112986954	DUSP7; dual specificity protein phosphatase 7
+scam:104139422	DUSP7; dual specificity protein phosphatase 7
+scam:104149726	USP7; ubiquitin carboxyl-terminal hydrolase 7
+asn:102378875	DUSP7; dual specificity protein phosphatase 7
+asn:102381850	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X2
+amj:102576037	USP7; ubiquitin specific peptidase 7
+amj:102565247	DUSP7; dual specificity phosphatase 7
+cpoo:109313489	USP7; ubiquitin carboxyl-terminal hydrolase 7
+ggn:109290750	USP7; ubiquitin carboxyl-terminal hydrolase 7
+pss:102452147	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pss:102444390	DUSP7; dual specificity protein phosphatase 7
+cmy:102947093	DUSP7; dual specificity protein phosphatase 7
+cmy:102935657	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+cpic:101938881	DUSP7; dual specificity protein phosphatase 7
+cpic:101934793	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+tst:117880516	DUSP7; dual specificity protein phosphatase 7
+tst:117884549	USP7; ubiquitin carboxyl-terminal hydrolase 7
+cabi:116828080	USP7; ubiquitin carboxyl-terminal hydrolase 7
+cabi:116839698	DUSP7; dual specificity protein phosphatase 7
+mrv:120373165	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+mrv:120409392	DUSP7; dual specificity protein phosphatase 7
+acs:100567733	usp7; ubiquitin specific peptidase 7
+acs:100558989	dusp7; dual specificity phosphatase 7
+pvt:110080632	DUSP7; dual specificity protein phosphatase 7
+pvt:110090438	USP7; ubiquitin carboxyl-terminal hydrolase 7
+sund:121914736	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+sund:121922931	DUSP7; dual specificity protein phosphatase 7
+pbi:103057413	DUSP7; dual specificity protein phosphatase 7 isoform X1
+pbi:103061755	USP7; ubiquitin carboxyl-terminal hydrolase 7
+pmur:107296635	USP7; ubiquitin carboxyl-terminal hydrolase 7
+ctig:120307638	DUSP7; dual specificity protein phosphatase 7
+ctig:120310868	USP7; ubiquitin carboxyl-terminal hydrolase 7
+tsr:106542519	DUSP7; dual specificity protein phosphatase 7
+pgut:117667296	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pgut:117678365	DUSP7; dual specificity protein phosphatase 7
+vko:123034159	DUSP7; dual specificity protein phosphatase 7 isoform X1
+vko:123034805	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pmua:114584971	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pmua:114591583	DUSP7; dual specificity protein phosphatase 7
+zvi:118080623	DUSP7; dual specificity protein phosphatase 7
+zvi:118092502	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+hcg:128336523	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+hcg:128346706	DUSP7; dual specificity protein phosphatase 7
+gja:107125671	USP7; ubiquitin specific peptidase 7
+gja:107107456	DUSP7; dual specificity phosphatase 7
+stow:125429303	DUSP7; dual specificity protein phosphatase 7
+stow:125430767	USP7; ubiquitin carboxyl-terminal hydrolase 7
+xla:100158365	usp7.S, usp7; ubiquitin specific peptidase 7 (herpes virus-associated) S homeolog
+xla:108701518	usp7.L; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+xla:108714619	dusp7.L; dual specificity protein phosphatase 7 isoform X2
+xla:108715842	dusp7.S; dual specificity protein phosphatase 7
+xtr:733814	dusp7; dual specificity protein phosphatase 7
+xtr:100124302	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X2
+npr:108798125	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+rtem:120943592	USP7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+bbuf:121008938	USP7; ubiquitin carboxyl-terminal hydrolase 7
+bgar:122944382	USP7; ubiquitin carboxyl-terminal hydrolase 7
+dre:327246	dusp7; dual specificity protein phosphatase 7
+dre:553758	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X3
+srx:107738626	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+srx:107750024	dusp7; dual specificity protein phosphatase 7
+sgh:107571507	dusp7; dual specificity protein phosphatase 7
+sgh:107590601	usp7; ubiquitin carboxyl-terminal hydrolase 7
+ccar:109075374	dusp7; dual specificity protein phosphatase 7
+caua:113046979	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ptet:122334341	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ptet:122353833	dusp7; dual specificity protein phosphatase 7
+pprm:120467766	dusp7; dual specificity protein phosphatase 7
+mamb:125256247	dusp7; dual specificity protein phosphatase 7
+mamb:125275706	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+phyp:113546922	usp7; ubiquitin carboxyl-terminal hydrolase 7
+smeo:124396559	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+smeo:124402397	dusp7; dual specificity protein phosphatase 7 isoform X1
+tfd:113636438	dusp7; dual specificity protein phosphatase 7
+tfd:113649196	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+amex:103024319	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+amex:103023165	dusp7; dual specificity protein phosphatase 7
+eee:113572850	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+eee:113582000	dusp7; dual specificity protein phosphatase 7
+tru:101063158	dusp7; dual specificity protein phosphatase 7
+tru:101078683	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+lco:104931398	dusp7; dual specificity protein phosphatase 7
+lco:104917634	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ncc:104965842	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+cgob:115011370	dusp7; dual specificity protein phosphatase 7
+cgob:115011978	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ely:117257047	dusp7; dual specificity protein phosphatase 7
+efo:125878771	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+efo:125892335	dusp7; dual specificity protein phosphatase 7
+plep:121956159	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+plep:121957541	dusp7; dual specificity protein phosphatase 7
+sluc:116051344	dusp7; dual specificity protein phosphatase 7
+sluc:116065375	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ecra:117943039	dusp7; dual specificity protein phosphatase 7
+ecra:117958230	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+esp:116687431	dusp7; dual specificity protein phosphatase 7
+esp:116703196	usp7; ubiquitin carboxyl-terminal hydrolase 7
+pflv:114569414	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+gat:120827478	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+gat:120834989	dusp7; dual specificity protein phosphatase 7
+ppug:119219989	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ppug:119229734	dusp7; dual specificity protein phosphatase 7
+msam:119885834	usp7; LOW QUALITY PROTEIN: ubiquitin carboxyl-terminal hydrolase 7
+msam:119885998	dusp7; dual specificity protein phosphatase 7
+schu:122863083	dusp7; dual specificity protein phosphatase 7
+cud:121507019	dusp7; dual specificity protein phosphatase 7
+cud:121529467	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+alat:119014052	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+alat:119021668	dusp7; dual specificity protein phosphatase 7
+mze:101467618	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+onl:100691672	dusp7; dual specificity protein phosphatase 7
+onl:100709815	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+oau:116311418	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ola:101165311	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X3
+ola:101158099	dusp7; dual specificity protein phosphatase 7
+oml:112144717	dusp7; dual specificity protein phosphatase 7
+oml:112146085	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+xma:102231754	dusp7; dual specificity protein phosphatase 7
+xma:102227868	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X4
+xco:114135373	dusp7; dual specificity protein phosphatase 7
+xco:114159576	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+xhe:116710236	dusp7; dual specificity protein phosphatase 7
+xhe:116735335	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pret:103464431	dusp7; dual specificity protein phosphatase 7
+pret:103468578	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pfor:103136116	dusp7; dual specificity protein phosphatase 7
+pfor:103147419	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X3
+plai:106947075	dusp7; dual specificity protein phosphatase 7
+plai:106947608	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+pmei:106908826	dusp7; dual specificity protein phosphatase 7
+pmei:106915210	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+gaf:122822272	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+gaf:122834061	dusp7; dual specificity protein phosphatase 7
+cvg:107093525	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ctul:119780326	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ctul:119787739	dusp7; dual specificity protein phosphatase 7
+gmu:124857024	dusp7; dual specificity protein phosphatase 7
+nfu:107376398	usp7; ubiquitin carboxyl-terminal hydrolase 7
+nfu:107385298	dusp7; dual specificity protein phosphatase 7
+kmr:108231667	dusp7; dual specificity protein phosphatase 7
+kmr:108236196	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X2
+alim:106514716	dusp7; dual specificity protein phosphatase 7
+alim:106534243	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+nwh:119411840	dusp7; dual specificity protein phosphatase 7
+nwh:119421564	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+mcep:124997514	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+mcep:125006997	dusp7; LOW QUALITY PROTEIN: dual specificity protein phosphatase 7
+csem:103386366	dusp7; dual specificity protein phosphatase 7
+csem:103393241	usp7; ubiquitin carboxyl-terminal hydrolase 7
+pov:109635615	dusp7; dual specificity protein phosphatase 7
+pov:109641940	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+ssen:122768579	dusp7; dual specificity protein phosphatase 7
+ssen:122784859	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+hhip:117761147	dusp7; dual specificity protein phosphatase 7
+hhip:117765682	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+hsp:118104760	dusp7; dual specificity protein phosphatase 7
+hsp:118124001	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X5
+lcf:108891055	dusp7; dual specificity protein phosphatase 7
+sdu:111223964	dusp7; dual specificity protein phosphatase 7
+sdu:111230229	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+slal:111658559	usp7; ubiquitin carboxyl-terminal hydrolase 7
+xgl:120783228	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+xgl:120783410	dusp7; dual specificity protein phosphatase 7
+hcq:109512580	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+hcq:109522566	dusp7; dual specificity protein phosphatase 7
+bpec:110155738	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+malb:109958908	usp7; ubiquitin carboxyl-terminal hydrolase 7
+malb:109973770	dusp7; dual specificity protein phosphatase 7
+bspl:114855016	dusp7; dual specificity protein phosphatase 7
+bspl:114860811	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X4
+sasa:106602011	usp7; ubiquitin specific peptidase 7
+stru:115171979	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+otw:112240744	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+one:115126634	usp7; ubiquitin carboxyl-terminal hydrolase 7
+salp:112077597	usp7; LOW QUALITY PROTEIN: ubiquitin carboxyl-terminal hydrolase 7
+els:105013471	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+sfm:108929778	dusp7; dual specificity protein phosphatase 7
+sfm:108937431	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X3
+pki:111837555	dusp7; dual specificity protein phosphatase 7
+pki:111849192	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+aang:118211887	dusp7; dual specificity protein phosphatase 7
+aang:118216630	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+loc:102688713	dusp7; dual specificity protein phosphatase 7 isoform X1
+loc:102694564	usp7; ubiquitin carboxyl-terminal hydrolase 7
+pspa:121330826	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+arut:117973740	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+psex:120542253	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+lcm:102352074	DUSP7; dual specificity phosphatase 7
+lcm:102352615	USP7; ubiquitin specific peptidase 7
+cmk:103186075	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+cmk:103188785	dusp7; dual specificity protein phosphatase 7
+rtp:109915840	usp7; ubiquitin carboxyl-terminal hydrolase 7
+cpla:122560841	usp7; ubiquitin carboxyl-terminal hydrolase 7 isoform X1
+dme:Dmel_CG1490	Usp7; Ubiquitin-specific protease 7, isoform B
+nvi:100498674	Usp7; ubiquitin carboxyl-terminal hydrolase 7
+tca:663824	USP7; ubiquitin carboxyl-terminal hydrolase 7
+shx:MS3_00007951	USP7; Ubiquitin carboxyl-terminal hydrolase 7
+ddi:DDB_G0276443	usp7; peptidase C19 family protein
+dfa:DFA_03676	usp7; meprin and TRAF domain-containing protein
+ngd:NGA_2028420	USP7; ubiquitin carboxyl-terminal hydrolase 7
+hma:rrnAC3508	usp7; universal stress protein

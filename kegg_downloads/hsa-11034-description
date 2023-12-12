@@ -1,0 +1,40 @@
+ENTRY       11034             CDS       T01001
+SYMBOL      DSTN, ACTDP, ADF, HEL32, bA462D18.2
+NAME        (RefSeq) destrin, actin depolymerizing factor
+ORTHOLOGY   K10363  destrin
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04812 Cytoskeleton proteins [BR:hsa04812]
+                11034 (DSTN)
+            Cytoskeleton proteins [BR:hsa04812]
+             Eukaryotic cytoskeleton proteins
+              Actin filaments / Microfilaments
+               Actin-binding proteins
+                ADF / Cofilin
+                 11034 (DSTN)
+POSITION    20:17570075..17609919
+MOTIF       Pfam: Cofilin_ADF
+DBLINKS     NCBI-GeneID: 11034
+            NCBI-ProteinID: NP_006861
+            OMIM: 609114
+            HGNC: 15750
+            Ensembl: ENSG00000125868
+            Pharos: P60981(Tbio)
+            UniProt: P60981 V9HWA6
+AASEQ       165
+            MASGVQVADEVCRIFYDMKVRKCSTPEEIKKRKKAVIFCLSADKKCIIVEEGKEILVGDV
+            GVTITDPFKHFVGMLPEKDCRYALYDASFETKESRKEELMFFLWAPELAPLKSKMIYASS
+            KDAIKKKFQGIKHECQANGPEDLNRACIAEKLGGSLIVAFEGCPV
+NTSEQ       498
+            atggcctcaggagtgcaagtagctgatgaagtatgtcgcattttttatgacatgaaagtt
+            cgtaaatgctccacaccagaagaaatcaagaaaagaaagaaggctgtcattttttgtctc
+            agtgcagacaaaaagtgcatcattgtagaagaaggcaaagagatcttggttggagatgtt
+            ggtgtaaccataactgatcctttcaagcattttgtgggaatgcttcctgaaaaagattgt
+            cgctatgctttgtatgatgcaagctttgaaacaaaagaatccagaaaagaagagttgatg
+            ttttttttgtgggcaccagaactagcacctctgaaaagtaaaatgatctatgcaagctcc
+            aaggatgcaattaaaaagaaatttcaaggcataaaacatgaatgtcaagcaaatggacca
+            gaagatctcaatcgggcttgtattgctgaaaagttaggtggatccttaattgtagccttt
+            gaaggatgccctgtgtag
+///

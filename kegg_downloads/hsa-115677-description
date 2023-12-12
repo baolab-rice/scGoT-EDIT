@@ -1,0 +1,63 @@
+ENTRY       115677            CDS       T01001
+SYMBOL      NOSTRIN, DaIP2
+NAME        (RefSeq) nitric oxide synthase trafficking
+ORTHOLOGY   K20126  nostrin
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                115677 (NOSTRIN)
+            Membrane trafficking [BR:hsa04131]
+             Endocytosis
+              Bin/Amphiphysin/Rvs (BAR) family proteins
+               F-BAR proteins
+                115677 (NOSTRIN)
+POSITION    2:168786539..168865514
+MOTIF       Pfam: SH3_9 SH3_1 SH3_2 FCH HR1 Dak2
+DBLINKS     NCBI-GeneID: 115677
+            NCBI-ProteinID: NP_001034813
+            OMIM: 607496
+            HGNC: 20203
+            Ensembl: ENSG00000163072
+            Pharos: Q8IVI9(Tbio)
+            UniProt: Q8IVI9
+STRUCTURE   PDB
+AASEQ       506
+            MRDPLTDCPYNKVYKNLKEFSQNGENFCKQVTSVLQQRANLEISYAKGLQKLASKLSKAL
+            QNTRKSCVSSAWAWASEGMKSTADLHQKLGKAIELEAIKPTYQVLNVQEKKRKSLDNEVE
+            KTANLVISNWNQQIKAKKKLMVSTKKHEALFQLVESSKQSMTEKEKRKLLNKLTKSTEKL
+            EKEDENYYQKNMAGYSTRLKWENTLENCYQSILELEKERIQLLCNNLNQYSQHISLFGQT
+            LTTCHTQIHCAISKIDIEKDIQAVMEETAILSTENKSEFLLTDYFEEDPNSAMDKERRKS
+            LLKPKLLRLQRDIEKASKDKEGLERMLKTYSSTSSFSDAKSQKDTAALMDENNLKLDLLE
+            ANSYKLSSMLAELEQRPQPSHPCSNSIFRWREKEHTHSYVKISRPFLMKRLENIVSKASS
+            GGQSNPGSSTPAPGAAQLSSRLCKALYSFQARQDDELNLEKGDIVIIHEKKEGGWWFGSL
+            NGKKGHFPAAYVEELPSNAGNTATKA
+NTSEQ       1521
+            atgagggacccactgacagattgtccgtataataaagtatacaagaacctaaaggagttt
+            tctcaaaatggagagaatttctgcaaacaggtcacatctgttcttcagcaaagggcaaac
+            ctggaaattagctatgccaaaggacttcagaaactggcaagcaagctgagcaaagcatta
+            cagaacacgagaaaaagttgtgttagcagtgcctgggcctgggcctcagagggaatgaaa
+            tccacagcggacctgcatcaaaaacttggcaaagcaattgaattggaagcaataaaaccg
+            acttatcaagtcctaaatgtacaagagaagaagagaaaatcacttgacaatgaagttgaa
+            aagacagcaaatcttgtcattagcaactggaatcagcaaattaaggccaagaagaaatta
+            atggttagtaccaagaaacatgaagcacttttccagcttgtagaaagctccaagcaatct
+            atgactgagaaggagaagcggaagctcctcaataaactgacaaaatcaactgaaaagttg
+            gaaaaggaagatgaaaattactaccaaaaaaacatggcgggttattctaccagactgaaa
+            tgggaaaacacactagagaactgctaccagagcattctggagctggagaaggaaagaatt
+            caacttttatgcaataacttaaaccagtacagccaacatatttctctttttggccaaacc
+            ctgaccacatgccacacgcagattcactgtgccatcagcaagattgacattgaaaaagat
+            atccaggctgtaatggaagaaactgcaattttatctacagaaaacaaatctgagttcctg
+            ttaacggattactttgaagaagatcctaacagtgcaatggataaagagagacgaaagtct
+            ttactaaaaccaaaattattgagactgcagagagacattgaaaaagcctcaaaagacaag
+            gaaggcctggaacgaatgcttaaaacgtactccagcacctcctccttctctgatgcaaag
+            agccagaaagacacagcagcgttaatggatgagaacaatttgaaactagaccttttggaa
+            gcgaactcctacaaactgtcatcaatgttagcagaacttgagcaaagacctcaacccagc
+            catccttgtagtaattccatcttcaggtggagggaaaaggagcatactcatagctatgtg
+            aaaatatctcggccttttttaatgaagagattagagaatattgtgagcaaggcatcttct
+            ggtgggcagagcaatccaggttcttcaactccagcccctggtgcagcccagctcagcagc
+            agactttgcaaggccttgtattcttttcaagccaggcaagatgatgagttgaatttggaa
+            aagggtgacattgtgattatacacgagaaaaaagaaggaggatggtggtttggatctttg
+            aatgggaaaaaaggccattttcctgccgcttatgtggaggagttaccttcaaatgctggc
+            aacacagctacaaaggcataa
+///

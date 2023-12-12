@@ -1,0 +1,98 @@
+ENTRY       55660             CDS       T01001
+SYMBOL      PRPF40A, FBP-11, FBP11, FLAF1, FNBP3, HIP-10, HIP10, HYPA, NY-REN-6, Prp40
+NAME        (RefSeq) pre-mRNA processing factor 40 homolog A
+ORTHOLOGY   K12821  pre-mRNA-processing factor 40
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa03040  Spliceosome
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09121 Transcription
+               03040 Spliceosome
+                55660 (PRPF40A)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03041 Spliceosome [BR:hsa03041]
+                55660 (PRPF40A)
+            Spliceosome [BR:hsa03041]
+             Complex A
+              U1 snRNP components
+               U1 related factors
+                55660 (PRPF40A)
+             Complex B
+                55660 (PRPF40A)
+POSITION    2:complement(152651732..152718019)
+MOTIF       Pfam: FF WW
+DBLINKS     NCBI-GeneID: 55660
+            NCBI-ProteinID: NP_060362
+            OMIM: 612941
+            HGNC: 16463
+            Ensembl: ENSG00000196504
+            Pharos: O75400(Tbio)
+            UniProt: O75400
+STRUCTURE   PDB
+AASEQ       930
+            MCSGSGRRRSSLSPTMRPGTGAERGGLMMGHPGMHYAPMGMHPMGQRANMPPVPHGMMPQ
+            MMPPMGGPPMGQMPGMMSSVMPGMMMSHMSQASMQPALPPGVNSMDVAAGTASGAKSMWT
+            EHKSPDGRTYYYNTETKQSTWEKPDDLKTPAEQLLSKCPWKEYKSDSGKPYYYNSQTKES
+            RWAKPKELEDLEGYQNTIVAGSLITKSNLHAMIKAEESSKQEECTTTSTAPVPTTEIPTT
+            MSTMAAAEAAAAVVAAAAAAAAAAAAANANASTSASNTVSGTVPVVPEPEVTSIVATVVD
+            NENTVTISTEEQAQLTSTPAIQDQSVEVSSNTGEETSKQETVADFTPKKEEEESQPAKKT
+            YTWNTKEEAKQAFKELLKEKRVPSNASWEQAMKMIINDPRYSALAKLSEKKQAFNAYKVQ
+            TEKEEKEEARSKYKEAKESFQRFLENHEKMTSTTRYKKAEQMFGEMEVWNAISERDRLEI
+            YEDVLFFLSKKEKEQAKQLRKRNWEALKNILDNMANVTYSTTWSEAQQYLMDNPTFAEDE
+            ELQNMDKEDALICFEEHIRALEKEEEEEKQKSLLRERRRQRKNRESFQIFLDELHEHGQL
+            HSMSSWMELYPTISSDIRFTNMLGQPGSTALDLFKFYVEDLKARYHDEKKIIKDILKDKG
+            FVVEVNTTFEDFVAIISSTKRSTTLDAGNIKLAFNSLLEKAEAREREREKEEARKMKRKE
+            SAFKSMLKQAAPPIELDAVWEDIRERFVKEPAFEDITLESERKRIFKDFMHVLEHECQHH
+            HSKNKKHSKKSKKHHRKRSRSRSGSDSDDDDSHSKKKRQRSESRSASEHSSSAESERSYK
+            KSKKHKKKSKKRRHKSDSPESDAEREKDKKEKDRESEKDRTRQRSESKHKSPKKKTGKDS
+            GNWDTSGSELSEGELEKRRRTLLEQLDDDQ
+NTSEQ       2793
+            atgtgtagcggcagtggccgccggcggagcagtctgagcccgacgatgaggccggggacg
+            ggagctgagcgtggaggcctcatgatggggcaccctggcatgcattatgccccaatggga
+            atgcaccctatgggtcagagagcgaatatgcctcctgtacctcatggaatgatgccgcag
+            atgatgccccctatgggagggccaccaatgggacaaatgcctggaatgatgtcgtcagta
+            atgcctggaatgatgatgtctcatatgtctcaggcttccatgcagcctgccttaccgcca
+            ggagtaaatagtatggatgtagcagcaggtacagcatctggtgcaaaatcaatgtggact
+            gaacataaatcacctgatggaaggacttactactacaacactgaaaccaaacagtctacc
+            tgggagaaaccagatgatcttaaaacacctgctgagcaactcttatctaaatgcccctgg
+            aaggaatacaaatcagattctggaaagccttactattataattctcaaacaaaagaatct
+            cgctgggccaaacctaaagaacttgaggatcttgaaggataccagaataccattgttgct
+            ggaagtcttattacaaaatcaaacctgcatgcaatgatcaaagctgaagaaagcagtaag
+            caagaagagtgcaccacaacatcaacagccccagtccctacaacagaaattccgaccaca
+            atgagcaccatggctgctgccgaagcagcagctgctgttgttgcagcagcagcagcggca
+            gcagcagcagcagctgcagccaatgctaatgcttccacttctgcttctaatactgtcagt
+            ggaactgttccagttgttcctgagcctgaagttacttccattgttgctactgttgtagat
+            aatgagaatacagtaactatttcaactgaggaacaagcacaacttactagtacccctgct
+            attcaggatcaaagtgtggaagtatccagtaatactggagaagaaacatctaagcaagaa
+            actgtagctgattttactcccaaaaaagaagaggaggagagccaaccagcaaagaaaaca
+            tacacttggaatacaaaggaagaggcaaagcaagcttttaaagaattattgaaagaaaag
+            cgggtaccatcgaatgcttcatgggagcaggctatgaaaatgattattaatgatccacga
+            tacagtgctttggcaaagttaagtgaaaaaaagcaagcctttaatgcctataaagtccag
+            acagaaaaagaagaaaaagaagaagcaagatcaaagtacaaagaggctaaggaatccttt
+            cagcgttttcttgaaaatcatgagaaaatgacttctacaaccagatacaaaaaagcagag
+            caaatgtttggagagatggaagtttggaatgcaatatcagaacgtgatcgtcttgaaatc
+            tatgaagatgttttgttctttctttcaaaaaaagaaaaggaacaagcaaagcagttgcga
+            aagagaaattgggaagccttaaaaaacatacttgacaacatggctaatgtaacatactct
+            accacttggtctgaagcccagcagtatctgatggataatccaacttttgcagaagatgag
+            gagttacaaaatatggacaaagaagatgcattaatttgctttgaagaacacattcgggct
+            ttagaaaaggaggaagaagaagaaaaacagaagagtttgctgagagaaaggagacgacag
+            cgaaaaaatagggaatctttccagatatttttagatgaattacatgaacatggacaactg
+            cattctatgtcatcttggatggaattgtatccaactattagttctgatattagattcact
+            aatatgcttggtcagcctggatcaactgcacttgatcttttcaagttttatgttgaggat
+            cttaaagcacgttatcatgacgagaagaagataataaaagacattctaaaggataaagga
+            tttgtagttgaagtaaacactacttttgaagattttgtggcgataatcagttcaactaaa
+            agatcaactacattagatgctggaaatatcaaattggctttcaatagtttactagaaaag
+            gcagaagcccgtgaacgtgaaagagaaaaagaagaggctcggaagatgaaacgaaaagaa
+            tctgcatttaagagtatgttaaaacaagctgctcctccgatagaattggatgctgtctgg
+            gaagatatccgtgagagatttgtaaaagagccagcatttgaggacataactctagaatct
+            gaaagaaaacgaatatttaaagattttatgcatgtgcttgagcatgaatgtcagcatcat
+            cattcaaagaacaagaaacattctaagaaatctaaaaaacatcataggaaacgttcccgc
+            tctcgatcggggtcagattcagatgatgatgatagccattcaaagaaaaaaagacagcga
+            tcagagtctcgttctgcttcagaacattcttctagtgcagagtctgagagaagttataaa
+            aagtcaaaaaagcataagaagaaaagtaagaagaggagacataaatctgactctccagaa
+            tccgatgctgagcgagagaaggataaaaaagaaaaagatcgggaaagtgaaaaagacaga
+            actagacaaagatcagaatcaaaacacaaatcgcctaagaaaaagactggaaaggattct
+            ggtaattgggatacttctggcagcgaactgagtgaaggggaattggaaaagcgcagaaga
+            acccttttggagcaactggatgatgatcaataa
+///

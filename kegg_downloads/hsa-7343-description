@@ -1,0 +1,89 @@
+ENTRY       7343              CDS       T01001
+SYMBOL      UBTF, CONDBA, NOR-90, UBF, UBF-1, UBF1, UBF2
+NAME        (RefSeq) upstream binding transcription factor
+ORTHOLOGY   K09273  upstream-binding transcription factor
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H02476  Childhood-onset neurodegeneration with brain atrophy
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                7343 (UBTF)
+               03021 Transcription machinery [BR:hsa03021]
+                7343 (UBTF)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              beta-Scaffold factors with minor groove contacts
+               UBF
+                7343 (UBTF)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase I system
+               Other transcription-related factors
+                UBF
+                 7343 (UBTF)
+POSITION    17:complement(44205040..44221304)
+MOTIF       Pfam: HMG_box_5 HMG_box HMG_box_2 DUF4473 Chlor_dismutase
+DBLINKS     NCBI-GeneID: 7343
+            NCBI-ProteinID: NP_055048
+            OMIM: 600673
+            HGNC: 12511
+            Ensembl: ENSG00000108312
+            Pharos: P17480(Tbio)
+            UniProt: P17480
+STRUCTURE   PDB
+AASEQ       764
+            MNGEADCPTDLEMAAPKGQDRWSQEDMLTLLECMKNNLPSNDSSKFKTTESHMDWEKVAF
+            KDFSGDMCKLKWVEISNEVRKFRTLTELILDAQEHVKNPYKGKKLKKHPDFPKKPLTPYF
+            RFFMEKRAKYAKLHPEMSNLDLTKILSKKYKELPEKKKMKYIQDFQREKQEFERNLARFR
+            EDHPDLIQNAKKSDIPEKPKTPQQLWYTHEKKVYLKVRPDATTKEVKDSLGKQWSQLSDK
+            KRLKWIHKALEQRKEYEEIMRDYIQKHPELNISEEGITKSTLTKAERQLKDKFDGRPTKP
+            PPNSYSLYCAELMANMKDVPSTERMVLCSQQWKLLSQKEKDAYHKKCDQKKKDYEVELLR
+            FLESLPEEEQQRVLGEEKMLNINKKQATSPASKKPAQEGGKGGSEKPKRPVSAMFIFSEE
+            KRRQLQEERPELSESELTRLLARMWNDLSEKKKAKYKAREAALKAQSERKPGGEREERGK
+            LPESPKRAEEIWQQSVIGDYLARFKNDRVKALKAMEMTWNNMEKKEKLMWIKKAAEDQKR
+            YERELSEMRAPPAATNSSKKMKFQGEPKKPPMNGYQKFSQELLSNGELNHLPLKERMVEI
+            GSRWQRISQSQKEHYKKLAEEQQKQYKVHLDLWVKSLSPQDRAAYKEYISNKRKSMTKLR
+            GPNPKSSRTTLQSKSESEEDDEEDEDDEDEDEEEEDDENGDSSEDGGDSSESSSEDESED
+            GDENEEDDEDEDDDEDDDEDEDNESEGSSSSSSSSGDSSDSDSN
+NTSEQ       2295
+            atgaacggagaagccgactgccccacagacctggaaatggccgcccccaaaggccaagac
+            cgttggtcccaggaagacatgctgactttgctggaatgcatgaagaacaaccttccatcc
+            aatgacagctccaagttcaaaaccaccgaatcacacatggactgggaaaaagtagcattt
+            aaagacttttctggagacatgtgcaagctcaaatgggtggagatttctaatgaggtgagg
+            aagttccgtacattgacagaattgatcctcgatgctcaggaacatgttaaaaatccttac
+            aaaggcaaaaaactcaagaaacacccagacttcccaaagaagcccctgaccccttatttc
+            cgcttcttcatggagaagcgggccaagtatgcgaaactccaccctgagatgagcaacctg
+            gacctaaccaagattctgtccaagaaatacaaggagcttccggagaagaagaagatgaaa
+            tatattcaggacttccagagagagaaacaggagttcgagcgaaacctggcccgattcagg
+            gaggatcaccccgacctaatccagaatgccaagaaatcggacatcccagagaagcccaaa
+            accccccagcagctgtggtacacccacgagaagaaggtgtatctcaaagtgcggccagat
+            gccactacgaaggaggtgaaggactccctggggaagcagtggtctcagctctcggacaaa
+            aagaggctgaaatggattcataaggccctggagcagcggaaggagtacgaggagatcatg
+            agagactatatccagaagcacccagagctgaacatcagtgaggagggtatcaccaagtcc
+            accctcaccaaggccgaacgccagctcaaggacaagtttgacgggcgacccaccaagcca
+            cctccgaacagctactcgctgtactgcgcagagctcatggccaacatgaaggacgtgccc
+            agcacagagcgcatggtgctgtgcagccagcagtggaagctgctgtcccagaaggagaag
+            gacgcctatcacaagaagtgtgatcagaaaaagaaagattacgaggtggagctgctccgt
+            ttcctcgagagcctgcctgaggaggagcagcagcgggtcttgggggaagagaagatgctg
+            aacatcaacaagaagcaggccaccagccccgcctccaagaagccagcccaggaagggggc
+            aagggcggctccgagaagcccaagcggcccgtgtcggccatgttcatcttctcggaggag
+            aaacggcggcagctgcaggaggagcggcctgagctctccgagagcgagctgacccgcctg
+            ctggcccgaatgtggaacgacctgtctgagaagaagaaggccaagtacaaggcccgagag
+            gcggcgctcaaggctcagtcggagaggaagcccggcggggagcgcgaggaacggggcaag
+            ctgcccgagtcccccaaaagagctgaggagatctggcaacagagcgttatcggcgactac
+            ctggcccgcttcaagaatgaccgggtgaaggccttgaaagccatggaaatgacctggaat
+            aacatggaaaagaaggagaaactgatgtggattaagaaggcagccgaagaccaaaagcga
+            tatgagagagagctgagtgagatgcgggcacctccagctgctacaaattcttccaagaag
+            atgaaattccagggagaacccaagaagcctcccatgaacggttaccagaagttctcccag
+            gagctgctgtccaatggggagctgaaccacctgccgctgaaggagcgcatggtggagatc
+            ggcagtcgctggcagcgcatctcccagagccagaaggagcactacaaaaagctggccgag
+            gagcagcaaaagcagtacaaggtgcacctggacctctgggttaagagcctgtctccccag
+            gaccgtgcagcatataaagagtacatctccaataaacgtaagagcatgaccaagctgcga
+            ggcccaaaccccaaatccagccggactactctgcagtccaagtcggagtccgaggaggat
+            gatgaagaggatgaggatgacgaggacgaggatgaagaagaggaagatgatgagaatggg
+            gactcctctgaagatggcggcgactcctctgagtccagcagcgaggacgagagcgaggat
+            ggggatgagaatgaagaggatgacgaggacgaagacgacgacgaggatgacgatgaggat
+            gaagataatgagtccgagggcagcagctccagctcctcctcctcaggggactcctcagac
+            tctgactccaactga
+///

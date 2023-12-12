@@ -1,0 +1,79 @@
+ENTRY       3172              CDS       T01001
+SYMBOL      HNF4A, FRTS4, HNF4, HNF4a7, HNF4a8, HNF4a9, HNF4alpha, MODY, MODY1, NR2A1, NR2A21, TCF, TCF-14, TCF14
+NAME        (RefSeq) hepatocyte nuclear factor 4 alpha
+ORTHOLOGY   K07292  hepatocyte nuclear factor 4-alpha
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04152  AMPK signaling pathway
+            hsa04950  Maturity onset diabetes of the young
+DISEASE     H00410  Maturity onset diabetes of the young (MODY)
+            H01198  Fanconi renotubular syndrome
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04152 AMPK signaling pathway
+                3172 (HNF4A)
+             09160 Human Diseases
+              09167 Endocrine and metabolic disease
+               04950 Maturity onset diabetes of the young
+                3172 (HNF4A)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                3172 (HNF4A)
+              09183 Protein families: signaling and cellular processes
+               03310 Nuclear receptors [BR:hsa03310]
+                3172 (HNF4A)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Zinc finger
+               Cys4 hepatocyte nuclear factor 4-like
+                3172 (HNF4A)
+            Nuclear receptors [BR:hsa03310]
+             2. Hepatocyte nuclear factor 4 like
+              2A. Hepatocyte nuclear factor 4 receptor
+               3172 (HNF4A)
+POSITION    20:44355699..44434596
+MOTIF       Pfam: Hormone_recep zf-C4
+DBLINKS     NCBI-GeneID: 3172
+            NCBI-ProteinID: NP_000448
+            OMIM: 600281
+            HGNC: 5024
+            Ensembl: ENSG00000101076
+            Pharos: P41235(Tbio)
+            UniProt: P41235 F1D8T1
+STRUCTURE   PDB
+AASEQ       474
+            MRLSKTLVDMDMADYSAALDPAYTTLEFENVQVLTMGNDTSPSEGTNLNAPNSLGVSALC
+            AICGDRATGKHYGASSCDGCKGFFRRSVRKNHMYSCRFSRQCVVDKDKRNQCRYCRLKKC
+            FRAGMKKEAVQNERDRISTRRSSYEDSSLPSINALLQAEVLSRQITSPVSGINGDIRAKK
+            IASIADVCESMKEQLLVLVEWAKYIPAFCELPLDDQVALLRAHAGEHLLLGATKRSMVFK
+            DVLLLGNDYIVPRHCPELAEMSRVSIRILDELVLPFQELQIDDNEYAYLKAIIFFDPDAK
+            GLSDPGKIKRLRSQVQVSLEDYINDRQYDSRGRFGELLLLLPTLQSITWQMIEQIQFIKL
+            FGMAKIDNLLQEMLLGGSPSDAPHAHHPLHPHLMQEHMGTNVIVANTMPTHLSNGQMCEW
+            PRPRGQAATPETPQPSPPGGSGSEPYKLLPGAVATIVKPLSAIPQPTITKQEVI
+NTSEQ       1425
+            atgcgactctccaaaaccctcgtcgacatggacatggccgactacagtgctgcactggac
+            ccagcctacaccaccctggaatttgagaatgtgcaggtgttgacgatgggcaatgacacg
+            tccccatcagaaggcaccaacctcaacgcgcccaacagcctgggtgtcagcgccctgtgt
+            gccatctgcggggaccgggccacgggcaaacactacggtgcctcgagctgtgacggctgc
+            aagggcttcttccggaggagcgtgcggaagaaccacatgtactcctgcagatttagccgg
+            cagtgcgtggtggacaaagacaagaggaaccagtgccgctactgcaggctcaagaaatgc
+            ttccgggctggcatgaagaaggaagccgtccagaatgagcgggaccggatcagcactcga
+            aggtcaagctatgaggacagcagcctgccctccatcaatgcgctcctgcaggcggaggtc
+            ctgtcccgacagatcacctcccccgtctccgggatcaacggcgacattcgggcgaagaag
+            attgccagcatcgcagatgtgtgtgagtccatgaaggagcagctgctggttctcgttgag
+            tgggccaagtacatcccagctttctgcgagctccccctggacgaccaggtggccctgctc
+            agagcccatgctggcgagcacctgctgctcggagccaccaagagatccatggtgttcaag
+            gacgtgctgctcctaggcaatgactacattgtccctcggcactgcccggagctggcggag
+            atgagccgggtgtccatacgcatccttgacgagctggtgctgcccttccaggagctgcag
+            atcgatgacaatgagtatgcctacctcaaagccatcatcttctttgacccagatgccaag
+            gggctgagcgatccagggaagatcaagcggctgcgttcccaggtgcaggtgagcttggag
+            gactacatcaacgaccgccagtatgactcgcgtggccgctttggagagctgctgctgctg
+            ctgcccaccttgcagagcatcacctggcagatgatcgagcagatccagttcatcaagctc
+            ttcggcatggccaagattgacaacctgttgcaggagatgctgctgggagggtcccccagc
+            gatgcaccccatgcccaccaccccctgcaccctcacctgatgcaggaacatatgggaacc
+            aacgtcatcgttgccaacacaatgcccactcacctcagcaacggacagatgtgtgagtgg
+            ccccgacccaggggacaggcagccacccctgagaccccacagccctcaccgccaggtggc
+            tcagggtctgagccctataagctcctgccgggagccgtcgccacaatcgtcaagcccctc
+            tctgccatcccccagccgaccatcaccaagcaggaagttatctag
+///

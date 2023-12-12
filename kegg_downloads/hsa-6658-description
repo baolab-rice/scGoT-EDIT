@@ -1,0 +1,63 @@
+ENTRY       6658              CDS       T01001
+SYMBOL      SOX3, GHDX, MRGH, PHP, PHPX, SOXB
+NAME        (RefSeq) SRY-box transcription factor 3
+ORTHOLOGY   K09267  transcription factor SOX1/3/14/21 (SOX group B)
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00254  Growth hormone deficiency
+            H00544  Septo-optic dysplasia
+            H00598  46,XX testicular disorder of sex development
+            H00658  X-linked syndromic intellectual developmental disorder
+            H02038  X-linked panhypopituitarism
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                6658 (SOX3)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              beta-Scaffold factors with minor groove contacts
+               HMG SOX
+                6658 (SOX3)
+POSITION    X:complement(140502985..140505069)
+MOTIF       Pfam: SOXp HMG_box HMG_box_2
+DBLINKS     NCBI-GeneID: 6658
+            NCBI-ProteinID: NP_005625
+            OMIM: 313430
+            HGNC: 11199
+            Ensembl: ENSG00000134595
+            Pharos: P41225(Tbio)
+            UniProt: P41225
+AASEQ       446
+            MRPVRENSSGARSPRVPADLARSILISLPFPPDSLAHRPPSSAPTESQGLFTVAAPAPGA
+            PSPPATLAHLLPAPAMYSLLETELKNPVGTPTQAAGTGGPAAPGGAGKSSANAAGGANSG
+            GGSSGGASGGGGGTDQDRVKRPMNAFMVWSRGQRRKMALENPKMHNSEISKRLGADWKLL
+            TDAEKRPFIDEAKRLRAVHMKEYPDYKYRPRRKTKTLLKKDKYSLPSGLLPPGAAAAAAA
+            AAAAAAAASSPVGVGQRLDTYTHVNGWANGAYSLVQEQLGYAQPPSMSSPPPPPALPPMH
+            RYDMAGLQYSPMMPPGAQSYMNVAAAAAAASGYGGMAPSATAAAAAAYGQQPATAAAAAA
+            AAAAMSLGPMGSVVKSEPSSPPPAIASHSQRACLGDLRDMISMYLPPGGDAADAASPLPG
+            GRLHGVHQHYQGAGTAVNGTVPLTHI
+NTSEQ       1341
+            atgcgacctgttcgagagaactcatcaggtgcgagaagcccgcgggttcctgctgatttg
+            gcgcggagcattttgataagcctacccttcccgccggactcgctggcccacaggccccca
+            agctccgctccgacggagtcccagggccttttcaccgtggccgctccagccccgggagcg
+            ccttctcctcccgccacgctggcgcaccttcttcccgccccggcaatgtacagccttctg
+            gagactgaactcaagaaccccgtagggacacccacacaagcggcgggcaccggcggcccc
+            gcagccccgggaggcgcaggcaagagtagtgcgaacgcagccggcggcgcgaactcgggc
+            ggcggcagcagcggtggtgcgagcggaggtggcgggggtacagaccaggaccgtgtgaaa
+            cggcccatgaacgccttcatggtatggtcccgcgggcagcggcgcaaaatggccctggag
+            aaccccaagatgcacaattctgagatcagcaagcgcttgggcgccgactggaaactgctg
+            accgacgccgagaagcgaccattcatcgacgaggccaagcgacttcgcgccgtgcacatg
+            aaggagtatccggactacaagtaccgaccgcgccgcaagaccaagacgctgctcaagaaa
+            gataagtactccctgcccagcggcctcctgcctcccggtgccgcggccgccgccgccgct
+            gccgcggccgcagccgctgccgccagcagtccggtgggcgtgggccagcgcctggacacg
+            tacacgcacgtgaacggctgggccaacggcgcgtactcgctggtgcaggagcagctgggc
+            tacgcgcagcccccgagcatgagcagcccgccgccgccgcccgcgctgccgccgatgcac
+            cgctacgacatggccggcctgcagtacagcccaatgatgccgcccggcgctcagagctac
+            atgaacgtcgctgccgcggccgccgccgcctcgggctacgggggcatggcgccctcagcc
+            acagcagccgcggccgccgcctacgggcagcagcccgccaccgccgcggccgcagctgcg
+            gccgcagccgccatgagcctgggccccatgggctcggtagtgaagtctgagcccagctcg
+            ccgccgcccgccatcgcatcgcactctcagcgcgcgtgcctcggcgacctgcgcgacatg
+            atcagcatgtacctgccacccggcggggacgcggccgacgccgcctctccgctgcccggc
+            ggtcgcctgcacggcgtgcaccagcactaccagggcgccgggactgcagtcaacggaacg
+            gtgccgctgacccacatctga
+///

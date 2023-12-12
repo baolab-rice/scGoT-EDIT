@@ -1,0 +1,37 @@
+ENTRY       55111             CDS       T01001
+SYMBOL      PLEKHJ1, GNRPX
+NAME        (RefSeq) pleckstrin homology domain containing J1
+ORTHOLOGY   K24021  pleckstrin homology domain-containing family J
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04990 Domain-containing proteins not elsewhere classified [BR:hsa04990]
+                55111 (PLEKHJ1)
+            Domain-containing proteins not elsewhere classified [BR:hsa04990]
+             Pleckstrin homology (PH) domain-containing proteins
+              Other PH domain-containing proteins
+               55111 (PLEKHJ1)
+POSITION    19:complement(2229981..2236329)
+MOTIF       Pfam: PH PH_3 PH_13 PH_8 SIN1_PH PH_11 PH_16
+DBLINKS     NCBI-GeneID: 55111
+            NCBI-ProteinID: NP_060519
+            OMIM: 617834
+            HGNC: 18211
+            Ensembl: ENSG00000104886
+            Pharos: Q9NW61(Tdark)
+            UniProt: Q9NW61
+AASEQ       149
+            MRYNEKELQALSRQPAEMAAELGMRGPKKGSVLKRRLVKLVVNFLFYFRTDEAEPVGALL
+            LERCRVVREEPGTFSISFIEDPERKYHFECSSEEQCQEWMEALRRASYEFMRRSLIFYRN
+            EIRKVTGKDPLEQFGISEEARFQLSGLQA
+NTSEQ       450
+            atgcggtacaacgagaaggagctgcaggctctgtcccggcagccggccgagatggcggcc
+            gagctgggcatgaggggccccaagaagggcagcgtgctgaagcggcggctggtgaagctg
+            gtggtgaatttcctcttctactttcggacagacgaggccgagcccgtcggagccctgctg
+            ctggagcgctgcagagtcgtccgggaagagcccggcaccttctccatcagcttcattgag
+            gaccctgagaggaagtatcactttgagtgcagcagcgaggagcagtgtcaggagtggatg
+            gaggctctgcgtcgggccagctacgagttcatgcggagaagcctcatcttctacaggaac
+            gaaatccggaaggtgacgggcaaggaccccctggaacagttcggcatatccgaggaggcc
+            aggttccagctgagtggcttgcaggcgtga
+///

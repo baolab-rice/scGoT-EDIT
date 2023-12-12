@@ -1,0 +1,43 @@
+ENTRY       127281            CDS       T01001
+SYMBOL      PRXL2B, C1orf93, FAM213B
+NAME        (RefSeq) peroxiredoxin like 2B
+ORTHOLOGY   K15717  prostamide/prostaglandin F2alpha synthase [EC:1.11.1.20]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00590  Arachidonic acid metabolism
+            hsa01100  Metabolic pathways
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09103 Lipid metabolism
+               00590 Arachidonic acid metabolism
+                127281 (PRXL2B)
+            Enzymes [BR:hsa01000]
+             1. Oxidoreductases
+              1.11  Acting on a peroxide as acceptor
+               1.11.1  Peroxidases
+                1.11.1.20  prostamide/prostaglandin F2alpha synthase
+                 127281 (PRXL2B)
+POSITION    1:2586523..2591468
+MOTIF       Pfam: AhpC-TSA_2 AhpC-TSA Redoxin
+DBLINKS     NCBI-GeneID: 127281
+            NCBI-ProteinID: NP_689584
+            HGNC: 28390
+            Ensembl: ENSG00000157870
+            Pharos: Q8TBF2(Tdark)
+            UniProt: Q8TBF2 A0A2P0CTB1
+AASEQ       198
+            MSTVDLARVGACILKHAVTGEAVELRSLWREHACVVAGLRRFGCVVCRWIAQDLSSLAGL
+            LDQHGVRLVGVGPEALGLQEFLDGDYFAGELYLDESKQLYKELGFKRYNSLSILPAALGK
+            PVRDVAAKAKAVGIQGNLSGDLLQSGGLLVVSKGGDKVLLHFVQKSPGDYVPKEHILQVL
+            GISAEVCASDPPQCDREV
+NTSEQ       597
+            atgagcacggtggaccttgctcgcgtgggcgcgtgcatcctgaagcatgcggtgaccggg
+            gaggccgtggagctgcggagcctgtggcgggagcacgcgtgcgtggtggccgggctgcgg
+            cgcttcgggtgcgtggtgtgccgctggatcgcccaggacctcagcagccttgctgggctc
+            ctggaccaacacggcgtgcgcctggtgggcgtagggcccgaggccctgggtctgcaggag
+            ttcctggacggcgactacttcgcgggagagctctacctggatgagagcaagcagctttac
+            aaggagctaggcttcaagcggtacaacagcctgagcatcctcccagcagctctggggaag
+            cccgtgcgtgatgtggctgccaaggccaaggctgttggcatccaggggaacttgtctggg
+            gacctgctgcagagcggagggctgctggtggtcagcaaaggtggtgataaagtgctcctg
+            catttcgtccagaagtccccaggcgactacgtccccaaggagcacatcctgcaggtcctg
+            ggcatctctgcggaggtctgtgccagcgacccgcctcagtgtgacagagaggtgtga
+///

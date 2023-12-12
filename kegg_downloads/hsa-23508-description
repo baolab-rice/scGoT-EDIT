@@ -1,0 +1,42 @@
+ENTRY       23508             CDS       T01001
+SYMBOL      TTC9, TTC9A
+NAME        (RefSeq) tetratricopeptide repeat domain 9
+ORTHOLOGY   K24930  tetratricopeptide repeat protein 9
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04990 Domain-containing proteins not elsewhere classified [BR:hsa04990]
+                23508 (TTC9)
+            Domain-containing proteins not elsewhere classified [BR:hsa04990]
+             Other domain-containing proteins
+              Tetratricopeptide repeat-containing proteins
+               23508 (TTC9)
+POSITION    14:70641916..70675366
+MOTIF       Pfam: TPR_2 TPR_1 TPR_16 TPR_6 TPR_14 TPR_7 TPR_12 TPR_17 TPR_19 TPR_11 ANAPC3 Fis1_TPR_C TPR_8
+DBLINKS     NCBI-GeneID: 23508
+            NCBI-ProteinID: NP_056166
+            OMIM: 610488
+            HGNC: 20267
+            Ensembl: ENSG00000133985
+            Pharos: Q92623(Tdark)
+            UniProt: Q92623 A0A024R6B1
+AASEQ       222
+            MERKGSAAGAKGNPSPPAAGEGQRPPPPLCVPGGGGGAPARGQVGAAAEPAELIRRAHEF
+            KSQGAQCYKDKKFREAIGKYHRALLELKGLLPPPGERERDSRPASPAGALKPGRLSEEQS
+            KTVEAIEIDCYNSLAACLLQAELVNYERVKEYCLKVLKKEGENFKALYRSGVAFYHLGDY
+            DKALYYLKEARTQQPTDTNVIRYIQLTEMKLSRCSQREKEAM
+NTSEQ       669
+            atggagagaaagggctcggcggccggggccaaggggaacccgagcccgcccgcggccgga
+            gaggggcagcggccaccgccgccgctgtgcgtcccgggcggcggcggaggagccccagcg
+            aggggccaggtcggggcggcggccgagccggccgagctcatccgacgagcgcacgagttc
+            aaaagccaaggggcgcagtgctacaaggacaagaaattccgtgaagccataggcaaatac
+            caccgggcgttgctggagctgaaggggctgctgccgccccccggggaacgggagcgggac
+            tcgcgcccggcctccccggctggggccctgaagcccggccgcctctcggaggagcagagc
+            aagacggtggaagccatcgagatcgactgttacaacagcctggcagcctgcctgctccag
+            gctgagctggtaaactatgaacgagtcaaggaatattgcctcaaagtcttgaagaaggaa
+            ggggagaacttcaaggccctttaccggtctggtgtggccttctaccaccttggggactat
+            gacaaagcactctactacctgaaagaagcaaggacccaacaaccaacagacaccaacgtg
+            attcggtatatccagctgacggagatgaaactcagccgatgctcccagagagaaaaagaa
+            gccatgtaa
+///

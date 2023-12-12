@@ -1,0 +1,43 @@
+ENTRY       344018            CDS       T01001
+SYMBOL      FIGLA, BHLHC8, FIGALPHA, POF6
+NAME        (RefSeq) folliculogenesis specific bHLH transcription factor
+ORTHOLOGY   K09066  factor in the germline alpha
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00627  Premature ovarian failure
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                344018 (FIGLA)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Basic helix-loop-helix (bHLH)
+               Myogenic transcription factors
+                344018 (FIGLA)
+POSITION    2:complement(70777310..70790643)
+MOTIF       Pfam: HLH
+DBLINKS     NCBI-GeneID: 344018
+            NCBI-ProteinID: NP_001004311
+            OMIM: 608697
+            HGNC: 24669
+            Ensembl: ENSG00000183733
+            Pharos: Q6QHK4(Tbio)
+            UniProt: Q6QHK4
+AASEQ       219
+            MDPAPGVLDPRAAPPALLGTPQAEVLEDVLREQFGPLPQLAAVCRLKRLPSGGYSSTENL
+            QLVLERRRVANAKERERIKNLNRGFARLKALVPFLPQSRKPSKVDILKGATEYIQVLSDL
+            LEGAKDSKKQDPDEQSYSNNSSESHTSSARQLSRNITQHISCAFGLKNEEEGPWADGGSG
+            EPAHACRHSVMSTTEIISPTRSLDRFPEVELLSHRLPQV
+NTSEQ       660
+            atggaccccgcgcccggcgtcctagatccccgcgccgcgccgcccgcgctcctgggcacc
+            ccgcaagccgaggtgctggaggacgtgttgcgggagcagttcgggccgctgccccagctg
+            gccgctgtctgccggctcaagcggctgccctcgggcggctactcgtccactgaaaacctc
+            cagttggtgctggagcggcggcgtgtggccaacgccaaggagcgtgagcggataaaaaat
+            ctcaaccgtggttttgccagattgaaggcacttgtgccatttcttccccaaagcaggaag
+            cccagcaaagttgatatccttaaaggtgcgactgaatatatacaggttctcagtgatctt
+            ttggaaggagccaaagactcaaagaaacaagacccagatgagcagagctatagtaacaac
+            agttctgaatcacatacatcctcggcaagacagctgtcaagaaacatcacccaacatatc
+            agctgtgctttcggcttgaagaatgaagaggaagggccttgggcagatggtggcagtggt
+            gagccagcacacgcttgtcgccacagtgtgatgtctacgactgaaattatctccccaacc
+            agaagtctggatagattcccagaagtagaactgctgagtcacagacttccacaagtatga
+///

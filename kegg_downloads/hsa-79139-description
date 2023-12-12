@@ -1,0 +1,53 @@
+ENTRY       79139             CDS       T01001
+SYMBOL      DERL1, DER-1, DER1, derlin-1
+NAME        (RefSeq) derlin 1
+ORTHOLOGY   K11519  Derlin-1
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04141  Protein processing in endoplasmic reticulum
+            hsa05014  Amyotrophic lateral sclerosis
+            hsa05022  Pathways of neurodegeneration - multiple diseases
+NETWORK     nt06420  Ubiquitin-proteasome system
+            nt06464  Amyotrophic lateral sclerosis
+  ELEMENT   N01144  Mutation-caused aberrant SOD1 to 26S proteasome-mediated protein degradation
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09123 Folding, sorting and degradation
+               04141 Protein processing in endoplasmic reticulum
+                79139 (DERL1)
+             09160 Human Diseases
+              09164 Neurodegenerative disease
+               05014 Amyotrophic lateral sclerosis
+                79139 (DERL1)
+               05022 Pathways of neurodegeneration - multiple diseases
+                79139 (DERL1)
+POSITION    8:complement(123013170..123042302)
+MOTIF       Pfam: DER1 ActD
+DBLINKS     NCBI-GeneID: 79139
+            NCBI-ProteinID: NP_077271
+            OMIM: 608813
+            HGNC: 28454
+            Ensembl: ENSG00000136986
+            Pharos: Q9BUN8(Tbio)
+            UniProt: Q9BUN8 A0A024R9G3
+STRUCTURE   PDB
+AASEQ       251
+            MSDIGDWFRSIPAITRYWFAATVAVPLVGKLGLISPAYLFLWPEAFLYRFQIWRPITATF
+            YFPVGPGTGFLYLVNLYFLYQYSTRLETGAFDGRPADYLFMLLFNWICIVITGLAMDMQL
+            LMIPLIMSVLYVWAQLNRDMIVSFWFGTRFKACYLPWVILGFNYIIGGSVINELIGNLVG
+            HLYFFLMFRYPMDLGGRNFLSTPQFLYRWLPSRRGGVSGFGVPPASMRRAADQNGGGGRH
+            NWGQGFRLGDQ
+NTSEQ       756
+            atgtcggacatcggagactggttcaggagcatcccggcgatcacgcgctattggttcgcc
+            gccaccgtcgccgtgcccttggtcggcaaactcggcctcatcagcccggcctacctcttc
+            ctctggcccgaagccttcctttatcgctttcagatttggaggccaatcactgccaccttt
+            tatttccctgtgggtccaggaactggatttctttatttggtcaatttatatttcttatat
+            cagtattctacgcgacttgaaacaggagcttttgatgggaggccagcagactatttattc
+            atgctcctctttaactggatttgcatcgtgattactggcttagcaatggatatgcagttg
+            ctgatgattcctctgatcatgtcagtactttatgtctgggcccagctgaacagagacatg
+            attgtatcattttggtttggaacacgatttaaggcctgctatttaccctgggttatcctt
+            ggattcaactatatcatcggaggctcggtaatcaatgagcttattggaaatctggttgga
+            catctttattttttcctaatgttcagatacccaatggacttgggaggaagaaattttcta
+            tccacacctcagtttttgtaccgctggctgcccagtaggagaggaggagtatcaggattt
+            ggtgtgccccctgctagcatgaggcgagctgctgatcagaatggcggaggcgggagacac
+            aactggggccagggctttcgacttggagaccagtga
+///

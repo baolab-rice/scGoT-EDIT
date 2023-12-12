@@ -1,0 +1,76 @@
+ENTRY       5887              CDS       T01001
+SYMBOL      RAD23B, HHR23B, HR23B, P58
+NAME        (RefSeq) RAD23 homolog B, nucleotide excision repair protein
+ORTHOLOGY   K10839  UV excision repair protein RAD23
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa03420  Nucleotide excision repair
+            hsa04141  Protein processing in endoplasmic reticulum
+NETWORK     nt06502  Nucleotide excision repair
+  ELEMENT   N01425  Global genome NER
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09123 Folding, sorting and degradation
+               04141 Protein processing in endoplasmic reticulum
+                5887 (RAD23B)
+              09124 Replication and repair
+               03420 Nucleotide excision repair
+                5887 (RAD23B)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03051 Proteasome [BR:hsa03051]
+                5887 (RAD23B)
+               03400 DNA repair and recombination proteins [BR:hsa03400]
+                5887 (RAD23B)
+            Proteasome [BR:hsa03051]
+             Eukaryotic proteasome
+              Proteasome interacting proteins (PIPs)
+               UBL-UBA shuttle proteins
+                5887 (RAD23B)
+            DNA repair and recombination proteins [BR:hsa03400]
+             Eukaryotic type
+              SSBR (single strand breaks repair)
+               NER (nucleotide excision repair)
+                GGR (global genome repair) factors
+                 XPC-HR23B-CETN2 complex
+                  5887 (RAD23B)
+POSITION    9:107283279..107332194
+MOTIF       Pfam: UBA XPC-binding ubiquitin Rad60-SLD Rad60-SLD_2 Crinkler UBA_3 Dsc3_N UBA_2 Ubiquitin_2 DUF1421
+DBLINKS     NCBI-GeneID: 5887
+            NCBI-ProteinID: NP_002865
+            OMIM: 600062
+            HGNC: 9813
+            Ensembl: ENSG00000119318
+            Pharos: P54727(Tbio)
+            UniProt: P54727
+STRUCTURE   PDB
+AASEQ       409
+            MQVTLKTLQQQTFKIDIDPEETVKALKEKIESEKGKDAFPVAGQKLIYAGKILNDDTALK
+            EYKIDEKNFVVVMVTKPKAVSTPAPATTQQSAPASTTAVTSSTTTTVAQAPTPVPALAPT
+            STPASITPASATASSEPAPASAAKQEKPAEKPAETPVATSPTATDSTSGDSSRSNLFEDA
+            TSALVTGQSYENMVTEIMSMGYEREQVIAALRASFNNPDRAVEYLLMGIPGDRESQAVVD
+            PPQAASTGAPQSSAVAAAAATTTATTTTTSSGGHPLEFLRNQPQFQQMRQIIQQNPSLLP
+            ALLQQIGRENPQLLQQISQHQEHFIQMLNEPVQEAGGQGGGGGGGSGGIAEAGSGHMNYI
+            QVTPQEKEAIERLKALGFPEGLVIQAYFACEKNENLAANFLLQQNFDED
+NTSEQ       1230
+            atgcaggtcaccctgaagaccctccagcagcagaccttcaagatagacattgaccccgag
+            gagacggtgaaagcactgaaagagaagattgaatctgaaaaggggaaagatgcctttcca
+            gtagcaggtcaaaaattaatttatgcaggcaaaatcctcaatgatgatactgctctcaaa
+            gaatataaaattgatgagaaaaactttgtggtggttatggtgaccaaacccaaagcagtg
+            tccacaccagcaccagctacaactcagcagtcagctcctgccagcactacagcagttact
+            tcctccaccaccacaactgtggctcaggctccaacccctgtccctgccttggcccccact
+            tccacacctgcatccatcactccagcatcagcgacagcatcttctgaacctgcacctgct
+            agtgcagctaaacaagagaagcctgcagaaaagccagcagagacaccagtggctactagc
+            ccaacagcaactgacagtacatcgggtgattcttctcggtcaaacctttttgaagatgca
+            acgagtgcacttgtgacgggtcagtcttacgagaatatggtaactgagatcatgtcaatg
+            ggctatgaacgagagcaagtaattgcagccctgagagccagtttcaacaaccctgacaga
+            gcagtggagtatcttttaatgggaatccctggagatagagaaagtcaggctgtggttgac
+            ccccctcaagcagctagtactggggctcctcagtcttcagcagtggctgcagctgcagca
+            actacgacagcaacaactacaacaacaagttctggaggacatccccttgaatttttacgg
+            aatcagcctcagtttcaacagatgagacaaattattcagcagaatccttccttgcttcca
+            gcgttactacagcagataggtcgagagaatcctcaattacttcagcaaattagccaacac
+            caggagcattttattcagatgttaaatgaaccagttcaagaagctggtggtcaaggagga
+            ggaggtggaggtggcagtggaggaattgcagaagctggaagtggtcatatgaactacatt
+            caagtaacacctcaggaaaaagaagctatagaaaggttaaaggcattaggatttcctgaa
+            ggacttgtgatacaagcgtattttgcttgtgagaagaatgagaatttggctgccaatttt
+            cttctacagcagaactttgatgaagattga
+///

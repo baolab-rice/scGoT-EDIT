@@ -1,0 +1,92 @@
+ENTRY       8492              CDS       T01001
+SYMBOL      PRSS12, BSSP-3, BSSP3, MRT1
+NAME        (RefSeq) serine protease 12
+ORTHOLOGY   K09624  neurotrypsin [EC:3.4.21.-]
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00768  Autosomal recessive intellectual developmental disorder
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09181 Protein families: metabolism
+               01002 Peptidases and inhibitors [BR:hsa01002]
+                8492 (PRSS12)
+            Enzymes [BR:hsa01000]
+             3. Hydrolases
+              3.4  Acting on peptide bonds (peptidases)
+               3.4.21  Serine endopeptidases
+                3.4.21.-
+                 8492 (PRSS12)
+            Peptidases and inhibitors [BR:hsa01002]
+             Serine peptidases
+              Family S1: chymotrypsin family
+               8492 (PRSS12)
+POSITION    4:complement(118280038..118353003)
+MOTIF       Pfam: SRCR Trypsin SRCR_2 Kringle Trypsin_2 DUF1986
+DBLINKS     NCBI-GeneID: 8492
+            NCBI-ProteinID: NP_003610
+            OMIM: 606709
+            HGNC: 9477
+            Ensembl: ENSG00000164099
+            Pharos: P56730(Tbio)
+            UniProt: P56730 Q96I80
+AASEQ       875
+            MTLARFVLALMLGALPEVVGFDSVLNDSLHHSHRHSPPAGPHYPYYLPTQQRPPRTRPPP
+            PLPRFPRPPRALPAQRPHALQAGHTPRPHPWGCPAGEPWVSVTDFGAPCLRWAEVPPFLE
+            RSPPASWAQLRGQRHNFCRSPDGAGRPWCFYGDARGKVDWGYCDCRHGSVRLRGGKNEFE
+            GTVEVYASGVWGTVCSSHWDDSDASVICHQLQLGGKGIAKQTPFSGLGLIPIYWSNVRCR
+            GDEENILLCEKDIWQGGVCPQKMAAAVTCSFSHGPTFPIIRLAGGSSVHEGRVELYHAGQ
+            WGTVCDDQWDDADAEVICRQLGLSGIAKAWHQAYFGEGSGPVMLDEVRCTGNELSIEQCP
+            KSSWGEHNCGHKEDAGVSCTPLTDGVIRLAGGKGSHEGRLEVYYRGQWGTVCDDGWTELN
+            TYVVCRQLGFKYGKQASANHFEESTGPIWLDDVSCSGKETRFLQCSRRQWGRHDCSHRED
+            VSIACYPGGEGHRLSLGFPVRLMDGENKKEGRVEVFINGQWGTICDDGWTDKDAAVICRQ
+            LGYKGPARARTMAYFGEGKGPIHVDNVKCTGNERSLADCIKQDIGRHNCRHSEDAGVICD
+            YFGKKASGNSNKESLSSVCGLRLLHRRQKRIIGGKNSLRGGWPWQVSLRLKSSHGDGRLL
+            CGATLLSSCWVLTAAHCFKRYGNSTRSYAVRVGDYHTLVPEEFEEEIGVQQIVIHREYRP
+            DRSDYDIALVRLQGPEEQCARFSSHVLPACLPLWRERPQKTASNCYITGWGDTGRAYSRT
+            LQQAAIPLLPKRFCEERYKGRFTGRMLCAGNLHEHKRVDSCQGDSGGPLMCERPGESWVV
+            YGVTSWGYGCGVKDSPGVYTKVSAFVPWIKSVTKL
+NTSEQ       2628
+            atgacgctcgcccgcttcgtgctagccctgatgttaggggcgctccccgaagtggtcggc
+            tttgattctgtcctcaatgattccctccaccacagccaccgccattcgccccctgcgggt
+            ccgcactacccctattaccttcccacccagcagcggcccccgaggacgcgtccgccgccg
+            cctctcccgcgcttcccgcgccccccgcgggcgctccctgcccagcgcccgcacgccctc
+            caggccgggcacacgccccggccgcacccctggggctgccccgccggcgagccatgggtc
+            agcgtgacggacttcggcgccccgtgtctgcggtgggcggaggtgccacccttcctggag
+            cggtcgcccccagcgagctgggctcagctgcgaggacagcgccacaacttttgtcggagc
+            cccgacggcgcgggcagaccctggtgtttctacggagacgcccgtggcaaggtggactgg
+            ggctactgcgactgcagacacggatcagtacgacttcgtggcggcaaaaatgagtttgaa
+            ggcacagtggaagtatatgcaagtggagtttggggcactgtctgtagcagccactgggat
+            gattctgatgcatcagtcatttgtcaccagctgcagctgggaggaaaaggaatagcaaaa
+            caaaccccgttttctggactgggccttattcccatttattggagcaatgtccgttgccga
+            ggagatgaagaaaatatactgctttgtgaaaaagacatctggcagggtggggtgtgtcct
+            cagaagatggcagctgctgtcacgtgtagcttttcccatggcccaacgttccccatcatt
+            cgccttgctggaggcagcagtgtgcatgaaggccgggtggagctctaccatgctggccag
+            tggggaaccgtttgtgatgaccaatgggatgatgccgatgcagaagtgatctgcaggcag
+            ctgggcctcagtggcattgccaaagcatggcatcaggcatattttggggaagggtctggc
+            ccagttatgttggatgaagtacgctgcactgggaatgagctttcaattgagcagtgtcca
+            aagagctcctggggagagcataactgtggccataaagaagatgctggagtgtcctgtacc
+            cctctaacagatggggtcatcagacttgcaggtgggaaaggcagccatgagggtcgcttg
+            gaggtatattacagaggccagtggggaactgtctgtgatgatggctggactgagctgaat
+            acatacgtggtttgtcgacaattgggatttaaatatggtaaacaagcatctgccaaccat
+            tttgaagaaagcacagggcccatatggttggatgacgtcagctgctcaggaaaggaaacc
+            agatttcttcagtgttccaggcgacagtggggaaggcatgactgcagccaccgcgaagat
+            gttagcattgcctgctaccctggcggcgagggacacaggctctctctgggttttcctgtc
+            agactgatggatggagaaaataagaaagaaggacgagtggaggtttttatcaatggccag
+            tggggaacaatctgtgatgatggatggactgataaggatgcagctgtgatctgtcgtcag
+            cttggctacaagggtcctgccagagcaagaaccatggcttactttggagaaggaaaagga
+            cccatccatgtggataatgtgaagtgcacaggaaatgagaggtccttggctgactgtatc
+            aagcaagatattggaagacacaactgccgccacagtgaagatgcaggagttatttgtgat
+            tattttggcaagaaggcctcaggtaacagtaataaagagtccctctcatctgtttgtggc
+            ttgagattactgcaccgtcggcagaagcggatcattggtgggaaaaattctttaaggggt
+            ggttggccttggcaggtttccctccggctgaagtcatcccatggagatggcaggctcctc
+            tgcggggctacgctcctgagtagctgctgggtcctcacagcagcacactgtttcaagagg
+            tatggcaacagcactaggagctatgctgttagggttggagattatcatactctggtacca
+            gaggagtttgaggaagaaattggagttcaacagattgtgattcatcgggagtatcgaccc
+            gaccgcagtgattatgacatagccctggttagattacaaggaccagaagagcaatgtgcc
+            agattcagcagccatgttttgccagcctgtttaccactctggagagagaggccacagaaa
+            acagcatccaactgttacataacaggatggggtgacacaggacgagcctattcaagaaca
+            ctacaacaagcagccattcccttacttcctaaaaggttttgtgaagaacgttataagggt
+            cggtttacagggagaatgctttgtgctggaaacctccatgaacacaaacgcgtggacagc
+            tgccagggagacagcggaggaccactcatgtgtgaacggcccggagagagctgggtggtg
+            tatggggtgacctcctgggggtatggctgtggagtcaaggattctcctggtgtttatacc
+            aaagtctcagcctttgtaccttggataaaaagtgtcaccaaactgtaa
+///

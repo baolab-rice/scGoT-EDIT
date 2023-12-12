@@ -1,0 +1,37 @@
+ENTRY       64111             CDS       T01001
+SYMBOL      NPVF, C7orf9, RFRP
+NAME        (RefSeq) neuropeptide VF precursor
+ORTHOLOGY   K25692  pro-FMRFamide-related neuropeptide VF
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04080  Neuroactive ligand-receptor interaction
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09133 Signaling molecules and interaction
+               04080 Neuroactive ligand-receptor interaction
+                64111 (NPVF)
+POSITION    7:complement(25224570..25228486)
+DBLINKS     NCBI-GeneID: 64111
+            NCBI-ProteinID: NP_071433
+            OMIM: 616984
+            HGNC: 13782
+            Ensembl: ENSG00000105954
+            Pharos: Q9HCQ7(Tdark)
+            CPD: C16045 C16109 C16110
+            UniProt: Q9HCQ7
+AASEQ       196
+            MEIISSKLFILLTLATSSLLTSNIFCADELVMSNLHSKENYDKYSEPRGYPKGERSLNFE
+            ELKDWGPKNVIKMSTPAVNKMPHSFANLPLRFGRNVQEERSAGATANLPLRSGRNMEVSL
+            VRRVPNLPQRFGRTTTAKSVCRMLSDLCQGSMHSPCANDLFYSMTCQHQEIQNPDQKQSR
+            RLLFKKIDDAELKQEK
+NTSEQ       591
+            atggaaattatttcatcaaaactattcattttattgactttagccacttcaagcttgtta
+            acatcaaacattttttgtgcagatgaattagtgatgtccaatcttcacagcaaagaaaat
+            tatgacaaatattctgagcctagaggatacccaaaaggggaaagaagcctcaattttgag
+            gaattaaaagattggggaccaaaaaatgttattaagatgagtacacctgcagtcaataaa
+            atgccacactccttcgccaacttgccattgagatttgggaggaacgttcaagaagaaaga
+            agtgctggagcaacagccaacctgcctctgagatctggaagaaatatggaggtgagcctc
+            gtgagacgtgttcctaacctgccccaaaggtttgggagaacaacaacagccaaaagtgtc
+            tgcaggatgctgagtgatttgtgtcaaggatccatgcattcaccatgtgccaatgactta
+            ttttactccatgacctgccagcaccaagaaatccagaatcccgatcaaaaacagtcaagg
+            agactgctattcaagaaaatagatgatgcagaattgaaacaagaaaaataa
+///

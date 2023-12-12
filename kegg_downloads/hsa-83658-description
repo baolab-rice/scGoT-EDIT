@@ -1,0 +1,64 @@
+ENTRY       83658             CDS       T01001
+SYMBOL      DYNLRB1, BITH, BLP, DNCL2A, DNLC2A, ROBLD1
+NAME        (RefSeq) dynein light chain roadblock-type 1
+ORTHOLOGY   K10419  dynein light chain roadblock-type
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04814  Motor proteins
+            hsa05132  Salmonella infection
+NETWORK     nt06125  Membrane trafficking (bacteria)
+            nt06515  Regulation of kinetochore-microtubule interactions
+  ELEMENT   N01295  Rab7-regulated microtubule minus-end directed transport
+            N01534  Dynein recruitment to the kinetochore
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09140 Cellular Processes
+              09142 Cell motility
+               04814 Motor proteins
+                83658 (DYNLRB1)
+             09160 Human Diseases
+              09171 Infectious disease: bacterial
+               05132 Salmonella infection
+                83658 (DYNLRB1)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                83658 (DYNLRB1)
+              09183 Protein families: signaling and cellular processes
+               03037 Cilium and associated proteins [BR:hsa03037]
+                83658 (DYNLRB1)
+               04812 Cytoskeleton proteins [BR:hsa04812]
+                83658 (DYNLRB1)
+            Membrane trafficking [BR:hsa04131]
+             Endosome - Golgi transport
+              Rab GTPases and associated proteins
+               Rab associated proteins
+                83658 (DYNLRB1)
+            Cilium and associated proteins [BR:hsa03037]
+             Motile cilia and associated proteins
+              Dynein arm
+               83658 (DYNLRB1)
+            Cytoskeleton proteins [BR:hsa04812]
+             Eukaryotic cytoskeleton proteins
+              Microtubules
+               Tubulin-binding proteins
+                Dyneins
+                 83658 (DYNLRB1)
+POSITION    20:34515602..34540958
+MOTIF       Pfam: Robl_LC7 LAMTOR5 UPF0176_N
+DBLINKS     NCBI-GeneID: 83658
+            NCBI-ProteinID: NP_054902
+            OMIM: 607167
+            HGNC: 15468
+            Ensembl: ENSG00000125971
+            Pharos: Q9NP97(Tbio)
+            UniProt: Q9NP97
+STRUCTURE   PDB
+AASEQ       96
+            MAEVEETLKRLQSQKGVQGIIVVNTEGIPIKSTMDNPTTTQYASLMHSFILKARSTVRDI
+            DPQNDLTFLRIRSKKNEIMVAPDKDYFLIVIQNPTE
+NTSEQ       291
+            atggcagaggtggaggagacactgaagcgactgcagagccagaagggagtgcagggaatc
+            atcgtcgtgaacacagaaggcattcccatcaagagcaccatggacaaccccaccaccacc
+            cagtatgccagcctcatgcacagcttcatcctgaaggcacggagcaccgtgcgtgacatc
+            gacccccagaacgatctcaccttccttcgaattcgctccaagaaaaatgaaattatggtt
+            gcaccagataaagactatttcctgattgtgattcagaatccaaccgaataa
+///

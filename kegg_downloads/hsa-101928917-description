@@ -1,0 +1,37 @@
+ENTRY       101928917         CDS       T01001
+SYMBOL      HSFX3
+NAME        (RefSeq) heat shock transcription factor family, X-linked member 3
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    X:complement(149548210..149549924)
+MOTIF       Pfam: HSF_DNA-bind
+DBLINKS     NCBI-GeneID: 101928917
+            NCBI-ProteinID: NP_001310008
+            HGNC: 52395
+            Ensembl: ENSG00000283697
+            UniProt: A0A1B0GWH4
+AASEQ       333
+            MASQNTEQEYEAKLAPSVGGEPTSGGPSGSSPDPNPDSSEVLDRHEDQAMSQDPGSQDNS
+            PPEDRNQRVVNVEDNHNLFRLSFPRKLWTIVEEDTFKSVSWNDDGDAVIIDKDLFQREVL
+            QRKGAERIFKTDSLTSFIRQLNLYGFCKTRPSNSPGNKKMMIYCNSNFQRDKPRLLENIQ
+            RKDALRNTAQQATRVPTPKRKNLVATRRSLRIYHINARKEAIKMCQQGAPSVQGPSGTQS
+            FRRSGMWSKKSATRHPLGNGPPQEPNGPSWEGTSGNVTFTSSATTWMEGTGILSSLVYSD
+            NGSVMSLYNICYYALLASLSVMSPNEPSDDEEE
+NTSEQ       1002
+            atggcgagtcagaacactgaacaggaatatgaagccaagctggccccatctgttggtgga
+            gagccaacaagcgggggcccatctggttcttcacctgatccaaatccagattccagcgag
+            gttttggacaggcacgaggaccaagccatgagccaagatccaggctcccaagataactca
+            ccaccagaagaccgaaaccaacgcgtggtcaacgtggaagacaaccacaacctttttagg
+            ctctccttcccaagaaagctttggacgattgtggaggaagacacattcaagtctgtgagc
+            tggaacgatgatggagacgccgtgatcatcgacaaggatctcttccagagggaggttctt
+            caacggaaaggtgcagagaggatcttcaaaacagacagcttgacgagtttcattcgccag
+            ctgaacctctatggattctgcaaaacacgcccaagcaactctccaggaaacaagaaaatg
+            atgatctactgcaactccaattttcagagagacaagcccaggctcctggagaatatccag
+            agaaaggatgccctcagaaacaccgctcagcaagcgacccgtgtcccaactccaaagaga
+            aagaatctggtagctacaagacgctccctacgtatctatcacatcaatgccaggaaagaa
+            gcaatcaaaatgtgtcagcagggagcccccagtgttcaggggcccagtggcacccagtcc
+            ttcaggcgctctggcatgtggtccaagaagagtgccactaggcatcccctgggaaatggg
+            ccccctcaggaaccaaatggcccaagttgggagggcacctctgggaatgtcacatttaca
+            tcttcggctactacctggatggaaggcacagggattcttagtagtctggtttactcagat
+            aatggtagtgtaatgtctttgtacaatatctgttactatgctctgttggcctccctctca
+            gtcatgtctccaaatgagccctctgacgatgaggaggagtag
+///

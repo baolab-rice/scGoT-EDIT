@@ -1,0 +1,83 @@
+ENTRY       23708             CDS       T01001
+SYMBOL      GSPT2, ERF3B, GST2
+NAME        (RefSeq) G1 to S phase transition 2
+ORTHOLOGY   K03267  peptide chain release factor subunit 3
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa03015  mRNA surveillance pathway
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09122 Translation
+               03015 mRNA surveillance pathway
+                23708 (GSPT2)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03019 Messenger RNA biogenesis [BR:hsa03019]
+                23708 (GSPT2)
+               03012 Translation factors [BR:hsa03012]
+                23708 (GSPT2)
+            Messenger RNA biogenesis [BR:hsa03019]
+             Eukaryotic type
+              mRNA surveillance and transport factors
+               Surveillance factors
+                Surveillance complex
+                 23708 (GSPT2)
+            Translation factors [BR:hsa03012]
+             Eukaryotic type
+              Release factors
+               23708 (GSPT2)
+POSITION    X:51743442..51746232
+MOTIF       Pfam: GTP_EFTU GTP_EFTU_D3 GTP_EFTU_D2 PAM2 MMR_HSR1 G-alpha
+DBLINKS     NCBI-GeneID: 23708
+            NCBI-ProteinID: NP_060564
+            OMIM: 300418
+            HGNC: 4622
+            Ensembl: ENSG00000189369
+            Pharos: Q8IYD1(Tbio)
+            UniProt: Q8IYD1
+STRUCTURE   PDB
+AASEQ       628
+            MDSGSSSSDSAPDCWDQVDMESPGSAPSGDGVSSAVAEAQREPLSSAFSRKLNVNAKPFV
+            PNVHAAEFVPSFLRGPTQPPTLPAGSGSNDETCTGAGYPQGKRMGRGAPVEPSREEPLVS
+            LEGSNSAVTMELSEPVVENGEVEMALEESWEHSKEVSEAEPGGGSSGDSGPPEESGQEMM
+            EEKEEIRKSKSVIVPSGAPKKEHVNVVFIGHVDAGKSTIGGQIMFLTGMVDKRTLEKYER
+            EAKEKNRETWYLSWALDTNQEERDKGKTVEVGRAYFETERKHFTILDAPGHKSFVPNMIG
+            GASQADLAVLVISARKGEFETGFEKGGQTREHAMLAKTAGVKHLIVLINKMDDPTVNWSI
+            ERYEECKEKLVPFLKKVGFSPKKDIHFMPCSGLTGANIKEQSDFCPWYTGLPFIPYLDNL
+            PNFNRSIDGPIRLPIVDKYKDMGTVVLGKLESGSIFKGQQLVMMPNKHNVEVLGILSDDT
+            ETDFVAPGENLKIRLKGIEEEEILPGFILCDPSNLCHSGRTFDVQIVIIEHKSIICPGYN
+            AVLHIHTCIEEVEITALISLVDKKSGEKSKTRPRFVKQDQVCIARLRTAGTICLETFKDF
+            PQMGRFTLRDEGKTIAIGKVLKLVPEKD
+NTSEQ       1887
+            atggattcgggcagcagcagcagcgactcggcgcccgattgctgggaccaggtggacatg
+            gaatccccggggtcggccccgagcggggatggagtctcctctgcggtggccgaggcccag
+            cgcgagcccctcagctcggctttcagccgtaagctcaacgtcaacgccaagcccttcgtg
+            cctaacgtacacgccgcggagttcgtgccgtccttcctgcggggcccgactcagccgccc
+            accctcccggccggctccggcagcaacgatgaaacctgcaccggcgcgggataccctcaa
+            ggtaaaaggatgggacggggggcacctgtggaaccttcccgagaggaaccgttagtgtcg
+            cttgaaggttccaattcagccgttaccatggaactttcagaacctgttgtagaaaatgga
+            gaggtggaaatggccctagaagaatcatgggagcacagtaaagaagtaagtgaagccgag
+            cctgggggtggttcctcgggagattcagggcccccagaagaaagtggccaggaaatgatg
+            gaggaaaaagaggaaataagaaaatccaaatctgtgatcgtaccctcaggtgcacctaag
+            aaagaacacgtaaatgtagtattcattggccatgtagacgctggcaagtcaaccatcgga
+            ggacagataatgtttttgactggaatggttgacaaaagaacactggagaaatatgaaaga
+            gaagctaaggaaaaaaacagagaaacctggtatttgtcctgggccttagatacaaatcag
+            gaggaacgagacaagggtaaaacagtcgaagtgggtcgtgcctattttgaaacagaaagg
+            aaacatttcacaattttagatgcccctggccacaagagttttgtcccaaatatgattggt
+            ggtgcttctcaagctgatttggctgtgctggtcatctctgccaggaaaggagagtttgaa
+            actggatttgaaaaaggtggacagacaagagaacatgcgatgttggcaaaaacggcaggg
+            gtaaaacatttaatagtgcttattaataagatggatgatcccacagtaaattggagcatc
+            gagagatatgaagaatgtaaagaaaaactggtgccctttttgaaaaaagtaggcttcagt
+            ccaaaaaaggacattcactttatgccctgctcaggactgaccggagcaaatattaaagag
+            cagtcagatttctgcccttggtacactggattaccatttattccgtatttggataacttg
+            ccaaacttcaacagatcaattgatggaccaataagactgccaattgtggataagtacaaa
+            gatatgggcactgtggtcctgggaaagctggaatccgggtccatttttaaaggccagcag
+            ctcgtgatgatgccaaacaagcacaatgtagaagttcttggaatactttctgatgatact
+            gaaactgattttgtagccccaggtgaaaacctcaaaatcagactgaagggaattgaagaa
+            gaagagattcttccaggattcatactttgtgatcctagtaacctctgccattctggacgc
+            acgtttgatgttcagatagtgattattgagcacaaatccatcatctgcccaggttataat
+            gcggtgctgcacattcatacttgtattgaggaagttgagataacagcgttaatctccttg
+            gtagacaaaaaatcaggagaaaaaagtaagacacgaccccgcttcgtgaaacaagatcaa
+            gtatgcattgctcgtttaaggacagcaggaaccatctgcctcgagacgttcaaagatttt
+            cctcagatgggtcgttttactttaagagatgagggtaagaccattgcaattggaaaagtt
+            ctgaaattggtcccagagaaggactaa
+///

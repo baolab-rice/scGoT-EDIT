@@ -1,0 +1,81 @@
+ENTRY       390598            CDS       T01001
+SYMBOL      SKOR1, CORL1, FUSSEL15, LBXCOR1
+NAME        (RefSeq) SKI family transcriptional corepressor 1
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    15:67825509..67834582
+MOTIF       Pfam: Ski_Sno c-SKI_SMAD_bind MIC19_MIC25
+DBLINKS     NCBI-GeneID: 390598
+            NCBI-ProteinID: NP_001352844
+            OMIM: 611273
+            HGNC: 21326
+            Ensembl: ENSG00000188779
+            Pharos: P84550(Tbio)
+AASEQ       965
+            MALLCGLGQVTLRIWVSLPSQSENGIGFLAARAFLRSGGMEALTTQLGPGREGSSSPNSK
+            QELQPYSGSSALKPNQVGETSLYGVPIVSLVIDGQERLCLAQISNTLLKNYSYNEIHNRR
+            VALGITCVQCTPVQLEILRRAGAMPISSRRCGMITKREAERLCKSFLGEHKPPKLPENFA
+            FDVVHECAWGSRGSFIPARYNSSRAKCIKCGYCSMYFSPNKFIFHSHRTPDAKYTQPDAA
+            NFNSWRRHLKLSDKSATDELSHAWEDVKAMFNGGTRKRTFSLQGGGGGGANGGSGGQGKG
+            GAGGGGGGGPGCGAEMAPGPPPHKSLRCGEDEAAGPPGPPPPHPQRGLGLATGASGPAGP
+            GGPGGGAGVRSYPVIPVPSKGFGLLQKLPPPLFPHPYGFPTAFGLCPKKDDPVLGAGEPK
+            GGPGTGSGGGGAGTGGGAGGPGASHLPPGAGAGPGGGAMFWGHQPSGAAKDAAAVAAAAA
+            AATVYPTFPMFWPAAGSLPVPSYPAAQSQAKAVAAAVAAAAAAAAAAAGSGAPEPLDGAE
+            PAKESGLGAEERCPSALSRGPLDEDGTDEALPPPLAPLPPPPPPPARKGSYVSAFRPVVK
+            DTESIAKLYGSAREAYGAGPARGPGPGAGSGGYVSPDFLSEGSSSYNSASPDVDTADEPE
+            VDVESNRFPDDEDAQEETEPSAPSAGGGPDGEQPTGPPSATSSGADGPANSPDGGSPRPR
+            RRLGPPPAGRPAFGDLAAEDLVRRPERSPPSGGGGYELREPCGPLGGPAPAKVFAPERDE
+            HVKSAAVALGPAASYVCTPEAHEPDKEDNHSPADDLETRKSYPDQRSISQPSPANTDRGE
+            DGLTLDVTGTHLVEKDIENLAREELQKLLLEQMELRKKLEREFQSLKDNFQDQMKRELAY
+            REEMVQQLQIVRDTLCNELDQERKARYAIQQKLKEAHDALHHFSCKMLTPRHCTGNCSFK
+            PPLLP
+NTSEQ       2898
+            atggctttgctgtgtggccttgggcaagtcactctgcgtatctgggtttcacttccttcc
+            caatccgaaaacgggattgggttccttgcagcccgggcattcctgaggagcggcggcatg
+            gaggctctcaccactcagctggggccggggcgcgagggcagttcctcgcccaactccaag
+            caggagctgcagccgtactcgggctccagcgctctcaaacccaaccaggtgggcgagacg
+            tcgctgtacggggtgcccattgtgtcgctggtcatcgacggccaggagcgcctatgcctg
+            gcgcagatctccaacaccctcctcaagaactacagctataatgagatccacaaccgccgc
+            gtggccctgggcatcacgtgcgtgcagtgcacgccggtacagctggagattctgcgtcgg
+            gccggggccatgcccatctcgtcgcgccgctgcggcatgatcactaagcgagaggccgaa
+            cgcctgtgcaagtcgttcctgggcgagcacaaaccacccaagctgcccgagaacttcgcc
+            ttcgatgtggtgcacgagtgcgcgtggggctcgcgtggtagcttcatccctgcgcgttac
+            aacagctctcgtgccaagtgcatcaagtgcggctactgcagcatgtacttctcgcccaac
+            aagttcatcttccactcgcaccgaacacccgacgccaagtacacgcagcccgatgccgcc
+            aacttcaactcctggcgtcgtcacctcaaactcagtgacaagtcggccacagacgaactg
+            agccatgcttgggaggacgtcaaggccatgtttaatggcggcacgcgcaagcggaccttc
+            tccctacaaggaggcggcggaggcggtgccaatggcgggtcgggtgggcaggggaagggt
+            ggtgctggcggcggtggcggcggtggcccagggtgcggtgcagagatggccccaggcccg
+            ccgccccacaaaagcctgcgctgtggcgaagatgaggctgccgggcctccggggccacct
+            ccaccccacccgcagcgcggacttggcctggcgactggagctagtggcccggcgggccca
+            ggagggcccggtggcggcgccggcgtacgaagctacccggtgatcccggtgcccagcaaa
+            ggctttgggctcctgcaaaagctgcccccaccacttttcccccatccttacggcttccct
+            acggccttcggcctatgccccaaaaaggacgacccggttttaggcgcgggcgagccaaag
+            ggcggtcctggcactgggagcggcggcggcggcgcggggacaggcgggggtgcggggggc
+            ccgggagccagccacttgcccccgggggcaggggcgggcccgggcggcggcgccatgttc
+            tgggggcatcaaccctccggggcagccaaggacgcagcggcagtggctgcagcggccgcc
+            gccgccactgtgtacccgacgtttcccatgttctggccagcagcaggcagcctcccggta
+            ccgtcctaccccgctgctcagagccaagccaaggccgtggcggcagccgtggcggcggca
+            gcggcggcggcagcggcagctgctggcagcggtgccccagagcccctggacggtgccgag
+            ccagccaaagagagtggcctcggcgcggaggagcgctgcccgagcgctctgtcccgcggg
+            cccctggacgaagacggcacggacgaggcgctgccaccgcccctggccccgttgcccccg
+            ccgcccccgccgcccgcacgcaaaggctcctacgtgtcggccttccggccggtggtcaag
+            gacaccgagagcatcgctaagctctacgggagcgcccgggaggcgtacggcgcggggcct
+            gctcgggggccgggacccggcgctgggagcggcggctacgtgagcccggactttctgagc
+            gagggcagctccagctacaattccgcctcgcccgacgtggacaccgcggacgagcccgag
+            gtggacgtggaatccaaccgcttccccgacgacgaggacgcccaagaggagaccgagccc
+            agcgcacccagcgcagggggcggcccagacggtgaacagcccactggacccccttccgcc
+            acctcctctggcgcggacggtcccgcaaactctcccgacggcggcagcccccgcccccgg
+            cgccgcctcgggccacccccagctggccggcccgcatttggggacttggcagccgaagac
+            ttggtgcggagacctgagaggagcccgccaagcggcggcggcggctacgagctgcgagag
+            ccttgcgggcccctaggaggccccgcgccggccaaggtgttcgcgcccgagagggatgag
+            cacgtgaagagcgcggcggtggcgctggggcccgcggcctcctacgtctgcacccccgag
+            gcccacgagccagataaggaagacaatcactcgcccgccgatgatttggaaacgaggaaa
+            tcctatccagaccaaaggagtatctcccagccaagtcctgcaaatacagacagaggcgaa
+            gatgggcttaccttggatgtcacaggaactcatttggtggagaaagatatcgagaacctg
+            gccagagaggaattgcaaaaactgctcctggaacaaatggagctccgcaagaagctggaa
+            cgggaatttcagagtctcaaagataattttcaggatcaaatgaagagggaattggcttat
+            cgagaagaaatggtgcaacagctgcaaattgtcagagataccctgtgtaacgaactcgac
+            caggagcggaaggcgcgctatgccatccagcagaaattgaaagaagcccacgacgccctg
+            caccatttctcctgcaagatgctgacgccccgccactgcactggcaactgctccttcaag
+            ccaccgctgttgccctag
+///

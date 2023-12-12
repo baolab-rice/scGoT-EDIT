@@ -1,0 +1,90 @@
+ENTRY       59350             CDS       T01001
+SYMBOL      RXFP1, LGR7, RXFPR1
+NAME        (RefSeq) relaxin family peptide receptor 1
+ORTHOLOGY   K04306  relaxin family peptide receptor 1
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04080  Neuroactive ligand-receptor interaction
+            hsa04926  Relaxin signaling pathway
+DRUG_TARGET Serelaxin: D10488
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09133 Signaling molecules and interaction
+               04080 Neuroactive ligand-receptor interaction
+                59350 (RXFP1)
+             09150 Organismal Systems
+              09152 Endocrine system
+               04926 Relaxin signaling pathway
+                59350 (RXFP1)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04030 G protein-coupled receptors [BR:hsa04030]
+                59350 (RXFP1)
+            G protein-coupled receptors [BR:hsa04030]
+             Rhodopsin family
+              Peptide
+               Relaxin
+                59350 (RXFP1)
+POSITION    4:158521714..158653372
+MOTIF       Pfam: LRR_8 7tm_1 LRR_5 LRR_4 LRR_9 Ldl_recept_a LRRNT
+DBLINKS     NCBI-GeneID: 59350
+            NCBI-ProteinID: NP_067647
+            OMIM: 606654
+            HGNC: 19718
+            Ensembl: ENSG00000171509
+            Pharos: Q9HBX9(Tbio)
+            UniProt: Q9HBX9
+STRUCTURE   PDB
+AASEQ       757
+            MTSGSVFFYILIFGKYFSHGGGQDVKCSLGYFPCGNITKCLPQLLHCNGVDDCGNQADED
+            NCGDNNGWSLQFDKYFASYYKMTSQYPFEAETPECLVGSVPVQCLCQGLELDCDETNLRA
+            VPSVSSNVTAMSLQWNLIRKLPPDCFKNYHDLQKLYLQNNKITSISIYAFRGLNSLTKLY
+            LSHNRITFLKPGVFEDLHRLEWLIIEDNHLSRISPPTFYGLNSLILLVLMNNVLTRLPDK
+            PLCQHMPRLHWLDLEGNHIHNLRNLTFISCSNLTVLVMRKNKINHLNENTFAPLQKLDEL
+            DLGSNKIENLPPLIFKDLKELSQLNLSYNPIQKIQANQFDYLVKLKSLSLEGIEISNIQQ
+            RMFRPLMNLSHIYFKKFQYCGYAPHVRSCKPNTDGISSLENLLASIIQRVFVWVVSAVTC
+            FGNIFVICMRPYIRSENKLYAMSIISLCCADCLMGIYLFVIGGFDLKFRGEYNKHAQLWM
+            ESTHCQLVGSLAILSTEVSVLLLTFLTLEKYICIVYPFRCVRPGKCRTITVLILIWITGF
+            IVAFIPLSNKEFFKNYYGTNGVCFPLHSEDTESIGAQIYSVAIFLGINLAAFIIIVFSYG
+            SMFYSVHQSAITATEIRNQVKKEMILAKRFFFIVFTDALCWIPIFVVKFLSLLQVEIPGT
+            ITSWVVIFILPINSALNPILYTLTTRPFKEMIHRFWYNYRQRKSMDSKGQKTYAPSFIWV
+            EMWPLQEMPPELMKPDLFTYPCEMSLISQSTRLNSYS
+NTSEQ       2274
+            atgacatctggttctgtcttcttctacatcttaatttttggaaaatatttttctcatggg
+            ggtggacaggatgtcaagtgctcccttggctatttcccctgtgggaacatcacaaagtgc
+            ttgcctcagctcctgcactgtaacggtgtggacgactgcgggaatcaggccgatgaggac
+            aactgtggagacaacaatggatggtctctgcaatttgacaaatattttgccagttactac
+            aaaatgacttcccaatatccttttgaggcagaaacacctgaatgtttggtcggttctgtg
+            ccagtgcaatgtctttgccaaggtctggagcttgactgtgatgaaaccaatttacgagct
+            gttccatcggtttcttcaaatgtgactgcaatgtcacttcagtggaacttaataagaaag
+            cttcctcctgattgcttcaagaattatcatgatcttcagaagctgtacctgcaaaacaat
+            aagattacatccatctccatctatgctttcagaggactgaatagccttactaaactgtat
+            ctcagtcataacagaataaccttcctgaagccgggtgtttttgaagatcttcacagacta
+            gaatggctgataattgaagataatcacctcagtcgaatttccccaccaacattttatgga
+            ctaaattctcttattctcttagtcctgatgaataacgtcctcacccgtttacctgataaa
+            cctctctgtcaacacatgccaagactacattggctggaccttgaaggcaaccatatccat
+            aatttaagaaatttgacttttatttcctgcagtaatttaactgttttagtgatgaggaaa
+            aacaaaattaatcacttaaatgaaaatacttttgcacctctccagaaactggatgaattg
+            gatttaggaagtaataagattgaaaatcttccaccgcttatattcaaggacctgaaggag
+            ctgtcacaattgaatctttcctataatccaatccagaaaattcaagcaaaccaatttgat
+            tatcttgtcaaactcaagtctctcagcctagaagggattgaaatttcaaatatccaacaa
+            aggatgtttagacctcttatgaatctctctcacatatattttaagaaattccagtactgt
+            gggtatgcaccacatgttcgcagctgtaaaccaaacactgatggaatttcatctctagag
+            aatctcttggcaagcattattcagagagtatttgtctgggttgtatctgcagttacctgc
+            tttggaaacatttttgtcatttgcatgcgaccttatatcaggtctgagaacaagctgtat
+            gccatgtcaatcatttctctctgctgtgccgactgcttaatgggaatatatttattcgtg
+            atcggaggctttgacctaaagtttcgtggagaatacaataagcatgcgcagctgtggatg
+            gagagtactcattgtcagcttgtaggatctttggccattctgtccacagaagtatcagtt
+            ttactgttaacatttctgacattggaaaaatacatctgcattgtctatccttttagatgt
+            gtgagacctggaaaatgcagaacaattacagttctgattctcatttggattactggtttt
+            atagtggctttcattccattgagcaataaggaatttttcaaaaactactatggcaccaat
+            ggagtatgcttccctcttcattcagaagatacagaaagtattggagcccagatttattca
+            gtggcaatttttcttggtattaatttggccgcatttatcatcatagttttttcctatgga
+            agcatgttttatagtgttcatcaaagtgccataacagcaactgaaatacggaatcaagtt
+            aaaaaagagatgatccttgccaaacgttttttctttatagtatttactgatgcattatgc
+            tggatacccatttttgtagtgaaatttctttcactgcttcaggtagaaataccaggtacc
+            ataacctcttgggtagtgatttttattctgcccattaacagtgctttgaacccaattctc
+            tatactctgaccacaagaccatttaaagaaatgattcatcggttttggtataactacaga
+            caaagaaaatctatggacagcaaaggtcagaaaacatatgctccatcattcatctgggtg
+            gaaatgtggccactgcaggagatgccacctgagttaatgaagccggaccttttcacatac
+            ccctgtgaaatgtcactgatttctcaatcaacgagactcaattcctattcatga
+///

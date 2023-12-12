@@ -1,0 +1,80 @@
+ENTRY       29922             CDS       T01001
+SYMBOL      NME7, CFAP67, MN23H7, NDK_7, NDK7, nm23-H7
+NAME        (RefSeq) NME/NM23 family member 7
+ORTHOLOGY   K00940  nucleoside-diphosphate kinase [EC:2.7.4.6]
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa00230  Purine metabolism
+            hsa00240  Pyrimidine metabolism
+            hsa00983  Drug metabolism - other enzymes
+            hsa01100  Metabolic pathways
+            hsa01232  Nucleotide metabolism
+            hsa01240  Biosynthesis of cofactors
+MODULE      hsa_M00049  Adenine ribonucleotide biosynthesis, IMP => ADP,ATP
+            hsa_M00050  Guanine ribonucleotide biosynthesis, IMP => GDP,GTP
+            hsa_M00052  Pyrimidine ribonucleotide biosynthesis, UMP => UDP/UTP,CDP/CTP
+            hsa_M00053  Deoxyribonucleotide biosynthesis, ADP/GDP/CDP/UDP => dATP/dGTP/dCTP/dUTP
+            hsa_M00938  Pyrimidine deoxyribonucleotide biosynthesis, UDP => dTTP
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09100 Metabolism
+              09104 Nucleotide metabolism
+               00230 Purine metabolism
+                29922 (NME7)
+               00240 Pyrimidine metabolism
+                29922 (NME7)
+              09111 Xenobiotics biodegradation and metabolism
+               00983 Drug metabolism - other enzymes
+                29922 (NME7)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                29922 (NME7)
+            Enzymes [BR:hsa01000]
+             2. Transferases
+              2.7  Transferring phosphorus-containing groups
+               2.7.4  Phosphotransferases with a phosphate group as acceptor
+                2.7.4.6  nucleoside-diphosphate kinase
+                 29922 (NME7)
+            Membrane trafficking [BR:hsa04131]
+             Exocytosis
+              Calcium ion-dependent exocytosis
+               Kinases and associated proteins
+                29922 (NME7)
+POSITION    1:complement(169132531..169367797)
+MOTIF       Pfam: NDK ACT_5 DM10_dom Arg_repressor
+DBLINKS     NCBI-GeneID: 29922
+            NCBI-ProteinID: NP_037462
+            OMIM: 613465
+            HGNC: 20461
+            Ensembl: ENSG00000143156
+            Pharos: Q9Y5B8(Tbio)
+            UniProt: Q9Y5B8
+STRUCTURE   PDB
+AASEQ       376
+            MNHSERFVFIAEWYDPNASLLRRYELLFYPGDGSVEMHDVKNHRTFLKRTKYDNLHLEDL
+            FIGNKVNVFSRQLVLIDYGDQYTARQLGSRKEKTLALIKPDAISKAGEIIEIINKAGFTI
+            TKLKMMMLSRKEALDFHVDHQSRPFFNELIQFITTGPIIAMEILRDDAICEWKRLLGPAN
+            SGVARTDASESIRALFGTDGIRNAAHGPDSFASAAREMELFFPSSGGCGPANTAKFTNCT
+            CCIVKPHAVSEGLLGKILMAIRDAGFEISAMQMFNMDRVNVEEFYEVYKGVVTEYHDMVT
+            EMYSGPCVAMEIQQNNATKTFREFCGPADPEIARHLRPGTLRAIFGKTKIQNAVHCTDLP
+            EDGLLEVQYFFKILDN
+NTSEQ       1131
+            atgaatcatagtgaaagattcgttttcattgcagagtggtatgatccaaatgcttcactt
+            cttcgacgttatgagcttttattttacccaggggatggatctgttgaaatgcatgatgta
+            aagaatcatcgcacctttttaaagcggaccaaatatgataacctgcacttggaagattta
+            tttataggcaacaaagtgaatgtcttttctcgacaactggtattaattgactatggggat
+            caatatacagctcgccagctgggcagtaggaaagaaaaaacgctagccctaattaaacca
+            gatgcaatatcaaaggctggagaaataattgaaataataaacaaagctggatttactata
+            accaaactcaaaatgatgatgctttcaaggaaagaagcattggattttcatgtagatcac
+            cagtcaagaccctttttcaatgagctgatccagtttattacaactggtcctattattgcc
+            atggagattttaagagatgatgctatatgtgaatggaaaagactgctgggacctgcaaac
+            tctggagtggcacgcacagatgcttctgaaagcattagagccctctttggaacagatggc
+            ataagaaatgcagcgcatggccctgattcttttgcttctgcggccagagaaatggagttg
+            ttttttccttcaagtggaggttgtgggccggcaaacactgctaaatttactaattgtacc
+            tgttgcattgttaaaccccatgctgtcagtgaaggactgttgggaaagatcctgatggct
+            atccgagatgcaggttttgaaatctcagctatgcagatgttcaatatggatcgggttaat
+            gttgaggaattctatgaagtttataaaggagtagtgaccgaatatcatgacatggtgaca
+            gaaatgtattctggcccttgtgtagcaatggagattcaacagaataatgctacaaagaca
+            tttcgagaattttgtggacctgctgatcctgaaattgcccggcatttacgccctggaact
+            ctcagagcaatctttggtaaaactaagatccagaatgctgttcactgtactgatctgcca
+            gaggatggcctattagaggttcaatacttcttcaagatcttggataattag
+///

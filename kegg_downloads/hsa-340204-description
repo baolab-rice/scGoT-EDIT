@@ -1,0 +1,25 @@
+ENTRY       340204            CDS       T01001
+SYMBOL      CLPSL1, C6orf127, ESP32, dJ510O8.6
+NAME        (RefSeq) colipase like 1
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    6:35781019..35794039
+MOTIF       Pfam: Colipase_C Prokineticin
+DBLINKS     NCBI-GeneID: 340204
+            NCBI-ProteinID: NP_001010886
+            HGNC: 21251
+            Ensembl: ENSG00000204140
+            Pharos: A2RUU4(Tdark)
+            UniProt: A2RUU4
+AASEQ       121
+            MMLPQWLLLLFLLFFFLFLLTRGSLSPTKYNLLELKESCIRNQDCETGCCQRAPDNCESH
+            CAEKGSEGSLCQTQVFFGQYRACPCLRNLTCIYSKNEKWLSIAYGRCQKIGRQKLAKKMF
+            F
+NTSEQ       366
+            atgatgctaccccaatggctgctgctgctgttccttctcttcttctttctcttcctcctc
+            accaggggctcactttctccaacaaaatacaaccttttggagctcaaggagtcttgcatc
+            cggaaccaggactgcgagactggctgctgccaacgtgctccagacaattgcgagtcgcac
+            tgcgcggagaaggggtccgagggcagtctgtgtcaaacgcaggtgttctttggccaatat
+            agagcgtgtccctgcctgcggaacctgacttgtatatattcaaagaatgagaaatggctt
+            agcatcgcctatggccgttgtcagaaaattggaaggcagaagttggctaagaaaatgttc
+            ttctag
+///

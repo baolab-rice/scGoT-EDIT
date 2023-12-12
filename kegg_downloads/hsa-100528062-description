@@ -1,0 +1,80 @@
+ENTRY       100528062         CDS       T01001
+SYMBOL      ARMCX5-GPRASP2, ARMCX5-GPRASP2-BHLHB9-LINC00630, GPRASP3, bHLHb9, p60TRP
+NAME        (RefSeq) ARMCX5-GPRASP2 readthrough
+ORTHOLOGY   K26197  G-protein coupled receptor-associated sorting protein 2
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               03037 Cilium and associated proteins [BR:hsa03037]
+                100528062 (ARMCX5-GPRASP2)
+            Cilium and associated proteins [BR:hsa03037]
+             Primary cilia and associated proteins
+              Other primary cilia associated proteins
+               100528062 (ARMCX5-GPRASP2)
+POSITION    X:102599348..102908064
+MOTIF       Pfam: Arm_2 PH_4
+DBLINKS     NCBI-GeneID: 100528062
+            NCBI-ProteinID: NP_001186747
+            HGNC: 42000
+            Ensembl: ENSG00000286237
+            UniProt: Q96D09
+AASEQ       838
+            MTGAEIEPSAQAKPEKKAGEEVIAGPERENDVPLVVRPKVRTQATTGARPKTETKSVPAA
+            RPKTEAQAMSGARPKTEVQVMGGARPKTEAQGITGARPKTDARAVGGARSKTDAKAIPGA
+            RPKDEAQAWAQSEFGTEAVSQAEGVSQTNAVAWPLATAESGSVTKSKGLSMDRELVNVDA
+            ETFPGTQGQKGIQPWFGPGEETNMGSWCYSRPRAREEASNESGFWSADETSTASSFWTGE
+            ETSVRSWPREESNTRSRHRAKHQTNPRSRPRSKQEAYVDSWSGSEDEASNPFSFWVGENT
+            NNLFRPRVREEANIRSKLRTNREDCFESESEDEFYKQSWVLPGEEANSRFRHRDKEDPNT
+            ALKLRAQKDVDSDRVKQEPRFEEEVIIGSWFWAEKEASLEGGASAICESEPGTEEGAIGG
+            SAYWAEEKSSLGAVAREEAKPESEEEAIFGSWFWDRDEACFDLNPCPVYKVSDRFRDAAE
+            ELNASSRPQTWDEVTVEFKPGLFHGVGFRSTSPFGIPEEASEMLEAKPKNLELSPEGEEQ
+            ESLLQPDQPSPEFTFQYDPSYRSVREIREHLRARESAESESWSCSCIQCELKIGSEEFEE
+            FLLLMDKIRDPFIHEISKIAMGMRSASQFTRDFIRDSGVVSLIETLLNYPSSRVRTSFLE
+            NMIHMAPPYPNLNMIETFICQVCEETLAHSVDSLEQLTGIRMLRHLTMTIDYHTLIANYM
+            SGFLSLLTTANARTKFHVLKMLLNLSENPAVAKKLFSAKALSIFVGLFNIEETNDNIQIV
+            IKMFQNISNIIKSGKMSLIDDDFSLEPLISAFREFEELAKQLQAQIDNQNDPEVGQQS
+NTSEQ       2517
+            atgactggggcagagattgagcctagtgcccaggccaagcctgaaaagaaggctggggaa
+            gaggttatcgctgggcctgagagagagaatgatgtccctctggtggtcagacccaaggtt
+            aggacccaggcaactactggggcaaggcccaaaactgagaccaagtctgtgcctgcggca
+            aggcccaaaactgaggcccaagcaatgtctggggcaaggcccaaaactgaggtccaagta
+            atgggtggtgcaagacccaaaacggaggctcaaggaatcacaggggccaggcccaaaacc
+            gatgccagggcagtaggtggcgctcgttctaaaactgatgccaaggcaatccctggagca
+            aggcccaaggatgaggcccaggcatgggcccagagtgaatttgggactgaagcagtgtca
+            caggcagaaggagtgtcccagactaatgccgttgcttggccactggccactgctgagtct
+            ggatcagttactaaatctaagggcctgtctatggatagagaactagtcaatgtggatgct
+            gaaacctttcctggcacccagggtcagaaaggaatccagccctggtttggaccaggggag
+            gagactaatatggggtcttggtgctattccaggcccagggccagagaggaggcctctaat
+            gagtctgggttctggtcagcagatgagacctctacagcgtcttctttctggactggagaa
+            gagacaagtgtcagatcatggcccagggaagagtccaataccaggtccaggcacagggct
+            aaacatcagactaatcccaggtccaggcccagatccaagcaagaagcctatgttgattcc
+            tggtctggatctgaggatgaggccagcaacccattctccttctgggttggagaaaatacc
+            aataacttgttcaggcccagagtcagggaggaggcaaatatcaggtccaagctcaggaca
+            aatagagaagattgttttgaatctgagtctgaagatgagttctataagcagtcctgggtt
+            ttgcctggagaagaggccaatagtagattcaggcacagagacaaagaagatcctaatact
+            gccttgaaactcagggcccagaaagatgttgacagtgatagggtcaaacaagaacccagg
+            tttgaggaggaagtcattattgggtcctggttctgggcagaaaaagaggccagtttggag
+            ggtggagcttcagcaatctgtgaatctgagccaggaactgaggagggggccattggcgga
+            tccgcgtactgggctgaggaaaagtccagtttgggggctgtggccagagaagaggccaag
+            ccggagtctgaagaagaggccatatttgggtcctggttctgggacagagatgaggcctgc
+            tttgacctaaatccctgtcctgtgtacaaggtcagtgataggttcagagatgcagctgag
+            gagcttaatgcatcctccaggccccaaacctgggacgaggtcactgttgaattcaaacct
+            ggtctttttcatggggttggcttccgatccacaagcccctttggaattcccgaagaggct
+            tctgaaatgcttgaggcaaagcccaagaacctggaacttagcccagaaggagaagagcag
+            gaatctttgcttcagcctgatcagcctagtcctgagttcacatttcagtatgatccttcc
+            taccggtcagtccgggaaattcgagagcatcttagggccagggagagtgcagagtctgag
+            agttggtcctgcagctgcatacaatgtgagctgaaaattggttctgaagagtttgaagaa
+            ttccttttattaatggacaaaattcgggatccttttattcatgaaatatctaaaattgca
+            atgggtatgagaagtgcttctcaatttacccgagatttcattcgagattcaggtgttgtc
+            tcacttattgaaaccttgcttaattatccatcctctagagttaggacaagttttttggaa
+            aatatgattcacatggctccaccttatccaaatctaaacatgattgagacattcatatgt
+            caagtgtgtgaggaaacccttgcacatagtgtggattcccttgagcagctgactggaata
+            aggatgcttagacacctcactatgactattgactatcacacactgattgccaactatatg
+            tccgggtttctctccttattaaccacagccaatgcgagaacgaagtttcacgttctgaaa
+            atgctattgaatttgtctgaaaatcctgctgtggcaaaaaaactattcagtgccaaagct
+            ctttcaatatttgtgggtctctttaacatagaagagacaaatgataatattcaaattgtt
+            attaaaatgtttcagaatatcagtaacattataaaaagtggaaagatgtccttaattgat
+            gatgatttcagtcttgagccgcttatttctgcatttcgtgaatttgaggagttagctaag
+            caactacaagcccaaatagacaaccaaaatgatcctgaggtgggacaacaaagttaa
+///

@@ -1,0 +1,67 @@
+ENTRY       91869             CDS       T01001
+SYMBOL      RFT1, CDG1N
+NAME        (RefSeq) RFT1 homolog
+ORTHOLOGY   K06316  oligosaccharide translocation protein RFT1
+ORGANISM    hsa  Homo sapiens (human)
+NETWORK     nt06015  N-Glycan biosynthesis
+  ELEMENT   N00830  Transport of Man5GlcNAc2-PP-dolichol
+DISEASE     H00118  Congenital disorders of glycosylation type I
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               02000 Transporters [BR:hsa02000]
+                91869 (RFT1)
+            Transporters [BR:hsa02000]
+             Other transporters
+              Electrochemical potential-driven transporters [TC:2]
+               91869 (RFT1)
+POSITION    3:complement(53066853..53130435)
+MOTIF       Pfam: Rft-1
+DBLINKS     NCBI-GeneID: 91869
+            NCBI-ProteinID: NP_443091
+            OMIM: 611908
+            HGNC: 30220
+            Ensembl: ENSG00000163933
+            Pharos: Q96AA3(Tbio)
+            UniProt: Q96AA3
+AASEQ       541
+            MGSQEVLGHAARLASSGLLLQVLFRLITFVLNAFILRFLSKEIVGVVNVRLTLLYSTTLF
+            LAREAFRRACLSGGTQRDWSQTLNLLWLTVPLGVFWSLFLGWIWLQLLEVPDPNVVPHYA
+            TGVVLFGLSAVVELLGEPFWVLAQAHMFVKLKVIAESLSVILKSVLTAFLVLWLPHWGLY
+            IFSLAQLFYTTVLVLCYVIYFTKLLGSPESTKLQTLPVSRITDLLPNITRNGAFINWKEA
+            KLTWSFFKQSFLKQILTEGERYVMTFLNVLNFGDQGVYDIVNNLGSLVARLIFQPIEESF
+            YIFFAKVLERGKDATLQKQEDVAVAAAVLESLLKLALLAGLTITVFGFAYSQLALDIYGG
+            TMLSSGSGPVLLRSYCLYVLLLAINGVTECFTFAAMSKEEVDRYNFVMLALSSSFLVLSY
+            LLTRWCGSVGFILANCFNMGIRITQSLCFIHRYYRRSPHRPLAGLHLSPVLLGTFALSGG
+            VTAVSEVFLCCEQGWPARLAHIAVGAFCLGATLGTAFLTETKLIHFLRTQLGVPRRTDKM
+            T
+NTSEQ       1626
+            atgggcagccaggaggtgctgggccacgcggcccggctggcctcctccggtctcctcctg
+            caggtgttgtttcggttgatcacctttgtcttgaatgcatttattcttcgcttcctgtca
+            aaggaaatcgttggcgtagtaaatgtaagactaacgctgctttactcaaccaccctcttc
+            ctggccagagaggccttccgcagagcatgtctcagtgggggcacccagcgagactggagc
+            cagaccctcaacctgctgtggctaacagtccccctgggtgtgttttggtccttattcctg
+            ggctggatctggttgcagctgcttgaagtgcctgatcctaatgttgtccctcactatgca
+            actggagtggtgctgtttggtctctcggcagtggtggagcttctaggagagcccttttgg
+            gtcttggcacaagcacatatgtttgtgaagctcaaggtgattgcagagagcctgtcggta
+            attcttaagagcgttctgacagcttttctcgtgctgtggttgcctcactggggattgtac
+            attttctctttggcccagcttttctataccacagttctggtgctctgctatgttatttat
+            ttcacaaagttactgggttccccagaatcaaccaagcttcaaactcttcctgtctccaga
+            ataacagatctgttacccaatattacaagaaatggagcgtttataaactggaaagaggct
+            aaactgacttggagttttttcaaacagtctttcttgaaacagattttgacagaaggcgag
+            cgatatgtgatgacatttttgaatgtattgaactttggtgatcagggtgtgtatgatata
+            gtgaataatcttggctcccttgtggccagattaattttccagccaatagaggaaagtttt
+            tatatattttttgctaaggtgctggagaggggaaaggatgccacacttcagaagcaggag
+            gacgttgctgtggctgctgcagtcttggagtccctgctcaagctggccctgctggccggc
+            ctgaccatcactgtttttggctttgcctattctcagctggctctggatatctacggaggg
+            accatgcttagctcaggatccggtcctgttttgctgcgttcctactgtctctatgttctc
+            ctgcttgccatcaatggagtgacagagtgtttcacatttgctgccatgagcaaagaggag
+            gtcgacaggtacaattttgtgatgctggccctgtcctcctcattcctggtgttatcctat
+            ctcttgacccgttggtgtggcagcgtgggcttcatcttggccaactgctttaacatgggc
+            attcggatcacgcagagcctttgcttcatccaccgctactaccgaaggagcccccacagg
+            cccctggctggcctgcacctatcgccagtcctgctcgggacatttgccctcagtggtggg
+            gttactgctgtttcggaggtattcctctgctgtgagcagggctggccagccagactggca
+            cacattgctgtgggggccttctgtctgggagcaactctcgggacagcattcctcacagag
+            accaagctgatccatttcctcaggactcagttaggtgtgcccagacgcactgacaaaatg
+            acatga
+///

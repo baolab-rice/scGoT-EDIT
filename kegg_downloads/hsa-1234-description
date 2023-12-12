@@ -1,0 +1,128 @@
+ENTRY       1234              CDS       T01001
+SYMBOL      CCR5, CC-CKR-5, CCCKR5, CCR-5, CD195, CKR-5, CKR5, CMKBR5, IDDM22
+NAME        (RefSeq) C-C motif chemokine receptor 5
+ORTHOLOGY   K04180  C-C chemokine receptor type 5
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa03250  Viral life cycle - HIV-1
+            hsa03260  Virion - Human immunodeficiency virus
+            hsa04060  Cytokine-cytokine receptor interaction
+            hsa04061  Viral protein interaction with cytokine and cytokine receptor
+            hsa04062  Chemokine signaling pathway
+            hsa04144  Endocytosis
+            hsa05145  Toxoplasmosis
+            hsa05163  Human cytomegalovirus infection
+            hsa05167  Kaposi sarcoma-associated herpesvirus infection
+            hsa05170  Human immunodeficiency virus 1 infection
+            hsa05203  Viral carcinogenesis
+NETWORK     nt06124  Chemokine signaling (viruses)
+            nt06161  Human immunodeficiency virus type 1 (HIV-1)
+            nt06164  Kaposi sarcoma-associated herpesvirus (KSHV)
+            nt06167  Human cytomegalovirus (HCMV)
+  ELEMENT   N00212  KSHV vCCL2 to CCR signaling pathway
+            N00428  CCR5-GNB/G-PLCB/G-PKC signaling pathway
+            N00431  HIV gp120 to CXCR4-GNAI-PI3K-BAD signaling pathway
+            N00432  HIV gp120 to CXCR4-GNAQ-PLCB/G-calcineurin
+            N00434  HIV gp120 to CXCR4-GNB/G-RAC signaling pathway
+DISEASE     H00408  Type 1 diabetes mellitus
+            H00413  Hepatitis C
+            H01360  Allergic rhinitis
+            H01548  West Nile fever
+            H01563  HIV infection
+DRUG_TARGET Ancriviroc: D03210
+            Aplaviroc hydrochloride: D06557
+            Cenicriviroc (DG01264): D09878 D09879
+            Leronlimab: D11399
+            Maraviroc: D06670<JP/US>
+            Vicriviroc maleate: D06297
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09120 Genetic Information Processing
+              09125 Information processing in viruses
+               03250 Viral life cycle - HIV-1
+                1234 (CCR5)
+               03260 Virion - Human immunodeficiency virus
+                1234 (CCR5)
+             09130 Environmental Information Processing
+              09133 Signaling molecules and interaction
+               04060 Cytokine-cytokine receptor interaction
+                1234 (CCR5)
+               04061 Viral protein interaction with cytokine and cytokine receptor
+                1234 (CCR5)
+             09140 Cellular Processes
+              09141 Transport and catabolism
+               04144 Endocytosis
+                1234 (CCR5)
+             09150 Organismal Systems
+              09151 Immune system
+               04062 Chemokine signaling pathway
+                1234 (CCR5)
+             09160 Human Diseases
+              09161 Cancer: overview
+               05203 Viral carcinogenesis
+                1234 (CCR5)
+              09172 Infectious disease: viral
+               05170 Human immunodeficiency virus 1 infection
+                1234 (CCR5)
+               05163 Human cytomegalovirus infection
+                1234 (CCR5)
+               05167 Kaposi sarcoma-associated herpesvirus infection
+                1234 (CCR5)
+              09174 Infectious disease: parasitic
+               05145 Toxoplasmosis
+                1234 (CCR5)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04030 G protein-coupled receptors [BR:hsa04030]
+                1234 (CCR5)
+               04050 Cytokine receptors [BR:hsa04050]
+                1234 (CCR5)
+               04090 CD molecules [BR:hsa04090]
+                1234 (CCR5)
+            G protein-coupled receptors [BR:hsa04030]
+             Rhodopsin family
+              Chemokine
+               CC Chemokine
+                1234 (CCR5)
+            Cytokine receptors [BR:hsa04050]
+             Chemokine receptors
+              CC Chemokine
+               1234 (CCR5)
+            CD molecules [BR:hsa04090]
+             Proteins
+              1234 (CCR5)
+POSITION    3:46370142..46376206
+MOTIF       Pfam: 7tm_1 7TM_GPCR_Srsx
+DBLINKS     NCBI-GeneID: 1234
+            NCBI-ProteinID: NP_000570
+            OMIM: 601373
+            HGNC: 1606
+            Ensembl: ENSG00000160791
+            Pharos: P51681(Tclin)
+            UniProt: P51681 Q38L21
+STRUCTURE   PDB
+AASEQ       352
+            MDYQVSSPIYDINYYTSEPCQKINVKQIAARLLPPLYSLVFIFGFVGNMLVILILINCKR
+            LKSMTDIYLLNLAISDLFFLLTVPFWAHYAAAQWDFGNTMCQLLTGLYFIGFFSGIFFII
+            LLTIDRYLAVVHAVFALKARTVTFGVVTSVITWVVAVFASLPGIIFTRSQKEGLHYTCSS
+            HFPYSQYQFWKNFQTLKIVILGLVLPLLVMVICYSGILKTLLRCRNEKKRHRAVRLIFTI
+            MIVYFLFWAPYNIVLLLNTFQEFFGLNNCSSSNRLDQAMQVTETLGMTHCCINPIIYAFV
+            GEKFRNYLLVFFQKHIAKRFCKCCSIFQQEAPERASSVYTRSTGEQEISVGL
+NTSEQ       1059
+            atggattatcaagtgtcaagtccaatctatgacatcaattattatacatcggagccctgc
+            caaaaaatcaatgtgaagcaaatcgcagcccgcctcctgcctccgctctactcactggtg
+            ttcatctttggttttgtgggcaacatgctggtcatcctcatcctgataaactgcaaaagg
+            ctgaagagcatgactgacatctacctgctcaacctggccatctctgacctgtttttcctt
+            cttactgtccccttctgggctcactatgctgccgcccagtgggactttggaaatacaatg
+            tgtcaactcttgacagggctctattttataggcttcttctctggaatcttcttcatcatc
+            ctcctgacaatcgataggtacctggctgtcgtccatgctgtgtttgctttaaaagccagg
+            acggtcacctttggggtggtgacaagtgtgatcacttgggtggtggctgtgtttgcgtct
+            ctcccaggaatcatctttaccagatctcaaaaagaaggtcttcattacacctgcagctct
+            cattttccatacagtcagtatcaattctggaagaatttccagacattaaagatagtcatc
+            ttggggctggtcctgccgctgcttgtcatggtcatctgctactcgggaatcctaaaaact
+            ctgcttcggtgtcgaaatgagaagaagaggcacagggctgtgaggcttatcttcaccatc
+            atgattgtttattttctcttctgggctccctacaacattgtccttctcctgaacaccttc
+            caggaattctttggcctgaataattgcagtagctctaacaggttggaccaagctatgcag
+            gtgacagagactcttgggatgacgcactgctgcatcaaccccatcatctatgcctttgtc
+            ggggagaagttcagaaactacctcttagtcttcttccaaaagcacattgccaaacgcttc
+            tgcaaatgctgttctattttccagcaagaggctcccgagcgagcaagctcagtttacacc
+            cgatccactggggagcaggaaatatctgtgggcttgtga
+///

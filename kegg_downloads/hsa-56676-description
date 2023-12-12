@@ -1,0 +1,41 @@
+ENTRY       56676             CDS       T01001
+SYMBOL      ASCL3, HASH3, SGN1, bHLHa42
+NAME        (RefSeq) achaete-scute family bHLH transcription factor 3
+ORTHOLOGY   K09067  achaete-scute complex protein
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                56676 (ASCL3)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Basic helix-loop-helix (bHLH)
+               Achaete-Scute
+                56676 (ASCL3)
+POSITION    11:complement(8937578..8943016)
+MOTIF       Pfam: HLH Cas9-BH
+DBLINKS     NCBI-GeneID: 56676
+            NCBI-ProteinID: NP_065697
+            OMIM: 609154
+            HGNC: 740
+            Ensembl: ENSG00000176009
+            Pharos: Q9NQ33(Tbio)
+            UniProt: Q9NQ33
+AASEQ       181
+            MMDNRGNSSLPDKLPIFPDSARLPLTRSFYLEPMVTFHVHPEAPVSSPYSEELPRLPFPS
+            DSLILGNYSEPCPFSFPMPYPNYRGCEYSYGPAFTRKRNERERQRVKCVNEGYAQLRHHL
+            PEEYLEKRLSKVETLRAAIKYINYLQSLLYPDKAETKNNPGKVSSMIATTSHHADPMFRI
+            V
+NTSEQ       546
+            atgatggacaacagaggcaactctagtctacctgacaaacttcctatcttccctgattct
+            gcccgcttgccactgaccaggtccttctatctggagcccatggtcactttccacgtgcac
+            ccagaggccccggtgtcatccccttactctgaggagctgccacggctgccttttcccagc
+            gactctcttatcctgggaaattacagtgaaccctgccccttctctttcccgatgccttat
+            ccaaattacagagggtgcgagtactcctacgggccagccttcacccggaaaaggaatgag
+            cgggaaaggcagcgggtgaaatgtgtcaatgaaggctacgcccagctccgccatcatctg
+            ccagaggagtatttggagaagcgactcagcaaagtggaaaccctcagagctgcgatcaag
+            tacattaactacctgcagtctcttctgtaccctgataaagctgagaccaagaataaccct
+            ggaaaagtttcctccatgatagcaaccaccagccaccatgctgaccctatgttcagaatt
+            gtttga
+///

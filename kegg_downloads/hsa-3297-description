@@ -1,0 +1,69 @@
+ENTRY       3297              CDS       T01001
+SYMBOL      HSF1, HSTF1
+NAME        (RefSeq) heat shock transcription factor 1
+ORTHOLOGY   K09414  heat shock transcription factor 1
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa05134  Legionellosis
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09160 Human Diseases
+              09171 Infectious disease: bacterial
+               05134 Legionellosis
+                3297 (HSF1)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                3297 (HSF1)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Helix-turn-helix
+               Heat shock factors
+                3297 (HSF1)
+POSITION    8:144291604..144314720
+MOTIF       Pfam: Vert_HS_TF HSF_DNA-bind ZapB UPF0242
+DBLINKS     NCBI-GeneID: 3297
+            NCBI-ProteinID: NP_005517
+            OMIM: 140580
+            HGNC: 5224
+            Ensembl: ENSG00000185122
+            Pharos: Q00613(Tbio)
+            UniProt: Q00613
+STRUCTURE   PDB
+AASEQ       529
+            MDLPVGPGAAGPSNVPAFLTKLWTLVSDPDTDALICWSPSGNSFHVFDQGQFAKEVLPKY
+            FKHNNMASFVRQLNMYGFRKVVHIEQGGLVKPERDDTEFQHPCFLRGQEQLLENIKRKVT
+            SVSTLKSEDIKIRQDSVTKLLTDVQLMKGKQECMDSKLLAMKHENEALWREVASLRQKHA
+            QQQKVVNKLIQFLISLVQSNRILGVKRKIPLMLNDSGSAHSMPKYSRQFSLEHVHGSGPY
+            SAPSPAYSSSSLYAPDAVASSGPIISDITELAPASPMASPGGSIDERPLSSSPLVRVKEE
+            PPSPPQSPRVEEASPGRPSSVDTLLSPTALIDSILRESEPAPASVTALTDARGHTDTEGR
+            PPSPPPTSTPEKCLSVACLDKNELSDHLDAMDSNLDNLQTMLSSHGFSVDTSALLDLFSP
+            SVTVPDMSLPDLDSSLASIQELLSPQEPPRPPEAENSSPDSGKQLVHYTAQPLFLLDPGS
+            VDTGSNDLPVLFELGEGSYFSEGDGFAEDPTISLLTGSEPPKAKDPTVS
+NTSEQ       1590
+            atggatctgcccgtgggccccggcgcggcggggcccagcaacgtcccggccttcctgacc
+            aagctgtggaccctcgtgagcgacccggacaccgacgcgctcatctgctggagcccgagc
+            gggaacagcttccacgtgttcgaccagggccagtttgccaaggaggtgctgcccaagtac
+            ttcaagcacaacaacatggccagcttcgtgcggcagctcaacatgtatggcttccggaaa
+            gtggtccacatcgagcagggcggcctggtcaagccagagagagacgacacggagttccag
+            cacccatgcttcctgcgtggccaggagcagctccttgagaacatcaagaggaaagtgacc
+            agtgtgtccaccctgaagagtgaagacataaagatccgccaggacagcgtcaccaagctg
+            ctgacggacgtgcagctgatgaaggggaagcaggagtgcatggactccaagctcctggcc
+            atgaagcatgagaatgaggctctgtggcgggaggtggccagccttcggcagaagcatgcc
+            cagcaacagaaagtcgtcaacaagctcattcagttcctgatctcactggtgcagtcaaac
+            cggatcctgggggtgaagagaaagatccccctgatgctgaacgacagtggctcagcacat
+            tccatgcccaagtatagccggcagttctccctggagcacgtccacggctcgggcccctac
+            tcggccccctccccagcctacagcagctccagcctctacgcccctgatgctgtggccagc
+            tctggacccatcatctccgacatcaccgagctggctcctgccagccccatggcctccccc
+            ggcgggagcatagacgagaggcccctatccagcagccccctggtgcgtgtcaaggaggag
+            ccccccagcccgcctcagagcccccgggtagaggaggcgagtcccgggcgcccatcttcc
+            gtggacaccctcttgtccccgaccgccctcattgactccatcctgcgggagagtgaacct
+            gcccccgcctccgtcacagccctcacggacgccaggggccacacggacaccgagggccgg
+            cctccctcccccccgcccacctccacccctgaaaagtgcctcagcgtagcctgcctggac
+            aagaatgagctcagtgaccacttggatgctatggactccaacctggataacctgcagacc
+            atgctgagcagccacggcttcagcgtggacaccagtgccctgctggacctgttcagcccc
+            tcggtgaccgtgcccgacatgagcctgcctgaccttgacagcagcctggccagtatccaa
+            gagctcctgtctccccaggagccccccaggcctcccgaggcagagaacagcagcccggat
+            tcagggaagcagctggtgcactacacagcgcagccgctgttcctgctggaccccggctcc
+            gtggacaccgggagcaacgacctgccggtgctgtttgagctgggagagggctcctacttc
+            tccgaaggggacggcttcgccgaggaccccaccatctccctgctgacaggctcggagcct
+            cccaaagccaaggaccccactgtctcctag
+///

@@ -1,0 +1,66 @@
+ENTRY       85407             CDS       T01001
+SYMBOL      NKD1, Naked1
+NAME        (RefSeq) NKD inhibitor of WNT signaling pathway 1
+ORTHOLOGY   K03213  naked cuticle
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04310  Wnt signaling pathway
+            hsa04390  Hippo signaling pathway
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09130 Environmental Information Processing
+              09132 Signal transduction
+               04310 Wnt signaling pathway
+                85407 (NKD1)
+               04390 Hippo signaling pathway
+                85407 (NKD1)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04990 Domain-containing proteins not elsewhere classified [BR:hsa04990]
+                85407 (NKD1)
+            Domain-containing proteins not elsewhere classified [BR:hsa04990]
+             EF-hand domain-containing proteins
+              Other EF-hand domain-containing proteins
+               85407 (NKD1)
+POSITION    16:50548396..50649249
+MOTIF       Pfam: EF-hand_6 EF-hand_7 EF-hand_1
+DBLINKS     NCBI-GeneID: 85407
+            NCBI-ProteinID: NP_149110
+            OMIM: 607851
+            HGNC: 17045
+            Ensembl: ENSG00000140807
+            Pharos: Q969G9(Tbio)
+            UniProt: Q969G9
+AASEQ       470
+            MGKLHSKPAAVCKRRESPEGDSFAVSAAWARKGIEEWIGRQRCPGGVSGPRQLRLAGTIG
+            RSTRELVGDVLRDTLSEEEEDDFRLEVALPPEKTDGLGSGDEKKMERVSEPCPGSKKQLK
+            FEELQCDVSMEEDSRQEWTFTLYDFDNNGKVTREDITSLLHTIYEVVDSSVNHSPTSSKM
+            LRVKLTVAPDGSQSKRSVLVNQADLQSARPRAETKPTEDLRSWEKKQRAPLRFQGDSRLE
+            QSGCYHHCVDENIERRNHYLDLAGIENYTSQFGPGSPSVAQKSELPPRTSNPTRSRSHEP
+            EAIHIPHRKPQGVDPASFHFLDTPIAKVSELQQRLRGTQDGSKHFVRSPKAQGKSVGVGH
+            VARGARNKPPLGPAIPAVSPSAHLAASPALLPSLAPLGHKKHKHRAKESQQGCRGLQAPL
+            ASGGPVLGREHLRELPALVVYESQAGQPVQRHEHHHHHEHHHHYHHFYQT
+NTSEQ       1413
+            atggggaaacttcactccaagccggccgccgtgtgcaagcgcagggagagcccggaaggt
+            gacagcttcgccgtgagcgctgcctgggctcggaagggcatcgaggagtggatcgggaga
+            cagcgctgcccgggcggtgtctcgggaccccgacagctgcggttggcgggcaccataggc
+            cgaagcacccgggagctcgtgggcgacgtgttgagagacacgctcagcgaggaagaggag
+            gacgactttcggctggaagtggccctgcctcctgagaagactgacgggctgggcagcgga
+            gatgagaagaagatggagagagtgagcgaaccctgcccaggctccaagaagcagctgaag
+            tttgaagagctccagtgcgacgtgtccatggaggaggacagccggcaggagtggaccttc
+            accctgtatgactttgacaacaacggcaaggtcacccgagaggacatcaccagcttgctg
+            cacaccatctatgaggtggtggactcctctgtcaaccactccccaacatccagcaagatg
+            ctgcgggtaaagctcaccgtggcccccgatggcagccagagcaagaggagcgtccttgtc
+            aatcaggctgacctgcagagcgcaaggccccgagcagagaccaagcccactgaggacctg
+            cggagctgggagaagaagcagcgagccccgctcaggttccagggtgacagccgcctggag
+            cagtctggctgctaccaccattgcgtagatgagaacatcgagaggagaaaccactactta
+            gatctcgccgggatagaaaactacacgtcccaatttgggcctggctccccttccgtggcc
+            cagaagtcagaactgcccccccgcacctccaatcccactcgatctcgctcccatgagccg
+            gaagccatccacatcccacaccgaaagccccaaggcgtggacccggcctccttccacttc
+            cttgacaccccaatcgccaaggtctcagagctccagcaacggctccggggcacccaggac
+            gggagcaagcactttgtgaggtcccccaaggcccagggcaagagtgtgggtgtgggccac
+            gtggccagaggggcaagaaacaagccccctctgggacccgccatccctgcggtgtccccc
+            tccgcccacctggctgccagcccggccctcctcccctccctagcccccctcgggcacaag
+            aagcacaagcaccgagccaaggagagccagcagggctgccggggcctgcaggcaccactg
+            gcctcaggtggccctgtcctggggcgggagcacctgcgggagctgcccgccttggtggtg
+            tatgagagccaggccgggcagccggtccagagacatgagcaccaccaccaccatgaacat
+            caccaccattaccaccacttctaccagacatag
+///

@@ -1,0 +1,48 @@
+ENTRY       124790            CDS       T01001
+SYMBOL      HEXIM2, L3
+NAME        (RefSeq) HEXIM P-TEFb complex subunit 2
+ORTHOLOGY   K15189  protein HEXIM1/2
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                124790 (HEXIM2)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Other transcription-related factors
+                7SK RNP complex
+                 124790 (HEXIM2)
+POSITION    17:45160174..45170040
+MOTIF       Pfam: HEXIM GIT_CC Herpes_BLRF2 NRBF2 bZIP_2 Dynactin_p22 LCD1 DUF2205 DUF6262 baeRF_family12
+DBLINKS     NCBI-GeneID: 124790
+            NCBI-ProteinID: NP_001290366
+            OMIM: 615695
+            HGNC: 28591
+            Ensembl: ENSG00000168517
+            Pharos: Q96MH2(Tbio)
+            UniProt: Q96MH2
+AASEQ       286
+            MMATPNQTACNAESPVALEEAKTSGAPGSPQTPPERHDSGGSLPLTPRMESHSEDEDLAG
+            AVGGLGWNSRSPRTQSPGGCSAEAVLARKKHRRRPSKRKRHWRPYLELSWAEKQQRDERQ
+            SQRASRVREEMFAKGQPVAPYNTTQFLMNDRDPEEPNLDVPHGISHPGSSGESEAGDSDG
+            RGRAHGEFQRKDFSETYERFHTESLQGRSKQELVRDYLELEKRLSQAEEETRRLQQLQAC
+            TGQQSCRQVEELAAEVQRLRTENQRLRQENQMWNREGCRCDEEPGT
+NTSEQ       861
+            atgatggccactccgaaccagaccgcctgtaatgcagagtcaccagtggccctggaggag
+            gccaagacctctggtgccccggggagcccccaaacaccccctgagcgtcatgactctggt
+            ggttccctgcccctgacaccgcggatggagagccactcagaggatgaagatcttgctggg
+            gctgtcggtggcctgggctggaacagtaggagtccccggacccagagcccagggggctgc
+            tcagcggaggctgtgctggcccggaagaaacaccgtcggcggccatcgaagcgcaaaagg
+            cactggcgaccctacctggagctgagctgggctgagaaacaacagcgggatgagaggcag
+            agccagagggcctcccgggtccgcgaagagatgttcgccaaaggccagcccgtggccccc
+            tacaacaccacccagttcctgatgaatgacagggacccggaggagcccaacttggatgtg
+            ccccatgggatctcccacccaggttccagtggggagagtgaggccggggacagtgatggg
+            cggggccgagcgcacggtgagttccagcggaaggacttctctgagacttacgaacgcttc
+            cacaccgagagcctgcagggccgcagcaagcaggagctggtgcgagactacctggagctg
+            gagaagcggctgtcgcaggcggaggaggagactaggaggctgcagcagctgcaggcgtgc
+            accggccagcagtcctgccgccaggtggaggagctggctgccgaggtccagaggctccgg
+            accgaaaaccagcggcttcgtcaggagaaccagatgtggaaccgagagggctgccgctgt
+            gatgaggagccgggtacctag
+///

@@ -1,0 +1,45 @@
+ENTRY       9443              CDS       T01001
+SYMBOL      MED7, ARC34, CRSP33, CRSP9
+NAME        (RefSeq) mediator complex subunit 7
+ORTHOLOGY   K15148  mediator of RNA polymerase II transcription subunit 7
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03021 Transcription machinery [BR:hsa03021]
+                9443 (MED7)
+            Transcription machinery [BR:hsa03021]
+             Eukaryotic type
+              RNA polymerase II system
+               Mediator complex
+                Middle
+                 9443 (MED7)
+POSITION    5:complement(157137424..157142865)
+MOTIF       Pfam: Med7 DotU Nop25
+DBLINKS     NCBI-GeneID: 9443
+            NCBI-ProteinID: NP_001094286
+            OMIM: 605045
+            HGNC: 2378
+            Ensembl: ENSG00000155868
+            Pharos: O43513(Tbio)
+            UniProt: O43513 Q6IAZ5
+STRUCTURE   PDB
+AASEQ       233
+            MGEPQQVSALPPPPMQYIKEYTDENIQEGLAPKPPPPIKDSYMMFGNQFQCDDLIIRPLE
+            SQGIERLHPMQFDHKKELRKLNMSILINFLDLLDILIRSPGSIKREEKLEDLKLLFVHVH
+            HLINEYRPHQARETLRVMMEVQKRQRLETAERFQKHLERVIEMIQNCLASLPDDLPHSEA
+            GMRVKTEPMDADDSNNCTGQNEHQRENSGHRRDQIIEKDAALCVLIDEMNERP
+NTSEQ       702
+            atgggtgaaccacagcaagtgagtgcacttccaccacctccaatgcaatatatcaaggaa
+            tatacggatgaaaatattcaagaaggcttagctcccaagcctccccctccaataaaagac
+            agttacatgatgtttggcaatcagttccaatgtgatgatcttatcatccgccctttggaa
+            agtcagggcatcgaacggcttcatcctatgcagtttgatcacaagaaagaactgagaaaa
+            cttaatatgtctatccttattaatttcttggaccttttagatattttaataaggagccct
+            gggagtataaaacgagaagagaaactagaagatcttaagctgctttttgtacacgtgcat
+            catcttataaatgaataccgaccccaccaagcaagagagaccttgagagtcatgatggag
+            gtccagaaacgtcaacggcttgaaacagctgagagatttcaaaagcacctggaacgagta
+            attgaaatgattcagaattgcttggcttctttgcctgatgatttgcctcattcagaagca
+            ggaatgagagtaaaaactgaaccaatggatgctgatgatagcaacaattgtactggacag
+            aatgaacatcaaagagaaaattcaggtcataggagagatcagattatagagaaagatgct
+            gccttgtgtgtcctaattgatgagatgaatgaaagaccatga
+///

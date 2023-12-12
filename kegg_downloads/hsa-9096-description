@@ -1,0 +1,70 @@
+ENTRY       9096              CDS       T01001
+SYMBOL      TBX18, CAKUT2, PUJO
+NAME        (RefSeq) T-box transcription factor 18
+ORTHOLOGY   K10183  T-box protein 18
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H01867  Congenital anomalies of kidney and urinary tract
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                9096 (TBX18)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Other transcription factors
+               T-box
+                9096 (TBX18)
+POSITION    6:complement(84732496..84764598)
+MOTIF       Pfam: T-box
+DBLINKS     NCBI-GeneID: 9096
+            NCBI-ProteinID: NP_001073977
+            OMIM: 604613
+            HGNC: 11595
+            Ensembl: ENSG00000112837
+            Pharos: O95935(Tbio)
+            UniProt: O95935
+AASEQ       607
+            MAEKRRGSPCSMLSLKAHAFSVEALIGAEKQQQLQKKRRKLGAEEAAGAVDDGGCSRGGG
+            AGEKGSSEGDEGAALPPPAGATSGPARSGADLERGAAGGCEDGFQQGASPLASPGGSPKG
+            SPARSLARPGTPLPSPQAPRVDLQGAELWKRFHEIGTEMIITKAGRRMFPAMRVKISGLD
+            PHQQYYIAMDIVPVDNKRYRYVYHSSKWMVAGNADSPVPPRVYIHPDSPASGETWMRQVI
+            SFDKLKLTNNELDDQGHIILHSMHKYQPRVHVIRKDCGDDLSPIKPVPSGEGVKAFSFPE
+            TVFTTVTAYQNQQITRLKIDRNPFAKGFRDSGRNRMGLEALVESYAFWRPSLRTLTFEDI
+            PGIPKQGNASSSTLLQGTGNGVPATHPHLLSGSSCSSPAFHLGPNTSQLCSLAPADYSAC
+            ARSGLTLNRYSTSLAETYNRLTNQAGETFAPPRTPSYVGVSSSTSVNMSMGGTDGDTFSC
+            PQTSLSMQISGMSPQLQYIMPSPSSNAFATNQTHQGSYNTFRLHSPCALYGYNFSTSPKL
+            AASPEKIVSSQGSFLGSSPSGTMTDRQMLPPVEGVHLLSSGGQQSFFDSRTLGSLTLSSS
+            QVSAHMV
+NTSEQ       1824
+            atggccgagaagcgaaggggctcgccgtgcagcatgctaagcctcaaggcgcacgctttc
+            tcggtggaggcgctgatcggcgccgagaagcagcaacagcttcagaagaagcggcgaaaa
+            ctgggcgccgaagaggcggcgggggccgtggacgacggaggctgcagccgcggcggcggc
+            gcgggcgaaaagggttcttctgagggagacgaaggcgctgcgctcccgccgccggctggg
+            gcgacgtctgggccggctcggagtggcgcagacctggagcgcggagccgcgggcggctgt
+            gaggacggcttccagcagggagcttcccctctggcgtcaccgggaggctcccccaagggg
+            tctccggcgcgctccctggcccggcccgggacccctctgccctcgccgcaggccccgcgg
+            gtggatctgcagggagccgagctctggaagcgctttcatgagataggcactgagatgatc
+            atcaccaaggccggcaggcgcatgtttccagcaatgagagtgaagatctctggattagat
+            cctcaccagcaatattacattgccatggatattgtaccagtggacaacaaaagatacagg
+            tatgtttaccacagttcgaaatggatggtggcaggtaatgctgactcgcctgtgccaccc
+            cgtgtgtacattcatccagactcgcctgcctcgggggagacttggatgagacaagttatc
+            agcttcgacaagctgaagctcaccaacaatgaactggatgaccaaggccatattattctt
+            cattctatgcacaaataccaaccgcgagtgcacgtcatccgtaaagactgtggagacgat
+            ctttctcccatcaagcctgttccatccggggagggagtaaaggcattctcctttccagaa
+            actgtcttcacaaccgtcactgcctatcagaatcagcagattactcgcctgaagatagat
+            aggaatccatttgctaaaggcttccgagactccgggcgcaacagaatgggtttggaagcc
+            ttggtggaatcatatgcattctggcgaccatcactacggactctgacctttgaagatatc
+            cctggaattcccaagcaaggcaatgcaagttcctccaccttgctccaaggtactgggaat
+            ggcgttcctgccactcaccctcaccttttgtctggctcctcttgctcctctcctgccttc
+            catctggggcccaacaccagccagctgtgtagtctggcccctgctgactattctgcctgt
+            gcccgctcaggcctcaccctcaaccgatacagcacatctttggcagagacctacaacagg
+            ctcaccaaccaggctggtgagacctttgccccgcccaggactccctcctatgtgggcgtg
+            agcagcagcacctccgtgaacatgtccatgggtggcactgatggggacaccttcagctgc
+            ccacagaccagcttatccatgcagatttcgggaatgtccccccagctccagtatatcatg
+            ccatcaccctccagcaatgccttcgccactaaccagacccatcagggttcctataatact
+            tttagattacacagcccctgtgcactatatggatataacttctccacatcccccaaactg
+            gctgccagtcctgagaaaattgtttcttcccaaggaagtttcttggggtcctcaccgagt
+            gggaccatgacggatcggcagatgttgccccctgtggaaggagtgcacctgcttagcagt
+            gggggtcagcagagtttctttgactctaggaccctaggaagcttaactctgtcatcatct
+            caagtatctgcacatatggtctga
+///

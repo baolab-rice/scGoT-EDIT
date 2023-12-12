@@ -1,0 +1,60 @@
+ENTRY       346562            CDS       T01001
+SYMBOL      GNAT3, GDCA, HG1E
+NAME        (RefSeq) G protein subunit alpha transducin 3
+ORTHOLOGY   K19729  guanine nucleotide-binding protein G(t) subunit alpha 3
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04742  Taste transduction
+            hsa04973  Carbohydrate digestion and absorption
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09150 Organismal Systems
+              09154 Digestive system
+               04973 Carbohydrate digestion and absorption
+                346562 (GNAT3)
+              09157 Sensory system
+               04742 Taste transduction
+                346562 (GNAT3)
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04031 GTP-binding proteins [BR:hsa04031]
+                346562 (GNAT3)
+            GTP-binding proteins [BR:hsa04031]
+             Heterotrimeric G-proteins
+              Alpha Subunits
+               Alpha type 1 (Gi/o) [OT]
+                346562 (GNAT3)
+POSITION    7:complement(80458635..80512064)
+MOTIF       Pfam: G-alpha Arf Gtr1_RagA TniB AAA_29 DAP3
+DBLINKS     NCBI-GeneID: 346562
+            NCBI-ProteinID: NP_001095856
+            OMIM: 139395
+            HGNC: 22800
+            Ensembl: ENSG00000214415
+            Pharos: A8MTJ3(Tbio)
+            UniProt: A8MTJ3
+AASEQ       354
+            MGSGISSESKESAKRSKELEKKLQEDAERDARTVKLLLLGAGESGKSTIVKQMKIIHKNG
+            YSEQECMEFKAVIYSNTLQSILAIVKAMTTLGIDYVNPRSAEDQRQLYAMANTLEDGGMT
+            PQLAEVIKRLWRDPGIQACFERASEYQLNDSAAYYLNDLDRITASGYVPNEQDVLHSRVK
+            TTGIIETQFSFKDLHFRMFDVGGQRSERKKWIHCFEGVTCIIFCAALSAYDMVLVEDEEV
+            NRMHESLHLFNSICNHKYFSTTSIVLFLNKKDIFQEKVTKVHLSICFPEYTGPNTFEDAG
+            NYIKNQFLDLNLKKEDKEIYSHMTCATDTQNVKFVFDAVTDIIIKENLKDCGLF
+NTSEQ       1065
+            atgggaagtggaattagttcagagagcaaggagtcagccaaaagatcaaaagaactggag
+            aaaaagcttcaggaggatgctgagcgagatgcaagaaccgtaaagctgctactattagga
+            gcaggagaatctgggaaaagtactattgttaaacaaatgaagatcatccataagaatggt
+            tacagtgagcaagaatgcatggagttcaaagcagtaatttacagtaatacattgcaatcc
+            atcctagctattgtgaaagccatgactacccttggaattgattatgtaaatcccagaagt
+            gcagaggaccaacgacaactttatgcaatggcaaataccctggaagatggtggcatgaca
+            cctcaactggctgaggtaataaaacggctgtggagagatccaggaattcaggcctgcttt
+            gaaagggcatctgaatatcagctcaatgactcagcagcttactaccttaatgatttagat
+            agaataacagcatctgggtatgtgccaaatgaacaagatgttctccattctcgagtgaaa
+            acgactggaatcattgaaactcaattctcctttaaagacttgcacttcaggatgtttgat
+            gtaggtggacagagatctgagagaaagaagtggattcactgctttgaaggagttacatgc
+            attatattttgtgctgcacttagtgcctatgacatggtcctcgtggaagacgaagaagtg
+            aatagaatgcatgaaagccttcacctgttcaacagtatctgtaatcacaagtatttttca
+            acaacctccattgtcctgttcctcaacaaaaaagatatctttcaagaaaaggtaaccaag
+            gtgcatcttagtatctgctttccagaatacactgggccaaatacatttgaagatgcagga
+            aactacatcaagaaccagtttctagacctgaatttaaaaaaagaagataaggaaatttat
+            tcccacatgacctgtgctactgacacccaaaatgtcaagtttgtgtttgacgcagttaca
+            gatataataatcaaagagaatctaaaagactgtgggcttttctaa
+///

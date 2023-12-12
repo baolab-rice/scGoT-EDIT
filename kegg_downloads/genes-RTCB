@@ -1,0 +1,3983 @@
+hsa:51493	RTCB, C22orf28, DJ149A16.6, FAAP, HSPC117; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+ptr:458782	RTCB; tRNA-splicing ligase RtcB homolog
+pps:100971358	RTCB; RNA-splicing ligase RtcB homolog
+ggo:101144723	RTCB; tRNA-splicing ligase RtcB homolog
+pon:100439200	RTCB; tRNA-splicing ligase RtcB homolog
+nle:100595915	RTCB; tRNA-splicing ligase RtcB homolog
+hmh:116459419	RTCB; tRNA-splicing ligase RtcB homolog
+mcc:717258	RTCB; tRNA-splicing ligase RtcB homolog
+mcf:102144880	RTCB; RNA-splicing ligase RtcB homolog
+mthb:126929475	RNA-splicing ligase RtcB homolog
+mni:105493998	RTCB; tRNA-splicing ligase RtcB homolog
+csab:103223215	RTCB; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+caty:105575770	RTCB; tRNA-splicing ligase RtcB homolog
+panu:100137237	RTCB; tRNA-splicing ligase RtcB homolog
+tge:112633806	RTCB; tRNA-splicing ligase RtcB homolog isoform X1
+mleu:105538945	RTCB; tRNA-splicing ligase RtcB homolog
+rro:115892825	tRNA-splicing ligase RtcB homolog
+rro:104674734	tRNA-splicing ligase RtcB homolog
+rro:104674737	tRNA-splicing ligase RtcB homolog
+rbb:108535095	RTCB; tRNA-splicing ligase RtcB homolog
+tfn:117096551	RTCB; LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+pteh:111542738	RTCB; tRNA-splicing ligase RtcB homolog
+cang:105502262	RTCB; tRNA-splicing ligase RtcB homolog
+cjc:100408961	RTCB, C1H22orf28; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+sbq:101047236	LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+sbq:101042897	tRNA-splicing ligase RtcB homolog
+cimi:108309803	RTCB; RNA-splicing ligase RtcB homolog
+csyr:103257742	RTCB; tRNA-splicing ligase RtcB homolog
+mmur:105875630	RTCB; tRNA-splicing ligase RtcB homolog
+lcat:123639332	RTCB; RNA-splicing ligase RtcB homolog
+pcoq:105810692	RTCB; tRNA-splicing ligase RtcB homolog
+oga:100940565	RTCB; tRNA-splicing ligase RtcB homolog
+mmu:28088	Rtcb, D10Wsu52e, FAAP, HSPC117; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+mcal:110303293	Rtcb; tRNA-splicing ligase RtcB homolog
+mpah:110326155	Rtcb; tRNA-splicing ligase RtcB homolog
+rno:362855	Rtcb; RNA-splicing ligase RtcB homolog
+mcoc:116076025	Rtcb; tRNA-splicing ligase RtcB homolog
+anu:117696456	Rtcb; RNA-splicing ligase RtcB homolog
+mun:110539958	Rtcb; tRNA-splicing ligase RtcB homolog
+mun:110564848	tRNA-splicing ligase RtcB homolog
+mun:110564854	tRNA-splicing ligase RtcB homolog
+cge:100753929	Rtcb; RNA-splicing ligase RtcB homolog isoform X2
+maua:101835102	Rtcb; RNA-splicing ligase RtcB homolog
+prob:127237844	Rtcb; RNA-splicing ligase RtcB homolog
+pleu:114703011	Rtcb; RNA-splicing ligase RtcB homolog
+morg:121459520	Rtcb; RNA-splicing ligase RtcB homolog
+mfot:126503767	RNA-splicing ligase RtcB homolog
+aamp:119803681	Rtcb; RNA-splicing ligase RtcB homolog
+ngi:103742114	Rtcb; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+hgl:101717628	Rtcb; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+cpoc:100734763	Rtcb; tRNA-splicing ligase RtcB homolog
+ccan:109698924	Rtcb; tRNA-splicing ligase RtcB homolog
+dord:105992111	Rtcb; tRNA-splicing ligase RtcB homolog
+dsp:122119219	Rtcb; RNA-splicing ligase RtcB homolog
+plop:125358992	Rtcb; RNA-splicing ligase RtcB homolog
+ncar:124977805	RNA-splicing ligase RtcB homolog
+ncar:124983604	RNA-splicing ligase RtcB homolog
+ocu:100346526	RNA-splicing ligase RtcB homolog
+ocu:100357739	LOW QUALITY PROTEIN: RNA-splicing ligase RtcB homolog
+opi:101526668	RTCB; RNA-splicing ligase RtcB homolog
+tup:102492731	RTCB; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+gvr:103602181	RTCB; tRNA-splicing ligase RtcB homolog
+cfa:474524	RTCB; RNA-splicing ligase RtcB homolog isoform X2
+clud:112668973	RTCB; RNA-splicing ligase RtcB homolog isoform X1
+vvp:112929061	RTCB; tRNA-splicing ligase RtcB homolog
+vlg:121491124	RTCB; RNA-splicing ligase RtcB homolog
+aml:100467421	RTCB; RNA-splicing ligase RtcB homolog
+umr:103676455	RTCB; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+uah:113256024	RTCB; tRNA-splicing ligase RtcB homolog
+uar:123780712	RTCB; RNA-splicing ligase RtcB homolog
+elk:111157565	tRNA-splicing ligase RtcB homolog
+llv:125107196	RNA-splicing ligase RtcB homolog
+mpuf:101679710	RTCB; tRNA-splicing ligase RtcB homolog
+nvs:122891449	RTCB; RNA-splicing ligase RtcB homolog
+oro:101385250	RTCB; tRNA-splicing ligase RtcB homolog
+eju:114197530	RTCB; tRNA-splicing ligase RtcB homolog
+zca:113921610	RTCB; RNA-splicing ligase RtcB homolog
+zca:113929500	LOW QUALITY PROTEIN: RNA-splicing ligase RtcB homolog
+mlx:117998764	RTCB; RNA-splicing ligase RtcB homolog
+nsu:110577911	RTCB; RNA-splicing ligase RtcB homolog
+lww:102750051	RTCB; tRNA-splicing ligase RtcB homolog
+fca:101090197	RTCB; tRNA-splicing ligase RtcB homolog isoform X1
+pyu:121040458	RTCB; RNA-splicing ligase RtcB homolog
+pcoo:112863333	RTCB; tRNA-splicing ligase RtcB homolog
+pbg:122472671	RTCB; RNA-splicing ligase RtcB homolog
+lruf:124501714	RNA-splicing ligase RtcB homolog
+ptg:102966524	RTCB; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+ppad:109265475	RTCB; tRNA-splicing ligase RtcB homolog
+puc:125920336	RNA-splicing ligase RtcB homolog
+aju:106971932	RNA-splicing ligase RtcB homolog isoform X1
+hhv:120230740	RTCB; RNA-splicing ligase RtcB homolog
+bta:525106	RTCB; RNA-splicing ligase RtcB homolog
+bom:102286278	RTCB; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+biu:109559482	RTCB; tRNA-splicing ligase RtcB homolog
+bbub:102402412	RTCB; RNA-splicing ligase RtcB homolog
+bbis:104998284	RTCB; tRNA-splicing ligase RtcB homolog
+chx:102189284	RTCB; tRNA-splicing ligase RtcB homolog
+oas:101118007	RTCB; RNA-splicing ligase RtcB homolog
+btax:128047465	RTCB; RNA-splicing ligase RtcB homolog
+oda:120858612	RTCB; RNA-splicing ligase RtcB homolog
+ccad:122423482	RTCB; RNA-splicing ligase RtcB homolog
+ssc:733658	RTCB; tRNA-splicing ligase RtcB homolog
+cfr:102520545	RTCB; tRNA-splicing ligase RtcB homolog
+cbai:105081326	RTCB; tRNA-splicing ligase RtcB homolog
+cdk:105101076	RTCB; tRNA-splicing ligase RtcB homolog
+vpc:102540079	RTCB; tRNA-splicing ligase RtcB homolog
+bacu:102998172	RTCB; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+lve:103075690	RTCB; tRNA-splicing ligase RtcB homolog
+oor:101279974	RTCB; tRNA-splicing ligase RtcB homolog
+dle:111187917	RTCB; tRNA-splicing ligase RtcB homolog
+pcad:102996697	RTCB; tRNA-splicing ligase RtcB homolog
+psiu:116760870	RTCB; tRNA-splicing ligase RtcB homolog isoform X1
+nasi:112391061	RTCB; tRNA-splicing ligase RtcB homolog
+ecb:100054153	RTCB; tRNA-splicing ligase RtcB homolog
+epz:103552701	RTCB; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+eai:106838341	RTCB; RNA-splicing ligase RtcB homolog
+myb:102243411	RTCB; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+myd:102768836	RTCB; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+mmyo:118650289	RTCB; RNA-splicing ligase RtcB homolog
+mlf:102422686	LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+mlf:102425152	RTCB; tRNA-splicing ligase RtcB homolog
+mna:107544989	RTCB; tRNA-splicing ligase RtcB homolog
+pkl:118729871	RTCB; RNA-splicing ligase RtcB homolog
+hai:109382848	RTCB; tRNA-splicing ligase RtcB homolog
+dro:112321780	RTCB; tRNA-splicing ligase RtcB homolog
+shon:119002191	RTCB; RNA-splicing ligase RtcB homolog
+ajm:119060300	RTCB; RNA-splicing ligase RtcB homolog
+pdic:114512937	RTCB; RNA-splicing ligase RtcB homolog
+phas:123810689	RTCB; RNA-splicing ligase RtcB homolog
+mmf:118624405	RTCB; RNA-splicing ligase RtcB homolog
+rfq:117028426	RTCB; tRNA-splicing ligase RtcB homolog
+pale:102882315	RTCB; tRNA-splicing ligase RtcB homolog
+pgig:120614900	RTCB; RNA-splicing ligase RtcB homolog
+pvp:105310813	tRNA-splicing ligase RtcB homolog
+pvp:105288296	RTCB; tRNA-splicing ligase RtcB homolog
+ray:107512471	RTCB; tRNA-splicing ligase RtcB homolog
+mjv:108399357	RTCB; tRNA-splicing ligase RtcB homolog
+tod:119247324	RTCB; RNA-splicing ligase RtcB homolog
+sara:101544041	RTCB; tRNA-splicing ligase RtcB homolog
+lav:100675436	RTCB; tRNA-splicing ligase RtcB homolog
+tmu:101348587	tRNA-splicing ligase RtcB homolog
+etf:101645182	RTCB; RNA-splicing ligase RtcB homolog
+etf:123522256	RNA-splicing ligase RtcB homolog
+dnm:101438890	RTCB; tRNA-splicing ligase RtcB homolog
+mdo:100016063	RTCB; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+gas:123249317	RTCB; RNA-splicing ligase RtcB homolog
+shr:100928215	RTCB; tRNA-splicing ligase RtcB homolog
+afz:127538047	RNA-splicing ligase RtcB homolog
+pcw:110205700	RTCB; LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+oaa:100077731	RTCB; RNA-splicing ligase RtcB homolog
+gga:418064	RTCB; tRNA-splicing ligase RtcB homolog
+pcoc:116233278	RTCB; tRNA-splicing ligase RtcB homolog
+mgp:104911405	tRNA-splicing ligase RtcB homolog
+mgp:100539950	RTCB; tRNA-splicing ligase RtcB homolog
+cjo:107314485	RTCB; tRNA-splicing ligase RtcB homolog
+tpai:128073820	RTCB; RNA-splicing ligase RtcB homolog
+nmel:110393529	RTCB; tRNA-splicing ligase RtcB homolog
+apla:101795314	RTCB; tRNA-splicing ligase RtcB homolog
+acyg:106035776	RTCB; RNA-splicing ligase RtcB homolog
+aful:116497688	RTCB; tRNA-splicing ligase RtcB homolog
+tgu:100227339	RTCB; tRNA-splicing ligase RtcB homolog
+lsr:110483823	RTCB; tRNA-splicing ligase RtcB homolog
+scan:103813204	RTCB; tRNA-splicing ligase RtcB homolog
+pmoa:120510056	RTCB; RNA-splicing ligase RtcB homolog
+otc:121342406	RTCB; RNA-splicing ligase RtcB homolog
+pruf:121361170	RTCB; RNA-splicing ligase RtcB homolog
+gfr:102031778	RTCB; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+fab:101819411	RTCB; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+phi:102099960	RTCB; tRNA-splicing ligase RtcB homolog
+pmaj:107204353	RTCB; tRNA-splicing ligase RtcB homolog
+ccae:111931292	RTCB; tRNA-splicing ligase RtcB homolog
+ccw:104696258	RTCB; RNA-splicing ligase RtcB homolog
+cbrc:103618208	RTCB; tRNA-splicing ligase RtcB homolog
+etl:114058867	RTCB; tRNA-splicing ligase RtcB homolog
+zab:102073764	RTCB; tRNA-splicing ligase RtcB homolog
+achl:103806239	RTCB; LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+svg:106853663	RTCB; tRNA-splicing ligase RtcB homolog
+fpg:101916493	RTCB; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+fch:114014219	RTCB; tRNA-splicing ligase RtcB homolog
+clv:106145813	RTCB; LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+egz:104134155	RTCB; tRNA-splicing ligase RtcB homolog
+nni:104020743	RTCB; tRNA-splicing ligase RtcB homolog
+plet:104620305	RTCB; tRNA-splicing ligase RtcB homolog
+pcri:104027329	RTCB; LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+pcao:104049036	RTCB; tRNA-splicing ligase RtcB homolog
+acun:113482139	RTCB; tRNA-splicing ligase RtcB homolog isoform X1
+tala:104358219	RTCB; RNA-splicing ligase RtcB homolog
+padl:103924541	RTCB; tRNA-splicing ligase RtcB homolog
+afor:103897061	RTCB; tRNA-splicing ligase RtcB homolog
+achc:115352721	RTCB; RNA-splicing ligase RtcB homolog
+hald:104324947	RTCB; tRNA-splicing ligase RtcB homolog
+hle:104842782	RTCB; tRNA-splicing ligase RtcB homolog
+agen:126047936	RNA-splicing ligase RtcB homolog
+gcl:127017131	RNA-splicing ligase RtcB homolog
+ccri:104166359	RTCB; tRNA-splicing ligase RtcB homolog
+csti:104558320	RTCB; tRNA-splicing ligase RtcB homolog
+ehs:104516323	RTCB; tRNA-splicing ligase RtcB homolog
+cmac:104478681	RTCB; tRNA-splicing ligase RtcB homolog
+mui:104538971	RTCB; tRNA-splicing ligase RtcB homolog
+fga:104079672	RTCB; tRNA-splicing ligase RtcB homolog
+gste:104261819	RTCB; LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+ldi:104344598	RTCB; LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+mnb:103774545	RTCB; LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+oha:104338040	RTCB; LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+nnt:104404106	RTCB; LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+shab:115605428	RTCB; tRNA-splicing ligase RtcB homolog
+dpub:104307326	RTCB; LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+pguu:104466507	RTCB; tRNA-splicing ligase RtcB homolog
+acar:104522287	RTCB; tRNA-splicing ligase RtcB homolog
+cpea:104396067	RTCB; tRNA-splicing ligase RtcB homolog
+avit:104279240	RTCB; tRNA-splicing ligase RtcB homolog
+cvf:104283774	RTCB; tRNA-splicing ligase RtcB homolog
+cuca:104056363	RTCB; tRNA-splicing ligase RtcB homolog
+teo:104378245	RTCB; LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+brhi:104499890	RTCB; tRNA-splicing ligase RtcB homolog
+aam:106488831	RTCB; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+arow:112964860	RTCB; tRNA-splicing ligase RtcB homolog
+npd:112958419	RTCB; tRNA-splicing ligase RtcB homolog
+tgt:104575180	RTCB; tRNA-splicing ligase RtcB homolog
+dne:112993961	RTCB; tRNA-splicing ligase RtcB homolog isoform X1
+scam:104150228	RTCB; tRNA-splicing ligase RtcB homolog
+asn:102379448	RTCB; tRNA-splicing ligase RtcB homolog
+amj:102577238	RTCB; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+cpoo:109316597	RTCB; tRNA-splicing ligase RtcB homolog
+ggn:109296091	RTCB; tRNA-splicing ligase RtcB homolog
+pss:102463710	RTCB; tRNA-splicing ligase RtcB homolog
+cmy:102929490	RTCB; RNA-splicing ligase RtcB homolog
+cpic:101948221	RTCB; RNA-splicing ligase RtcB homolog
+tst:117881115	RTCB; RNA-splicing ligase RtcB homolog
+cabi:116828125	RTCB; tRNA-splicing ligase RtcB homolog
+mrv:120395289	RTCB; RNA-splicing ligase RtcB homolog
+acs:100554682	rtcb; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+pvt:110084369	RTCB; tRNA-splicing ligase RtcB homolog
+sund:121931899	RTCB; RNA-splicing ligase RtcB homolog
+pbi:103063098	RTCB; tRNA-splicing ligase RtcB homolog
+pmur:107284725	RTCB; tRNA-splicing ligase RtcB homolog
+ctig:120317365	RTCB; RNA-splicing ligase RtcB homolog
+tsr:106539062	RTCB; tRNA-splicing ligase RtcB homolog
+pgut:117655319	RTCB; RNA-splicing ligase RtcB homolog
+vko:123028922	RTCB; RNA-splicing ligase RtcB homolog
+pmua:114605101	RTCB; tRNA-splicing ligase RtcB homolog
+zvi:118091161	RTCB; RNA-splicing ligase RtcB homolog
+hcg:128328015	RTCB; RNA-splicing ligase RtcB homolog
+gja:107124178	RTCB; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+stow:125435223	RTCB; RNA-splicing ligase RtcB homolog
+xla:779280	rtcb.L, c22orf28, rtcb; uncharacterized protein LOC779280
+xla:108712553	rtcb.S; RNA-splicing ligase RtcB homolog
+xtr:595066	rtcb; tRNA-splicing ligase RtcB homolog
+npr:108789951	RTCB; tRNA-splicing ligase RtcB homolog
+rtem:120932858	RTCB; RNA-splicing ligase RtcB homolog
+bbuf:121005390	RTCB; RNA-splicing ligase RtcB homolog
+bgar:122928408	RTCB; RNA-splicing ligase RtcB homolog
+dre:406376	rtcb; RNA-splicing ligase RtcB homolog
+srx:107707948	tRNA-splicing ligase RtcB homolog
+srx:107710072	rtcb; tRNA-splicing ligase RtcB homolog
+sanh:107662217	LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+sgh:107568717	rtcb; tRNA-splicing ligase RtcB homolog
+ccar:109097051	tRNA-splicing ligase RtcB homolog
+ccar:109113272	tRNA-splicing ligase RtcB homolog
+caua:113048513	rtcb; tRNA-splicing ligase RtcB homolog
+cgib:127979500	RNA-splicing ligase RtcB homolog
+ptet:122333220	rtcb; RNA-splicing ligase RtcB homolog
+pprm:120470912	rtcb; RNA-splicing ligase RtcB homolog
+mamb:125244353	rtcb; RNA-splicing ligase RtcB homolog
+cide:127510437	RNA-splicing ligase RtcB homolog
+masi:127435197	RNA-splicing ligase RtcB homolog
+masi:127436442	RNA-splicing ligase RtcB homolog
+ipu:108274978	RNA-splicing ligase RtcB homolog
+phyp:113529486	rtcb; tRNA-splicing ligase RtcB homolog isoform X1
+smeo:124392234	rtcb; RNA-splicing ligase RtcB homolog
+tfd:113653997	rtcb; RNA-splicing ligase RtcB homolog
+amex:103036305	rtcb; tRNA-splicing ligase RtcB homolog
+eee:113573675	rtcb; tRNA-splicing ligase RtcB homolog isoform X1
+lco:104931389	rtcb; tRNA-splicing ligase RtcB homolog
+ncc:104947156	tRNA-splicing ligase RtcB homolog
+ncc:104959270	tRNA-splicing ligase RtcB homolog
+cgob:115005202	rtcb; LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+ely:117249062	rtcb; tRNA-splicing ligase RtcB homolog
+efo:125883066	rtcb; RNA-splicing ligase RtcB homolog
+plep:121939567	RNA-splicing ligase RtcB homolog
+plep:121961536	RNA-splicing ligase RtcB homolog
+sluc:116056955	rtcb; RNA-splicing ligase RtcB homolog
+ecra:117938499	rtcb; tRNA-splicing ligase RtcB homolog
+esp:116686839	rtcb; tRNA-splicing ligase RtcB homolog
+pflv:114550065	rtcb; tRNA-splicing ligase RtcB homolog
+gat:120817205	rtcb; RNA-splicing ligase RtcB homolog
+ppug:119211174	rtcb; RNA-splicing ligase RtcB homolog
+msam:119895992	rtcb; RNA-splicing ligase RtcB homolog
+schu:122871217	rtcb; RNA-splicing ligase RtcB homolog isoform X1
+cud:121505237	rtcb; RNA-splicing ligase RtcB homolog
+alat:119032503	rtcb; RNA-splicing ligase RtcB homolog
+mze:101478440	rtcb; tRNA-splicing ligase RtcB homolog isoform X2
+onl:100706393	rtcb; tRNA-splicing ligase RtcB homolog isoform X1
+oau:116317958	rtcb; RNA-splicing ligase RtcB homolog isoform X1
+ola:101164466	rtcb; tRNA-splicing ligase RtcB homolog
+oml:112157669	rtcb; RNA-splicing ligase RtcB homolog
+xma:102228137	rtcb; tRNA-splicing ligase RtcB homolog
+xco:114161262	rtcb; tRNA-splicing ligase RtcB homolog
+xhe:116736460	rtcb; tRNA-splicing ligase RtcB homolog
+pret:103459793	rtcb; tRNA-splicing ligase RtcB homolog
+pfor:103129562	rtcb; tRNA-splicing ligase RtcB homolog
+plai:106954101	rtcb; tRNA-splicing ligase RtcB homolog
+pmei:106917097	rtcb; tRNA-splicing ligase RtcB homolog
+gaf:122826777	rtcb; RNA-splicing ligase RtcB homolog
+cvg:107081389	rtcb; tRNA-splicing ligase RtcB homolog
+ctul:119790567	rtcb; RNA-splicing ligase RtcB homolog
+gmu:124883108	rtcb; RNA-splicing ligase RtcB homolog
+nfu:107387696	rtcb; tRNA-splicing ligase RtcB homolog
+kmr:108229103	rtcb; RNA-splicing ligase RtcB homolog
+alim:106535293	rtcb; tRNA-splicing ligase RtcB homolog
+nwh:119428203	rtcb; RNA-splicing ligase RtcB homolog
+aoce:111574309	rtcb; tRNA-splicing ligase RtcB homolog
+mcep:124999787	rtcb; RNA-splicing ligase RtcB homolog
+csem:103382483	rtcb; tRNA-splicing ligase RtcB homolog
+pov:109647074	rtcb; tRNA-splicing ligase RtcB homolog
+ssen:122765795	rtcb; RNA-splicing ligase RtcB homolog
+hhip:117757443	rtcb; tRNA-splicing ligase RtcB homolog
+hsp:118101368	rtcb; RNA-splicing ligase RtcB homolog
+lcf:108882416	RNA-splicing ligase RtcB homolog
+sdu:111229477	rtcb; tRNA-splicing ligase RtcB homolog
+slal:111671047	rtcb; tRNA-splicing ligase RtcB homolog
+xgl:120797982	rtcb; RNA-splicing ligase RtcB homolog
+hcq:109532601	rtcb; tRNA-splicing ligase RtcB homolog isoform X1
+sscv:125991962	RNA-splicing ligase RtcB homolog
+bpec:110161894	rtcb; tRNA-splicing ligase RtcB homolog
+malb:109967659	rtcb; tRNA-splicing ligase RtcB homolog
+bspl:114862520	rtcb; RNA-splicing ligase RtcB homolog isoform X1
+sasa:106593674	rtcb; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+sasa:106594583	tRNA-splicing ligase RtcB homolog
+sasa:106596096	tRNA-splicing ligase RtcB homolog
+stru:115182260	LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+stru:115182283	tRNA-splicing ligase RtcB homolog isoform X1
+otw:112238853	RNA-splicing ligase RtcB homolog
+otw:121845277	rtcb; RNA-splicing ligase RtcB homolog isoform X1
+omy:110517212	RNA-splicing ligase RtcB homolog
+ogo:123995838	RNA-splicing ligase RtcB homolog
+ogo:124020965	RNA-splicing ligase RtcB homolog isoform X1
+one:115123788	rtcb; tRNA-splicing ligase RtcB homolog
+salp:112079181	rtcb; tRNA-splicing ligase RtcB homolog
+snh:120036911	RNA-splicing ligase RtcB homolog
+snh:120038469	RNA-splicing ligase RtcB homolog
+cclu:121563518	rtcb; RNA-splicing ligase RtcB homolog
+els:105026520	rtcb; tRNA-splicing ligase RtcB homolog
+sfm:108931978	tRNA-splicing ligase RtcB homolog
+sfm:108942537	tRNA-splicing ligase RtcB homolog
+pki:111846996	rtcb; tRNA-splicing ligase RtcB homolog
+aang:118218985	rtcb; RNA-splicing ligase RtcB homolog
+loc:102688377	rtcb; tRNA-splicing ligase RtcB homolog
+pspa:121318582	rtcb; RNA-splicing ligase RtcB homolog
+pspa:121319523	RNA-splicing ligase RtcB homolog isoform X1
+arut:117414977	tRNA-splicing ligase RtcB homolog
+arut:117419922	tRNA-splicing ligase RtcB homolog
+psex:120539413	RNA-splicing ligase RtcB homolog
+psex:120539414	RNA-splicing ligase RtcB homolog
+lcm:102358373	RTCB; RNA 2',3'-cyclic phosphate and 5'-OH ligase
+cmk:103181817	rtcb; RNA-splicing ligase RtcB homolog
+rtp:109911850	rtcb; tRNA-splicing ligase RtcB homolog
+cpla:122559623	rtcb; RNA-splicing ligase RtcB homolog
+bfo:118415876	RNA-splicing ligase RtcB homolog
+bbel:109471650	tRNA-splicing ligase RtcB homolog
+cin:100176177	tRNA-splicing ligase RtcB homolog
+sclv:120339449	RNA-splicing ligase RtcB homolog
+spu:588300	tRNA-splicing ligase RtcB homolog
+aplc:110982862	tRNA-splicing ligase RtcB homolog isoform X1
+ajc:117100144	tRNA-splicing ligase RtcB homolog
+ajc:117116456	tRNA-splicing ligase RtcB homolog
+sko:100377188	tRNA-splicing ligase RtcB homolog
+dme:Dmel_CG9987	RtcB; RtcB RNA ligase
+der:6549653	tRNA-splicing ligase RtcB homolog
+dse:6614682	tRNA-splicing ligase RtcB homolog
+dsi:Dsimw501_GD24205	Dsim_GD24205; uncharacterized protein
+dya:Dyak_GE13253	uncharacterized protein
+dan:6496870	tRNA-splicing ligase RtcB homolog
+dsr:110181377	tRNA-splicing ligase RtcB homolog
+dpo:4816348	tRNA-splicing ligase RtcB homolog
+dpe:6597959	tRNA-splicing ligase RtcB homolog
+dmn:108163778	tRNA-splicing ligase RtcB homolog
+dwi:6641666	tRNA-splicing ligase RtcB homolog
+dgr:6566464	RNA-splicing ligase RtcB homolog
+dmo:Dmoj_GI14026	uncharacterized protein, isoform A
+daz:108610312	tRNA-splicing ligase RtcB homolog
+dnv:115563761	tRNA-splicing ligase RtcB homolog
+dhe:111592590	tRNA-splicing ligase RtcB homolog
+dvi:6634217	tRNA-splicing ligase RtcB homolog
+ccat:101454563	tRNA-splicing ligase RtcB homolog
+bod:106620720	RNA-splicing ligase RtcB homolog
+rze:108368770	tRNA-splicing ligase RtcB homolog
+rze:108370423	tRNA-splicing ligase RtcB homolog
+mde:101891055	tRNA-splicing ligase RtcB homolog
+mde:101891228	tRNA-splicing ligase RtcB homolog
+scac:106090517	tRNA-splicing ligase RtcB homolog
+scac:106092390	tRNA-splicing ligase RtcB homolog
+lcq:111674674	tRNA-splicing ligase RtcB homolog
+lcq:111684233	tRNA-splicing ligase RtcB homolog
+lcq:111685120	tRNA-splicing ligase RtcB homolog
+lsq:119608634	RNA-splicing ligase RtcB homolog
+his:119652605	RNA-splicing ligase RtcB homolog
+aga:AgaP_AGAP008147	AGAP008147-PA
+acoz:120958423	RNA-splicing ligase RtcB homolog
+aara:120903657	RNA-splicing ligase RtcB homolog
+amer:121597472	RNA-splicing ligase RtcB homolog
+aste:118513704	RNA-splicing ligase RtcB homolog
+aali:118457611	RNA-splicing ligase RtcB homolog
+aag:5577915	tRNA-splicing ligase RtcB homolog
+aalb:109427583	LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+aalb:109621904	tRNA-splicing ligase RtcB homolog
+cqu:CpipJ_CPIJ019543	conserved hypothetical protein
+cqu:CpipJ_CPIJ004874	conserved hypothetical protein
+cpii:120421999	RNA-splicing ligase RtcB homolog 1
+cns:116349570	tRNA-splicing ligase RtcB homolog
+bcoo:119068512	RNA-splicing ligase RtcB homolog
+bcoo:119070325	RNA-splicing ligase RtcB homolog
+bcoo:119081959	RNA-splicing ligase RtcB homolog
+bcoo:119081978	RNA-splicing ligase RtcB homolog
+ame:409653	tRNA-splicing ligase RtcB homolog
+acer:107999015	tRNA-splicing ligase RtcB homolog
+alab:122712303	RNA-splicing ligase RtcB homolog
+bim:100745965	tRNA-splicing ligase RtcB homolog
+bbif:117206023	tRNA-splicing ligase RtcB homolog
+bvk:117235536	tRNA-splicing ligase RtcB homolog
+bvan:117154135	tRNA-splicing ligase RtcB homolog
+bter:100647213	tRNA-splicing ligase RtcB homolog
+bpyo:122565693	RNA-splicing ligase RtcB homolog
+ccal:108632338	tRNA-splicing ligase RtcB homolog
+obb:114871693	tRNA-splicing ligase RtcB homolog
+mgen:117218705	tRNA-splicing ligase RtcB homolog
+nmea:116432234	tRNA-splicing ligase RtcB homolog
+cgig:122400867	RNA-splicing ligase RtcB homolog
+soc:105203762	tRNA-splicing ligase RtcB homolog
+mpha:105828557	tRNA-splicing ligase RtcB homolog
+aec:105143294	tRNA-splicing ligase RtcB homolog isoform X1
+acep:105623347	tRNA-splicing ligase RtcB homolog
+pbar:105432766	tRNA-splicing ligase RtcB homolog
+vem:105560055	tRNA-splicing ligase RtcB homolog
+hst:105184601	tRNA-splicing ligase RtcB homolog isoform X1
+dqu:106746563	tRNA-splicing ligase RtcB homolog isoform X1
+cfo:105250110	tRNA-splicing ligase RtcB homolog
+fex:115238471	tRNA-splicing ligase RtcB homolog
+lhu:105678651	tRNA-splicing ligase RtcB homolog
+pgc:109855294	tRNA-splicing ligase RtcB homolog
+obo:105278260	tRNA-splicing ligase RtcB homolog
+pcf:106786206	tRNA-splicing ligase RtcB homolog
+pfuc:122525439	RNA-splicing ligase RtcB homolog
+vps:122633440	RNA-splicing ligase RtcB homolog
+nvi:100123449	tRNA-splicing ligase RtcB homolog
+csol:105368627	tRNA-splicing ligase RtcB homolog
+tpre:106655753	tRNA-splicing ligase RtcB homolog
+lht:122504807	RNA-splicing ligase RtcB homolog
+lbd:127278968	RNA-splicing ligase RtcB homolog
+mdl:103579776	tRNA-splicing ligase RtcB homolog
+cglo:123265632	RNA-splicing ligase RtcB homolog
+fas:105262958	tRNA-splicing ligase RtcB homolog
+dam:107044565	tRNA-splicing ligase RtcB homolog
+agif:122857480	RNA-splicing ligase RtcB homolog
+cins:118074348	tRNA-splicing ligase RtcB homolog
+ccin:107271141	tRNA-splicing ligase RtcB homolog isoform X1
+dsm:124410610	RNA-splicing ligase RtcB homolog
+npt:124220369	RNA-splicing ligase RtcB homolog
+nfb:124182145	RNA-splicing ligase RtcB homolog
+tca:658169	tRNA-splicing ligase RtcB homolog
+dpa:109545488	RNA-splicing ligase RtcB homolog
+soy:115875559	tRNA-splicing ligase RtcB homolog
+agrg:126746489	RNA-splicing ligase RtcB homolog
+atd:109605089	tRNA-splicing ligase RtcB homolog
+atd:109605947	tRNA-splicing ligase RtcB homolog
+cset:123312961	RNA-splicing ligase RtcB homolog
+agb:108912150	tRNA-splicing ligase RtcB homolog
+ldc:111513244	tRNA-splicing ligase RtcB homolog
+nvl:108561811	tRNA-splicing ligase RtcB homolog
+apln:108733568	tRNA-splicing ligase RtcB homolog
+ppyr:116175431	tRNA-splicing ligase RtcB homolog
+ppyr:116177342	tRNA-splicing ligase RtcB homolog
+otu:111424060	tRNA-splicing ligase RtcB homolog
+bmor:101739631	RNA-splicing ligase RtcB homolog
+bman:114251546	tRNA-splicing ligase RtcB homolog
+msex:115448173	LOW QUALITY PROTEIN: RNA-splicing ligase RtcB homolog
+msex:119192346	LOW QUALITY PROTEIN: RNA-splicing ligase RtcB homolog
+dpl:KGM_206102	tRNA-splicing ligase RtcB protein
+bany:112052570	tRNA-splicing ligase RtcB homolog
+niq:126770352	RNA-splicing ligase RtcB homolog
+pmac:106710710	tRNA-splicing ligase RtcB homolog
+ppot:106109375	tRNA-splicing ligase RtcB homolog
+pxu:106128453	tRNA-splicing ligase RtcB homolog
+prap:110992677	RNA-splicing ligase RtcB homolog
+pbx:123710588	RNA-splicing ligase RtcB homolog
+pnap:125052813	RNA-splicing ligase RtcB homolog
+zce:119835133	RNA-splicing ligase RtcB homolog
+ccrc:123691086	RNA-splicing ligase RtcB homolog
+haw:110369919	RNA-splicing ligase RtcB homolog
+hze:124631159	RNA-splicing ligase RtcB homolog
+tnl:113508025	tRNA-splicing ligase RtcB homolog
+sliu:111351644	tRNA-splicing ligase RtcB homolog
+ofu:114350443	tRNA-splicing ligase RtcB homolog
+pxy:105391195	tRNA-splicing ligase RtcB homolog
+cfel:113384868	tRNA-splicing ligase RtcB homolog
+api:100160137	tRNA-splicing ligase RtcB homolog
+api:107884889	tRNA-splicing ligase RtcB homolog
+dnx:107171119	tRNA-splicing ligase RtcB homolog
+ags:114122803	tRNA-splicing ligase RtcB homolog
+rmd:113553699	tRNA-splicing ligase RtcB homolog
+btab:109039845	tRNA-splicing ligase RtcB homolog isoform X1
+btab:109042252	uncharacterized protein LOC109042252
+dci:103516737	tRNA-splicing ligase RtcB homolog
+dci:103516736	tRNA-splicing ligase RtcB homolog
+dci:103520176	tRNA-splicing ligase RtcB homolog
+clec:106661619	tRNA-splicing ligase RtcB homolog
+hhal:106689922	tRNA-splicing ligase RtcB homolog isoform X1
+nlu:111063139	RNA-splicing ligase RtcB homolog
+phu:Phum_PHUM545510	hypothetical protein
+foc:113213111	RNA-splicing ligase RtcB homolog
+tpal:117639550	tRNA-splicing ligase RtcB homolog
+zne:110831184	tRNA-splicing ligase RtcB homolog
+csec:111873471	tRNA-splicing ligase RtcB homolog
+sgre:126349666	RNA-splicing ligase RtcB homolog
+fcd:110862618	tRNA-splicing ligase RtcB homolog
+dpx:DAPPUDRAFT_302483	hypothetical protein
+dmk:116925670	RNA-splicing ligase RtcB homolog
+dpz:124315310	RNA-splicing ligase RtcB homolog
+pvm:113809613	LOW QUALITY PROTEIN: tRNA-splicing ligase RtcB homolog
+pvm:113827359	tRNA-splicing ligase RtcB homolog
+pja:122262152	RNA-splicing ligase RtcB homolog
+pchn:125042109	RNA-splicing ligase RtcB homolog
+pmoo:119582007	RNA-splicing ligase RtcB homolog
+hame:121863241	RNA-splicing ligase RtcB homolog
+pcla:123753196	RNA-splicing ligase RtcB homolog
+pcla:123775329	RNA-splicing ligase RtcB homolog
+ptru:123519914	RNA-splicing ligase RtcB homolog
+esn:127010010	RNA-splicing ligase RtcB homolog
+hazt:108668705	RNA-splicing ligase RtcB homolog
+eaf:111701937	tRNA-splicing ligase RtcB homolog
+lsm:121113658	RNA-splicing ligase RtcB homolog
+ppoi:119108467	RNA-splicing ligase RtcB homolog
+ppoi:119108625	RNA-splicing ligase RtcB homolog
+dsv:119430974	RNA-splicing ligase RtcB homolog isoform X1
+rsan:119406888	RNA-splicing ligase RtcB homolog
+rmp:119163378	RNA-splicing ligase RtcB homolog isoform X1
+vde:111249857	tRNA-splicing ligase RtcB homolog
+vja:111273960	tRNA-splicing ligase RtcB homolog
+tut:107367363	tRNA-splicing ligase RtcB homolog
+dpte:113793956	tRNA-splicing ligase RtcB homolog
+dfr:124492694	RNA-splicing ligase RtcB homolog
+ptep:107444400	RNA-splicing ligase RtcB homolog
+sdm:118188163	RNA-splicing ligase RtcB homolog
+sdm:118200831	RNA-splicing ligase RtcB homolog
+lpol:106474444	tRNA-splicing ligase RtcB homolog
+cel:CELE_F16A11.2	rtcb-1; RNA-splicing ligase RtcB homolog
+cbr:CBG_22190	Protein CBG22190
+bmy:BM_BM3402	Bma-rtcb-1; Uncharacterized protein
+loa:LOAG_16672	hypothetical protein
+nai:NECAME_13404	hypothetical protein
+tsp:Tsp_12314	RtcB protein
+hro:HELRODRAFT_184836	hypothetical protein
+lgi:LOTGIDRAFT_201648	hypothetical protein
+pcan:112571587	tRNA-splicing ligase RtcB homolog
+bgt:106058009	tRNA-splicing ligase RtcB homolog
+bgt:106072079	tRNA-splicing ligase RtcB homolog
+gae:121369086	RNA-splicing ligase RtcB homolog
+gae:121391275	LOW QUALITY PROTEIN: RNA-splicing ligase RtcB homolog
+hrf:124134124	RNA-splicing ligase RtcB homolog
+hrj:124258613	RNA-splicing ligase RtcB homolog
+crg:105324932	tRNA-splicing ligase RtcB homolog
+crg:117683069	tRNA-splicing ligase RtcB homolog
+crg:117683070	tRNA-splicing ligase RtcB homolog
+crg:105332617	tRNA-splicing ligase RtcB homolog
+crg:117683071	tRNA-splicing ligase RtcB homolog
+crg:117685355	tRNA-splicing ligase RtcB homolog
+crg:105342599	tRNA-splicing ligase RtcB homolog
+myi:110462262	tRNA-splicing ligase RtcB homolog
+pmax:117330469	tRNA-splicing ligase RtcB homolog
+mcaf:127726952	RNA-splicing ligase RtcB homolog
+mmer:128548010	RNA-splicing ligase RtcB homolog
+dpol:127859973	RNA-splicing ligase RtcB homolog
+dpol:127864348	LOW QUALITY PROTEIN: RNA-splicing ligase RtcB homolog
+obi:106867593	RNA-splicing ligase RtcB homolog
+osn:115212962	RNA-splicing ligase RtcB homolog
+lak:106159803	tRNA-splicing ligase RtcB homolog
+lak:106176728	tRNA-splicing ligase RtcB homolog
+shx:MS3_00005153	hypothetical protein
+ovi:T265_03928	hypothetical protein
+egl:EGR_00905	hypothetical protein
+nve:5520396	tRNA-splicing ligase RtcB homolog
+epa:110248067	uncharacterized protein LOC110248067
+epa:110236795	tRNA-splicing ligase RtcB homolog
+aten:116307330	tRNA-splicing ligase RtcB homolog
+adf:107331153	tRNA-splicing ligase RtcB homolog
+adf:107328952	tRNA-splicing ligase RtcB homolog
+amil:114968749	tRNA-splicing ligase RtcB homolog
+amil:114969350	LOW QUALITY PROTEIN: uncharacterized protein LOC114969350
+pdam:113670692	uncharacterized protein LOC113670692
+spis:111322401	tRNA-splicing ligase RtcB homolog
+spis:111322440	tRNA-splicing ligase RtcB homolog
+spis:111339434	uncharacterized protein LOC111339434
+dgt:114521825	tRNA-splicing ligase RtcB homolog isoform X1
+xen:124434895	RNA-splicing ligase RtcB homolog
+hmg:100200632	RNA-splicing ligase RtcB homolog
+tad:TRIADDRAFT_18395	hypothetical protein
+aqu:100635515	tRNA-splicing ligase RtcB homolog
+cre:CHLRE_11g467766v5	uncharacterized protein
+vcn:VOLCADRAFT_63305	hypothetical protein
+mng:MNEG_5458	hypothetical protein
+csl:COCSUDRAFT_46227	UPF0027-domain-containing protein
+cvr:CHLNCDRAFT_55997	hypothetical protein
+apro:F751_2036	TRNA-splicing ligase RtcB-like protein
+olu:OSTLU_25152	predicted protein
+ota:OT_ostta10g01920	tRNA-splicing ligase, RtcB
+bpg:Bathy11g01950	hypothetical protein
+mis:MICPUN_59883	predicted protein
+mpp:MICPUCDRAFT_24370	hypothetical protein
+cme:CYME_CME059C	conserved unknown protein RtcB
+gsl:Gasu_03500	hypothetical protein
+ccp:CHC_T00005284001	hypothetical protein
+ecu:ECU01_1120	uncharacterized protein
+ein:Eint_011050	RtcB-like protein
+ehe:EHEL_011020	hypothetical protein
+ero:EROM_010940	RtcB-like protein
+mbr:MONBRDRAFT_24995	hypothetical protein
+sre:PTSG_06172	uncharacterized protein
+ddi:DDB_G0278481	UPF0027 family protein
+dpp:DICPUDRAFT_90903	hypothetical protein
+dfa:DFA_10051	UPF0027 family protein
+ehi:EHI_184560	391.t00003; hypothetical protein
+ehi:EHI_169260	177.t00019; hypothetical protein
+edi:EDI_022970	hypothetical protein
+edi:EDI_260790	hypothetical protein
+eiv:EIN_098520	hypothetical protein
+eiv:EIN_027210	hypothetical protein
+pfa:PF3D7_1105700	uncharacterized protein
+pfh:PFHG_01759	hypothetical protein
+prei:PRSY57_1104200	conserved protein, unknown function
+pgab:PGSY75_1105700	conserved protein, unknown function
+pyo:PY17X_0943700	uncharacterized protein
+pcb:PCHAS_0903100	tRNA-splicing ligase RtcB, putative
+pbe:PBANKA_0941200	tRNA-splicing ligase RtcB, putative
+pvv:PVVCY_0900510	tRNA-splicing ligase RtcB, putative
+pkn:PKNH_0903300	tRNA-splicing ligase RtcB, putative
+pkn:PKNH_1441100	tRNA-splicing ligase RtcB, putative
+pvx:PVX_090965	hypothetical protein, conserved
+pcy:PCYB_091270	hypothetical protein
+tan:TA10620	hypothetical protein, conserved
+tpv:TP04_0661	hypothetical protein
+tot:TOT_040000239	uncharacterized protein
+beq:BEWA_009420	uncharacterized protein family UPF0027 domain-containing protein
+bbo:BBOV_III007770	hypothetical protein
+bmic:BmR1_04g06065	tRNA-splicing ligase RtcB homolog
+bbig:BBBOND_0306880	uncharacterized protein family UPF0027 family protein, putative
+tgo:TGME49_207450	DNA segment, Chr 10, Wayne State University 52, expressed family protein
+smin:v1.2.021296.t1	symbB.v1.2.021296.t1; -
+tps:THAPSDRAFT_41953	hypothetical protein
+aaf:AURANDRAFT_54616	hypothetical protein
+ehx:EMIHUDRAFT_194002	hypothetical protein
+gtt:GUITHDRAFT_145168	3'-phosphate RNA ligase RtcB
+gtt:GUITHDRAFT_156993	3'-phosphate RNA ligase RtcB
+tva:TVAG_2v0969060	RNA ligase (ATP) protein
+tva:TVAG_2v0969220	RNA ligase (ATP) protein
+gla:GL50803_0023602	tRNA-splicing ligase RtcB
+eco:b3421	rtcB; RNA-splicing ligase
+ecj:JW3385	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+ecj:JW3384	rtcB; conserved hypothetical protein
+ecd:ECDH10B_3595	rtcB; conserved protein
+ecd:ECDH10B_3596	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+ebw:BWG_3114	rtcB; conserved protein
+ebw:BWG_3115	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+ecok:ECMDS42_2866	rtcB; conserved protein
+ecok:ECMDS42_2867	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+ece:Z4779	rtcB; orf, hypothetical protein
+ecs:ECs_4264	rtcB; RNA-splicing ligase
+ecf:ECH74115_4729	rtcB; RtcB protein
+etw:ECSP_4373	rtcB; conserved protein
+etw:ECSP_4374	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+elx:CDCO157_4005	hypothetical protein
+eoi:ECO111_4229	rtcB; conserved predicted protein
+eoi:ECO111_4230	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+eoj:ECO26_4508	rtcB; conserved predicted protein
+eoj:ECO26_4509	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+eoh:ECO103_4140	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+ecoo:ECRM13514_0244	Protein with similarity to RtcB
+ecoo:ECRM13514_0246	yadC2; Protein with similarity to RtcB
+ecoo:ECRM13514_4370	rtcB; RNA-2',3'-PO4:RNA-5'-OH ligase
+ecoh:ECRM13516_0242	Protein with similarity to RtcB
+ecoh:ECRM13516_0244	yadC2; Protein with similarity to RtcB
+ecoh:ECRM13516_4167	rtcB; RNA-2',3'-PO4:RNA-5'-OH ligase
+esl:O3K_01955	sigma 54-dependent transcriptional regulator of rtcBA expression
+esl:O3K_01960	hypothetical protein
+eso:O3O_23695	sigma 54-dependent transcriptional regulator of rtcBA expression
+eso:O3O_23690	hypothetical protein
+esm:O3M_02000	sigma 54-dependent transcriptional regulator of rtcBA expression
+esm:O3M_02005	hypothetical protein
+eck:EC55989_3828	rtcB; conserved hypothetical protein
+eck:EC55989_3829	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+ecg:E2348C_3665	rtcB; predicted protein
+ecg:E2348C_3666	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+eok:G2583_4120	rtcB; RtcB protein
+elr:ECO55CA74_19670	RtcB protein
+elh:ETEC_3670	conserved hypothetical protein
+ecw:EcE24377A_3896	rtcB; RtcB protein
+eun:UMNK88_4188	conserved hypothetical protein
+ecp:ECP_3506	protein RtcB
+ena:ECNA114_0255	Putative RtcB Protein
+ecv:APECO1_3046	rtcB; conserved hypothetical protein
+ecoa:APECO78_20890	hypothetical protein
+ecx:EcHS_A3618	rtcB; RtcB protein
+ecm:EcSMS35_3701	rtcB; RtcB protein
+ecy:ECSE_3687	conserved hypothetical protein
+ecr:ECIAI1_3564	rtcB; conserved hypothetical protein
+ecr:ECIAI1_3565	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+ecq:ECED1_4081	rtcB; conserved hypothetical protein
+ecq:ECED1_4082	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+eum:ECUMN_3879	rtcB; conserved hypothetical protein
+eum:ECUMN_3880	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+ect:ECIAI39_3901	rtcB; conserved hypothetical protein
+ect:ECIAI39_3902	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+eoc:CE10_3941	rtcB; conserved protein
+eoc:CE10_3942	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+ebr:ECB_03272	rtcB; hypothetical protein
+ebr:ECB_03273	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+ebl:ECD_03272	rtcB; RNA-splicing ligase
+ebl:ECD_03273	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+ebe:B21_03224	rtcB; conserved protein
+ebd:ECBD_0321	protein of unknown function UPF0027
+eci:UTI89_C3921	rtcB; conserved protein RtcB
+eih:ECOK1_0258	RtcB protein
+eih:ECOK1_3836	rtcB; RtcB protein
+ecz:ECS88_3809	rtcB; conserved hypothetical protein
+ecc:c4198	rtcB; Protein rtcB
+elo:EC042_3681	rtcB; conserved hypothetical protein
+eln:NRG857_16930	hypothetical protein
+eln:NRG857_16935	sigma 54-dependent transcriptional regulator of rtcBA expression
+ecl:EcolC_0293	protein of unknown function UPF0027
+eko:EKO11_0323	protein of unknown function UPF0027
+ekf:KO11_05675	trcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+ekf:KO11_05680	hypothetical protein
+eab:ECABU_c38410	rtcB; conserved protein RtcB
+edh:EcDH1_0293	protein of unknown function UPF0027
+edj:ECDH1ME8569_3299	rtcB; hypothetical protein
+edj:ECDH1ME8569_3300	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+elu:UM146_17160	hypothetical protein
+elu:UM146_17165	sigma 54-dependent transcriptional regulator of rtcBA expression
+elw:ECW_m3678	rtcB; conserved hypothetical protein
+elw:ECW_m3679	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+ell:WFL_17970	hypothetical protein
+ell:WFL_17975	trcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+elc:i14_3869	rtcB; protein rtcB
+eld:i02_3869	rtcB; protein rtcB
+elp:P12B_c3521	hypothetical protein
+elf:LF82_2042	rtcB; Protein rtcB
+ecol:LY180_17540	RNA-splicing ligase
+ecoi:ECOPMV1_00265	rtcB_1; RNA-splicing ligase RtcB
+ecoi:ECOPMV1_03727	rtcB_2; RNA-splicing ligase RtcB
+efe:EFER_3389	rtcB; conserved hypothetical protein
+efe:EFER_3390	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+eal:EAKF1_ch2543	rtcB; RtcB protein
+ema:C1192_11345	RNA ligase RtcB family protein
+ema:C1192_14970	RtcB family protein
+esz:FEM44_08055	RtcB family protein
+esz:FEM44_16005	RNA ligase RtcB family protein
+sty:STY0359	tRNA-splicing ligase RtcB
+stm:STM3519	rtcB; putative cytoplasmic protein
+seo:STM14_4238	rtcB; putative cytoplasmic protein
+sev:STMMW_35091	hypothetical protein
+sey:SL1344_3486	rtcB; hypothetical protein
+sem:STMDT12_C35740	putative cytoplasmic protein
+sej:STMUK_3505	rtcB; putative cytoplasmic protein
+seb:STM474_3687	rtcB; RtcB protein
+sef:UMN798_3822	hypothetical protein
+setu:STU288_17795	putative cytoplasmic protein
+setc:CFSAN001921_15830	rtcB domain protein
+setc:CFSAN001921_22850	RTCB protein
+senr:STMDT2_34061	rtcB; hypothetical protein
+send:DT104_03141	protein RtcB
+send:DT104_35031	rtcB; hypothetical protein
+seni:CY43_18290	RNA ligase
+seen:SE451236_03310	RTCB protein
+seen:SE451236_07600	rtcB domain protein
+sei:SPC_3588	rtcB; putative cytoplasmic protein
+sec:SCH_3450	rtcB; putative cytoplasmic protein
+sec:SCH_3453	rtcR; sigma N (sigma 54)-dependent regulator of rtcBA expression (EBP familiy)
+seh:SeHA_C3827	rtcB; RtcB protein
+shb:SU5_03994	RNA-2',3'-PO4:RNA-5'-OH ligase
+senh:CFSAN002069_14580	RNA-splicing ligase
+seeh:SEEH1578_03675	RNA-2',3'-PO4:RNA-5'-OH ligase
+sea:SeAg_B3720	conserved protein RtcB
+sens:Q786_17175	RTCB protein
+sed:SeD_A3890	rtcB; RtcB protein
+seg:SG3919	rtcB; hypothetical protein
+sel:SPUL_4060	hypothetical protein
+sega:SPUCDC_4046	hypothetical protein
+set:SEN3345	rtcB; hypothetical protein
+sena:AU38_01510	RtcB family protein
+sena:AU38_17065	RNA-splicing ligase RtcB
+seno:AU37_01505	RtcB family protein
+seno:AU37_17255	RNA-splicing ligase RtcB
+senv:AU39_01510	RtcB family protein
+senv:AU39_17260	RNA-splicing ligase RtcB
+senq:AU40_01705	RNA ligase RtcB family protein
+senq:AU40_19230	RNA-splicing ligase RtcB
+senl:IY59_17690	RNA ligase
+seec:CFSAN002050_24550	RTCB protein
+seeb:SEEB0189_002275	RTCB protein
+seep:I137_19410	RTCB protein
+sene:IA1_17065	RTCB protein
+senc:SEET0819_01185	RNA ligase
+salz:EOS98_01685	RtcB family protein
+salz:EOS98_17545	RNA ligase RtcB family protein
+sfl:SF3443	rtcB; hypothetical protein
+sfx:S4321	rtcB; hypothetical protein
+sfv:SFV_3428	rtcB; conserved hypothetical protein
+sfe:SFxv_3759	hypothetical protein
+sfn:SFy_4899	RtcB
+sfs:SFyv_4972	RtcB
+sft:NCTC1_00298	rtcB_1; putative release factor H-coupled RctB family protein,RNA-splicing ligase RtcB,hypothetical protein,release factor H-coupled RctB family protein,Uncharacterized protein family UPF0027
+sft:NCTC1_03724	rtcB_2; RtcB protein,RNA-splicing ligase RtcB,hypothetical protein,release factor H-coupled RctB family protein,Uncharacterized protein family UPF0027
+ssn:SSON_3552	rtcB; conserved hypothetical protein
+sbo:SBO_3409	rtcB; conserved hypothetical protein
+sbc:SbBS512_E3801	rtcB; RtcB protein
+sdy:SDY_3653	rtcB; pseudogene
+shq:A0259_20860	RNA-splicing ligase RtcB
+ern:BFV67_01195	RNA-splicing ligase RtcB
+ecls:LI67_002170	RNA ligase
+enr:H650_16745	RTCB protein
+enf:AKI40_4685	PLP-dependent transferase
+enb:ELK40_01985	RtcB family protein
+esa:ESA_00065	hypothetical protein
+csk:ES15_0387	rtcB; protein RtcB
+csz:CSSP291_00295	hypothetical protein
+csj:CSK29544_01350	RNA ligase
+ccon:AFK62_17995	RNA ligase
+cdm:AFK67_18570	RNA ligase
+csi:P262_00556	protein RtcB
+cmj:AFK66_002000	RNA-splicing ligase RtcB
+cui:AFK65_17720	RNA ligase
+cmw:AFK63_00680	RNA ligase
+ctu:CTU_37920	rtcB; Protein rtcB
+kmi:VW41_00645	RNA ligase
+eae:EAE_08330	hypothetical protein
+ear:CCG32330	Protein RtcB
+klw:DA718_02155	RtcB family protein
+klw:DA718_22955	RNA ligase RtcB family protein
+kpas:LUW96_11975	RNA ligase RtcB family protein
+klc:K7H21_22695	RNA ligase RtcB family protein
+cro:ROD_37281	rtcB; conserved hypothetical protein
+cama:F384_22205	RNA ligase
+caf:AL524_04985	RtcB family protein
+cfar:CI104_23480	RNA-splicing ligase RtcB
+cir:C2U53_11575	RNA-splicing ligase RtcB
+ctel:GBC03_06445	RtcB family protein
+ctel:GBC03_24630	RNA ligase RtcB family protein
+cars:E1B03_05930	RNA ligase RtcB family protein
+cem:LH23_06590	RNA ligase
+pge:LG71_05375	RNA-splicing ligase RtcB
+esc:Entcl_0663	protein of unknown function UPF0027
+ksa:C813_13935	RNA-splicing ligase RtcB
+kco:BWI95_04155	RNA-splicing ligase RtcB
+kco:BWI95_10350	RtcB family protein
+kot:EH164_17710	RNA ligase RtcB family protein
+kot:EH164_20895	RtcB family protein
+kpse:IP581_01350	RtcB family protein
+kob:HF650_05100	RNA ligase RtcB family protein
+kob:HF650_22825	RtcB family protein
+koo:O9K67_19805	RNA ligase RtcB family protein
+koo:O9K67_23110	RtcB family protein
+lax:APT61_21020	RNA-splicing ligase RtcB
+lei:C2U54_06100	RNA-splicing ligase RtcB
+leh:C3F35_10465	RNA-splicing ligase RtcB
+lee:DVA44_22440	RtcB family protein
+ler:GNG29_01110	RtcB family protein
+lea:GNG26_01140	RtcB family protein
+lpnu:KQ929_19365	RtcB family protein
+ley:DVA43_16395	RtcB family protein
+buf:D8682_14750	RtcB family protein
+bft:MNO13_23565	RtcB family protein
+mety:MRY16398_53340	rtcB; RNA-splicing ligase RtcB
+kin:AB182_23535	RNA ligase
+pdz:HHA33_00565	RtcB family protein
+scol:KFZ77_17815	RtcB family protein
+supe:P0H77_01905	RtcB family protein
+supe:P0H77_05550	RNA ligase RtcB family protein
+ebc:C2U52_06505	RtcB family protein
+smar:SM39_4098	glpR; sigma 54-dependent transcriptional regulator of rtcBA expression
+smac:SMDB11_3885	glpR; sigma 54-dependent transcriptional regulator of rtcBA expression
+sfw:WN53_11365	RNA ligase
+sfg:AV650_06615	RNA-splicing ligase RtcB
+sfo:Z042_14045	RNA ligase
+pct:PC1_0404	protein of unknown function UPF0027
+pcc:PCC21_004370	hypothetical protein
+pcv:BCS7_02190	RNA ligase
+pwa:Pecwa_0487	protein of unknown function UPF0027
+ppar:A8F97_00660	RNA ligase RtcB family protein
+ppar:A8F97_15945	RNA-splicing ligase RtcB
+ppar:A8F97_22790	RNA-splicing ligase RtcB
+pec:W5S_0513	RtcB protein
+pec:W5S_3882	RtcB protein
+pws:A7983_03065	RNA ligase RtcB family protein
+pws:A7983_03745	RNA-splicing ligase RtcB
+pws:A7983_10470	RNA-splicing ligase RtcB
+ppoa:BJK05_12185	RNA ligase RtcB family protein
+ppoa:BJK05_12795	RNA-splicing ligase RtcB
+ppoa:BJK05_19055	RNA-splicing ligase RtcB
+pbra:B5S52_03715	RNA-splicing ligase RtcB
+pbra:B5S52_04470	RNA ligase RtcB family protein
+pbra:B5S52_19605	RNA-splicing ligase RtcB
+ppuj:E2566_02565	RtcB family protein
+ppuj:E2566_17300	RNA ligase RtcB family protein
+pari:I2D83_04040	RtcB family protein
+pari:I2D83_04400	RNA ligase RtcB family protein
+pari:I2D83_19735	RtcB family protein
+pvz:OA04_04960	rtcB; t-RNA-splicing ligase RtcB
+ppav:LOZ86_04630	RNA ligase RtcB family protein
+ppav:LOZ86_17915	RtcB family protein
+ppav:LOZ86_19780	RtcB family protein
+pqu:IG609_003675	RNA ligase RtcB family protein
+ppoo:LW347_02495	RtcB family protein
+ppoo:LW347_17420	RNA ligase RtcB family protein
+pacb:M9782_04550	RtcB family protein
+pacb:M9782_19580	RNA ligase RtcB family protein
+pacb:M9782_20130	RtcB family protein
+pcoa:PJ912_08235	RtcB family protein
+pcoa:PJ912_08240	RtcB family protein
+dze:Dd1591_0013	protein of unknown function UPF0027
+ddc:Dd586_0013	protein of unknown function UPF0027
+lbq:CKQ53_02035	RNA ligase RtcB family protein
+epe:CI789_19670	RtcB family protein
+erp:LJN55_01245	RtcB family protein
+panp:PSNIH2_18350	RNA ligase
+palh:B1H58_06500	RNA-splicing ligase RtcB
+pgz:C2E15_01265	RNA-splicing ligase RtcB
+pcd:C2E16_01315	RtcB family protein
+mhan:K6958_01020	RtcB family protein
+plu:plu4307	rtcB; Protein RtcB
+plum:A4R40_21350	RNA-splicing ligase RtcB
+pay:PAU_00438	conserved hypothetical protein
+pakh:B0X70_02800	RNA-splicing ligase RtcB
+plui:CE143_02785	RNA-splicing ligase RtcB
+pvg:CRN77_02265	RNA ligase RtcB family protein
+pvg:CRN77_18140	RNA-splicing ligase RtcB
+phau:PH4a_08920	RNA ligase RtcB family protein
+phau:PH4a_11200	RNA-splicing ligase RtcB
+prot:BTA34_00535	RNA ligase RtcB family protein
+pcol:F1325_01850	RNA ligase RtcB family protein
+pcol:F1325_04170	RtcB family protein
+pcib:F9282_01715	RNA ligase RtcB family protein
+pcib:F9282_03965	RtcB family protein
+ppee:I6G31_05335	RtcB family protein
+xbo:XBJ1_0417	rtcB; putative PLP-dependent transferase
+xbv:XBW1_4362	rtcB; Protein rtcB
+xho:A9255_02765	RNA ligase RtcB family protein
+xho:A9255_13475	RNA-splicing ligase RtcB
+xbu:HGO23_17165	RtcB family protein
+xbu:HGO23_17450	RtcB family protein
+psi:S70_08035	PLP-dependent transferase
+psx:DR96_819	tRNA-splicing ligase RtcB family protein
+psx:DR96_1573	rtcB; RNA-splicing ligase RtcB
+psta:BGK56_11085	RNA-splicing ligase RtcB
+psta:BGK56_14735	RNA ligase RtcB family protein
+prg:RB151_005160	rtcB_1; RNA-splicing ligase RtcB
+prg:RB151_041850	rtcB_2; RNA-splicing ligase RtcB
+pala:CO695_05885	RtcB family protein
+phei:NCTC12003_00520	rtcB_1; RNA-splicing ligase RtcB
+phei:NCTC12003_03703	rtcB_2; RNA-splicing ligase RtcB
+prq:CYG50_17805	RNA ligase RtcB family protein
+prq:CYG50_13480	RtcB family protein
+prj:NCTC6933_03718	rtcB; RNA-splicing ligase RtcB
+pvc:G3341_02350	RtcB family protein
+pvc:G3341_18120	RNA ligase RtcB family protein
+pmag:JI723_02775	RtcB family protein
+pmag:JI723_18565	RNA ligase RtcB family protein
+mmk:MU9_137	Protein RtcB
+mmk:MU9_755	Protein with similarity to RtcB
+hpar:AL518_19440	RNA ligase RtcB family protein
+lpv:HYN51_02380	RtcB family protein
+lpv:HYN51_03605	RNA ligase RtcB family protein
+pfq:QQ39_10280	RNA ligase
+prag:EKN56_09165	RtcB family protein
+prag:EKN56_11045	RNA ligase RtcB family protein
+lri:NCTC12151_02263	rtcB; RNA-splicing ligase RtcB
+xcc:XCC3883	conserved hypothetical protein
+xcb:XC_3970	conserved hypothetical protein
+xca:xcc-b100_4072	Conserved hypothetical protein
+xcp:XCR_0396	RtcB protein
+xcv:XCV4058	conserved hypothetical protein
+xax:XACM_3836	hypothetical protein
+xac:XAC3965	conserved hypothetical protein
+xci:XCAW_00337	Hypothetical Protein
+xct:J151_04145	hypothetical protein
+xcj:J158_04098	hypothetical protein
+xcu:J159_04094	hypothetical protein
+xcn:J169_04142	hypothetical protein
+xcw:J162_04099	hypothetical protein
+xcr:J163_04094	hypothetical protein
+xcm:J164_04095	hypothetical protein
+xcf:J172_04135	hypothetical protein
+xfu:XFF4834R_chr38310	Conserved hypothetical protein
+xao:XAC29_19990	hypothetical protein
+xsa:SB85_18910	Fis family transcriptional regulator
+xve:BJD12_10560	RNA-splicing ligase RtcB
+xpe:BJD13_19235	RNA-splicing ligase RtcB
+xph:XppCFBP6546_14695	XppCFBP6546P_14695; RtcB family protein
+xva:C7V42_20270	RtcB family protein
+xan:AC801_19660	RTCB protein
+xpr:MUG10_12275	RtcB family protein
+xag:HEP73_00321	RtcB family protein
+sml:Smlt4533	conserved hypothetical protein
+smt:Smal_3893	protein of unknown function UPF0027
+buj:BurJV3_3940	protein of unknown function UPF0027
+smz:SMD_4076	rtcB; Protein RtcB
+sten:CCR98_20190	RNA-splicing ligase RtcB
+stem:CLM74_20735	RtcB family protein
+stes:MG068_20170	RtcB family protein
+sinc:DAIF1_40830	rtcB; RNA-splicing ligase RtcB
+spaq:STNY_R40790	RtcB family protein
+pmex:H4W19_11715	RtcB family protein
+pjp:LAG73_19520	RtcB family protein
+lab:LA76x_0969	rtcB; RtcB family protein
+lab:LA76x_4435	rtcB; RtcB family protein
+laq:GLA29479_2186	rtcB; RNA-splicing ligase RtcB
+laq:GLA29479_2482	rtcB; RNA-splicing ligase RtcB
+lcp:LC55x_0729	rtcB; RtcB family protein
+lcp:LC55x_4477	rtcB; RtcB family protein
+lgu:LG3211_0665	rtcB; RtcB family protein
+lgu:LG3211_4287	rtcB; RtcB family protein
+lez:GLE_4348	hypothetical protein
+lez:GLE_4681	hypothetical protein
+lem:LEN_0578	conserved hypothetical protein
+lem:LEN_0868	rtcB; conserved hypothetical protein
+lmb:C9I47_2914	RTCB protein
+lyj:FKV23_01830	RtcB family protein
+lsol:GOY17_17080	RtcB family protein
+lare:HIV01_015955	RtcB family protein
+lum:CNR27_11250	RNA-splicing ligase RtcB
+lus:E5843_00695	RtcB family protein
+lug:FPZ22_07130	RtcB family protein
+thes:FHQ07_09050	RtcB family protein
+tcn:H9L16_04600	RtcB family protein
+tcn:H9L16_08505	RtcB family protein
+dcs:ISN74_18375	RtcB family protein
+dko:I596_263	RNA-splicing ligase RtcB
+lrz:BJI69_07315	RNA-splicing ligase RtcB
+lpy:FIV34_20810	RtcB family protein
+xba:C7S18_02535	RNA-splicing ligase RtcB
+vni:VIBNI_A1840	rtcB; Protein rtcB
+vcy:IX92_17945	Fis family transcriptional regulator
+vnp:KW548_22135	RNA ligase RtcB family protein
+vnp:KW548_22165	RtcB family protein
+pae:PA4583	hypothetical protein
+paev:N297_4734	tRNA-splicing ligase RtcB family protein
+paev:N297_5659	tRNA-splicing ligase RtcB family protein
+paei:N296_4734	tRNA-splicing ligase RtcB family protein
+paei:N296_5659	tRNA-splicing ligase RtcB family protein
+pau:PA14_60650	conserved hypothetical protein
+pap:PSPA7_5225	hypothetical protein
+pag:PLES_49661	conserved hypothetical protein
+paf:PAM18_4676	hypothetical protein
+pnc:NCGM2_1011	hypothetical protein
+paeb:NCGM1900_2423	hypothetical protein
+pdk:PADK2_24345	hypothetical protein
+psg:G655_24150	hypothetical protein
+prp:M062_24130	RTCB protein
+paep:PA1S_24845	RNA ligase
+paer:PA1R_gp2488	RNA-2',3'-PO4:RNA-5'-OH ligase
+paer:PA1R_gp3406	Protein with similarity to RtcB
+paem:U769_25105	RTCB protein
+pael:T223_12500	tRNA-splicing ligase RtcB
+pael:T223_25365	RTCB protein
+paes:SCV20265_5212	RNA-2',3'-PO4:RNA-5'-OH ligase
+paes:SCV20265_6204	Protein with similarity to RtcB
+paeu:BN889_02921	RtcB family protein
+paeu:BN889_05094	RtcB family protein
+paeu:BN889_06079	RtcB family protein
+paeg:AI22_09200	RTCB protein
+paeg:AI22_21560	tRNA-splicing ligase RtcB
+paec:M802_4732	tRNA-splicing ligase RtcB family protein
+paec:M802_5657	tRNA-splicing ligase RtcB family protein
+paeo:M801_4599	tRNA-splicing ligase RtcB family protein
+paeo:M801_5524	tRNA-splicing ligase RtcB family protein
+pmy:Pmen_1193	protein of unknown function UPF0027
+pre:PCA10_09120	hypothetical protein
+pfuw:KF707C_8330	protein RtcB
+pcq:PcP3B5_10160	rtcB; RNA-splicing ligase RtcB
+pmui:G4G71_27905	RtcB family protein
+pnt:G5B91_05040	RtcB family protein
+ppaa:B7D75_23625	RNA-splicing ligase RtcB
+ppaa:B7D75_28435	RNA ligase RtcB family protein
+ppg:PputGB1_0576	protein of unknown function UPF0027
+ppt:PPS_0526	conserved hypothetical protein
+ppuh:B479_03135	hypothetical protein
+ppun:PP4_05660	rtcB; RNA-splicing ligase RtcB
+ppud:DW66_0540	RNA-2',3'-PO4:RNA-5'-OH ligase
+pfv:Psefu_3727	protein of unknown function UPF0027
+pmon:X969_01075	RTCB protein
+pmot:X970_01065	RTCB protein
+pmos:O165_026685	RNA ligase
+ppj:RK21_04483	RTCB protein
+pmol:CLJ08_14890	RNA ligase RtcB family protein
+pmol:CLJ08_15720	RtcB family protein
+past:N015_10460	RtcB family protein
+pfl:PFL_2304	RtcB family protein
+pprc:PFLCHA0_c21340	rtcB1; RtcB protein RtcB
+pprc:PFLCHA0_c23690	rtcB2; protein RtcB
+ppro:PPC_2345	RtcB family protein
+pfo:Pfl01_1946	rtcB; conserved hypothetical protein
+pman:OU5_5751	hypothetical protein
+ptv:AA957_02895	RNA ligase
+pcg:AXG94_26015	RNA-splicing ligase RtcB
+pmed:E3Z27_11710	RtcB family protein
+pkr:AYO71_13055	RNA-splicing ligase RtcB
+pen:PSEEN0615	conserved hypothetical protein RtcB
+plul:FOB45_07530	RtcB family protein
+plul:FOB45_06085	RNA ligase RtcB family protein
+pdr:H681_04585	hypothetical protein
+psv:PVLB_22560	hypothetical protein
+pkc:PKB_4819	rtcB; RNA-splicing ligase RtcB
+pch:EY04_10630	RNA ligase
+pcz:PCL1606_38480	RtcB family protein
+pcp:JM49_19275	RNA ligase
+palk:PSAKL28_05660	RtcB family protein
+ppv:NJ69_15900	RNA ligase
+pses:PSCI_2979	RtcB family protein
+psem:TO66_11495	RNA ligase
+psec:CCOS191_4789	rtcB; RNA-splicing ligase RtcB
+psos:POS17_2291	RtcB family protein
+pfk:PFAS1_27480	RNA-splicing ligase RtcB
+pset:THL1_956	hypothetical protein
+psil:PMA3_11010	RNA-splicing ligase RtcB
+pym:AK972_2178	Protein RtcB
+pke:DLD99_10585	RNA-splicing ligase RtcB
+poj:PtoMrB4_10590	rtcB_1; RNA-splicing ligase RtcB
+poj:PtoMrB4_35760	rtcB_2; RNA-splicing ligase RtcB
+poj:PtoMrB4_55230	RtcB family protein
+pgy:AWU82_02765	RtcB family protein
+plal:FXN65_04170	RtcB family protein
+pvk:EPZ47_14655	RtcB family protein
+pkh:JLK41_06230	RtcB family protein
+pata:JWU58_17180	RtcB family protein
+pdw:BV82_4969	RtcB family protein
+pze:HU754_019270	RtcB family protein
+psep:C4K39_2134	RtcB-like protein
+psep:C4K39_2207	RNA-2',3'-PO4:RNA-5'-OH ligase
+pvw:HU752_013185	RtcB family protein
+pvw:HU752_024470	RNA ligase RtcB family protein
+ptrt:HU722_0011995	RtcB family protein
+pxa:KSS93_05335	RNA ligase RtcB family protein
+pxa:KSS93_06160	RtcB family protein
+ptz:HU718_011240	RtcB family protein
+pqi:KH389_23920	RtcB family protein
+panh:HU763_002805	RtcB family protein
+pasg:KSS96_12480	RtcB family protein
+pfak:KSS94_02210	RNA ligase RtcB family protein
+pfak:KSS94_03025	RtcB family protein
+pmam:KSS90_02895	RtcB family protein
+palv:KSS97_15010	RtcB family protein
+pory:EJA05_03155	RtcB family protein
+ptk:EXN22_24440	RtcB family protein
+ptw:TUM18999_11520	rtcB_1; RNA-splicing ligase RtcB
+ptw:TUM18999_38710	rtcB_2; RNA-splicing ligase RtcB
+ptw:TUM18999_60370	RtcB family protein
+pie:HU724_010865	RtcB family protein
+pgf:J0G10_11765	RtcB family protein
+pcav:D3880_06375	RtcB family protein
+phf:NLY38_05980	RtcB family protein
+ppeg:KUA23_18290	RtcB family protein
+psii:NF676_10420	RtcB family protein
+psih:LOY51_02175	RNA ligase RtcB family protein
+psih:LOY51_03180	RtcB family protein
+pcas:LOY40_14355	RtcB family protein
+pasi:LG197_07830	RtcB family protein
+pkm:PZ739_02770	RtcB family protein
+avn:Avin_46150	conserved hypothetical protein
+avl:AvCA_46150	hypothetical protein
+avd:AvCA6_46150	hypothetical protein
+acx:Achr_5350	RNA-splicing ligase RtcB
+pbb:AKN87_10610	RNA ligase
+pagr:E2H98_00475	RNA ligase RtcB family protein
+pagr:E2H98_09340	RtcB family protein
+emo:DM558_13710	RtcB family protein
+emo:DM558_14110	RNA ligase RtcB family protein
+eaz:JHT90_03115	RtcB family protein
+eaz:JHT90_13525	RNA ligase RtcB family protein
+dce:O6P33_04645	RtcB family protein
+msq:BKP64_05410	RNA-splicing ligase RtcB
+prw:PsycPRwf_0858	protein of unknown function UPF0027
+pur:AOC03_04335	Fis family transcriptional regulator
+pali:A3K91_1758	RNA-splicing ligase RtcB
+pali:A3K91_2275	RNA-splicing ligase RtcB
+psyg:AK825_04320	Fis family transcriptional regulator
+psyc:DABAL43B_0973	rtcB1; hypothetical protein
+psyc:DABAL43B_0978	rtcB3; RNA ligase (ATP)
+psya:AOT82_801	hypothetical protein
+psyy:DLE54_04320	RNA-splicing ligase RtcB
+psyp:E5677_02050	RtcB family protein
+psyp:E5677_04605	RtcB family protein
+pky:PKHYL_14050	hypothetical protein
+acb:A1S_2271	rtcb protein
+acb:A1S_2839	hypothetical protein
+aby:ABAYE0642	conserved hypothetical protein
+abc:ACICU_03087	uncharacterized conserved protein
+abn:AB57_3342	RNA-splicing ligase RtcB
+abb:ABBFA_00624	rtcB; RNA-splicing ligase RtcB
+abx:ABK1_3139	Putative uncharacterized protein
+abz:ABZJ_03271	RtcB family protein
+abr:ABTJ_00618	hypothetical protein
+abd:ABTW07_3307	hypothetical protein
+abh:M3Q_3325	hypothetical protein
+abad:ABD1_22680	RtcB protein
+abad:ABD1_27840	hypothetical protein
+abj:BJAB07104_03174	hypothetical protein
+abab:BJAB0715_02669	hypothetical protein
+abab:BJAB0715_03238	hypothetical protein
+abaj:BJAB0868_03133	hypothetical protein
+abaz:P795_2955	hypothetical protein
+abaz:P795_5565	RtcB family protein
+abk:LX00_15515	Fis family transcriptional regulator
+abau:IX87_11075	Fis family transcriptional regulator
+abaa:IX88_17380	Fis family transcriptional regulator
+abw:BL01_10510	Fis family transcriptional regulator
+abal:ABLAC_06440	hypothetical protein
+abal:ABLAC_12300	RtcB domain protein
+abal:ABLAC_12310	hypothetical protein
+acc:BDGL_002301	hypothetical protein
+ano:RR32_03185	Fis family transcriptional regulator
+alc:OTEC02_03225	RNA-splicing ligase RtcB
+acal:BUM88_13010	RNA-splicing ligase RtcB
+acal:BUM88_16355	RNA-splicing ligase RtcB
+asei:I8T81_03300	RtcB family protein
+asei:I8T81_06205	RtcB family protein
+acd:AOLE_03025	hypothetical protein
+acd:AOLE_05690	rtcb protein
+aei:AOY20_01515	Fis family transcriptional regulator
+acw:A0J50_03020	RNA-splicing ligase RtcB
+ahl:AHTJS_03285	RNA-splicing ligase RtcB
+ajn:BVL33_10680	RNA-splicing ligase RtcB
+ajn:BVL33_14330	RNA-splicing ligase RtcB
+ala:BFG52_03425	RNA-splicing ligase RtcB
+adv:DJ533_09915	RtcB family protein
+adv:DJ533_15425	RtcB family protein
+awu:BEN71_04165	RtcB family protein
+awu:BEN71_07530	RtcB family protein
+agu:AS4_07370	hypothetical protein
+agu:AS4_27000	hypothetical protein
+aug:URS_0465	RtcB protein
+ads:FPL17_04060	RtcB family protein
+ads:FPL17_18010	RtcB family protein
+aber:BSR55_13415	RNA-splicing ligase RtcB
+achi:CDG60_11875	RtcB family protein
+agyl:FPL18_10550	RtcB family protein
+agyl:FPL18_17975	RtcB family protein
+avz:HWI77_03235	RtcB family protein
+avz:HWI77_09070	RtcB family protein
+aprl:PY247_01700	RtcB family protein
+aprl:PY247_15185	RtcB family protein
+mos:AXE82_03005	RNA-splicing ligase RtcB
+mboi:DQF64_04205	RtcB family protein
+mcun:NCTC10297_00809	rtcB; RNA-splicing ligase RtcB
+mnn:I6G26_04795	RtcB family protein
+mbah:HYN46_03830	RtcB family protein
+mbah:HYN46_15655	RtcB family protein
+salg:BS332_02655	RNA-splicing ligase RtcB
+salg:BS332_03995	RNA ligase RtcB family protein
+tact:SG35_021580	RNA ligase RtcB family protein
+tvd:SG34_007550	RtcB family protein
+tvd:SG34_007570	RNA ligase RtcB family protein
+pphe:PP2015_3267	RNA-splicing ligase RtcB
+prr:AT705_20160	RNA-splicing ligase RtcB
+plz:S4054249_02690	RNA ligase RtcB family protein
+plz:S4054249_23360	RNA-splicing ligase RtcB
+agq:LQZ07_10285	RNA ligase RtcB family protein
+moq:HWV03_11245	RNA ligase RtcB family protein
+ceb:B0D95_15110	RNA-splicing ligase RtcB
+cell:CBR65_11025	RNA-splicing ligase RtcB
+cell:CBR65_17730	RNA-splicing ligase RtcB
+cek:D0B88_03650	RtcB family protein
+ceg:D0C16_11025	RtcB family protein
+ceg:D0C16_23220	RtcB family protein
+sde:Sde_0273	protein of unknown function UPF0027
+ttu:TERTU_2561	RtcB protein
+marq:MARGE09_P1719	tRNA-splicing ligase RtcB (3'-phosphate/5'-hydroxy nucleic acid ligase)
+micc:AUP74_02854	rtcB_1; RNA-splicing ligase RtcB
+micc:AUP74_03320	rtcB_2; RNA-splicing ligase RtcB
+mii:BTJ40_00665	RNA-splicing ligase RtcB
+mii:BTJ40_08535	RNA-splicing ligase RtcB
+mict:FIU95_00535	rtcB1; RNA-splicing ligase RtcB
+mict:FIU95_12925	rtcB2; RNA-splicing ligase RtcB
+mhyd:GTQ55_10090	RtcB family protein
+mcel:LPW13_15290	RtcB family protein
+micz:GL2_12360	rtcB; RNA-splicing ligase RtcB
+micz:GL2_29510	hypothetical protein
+mvb:MJO52_00645	RtcB family protein
+mvb:MJO52_07910	RtcB family protein
+cbu:CBU_1171a	rtcB; pseudogene
+cbd:CBUD_1265	RtcB
+cbg:CbuG_0839	RtcB
+cbc:CbuK_1035	RtcB
+alg:AQULUS_15260	rtcB; RNA-splicing ligase RtcB
+asip:AQUSIP_05400	rtcB; RNA-splicing ligase RtcB
+lpn:lpg2201	replication factor C subunit (activator I)
+lph:LPV_2454	replication factor C subunit (activator I)
+lpo:LPO_2270	replication factor C subunit (activator I)
+lpu:LPE509_00897	RNA-2',3'-PO4:RNA-5'-OH ligase
+lpm:LP6_2228	replication factor C subunit (activator I)
+lpf:lpl2125	hypothetical protein
+lpp:lpp2151	hypothetical protein
+lpc:LPC_1665	replication factor C subunit (activator I)
+lpa:lpa_03159	replication factor C subunit
+lpe:lp12_2193	replication factor C subunit (activator I)
+llo:LLO_0715	putative unknown proteins
+lfa:LFA_2009	rtcB; conserved hypothetical protein
+lha:LHA_2113	conserved protein of unknown function
+lcd:clem_04745	rtcB; RNA-splicing ligase RtcB
+lsh:CAB17_07900	RtcB family protein
+llg:44548918_00874	rtcB; replication factor C subunit (activator I)
+lib:E4T55_06475	RtcB family protein
+ljr:NCTC11533_01042	rtcB; replication factor C subunit (activator I)
+lcj:NCTC11976_01492	rtcB; replication factor C subunit (activator I)
+lly:J2N86_06880	RtcB family protein
+lcad:PXX05_03645	RtcB family protein
+tmc:LMI_3092	conserved protein of unknown function
+mca:MCA0195	conserved hypothetical protein
+metu:GNH96_00790	RNA-splicing ligase RtcB
+mmt:Metme_0630	protein of unknown function UPF0027
+mmt:Metme_3305	protein of unknown function UPF0027
+mell:IVG45_03350	RtcB family protein
+mell:IVG45_21630	RtcB family protein
+mrp:NM686_018160	RtcB family protein
+mah:MEALZ_0270	conserved protein of unknown function
+mbur:EQU24_01750	RtcB family protein
+mpsy:CEK71_01290	RNA-splicing ligase RtcB
+mmai:sS8_0080	rtcB protein
+mmai:sS8_0085	rtcb protein
+mmai:sS8_5553	replication factor C subunit
+moz:MoryE10_12480	rtcB; RNA-splicing ligase RtcB
+misz:MishRS11D_09880	rtcB_1; RNA-splicing ligase RtcB
+misz:MishRS11D_26480	rtcB_2; RNA-splicing ligase RtcB
+blep:AL038_00625	RtcB family protein
+this:HZT40_19280	RtcB family protein
+this:HZT40_21120	RtcB family protein
+tun:J9260_15040	RtcB family protein
+tun:J9260_16515	RtcB family protein
+tlo:J9253_16795	RtcB family protein
+tlo:J9253_17760	RtcB family protein
+tsb:HMY34_07855	RtcB family protein
+tsb:HMY34_10140	RtcB family protein
+tani:J8380_03960	RtcB family protein
+tani:J8380_04315	RtcB family protein
+twn:L2Y54_03335	RtcB family protein
+noc:Noc_2009	Protein of unknown function UPF0027
+nhl:Nhal_1884	protein of unknown function UPF0027
+nhl:Nhal_2955	protein of unknown function UPF0027
+nwa:Nwat_1815	protein of unknown function UPF0027
+nwr:E3U44_12750	RtcB family protein
+alv:Alvin_3164	protein of unknown function UPF0027
+tee:Tel_01470	tRNA-splicing ligase
+tsy:THSYN_31845	RNA-splicing ligase RtcB
+ttp:E6P07_10450	RtcB family protein
+thip:N838_22910	RtcB family protein
+cjap:GWK36_04355	RtcB family protein
+thim:KFB96_10990	RtcB family protein
+tbog:LT988_03155	RtcB family protein
+aeh:Mlg_1728	protein of unknown function UPF0027
+hha:Hhal_2355	protein of unknown function UPF0027
+hhk:HH1059_02300	rtcB; RNA-2',3'-PO4:RNA-5'-OH ligase
+tgr:Tgr7_1950	protein of unknown function UPF0027
+tni:TVNIR_1860	rtcB_[H]; Protein RtcB
+tti:THITH_07195	RNA-splicing ligase RtcB
+gai:IMCC3135_09675	rtcB; RNA-splicing ligase RtcB
+ttc:FOKN1_2252	replication factor C subunit
+thic:TspCOW1_04070	rtcB; RNA-splicing ligase RtcB
+hch:HCH_00167	uncharacterized conserved protein
+hch:HCH_05061	uncharacterized conserved protein
+hahe:ENC22_00795	RtcB family protein
+hahe:ENC22_07670	RtcB family protein
+hbe:BEI_0946	RNA-2',3'-PO4:RNA-5'-OH ligase
+paur:FGL86_16880	RtcB family protein
+axe:P40_01815	Fis family transcriptional regulator
+msec:LN244_12675	RtcB family protein
+bsan:CHH28_02950	RNA ligase RtcB family protein
+gsn:YC6258_00472	hypothetical protein
+gsn:YC6258_02055	hypothetical protein
+ome:OLMES_3919	hypothetical protein
+gap:GAPWK_2626	Protein RtcB
+gap:GAPWK_2628	Protein RtcB
+fpp:FPB0191_02206	tRNA-splicing ligase, RtcB
+fpp:FPB0191_02208	tRNA-splicing ligase, RtcB
+sok:D0B54_20385	RtcB family protein
+sini:GT972_02555	RtcB family protein
+slim:SCL_0752	RNA-splicing ligase RtcB
+sva:SVA_2976	RNA-splicing ligase RtcB
+eps:L0Y14_05145	RtcB family protein
+nsi:A6J88_08705	RNA ligase RtcB family protein
+nek:CGZ77_08975	RtcB family protein
+nfv:FAH67_02175	RNA ligase RtcB family protein
+nzo:SAMEA4504057_0933	rtcB; RNA-splicing ligase RtcB
+nci:NCTC10296_02420	rtcB; RNA-splicing ligase RtcB
+nwd:H3L96_11555	RNA ligase RtcB family protein
+nsg:H3L94_08250	RtcB family protein
+nsc:J7445_03630	RNA ligase RtcB family protein
+npf:LPB400_05145	RNA ligase RtcB family protein
+ndu:LVJ88_03565	RNA ligase RtcB family protein
+nmb:MON40_07005	RNA ligase RtcB family protein
+salv:SALWKB2_1991	Protein RtcB
+salv:SALWKB2_2199	RtcB-like protein
+koa:H3L93_12100	RNA ligase RtcB family protein
+vit:ADP71_15520	tRNA-splicing ligase RtcB
+vst:LVJ81_05715	RNA ligase RtcB family protein
+vms:LVJ82_06975	RtcB family protein
+vms:LVJ82_18210	RtcB family protein
+vms:LVJ82_18245	RNA ligase RtcB family protein
+ecor:SAMEA4412678_1756	rtcB; RNA-splicing ligase RtcB
+aff:H3L97_02545	RNA ligase RtcB family protein
+acrs:LVJ80_01960	RNA ligase RtcB family protein
+cste:H3L98_02200	RNA ligase RtcB family protein
+ckh:LVJ77_07780	RNA ligase RtcB family protein
+ptes:JQU52_08615	RNA ligase RtcB family protein
+mcer:MON37_05805	RtcB family protein
+wbo:MIS45_00875	RNA ligase RtcB family protein
+cvi:CV_1037	rtcb; rtcb protein
+chri:DK842_12755	RNA-splicing ligase RtcB
+chri:DK842_12790	RNA ligase RtcB family protein
+chrb:DK843_18185	RNA-splicing ligase RtcB
+chrb:DK843_18220	RNA ligase RtcB family protein
+chrb:DK843_20260	RNA-splicing ligase RtcB
+crz:D1345_15670	RtcB family protein
+chae:CH06BL_12300	rtcB; RNA-splicing ligase RtcB
+iod:EJO50_00650	RtcB family protein
+iod:EJO50_00675	RNA ligase RtcB family protein
+pse:NH8B_1362	protein of unknown function
+chic:N8I74_00160	RtcB family protein
+rso:RSc0224	rtcB; rtcb protein
+rso:RSp0700	probable rtcb-like protein
+rse:F504_241	RNA-2',3'-PO4:RNA-5'-OH ligase
+rse:F504_4519	Protein with similarity to RtcB
+rsc:RCFBP_21263	conserved protein of unknown function
+rsc:RCFBP_21265	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+rsl:RPSI07_3186	conserved protein of unknown function
+rsl:RPSI07_3189	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+rsl:RPSI07_mp0598	conserved hypothethical protein, RtcB homologue
+rsn:RSPO_c03176	rtcB; rtcb protein
+rsn:RSPO_m01030	rtcB; RTCB protein
+rsm:CMR15_30725	rtcB; conserved protein of unknown function
+rsm:CMR15_30727	rtcR; sigma 54-dependent transcriptional regulator of rtcBA expression
+rsy:RSUY_30540	rtcB_1; RNA-splicing ligase RtcB
+rsy:RSUY_39010	rtcB_2; RNA-splicing ligase RtcB
+rpj:N234_24095	RTCB protein
+rin:ACS15_0112	hypothetical protein
+rpu:CDC45_01160	RNA-splicing ligase RtcB
+rpu:CDC45_21120	RtcB family protein
+rsg:JK151_04410	RtcB family protein
+rsg:JK151_04770	RNA ligase RtcB family protein
+rwe:KOL96_07440	RNA ligase RtcB family protein
+reh:H16_B0555	h16_B0555; RtcB Protein
+cnc:CNE_2c05030	rtcB; protein RtcB
+cuh:BJN34_24370	RNA-splicing ligase RtcB
+reu:Reut_B5869	Protein of unknown function UPF0027
+cti:RALTA_B0354	conserved hypothetical protein; UPF0027; similar to E.coli rtcB
+cbw:RR42_s0524	Protein RtcB
+ccup:BKK81_25415	RNA ligase RtcB family protein
+ccup:BKK81_29255	RNA-splicing ligase RtcB
+cup:BKK80_27100	RNA-splicing ligase RtcB
+cup:BKK80_30985	RNA ligase RtcB family protein
+cuu:BKK79_21875	RNA ligase RtcB family protein
+cuu:BKK79_33020	RNA-splicing ligase RtcB
+cox:E0W60_07810	RtcB family protein
+cuk:KB879_20235	RtcB family protein
+bte:BTH_II1314	Uncharacterized conserved protein
+btq:BTQ_4598	hypothetical protein
+btj:BTJ_5581	hypothetical protein
+btz:BTL_4048	hypothetical protein
+btv:BTHA_3833	hypothetical protein
+bthe:BTN_3619	hypothetical protein
+bthm:BTRA_4318	hypothetical protein
+btha:DR62_3653	tRNA-splicing ligase
+bthl:BG87_4055	tRNA-splicing ligase RtcB family protein
+bok:DM82_5257	tRNA-splicing ligase RtcB family protein
+boc:BG90_5352	tRNA-splicing ligase RtcB family protein
+buu:WS70_23025	RNA-splicing ligase RtcB
+bsav:WS86_24160	RNA-splicing ligase RtcB
+bur:Bcep18194_B2417	protein of unknown function UPF0027
+bcm:Bcenmc03_3829	protein of unknown function UPF0027
+bch:Bcen2424_3692	protein of unknown function UPF0027
+bcj:BCAM0726	conserved hypothetical protein
+bcen:DM39_4438	tRNA-splicing ligase RtcB family protein
+bcew:DM40_3717	tRNA-splicing ligase RtcB family protein
+bceo:I35_4625	Protein RtcB
+bam:Bamb_5432	protein of unknown function UPF0027
+bac:BamMC406_3587	protein of unknown function UPF0027
+bct:GEM_5070	protein of unknown function UPF0027
+bced:DM42_4362	tRNA-splicing ligase RtcB family protein
+bcep:APZ15_20775	RNA ligase
+bdl:AK34_4767	tRNA-splicing ligase RtcB family protein
+bpyr:ABD05_18250	RNA ligase
+bcon:NL30_22245	RNA ligase
+bub:BW23_22	tRNA-splicing ligase RtcB family protein
+bub:BW23_4393	tRNA-splicing ligase RtcB family protein
+bub:BW23_5572	tRNA-splicing ligase RtcB family protein
+bdf:WI26_17370	RNA-splicing ligase RtcB
+bdf:WI26_28325	RNA-splicing ligase RtcB
+btei:WS51_27875	RNA-splicing ligase RtcB
+bsem:WJ12_23630	RNA-splicing ligase RtcB
+bpsl:WS57_10340	RNA-splicing ligase RtcB
+bmec:WJ16_22540	RNA-splicing ligase RtcB
+bstg:WT74_22460	RNA-splicing ligase RtcB
+bstl:BBJ41_03495	RNA ligase RtcB family protein
+bstl:BBJ41_23595	RNA-splicing ligase RtcB
+bstl:BBJ41_31230	RNA-splicing ligase RtcB
+bann:JFN94_21105	RtcB family protein
+bari:NLX30_09855	RNA ligase RtcB family protein
+bari:NLX30_19105	RtcB family protein
+bgo:BM43_3167	tRNA-splicing ligase RtcB family protein
+burk:DM992_29140	RtcB family protein
+phs:C2L64_50850	RNA-splicing ligase RtcB
+pts:CUJ90_17025	RNA-splicing ligase RtcB
+pmeg:FNZ07_13685	RtcB family protein
+pacs:FAZ98_00020	RtcB family protein
+pbry:NDK50_19795	RtcB family protein
+hyf:DTO96_101865	rtcB; RNA-splicing ligase RtcB
+cari:FNU76_11055	RtcB family protein
+cari:FNU76_17605	RNA ligase RtcB family protein
+cks:H9L41_05580	RtcB family protein
+cks:H9L41_16145	RtcB family protein
+bav:BAV3408	rtcB; conserved hypothetical protein
+axo:NH44784_045481	Protein with similarity to RtcB
+axn:AX27061_2725	Protein with similarity to RtcB
+axx:ERS451415_02706	rtcB; RNA-splicing ligase RtcB
+achr:C2U31_06205	RNA-splicing ligase RtcB
+achr:C2U31_17460	RNA-splicing ligase RtcB
+achr:C2U31_20785	RNA ligase RtcB family protein
+ady:HLG70_27345	RtcB family protein
+amim:MIM_c10490	rtcB; RNA-splicing ligase RtcB
+phn:PAEH1_10675	RNA-splicing ligase RtcB
+pacr:FXN63_03230	RtcB family protein
+rfr:Rfer_3852	protein of unknown function UPF0027
+rsb:RS694_03800	RNA-splicing ligase RtcB
+rhoa:HZ993_04345	RtcB family protein
+rhoa:HZ993_12400	RNA ligase RtcB family protein
+pol:Bpro_1473	protein of unknown function UPF0027
+pna:Pnap_0498	protein of unknown function UPF0027
+aaa:Acav_0015	protein of unknown function UPF0027
+ack:C380_03580	hypothetical protein
+acio:EAG14_18315	RtcB family protein
+aant:HUK68_19425	RtcB family protein
+dac:Daci_0678	protein of unknown function UPF0027
+del:DelCs14_5853	protein of unknown function UPF0027
+dts:BI380_11975	RNA ligase RtcB family protein
+dts:BI380_21340	RNA-splicing ligase RtcB
+dts:BI380_26845	RNA-splicing ligase RtcB
+dhk:BO996_03455	RNA-splicing ligase RtcB
+dhk:BO996_11490	RNA ligase RtcB family protein
+dhk:BO996_26380	RNA-splicing ligase RtcB
+dla:I6G47_11915	RNA ligase RtcB family protein
+dla:I6G47_21275	RtcB family protein
+dla:I6G47_27410	RtcB family protein
+vap:Vapar_4421	protein of unknown function UPF0027
+vpe:Varpa_5105	protein of unknown function UPF0027
+vpd:VAPA_1c45930	rtcB; RNA-splicing ligase RtcB
+vbo:CKY39_03745	RNA-splicing ligase RtcB
+vbo:CKY39_27795	RNA-splicing ligase RtcB
+vam:C4F17_15470	RNA-splicing ligase RtcB
+vam:C4F17_23565	RNA-splicing ligase RtcB
+ctes:O987_15345	tRNA-splicing ligase RtcB
+ctes:O987_17695	RTCB protein
+cser:CCO03_02210	RNA ligase RtcB family protein
+cser:CCO03_16770	RNA-splicing ligase RtcB
+codo:LAD35_05465	RtcB family protein
+oto:ADJ79_06150	RNA ligase
+otk:C6570_05660	RNA-splicing ligase RtcB
+otd:J1M35_20270	RtcB family protein
+dih:G7047_23135	RtcB family protein
+dih:G7047_26585	RNA ligase RtcB family protein
+daer:H9K75_13990	RtcB family protein
+drg:H9K76_20730	RtcB family protein
+drg:H9K76_21970	RNA ligase RtcB family protein
+kia:G8A07_00125	RtcB family protein
+sthm:IS481_00570	RtcB family protein
+pbh:AAW51_0249	RNA ligase
+pbh:AAW51_0609	tRNA-splicing ligase RtcB
+metp:C1M51_09240	RNA-splicing ligase RtcB
+rdp:RD2015_46	RNA ligase
+roi:N4261_04465	RtcB family protein
+miu:ABE85_18840	RNA ligase
+jag:GJA_256	rtcB; RNA-splicing ligase RtcB
+jab:VN23_12385	RNA-splicing ligase RtcB
+jaz:YQ44_22295	RNA ligase
+jal:BZG29_05870	RNA-splicing ligase RtcB
+jal:BZG29_10080	RNA-splicing ligase RtcB
+jas:FJQ89_20870	RtcB family protein
+jas:FJQ89_21540	RtcB family protein
+jlv:G3257_10430	RtcB family protein
+jlv:G3257_28180	RtcB family protein
+jah:JAB4_008070	rtcB_1; RNA-splicing ligase RtcB
+jah:JAB4_012380	rtcB_2; RNA-splicing ligase RtcB
+jah:JAB4_021580	rtcB_3; RNA-splicing ligase RtcB
+hhf:E2K99_00120	RtcB family protein
+care:LT85_0053	rtcB; Protein RtcB
+cpra:CPter91_0056	hypothetical protein
+mnr:ACZ75_20160	Fis family transcriptional regulator
+mnr:ACZ75_20555	RNA ligase
+masw:AM586_00085	RNA-splicing ligase RtcB
+mass:CR152_06125	RNA-splicing ligase RtcB
+mass:CR152_19680	RNA-splicing ligase RtcB
+mass:CR152_25145	RNA ligase RtcB family protein
+masy:DPH57_16055	RtcB family protein
+manc:IV454_12270	RtcB family protein
+manc:IV454_19525	RtcB family protein
+manc:IV454_22500	RNA ligase RtcB family protein
+mvar:MasN3_00190	rtcB; RNA-splicing ligase RtcB
+masz:C9I28_05965	RNA-splicing ligase RtcB
+mali:EYF70_30645	RtcB family protein
+mali:EYF70_30665	RtcB family protein
+mum:FCL38_18735	RtcB family protein
+mfla:GO485_14375	RtcB family protein
+mpli:E1742_19905	RtcB family protein
+ovb:NB640_12080	RtcB family protein
+und:UNDKW_0789	rtcB; RNA-splicing ligase RtcB
+und:UNDKW_0793	rtcB; RNA-splicing ligase RtcB
+und:UNDKW_4860	RtcB family protein
+und:UNDKW_5758	rtcB; RNA-splicing ligase RtcB
+nok:FAY22_17535	RtcB family protein
+tct:PX653_16965	RtcB family protein
+tmj:P0M04_08035	RtcB family protein
+tmj:P0M04_10390	RtcB family protein
+sutk:FG381_02480	RtcB family protein
+rgu:A4W93_00385	RNA-splicing ligase RtcB
+bbay:A4V04_11405	RNA-splicing ligase RtcB
+net:Neut_0880	protein of unknown function UPF0027
+nit:NAL212_2713	protein of unknown function UPF0027
+nii:Nit79A3_2907	protein of unknown function UPF0027
+nco:AAW31_18070	tRNA-splicing ligase
+nur:ATY38_06835	RNA-splicing ligase RtcB
+nst:Nstercoris_01601	RNA-splicing ligase RtcB
+nmu:Nmul_A0903	Protein of unknown function UPF0027
+nlc:EBAPG3_006780	RNA-splicing ligase RtcB
+niz:NNRS527_02485	RNA-splicing ligase RtcB
+tbd:Tbd_2359	conserved hypothetical protein
+fku:FGKAn22_07760	rtcB; RNA-splicing ligase RtcB
+sulf:CAP31_10060	RNA-splicing ligase RtcB
+slac:SKTS_24620	rtcB; RNA-splicing ligase RtcB
+uru:DSM104443_03144	rtcB; RNA-splicing ligase RtcB
+upl:DSM104440_02736	rtcB; RNA-splicing ligase RtcB
+ares:IWH25_07560	RtcB family protein
+niv:JY500_20515	RtcB family protein
+abre:pbN1_39630	rtcB; tRNA-splicing ligase
+apet:ToN1_40710	rtcB; RNA-splicing ligase
+dar:Daro_1873	Protein of unknown function UPF0027
+azo:azo0079	rtcB; rtcB protein
+aoa:dqs_0089	rtcB protein
+aza:AZKH_1503	hypothetical protein
+aza:AZKH_2570	rtcB; RtcB protein
+azr:CJ010_08205	RNA-splicing ligase RtcB
+tmz:Tmz1t_1711	protein of unknown function UPF0027
+tmz:Tmz1t_2130	protein of unknown function UPF0027
+thk:CCZ27_12150	RtcB family protein
+azq:G3580_00690	RtcB family protein
+fpho:SHINM1_002920	rtcB; RNA-splicing ligase RtcB
+app:CAP2UW1_1764	protein of unknown function UPF0027
+ddz:DSYM_14180	RNA-splicing ligase RtcB
+beba:BWI17_02180	RNA-splicing ligase RtcB
+mamo:A6B35_02850	RNA-splicing ligase RtcB
+mesp:C1M53_09055	RNA-splicing ligase RtcB
+esj:SJ05684_c15780	RtcB-like protein
+avf:RvVAR031_02860	rtcB; RNA-splicing ligase RtcB
+rhid:FFM81_004695	RNA ligase RtcB family protein
+shz:shn_27125	RNA-splicing ligase RtcB
+shz:shn_27130	RNA ligase RtcB family protein
+bra:BRADO2887	conserved hypothetical protein
+bbt:BBta_5290	hypothetical protein
+aol:S58_47240	conserved hypothetical protein
+brc:BCCGELA001_16670	RNA-splicing ligase RtcB
+bro:BRAD285_2625	conserved protein of unknown function
+brk:CWS35_21840	RNA-splicing ligase RtcB
+bdg:LPJ38_22110	RtcB family protein
+bsep:HAP48_0035540	RtcB family protein
+bqb:J4P68_0036790	RtcB family protein
+bsei:KMZ68_10630	RtcB family protein
+bsei:KMZ68_22515	RtcB family protein
+bban:J4G43_022795	RtcB family protein
+bos:BSY19_824	tRNA-splicing ligase RtcB family protein
+bos:BSY19_5105	tRNA-splicing ligase RtcB family protein
+lne:FZC33_26600	RtcB family protein
+mno:Mnod_4254	protein of unknown function UPF0027
+maqu:Maq22A_c08160	rtcB; uncharacterized conserved protein
+maqu:Maq22A_c22375	rtcB; uncharacterized conserved protein
+mee:DA075_12825	RNA ligase RtcB family protein
+mee:DA075_28840	RtcB family protein
+metd:C0214_25090	RNA-splicing ligase RtcB
+mind:mvi_42790	RtcB family protein
+mtun:MTUNDRAET4_0274.1	tRNA-splicing ligase RtcB (fragment)
+rhj:HZY79_10910	RtcB family protein
+mhey:H2LOC_000620	RtcB family protein
+mhey:H2LOC_001180	RNA-splicing ligase RtcB
+mhey:H2LOC_004470	RNA ligase RtcB family protein
+mtw:CQW49_22300	RtcB family protein
+mtw:CQW49_22355	RNA ligase RtcB family protein
+pleo:OHA_1_00439	rtcB; RNA-splicing ligase RtcB
+tso:IZ6_25590	rtcB; RNA-splicing ligase RtcB
+labr:CHH27_09575	RNA ligase RtcB family protein
+labr:CHH27_14755	RNA-splicing ligase RtcB
+cmb:CSW64_14990	RNA-splicing ligase RtcB
+bsb:Bresu_1614	protein of unknown function UPF0027
+brd:JL11_08050	Fis family transcriptional regulator
+brf:E4M01_11845	RtcB family protein
+bmed:GYM46_02500	RtcB family protein
+bnd:KWG56_08945	RtcB family protein
+bpon:IFE19_11425	RtcB family protein
+bvit:JIP62_14515	RtcB family protein
+aex:Astex_2072	protein of unknown function UPF0027
+tsv:DSM104635_01120	rtcB; RNA-splicing ligase RtcB
+rpon:G3256_04035	RtcB family protein
+aht:ANTHELSMS3_00797	rtcB; RNA-splicing ligase RtcB
+thaa:CFI11_08175	RNA-splicing ligase RtcB
+malu:KU6B_04930	rtcB; RNA-splicing ligase RtcB
+malu:KU6B_52300	RtcB family protein
+tmd:KUV46_00085	RtcB family protein
+rbl:B6K69_09220	RNA-splicing ligase RtcB
+paak:FIU66_08325	RtcB family protein
+rmb:K529_021065	RNA ligase RtcB family protein
+salo:EF888_13760	RtcB family protein
+sedi:EBB79_03250	RtcB family protein
+pamo:BAR1_12875	RtcB family protein
+poz:I0K15_15790	RtcB family protein
+cbot:ATE48_04675	hypothetical protein
+hbc:AEM38_01295	Fis family transcriptional regulator
+not:C7W88_17265	RNA-splicing ligase RtcB
+smag:AN936_20225	Fis family transcriptional regulator
+sphq:BWQ93_08190	RNA-splicing ligase RtcB
+ssan:NX02_17430	RTCB protein
+splm:BXU08_13595	RNA-splicing ligase RtcB
+sphc:CVN68_02180	RNA ligase RtcB family protein
+sphc:CVN68_13265	RNA-splicing ligase RtcB
+sech:B18_13105	tRNA-splicing ligase RtcB (3'-phosphate/5'-hydroxy nucleic acid ligase)
+sech:B18_25695	tRNA-splicing ligase RtcB (3'-phosphate/5'-hydroxy nucleic acid ligase)
+srhi:H9L12_00865	RtcB family protein
+spap:H3Z74_00685	RNA ligase RtcB family protein
+spap:H3Z74_19645	RtcB family protein
+ssua:FPZ54_01725	RtcB family protein
+ssua:FPZ54_12540	RtcB family protein
+ssy:SLG_10960	conserved hypothetical protein
+syb:TZ53_04225	Fis family transcriptional regulator
+sphj:BSL82_09730	RNA-splicing ligase RtcB
+smic:SmB9_19760	rtcB; RNA-splicing ligase RtcB
+sphs:ETR14_18905	RtcB family protein
+sand:H3309_04980	RtcB family protein
+anh:A6F65_00507	rtcB; RNA-splicing ligase RtcB
+err:DVR09_02375	RtcB family protein
+err:DVR09_02435	RNA ligase RtcB family protein
+erf:FIU90_13350	rtcB; RNA-splicing ligase RtcB
+pns:A9D12_07470	RNA-splicing ligase RtcB
+abg:Asbog_02337	tRNA-splicing ligase RtcB domain protein
+abg:Asbog_02449	tRNA-splicing ligase RtcB domain protein
+nao:Y958_07855	RNA-splicing ligase RtcB
+smuc:JL100_015285	RNA ligase RtcB family protein
+sroe:JL101_029535	RNA ligase RtcB family protein
+magx:XM1_0077	conserved hypothetical protein&#65288;UPF0027; similar to E.coli rtcB&#65289
+htq:FRZ44_15010	rtcB; RNA-splicing ligase RtcB
+hadh:FRZ61_14690	rtcB; RNA-splicing ligase RtcB
+dex:HWD60_10335	RtcB family protein
+tmo:TMO_c0758	hypothetical protein
+magq:MGMAQ_3163	conserved protein of unknown function
+paqi:KW060_04090	RNA ligase RtcB family protein
+koz:KFF44_05250	RNA ligase RtcB family protein
+koz:KFF44_13495	RtcB family protein
+hmr:Hipma_0780	protein of unknown function UPF0027
+dav:DESACE_05605	tRNA-splicing ligase RtcB
+gsu:GSU1684	protein of unknown function UPF0027
+gsk:KN400_1706	protein of unknown function UPF0027
+gme:Gmet_1619	protein of unknown function UPF0027
+gpi:GPICK_07990	tRNA-splicing ligase
+gao:A2G06_08620	RNA-splicing ligase RtcB
+gbz:JZM60_13250	RtcB family protein
+gem:GM21_3271	protein of unknown function UPF0027
+geb:GM18_3507	protein of unknown function UPF0027
+gef:FO488_14670	RtcB family protein
+gur:Gura_1393	protein of unknown function UPF0027
+geo:Geob_2321	protein of unknown function UPF0027
+glo:Glov_0158	protein of unknown function UPF0027
+gbm:Gbem_0989	protein of unknown function UPF0027
+gbn:GEOBRER4_31490	rtcB; RNA-splicing ligase RtcB
+ger:KP004_15295	RtcB family protein
+gsub:KP001_20960	RtcB family protein
+gnt:KP003_15170	RtcB family protein
+gpl:M1B72_17430	RtcB family protein
+gsb:GSUB_15505	tRNA-splicing ligase
+pca:Pcar_0019	protein of unknown function UPF0027
+pca:Pcar_2835	rtcB; RNA 2',3'-cyclic phosphate--5'-hydroxyl ligase
+pace:A6070_00430	RNA-splicing ligase RtcB
+pef:A7E78_10200	RNA-splicing ligase RtcB
+ppd:Ppro_2142	protein of unknown function UPF0027
+deu:DBW_3579	RNA-splicing ligase RtcB
+dve:DESUT3_39560	rtcB; RNA-splicing ligase RtcB
+dep:AOP6_2842	rtcB; RNA-splicing ligase RtcB
+des:DSOUD_0074	RNA-splicing ligase RtcB
+dvu:DVU_0853	conserved hypothetical protein
+dvl:Dvul_2130	protein of unknown function UPF0027
+dvm:DvMF_2898	protein of unknown function UPF0027
+dvg:Deval_0783	protein of unknown function UPF0027
+dsd:GD606_01385	RNA-splicing ligase RtcB
+psyf:N1030_05605	RtcB family protein
+dsb:LN040_03470	RtcB family protein
+dma:DMR_25460	hypothetical protein
+dcb:C3Y92_11750	RNA-splicing ligase RtcB
+dgg:DGI_0981	rtcB; putative cytoplasmic protein RtcB
+dms:E8L03_14900	RtcB family protein
+dsa:Desal_2495	protein of unknown function UPF0027
+dhy:DESAM_22337	rtcB; tRNA-splicing ligase RtcB
+daf:Desaf_3313	protein of unknown function UPF0027
+das:Daes_1800	protein of unknown function UPF0027
+psef:PSDVSF_22290	rtcB; RNA-splicing ligase RtcB
+dsx:GD604_08795	RNA-splicing ligase RtcB
+dba:Dbac_0699	protein of unknown function UPF0027
+dba:Dbac_1279	protein of unknown function UPF0027
+doa:AXF15_04500	RNA-splicing ligase RtcB
+desu:NLA06_03680	RtcB family protein
+thew:TDMWS_10390	rtcB; RNA-splicing ligase RtcB
+drt:Dret_0333	protein of unknown function UPF0027
+dak:DaAHT2_1047	protein of unknown function UPF0027
+dpr:Despr_2496	protein of unknown function UPF0027
+deo:CAY53_01575	RNA-splicing ligase RtcB
+dog:HP555_00265	RtcB family protein
+dbk:DGMP_05230	hypothetical protein
+ddu:GF1_28010	hypothetical protein
+dol:Dole_2571	protein of unknown function UPF0027
+dal:Dalk_3935	protein of unknown function UPF0027
+dat:HRM2_05280	rtcB; RtcB
+dto:TOL2_C37110	conserved uncharacterized protein, UPF0027
+dov:DSCO28_54110	rtcB; RNA-splicing ligase RtcB
+dwd:DSCW_31440	rtcB; RNA-splicing ligase RtcB
+dalk:DSCA_49530	rtcB; RNA-splicing ligase RtcB
+dml:Dmul_39100	rtcB; RtcB: tRNA-splicing ligase
+dli:dnl_17350	rtcB; tRNA-splicing ligase
+dmm:dnm_045420	rtcB; tRNA-splicing ligase
+dek:DSLASN_04580	hypothetical protein
+sat:SYN_02046	RTCB protein
+dao:Desac_0741	protein of unknown function UPF0027
+dti:Desti_4203	hypothetical protein
+sfu:Sfum_2726	protein of unknown function UPF0027
+dax:FDQ92_01175	RtcB family protein
+tid:Thein_0246	protein of unknown function UPF0027
+top:TOPB45_0200	protein of unknown function UPF0027
+tcm:HL41_09115	tRNA-splicing ligase
+thet:F1847_06950	RtcB family protein
+cthi:THC_0235	tRNA-splicing ligase
+tav:G4V39_08180	RtcB family protein
+tmai:FVE67_05215	RtcB family protein
+ade:Adeh_0946	protein of unknown function UPF0027
+acp:A2cp1_1004	protein of unknown function UPF0027
+afw:Anae109_0986	protein of unknown function UPF0027
+ank:AnaeK_1007	protein of unknown function UPF0027
+aory:AMOR_25340	rtcB; RNA-splicing ligase RtcB
+aory:AMOR_32070	RNA-splicing ligase RtcB
+aory:AMOR_36830	RNA-splicing ligase RtcB
+aory:AMOR_41060	RNA-splicing ligase RtcB
+apau:AMPC_15310	rtcB; RNA-splicing ligase RtcB
+mxa:MXAN_0064	conserved hypothetical protein, UPF0027 family
+mxa:MXAN_0280	conserved hypothetical protein
+mxa:MXAN_4982	conserved hypothetical protein
+mxa:MXAN_5426	conserved hypothetical protein, UPF0027 family
+msd:MYSTI_00055	hypothetical protein
+msd:MYSTI_00276	hypothetical protein
+msd:MYSTI_05473	hypothetical protein
+mym:A176_001906	Protein RtcB
+mym:A176_005461	Protein RtcB
+mym:A176_006713	RNA-2',3'-PO4:RNA-5'-OH ligase
+mym:A176_006953	Protein RtcB
+mfb:MFUL124B02_00380	RtcB protein
+mfb:MFUL124B02_01640	RtcB
+mfb:MFUL124B02_09050	RtcB protein
+mfb:MFUL124B02_29855	RTCB protein
+ccx:COCOR_00071	hypothetical protein
+ccx:COCOR_02473	hypothetical protein
+ccx:COCOR_07765	hypothetical protein
+mfu:LILAB_07260	hypothetical protein
+mfu:LILAB_08425	hypothetical protein
+mfu:LILAB_32835	hypothetical protein
+mmas:MYMAC_000073	RNA-splicing ligase RtcB
+mmas:MYMAC_000307	RNA-splicing ligase RtcB
+mmas:MYMAC_001637	RNA-splicing ligase RtcB
+mmas:MYMAC_004864	RNA-splicing ligase RtcB
+sur:STAUR_0111	conserved uncharacterized protein
+sur:STAUR_5804	conserved uncharacterized protein
+age:AA314_00616	Hypothetical protein
+age:AA314_03647	RNA-2',3'-PO4:RNA-5'-OH ligase
+age:AA314_03871	Hypothetical protein
+avm:JQX13_13405	RtcB family protein
+avm:JQX13_25215	RNA ligase RtcB family protein
+avm:JQX13_33440	RtcB family protein
+avm:JQX13_42440	RtcB family protein
+avm:JQX13_50190	RtcB family protein
+mbd:MEBOL_003461	RNA-splicing ligase RtcB
+mbd:MEBOL_005825	RNA-splicing ligase RtcB
+mbd:MEBOL_007133	RNA-splicing ligase RtcB
+cfus:CYFUS_000098	RNA-splicing ligase RtcB
+cfus:CYFUS_003559	RNA-splicing ligase RtcB
+cfus:CYFUS_006797	RNA-splicing ligase RtcB
+cfus:CYFUS_009758	RNA-splicing ligase RtcB
+vin:AKJ08_3451	RNA-2',3'-PO4:RNA-5'-OH ligase
+scl:sce1307	hypothetical protein
+scl:sce3688	hypothetical protein
+scl:sce7156	rtcB; rtcb protein
+scu:SCE1572_08850	RTCB protein
+scu:SCE1572_22220	hypothetical protein
+scu:SCE1572_41680	RTCB protein
+ccro:CMC5_067850	uncharacterized protein
+ccro:CMC5_067940	uncharacterized protein
+pauu:E8A73_014865	RtcB family protein
+pauu:E8A73_036340	RtcB family protein
+pauu:E8A73_038995	RtcB family protein
+pauu:E8A73_041515	RtcB family protein
+mrm:A7982_11935	Hypothetical protein
+mrm:A7982_13133	RtcB-like protein
+mrm:A7982_13249	Protein with similarity to RtcB
+mrm:A7982_13457	RNA-2',3'-PO4:RNA-5'-OH ligase
+samy:DB32_000590	RNA-2',3'-PO4 RNA-5'-OH ligase
+samy:DB32_000753	RNA-2',3'-PO4 RNA-5'-OH ligase
+samy:DB32_004980	RNA-2',3'-PO4 RNA-5'-OH ligase
+samy:DB32_008295	RNA-2',3'-PO4 RNA-5'-OH ligase
+llu:AKJ09_00467	RNA-2',3'-PO4:RNA-5'-OH ligase
+llu:AKJ09_00546	RtcB-like protein
+llu:AKJ09_01229	Protein RtcB
+llu:AKJ09_08185	RNA-2',3'-PO4:RNA-5'-OH ligase
+hoh:Hoch_0235	protein of unknown function UPF0027
+nann:O0S08_01705	RtcB family protein
+nann:O0S08_41375	RNA ligase RtcB family protein
+nann:O0S08_42140	RtcB family protein
+nann:O0S08_45035	RtcB family protein
+pcay:FRD00_10030	RtcB family protein
+pcay:FRD00_20390	RtcB family protein
+bbae:FRD01_18415	RtcB family protein
+dhr:LGS26_06730	RtcB family protein
+bba:Bd2854	putative cytoplasmic protein
+bbat:Bdt_2795	putative cytoplasmic protein
+bbac:EP01_10385	Fis family transcriptional regulator
+bdc:DOE51_14530	RtcB family protein
+brey:MNR06_16495	RtcB family protein
+ban:BA_2999	conserved hypothetical protein
+bar:GBAA_2999	conserved hypothetical protein
+bat:BAS2787	conserved hypothetical protein
+bah:BAMEG_1606	conserved hypothetical protein
+bai:BAA_3052	conserved hypothetical protein
+bax:H9401_2861	RtcB protein
+bant:A16_30250	RNA-splicing ligase RtcB
+banr:A16R_30720	RNA-splicing ligase RtcB
+bans:BAPAT_2876	RtcB protein
+banh:HYU01_14825	RTCB protein
+banv:DJ46_1760	tRNA-splicing ligase RtcB family protein
+bca:BCE_3035	conserved hypothetical protein
+bcz:BCE33L2717	conserved hypothetical protein
+bcr:BCAH187_A3033	conserved hypothetical protein
+bcb:BCB4264_A3237	gp160
+bcu:BCAH820_2997	conserved hypothetical protein
+bcq:BCQ_2815	conserved hypothetical protein
+bcx:BCA_3069	conserved hypothetical protein
+bal:BACI_c29530	conserved hypothetical protein
+bnc:BCN_2839	conserved hypothetical protein
+bcf:bcf_14640	Hypothetical protein
+bcer:BCK_19915	hypothetical protein
+btk:BT9727_2736	conserved hypothetical protein
+btl:BALH_2684	conserved hypothetical protein
+btt:HD73_2776	protein RtcB
+bthr:YBT1520_13630	hypothetical protein
+bthi:BTK_13765	hypothetical protein
+btc:CT43_CH3175	hypothetical protein
+btf:YBT020_14910	hypothetical protein
+btg:BTB_c33090	rtcB; RNA-splicing ligase RtcB
+btg:BTB_502p06960	rtcB; RNA-splicing ligase RtcB
+btht:H175_ch3230	Protein RtcB
+btht:H175_ch3231	Protein RtcB
+bthu:YBT1518_17660	protein RtcB
+bthu:YBT1518_17665	Protein RtcB
+btw:BF38_4152	tRNA-splicing ligase RtcB family protein
+bthy:AQ980_17210	hypothetical protein
+bwe:BcerKBAB4_2963	protein of unknown function UPF0027
+bww:bwei_1817	rtcB; RNA-splicing ligase RtcB
+bmyo:BG05_2839	tRNA-splicing ligase RtcB family protein
+bmyo:BG05_2841	tRNA-splicing ligase RtcB family protein
+bby:CY96_14950	RTCB protein
+bwd:CT694_16005	RNA-splicing ligase RtcB
+btro:FJR70_04175	RtcB family protein
+bmob:MLA2C4_15775	RtcB family protein
+bpan:NLJ82_14055	RNA-splicing ligase RtcB
+bfd:NCTC4823_03322	rtcB; RNA-splicing ligase RtcB
+bbad:K7T73_10500	RtcB family protein
+baco:OXB_2231	metallophosphatase
+baca:FAY30_05655	RtcB family protein
+baqu:K6959_14235	RtcB family protein
+bcir:C2I06_07325	RNA-splicing ligase RtcB
+beo:BEH_14030	RNA-splicing ligase RtcB
+bha:BH1789	BH1789; unknown conserved protein in others
+bcl:ABC1919	conserved hypothetical protein
+ble:BleG1_3454	hypothetical protein
+cgot:J1899_10900	RtcB family protein
+lsp:Bsph_3380	Protein rtcB
+lfu:HR49_09610	RtcB protein
+lys:LBYS11_13545	RNA-splicing ligase RtcB
+lyb:C3943_14710	RNA-splicing ligase RtcB
+lpak:GDS87_14115	RNA-splicing ligase RtcB
+lmac:I6G82_06195	RNA-splicing ligase RtcB
+lcap:ICJ70_10260	RtcB family protein
+psyh:D0S48_12885	hypothetical protein
+psyo:PB01_20095	RNA-splicing ligase RtcB
+nmk:CHR53_05805	RNA-splicing ligase RtcB
+bou:I5818_02830	RtcB family protein
+gaj:MY490_10865	RtcB family protein
+gaj:MY490_17535	RtcB family protein
+slms:MM221_04710	RtcB family protein
+hyi:K2M58_07620	RtcB family protein
+macr:BHM04_03260	hypothetical protein
+mboe:HT586_07450	RtcB family protein
+mepi:KFV12_07960	RtcB family protein
+lmo:lmo0257	hypothetical protein
+lmn:LM5578_0295	hypothetical protein
+lmy:LM5923_0294	hypothetical protein
+lmt:LMRG_02652	hypothetical protein
+lmoc:LMOSLCC5850_0248	hypothetical protein
+lmoe:BN418_0287	RNA-splicing ligase RtcB
+lmob:BN419_0293	RNA-splicing ligase RtcB
+lmod:LMON_0254	RNA-2',3'-PO4:RNA-5'-OH ligase
+lmow:AX10_09800	hypothetical protein
+lmoq:LM6179_0555	conserved protein of unknown function
+lmr:LMR479A_0268	conserved protein of unknown function
+lmom:IJ09_09015	RtcB protein
+lmf:LMOf2365_0265	conserved hypothetical protein
+lmc:Lm4b_00273	Hypothetical protein of unknown function
+lmog:BN389_02680	Putative uncharacterized protein
+lmp:MUO_01420	hypothetical protein
+lmol:LMOL312_0250	hypothetical protein
+lmoj:LM220_01502	RtcB protein
+lmoz:LM1816_08955	RNA-splicing ligase RtcB
+lmox:AX24_13975	hypothetical protein
+lmh:LMHCC_2382	conserved hypothetical protein
+lmq:LMM7_0281	hypothetical protein
+lml:lmo4a_0274	conserved hypothetical protein
+lmg:LMKG_01667	conserved hypothetical protein
+lms:LMLG_0804	conserved hypothetical protein
+lmj:LMOG_02579	hypothetical protein
+lmw:LMOSLCC2755_0250	hypothetical protein
+lmx:LMOSLCC2372_0258	hypothetical protein
+lmz:LMOSLCC2482_0252	hypothetical protein
+lmon:LMOSLCC2376_0226	hypothetical protein
+lmos:LMOSLCC7179_0248	hypothetical protein
+lmoo:LMOSLCC2378_0265	hypothetical protein
+lmoy:LMOSLCC2479_0257	hypothetical protein
+lmot:LMOSLCC2540_0258	hypothetical protein
+lmoa:LMOATCC19117_0260	hypothetical protein
+lmok:CQ02_01410	hypothetical protein
+lmv:Y193_14555	RNA-splicing ligase RtcB
+lwe:lwe0220	conserved hypothetical protein
+lsg:lse_0242	conserved hypothetical protein
+liv:LIV_0230	Putative unknown protein
+lii:JL52_01495	RtcB protein
+liw:AX25_01495	hypothetical protein
+lia:JL58_01390	RtcB protein
+lio:JL53_01730	RtcB protein
+lwi:UE46_01235	tRNA-splicing ligase
+lmar:LAX80_001235	RtcB family protein
+lnw:OTR81_03660	RtcB family protein
+bths:CNY62_12025	RtcB family protein
+esi:Exig_1120	protein of unknown function UPF0027
+eat:EAT1b_2401	protein of unknown function UPF0027
+ean:Eab7_1089	Hypothetical protein
+exm:U719_05830	RtcB protein
+eap:KB235_13440	RNA-splicing ligase RtcB
+eace:KKI46_06015	RtcB family protein
+eaur:NMQ00_12245	RtcB family protein
+emm:PTI97_03050	RtcB family protein
+epf:OE059_11690	RtcB family protein
+blr:BRLA_c020570	hypothetical protein
+bfm:BP422_14955	RNA-splicing ligase RtcB
+bfm:BP422_24720	RNA-splicing ligase RtcB
+bagr:BA6348_11415	RtcB family protein
+brw:GOP56_03160	RtcB family protein
+bcop:JD108_16545	RtcB family protein
+bpab:PSE45_18240	RtcB family protein
+pjd:Pjdr2_4667	protein of unknown function UPF0027
+ppy:PPE_00892	metallophosphatase
+ppy:PPE_03487	RtcB protein
+ppm:PPSC2_04630	hint; metallophosphatase
+ppm:PPSC2_18620	rtcB; RtcB protein
+ppm:PPSC2_28595	RtcB protein
+ppo:PPM_0868	hint; metallophosphatase
+ppo:PPM_3745	rtcB; UPF0027 protein
+ppol:X809_04275	metallophosphatase
+ppol:X809_34665	RtcB protein
+ppq:PPSQR21_009240	rtcB; rtcB
+ppoy:RE92_07335	metallophosphatase
+ppoy:RE92_18615	RtcB protein
+pmw:B2K_40315	RtcB protein
+pmw:B2K_33655	RtcB protein
+psab:PSAB_03550	hypothetical protein
+pbd:PBOR_03780	metallophosphatase
+pbd:PBOR_07505	RtcB protein
+pgm:PGRAT_07270	RtcB protein
+paen:P40081_04110	metallophosphatase
+paen:P40081_07560	RtcB protein
+paeq:R50912_06765	RtcB protein
+pste:PSTEL_04515	metallophosphatase
+paea:R70723_04480	RtcB protein
+paea:R70723_06185	RtcB protein
+paee:R70331_04490	RtcB protein
+paee:R70331_06195	RtcB protein
+paeh:H70357_05195	RtcB protein
+paeh:H70357_07005	RtcB protein
+pih:UB51_00970	RtcB protein
+pih:UB51_16415	RtcB protein
+pson:JI735_15820	RtcB family protein
+ppeo:ABE82_04430	metallophosphatase
+ppeo:ABE82_18560	RtcB protein
+pbv:AR543_07355	RNA-splicing ligase RtcB
+pbv:AR543_07645	RNA-splicing ligase RtcB
+pxl:BS614_12310	RNA-splicing ligase RtcB
+pxl:BS614_26650	RNA-splicing ligase RtcB
+pib:BBD41_09210	RNA-splicing ligase RtcB
+pkb:B4V02_07005	RNA-splicing ligase RtcB
+pkb:B4V02_20625	RNA-splicing ligase RtcB
+paih:ASL14_07105	metallophosphatase
+paih:ASL14_19735	RtcB protein
+plen:EIM92_22755	RtcB family protein
+palb:EJC50_08310	RtcB family protein
+pchi:PC41400_15565	RtcB family protein
+pbac:HUB98_10255	RtcB family protein
+pbac:HUB98_24875	RtcB family protein
+prz:GZH47_13990	RtcB family protein
+ptri:KDC22_03655	RtcB family protein
+ptri:KDC22_06320	RtcB family protein
+pcel:HUB94_06535	RtcB family protein
+ptj:JRJ22_03890	RtcB family protein
+ptj:JRJ22_05440	RtcB family protein
+pthi:NDS46_05605	RtcB family protein
+pthi:NDS46_13950	RtcB family protein
+pthi:NDS46_31760	RtcB family protein
+pka:PQ456_04685	RtcB family protein
+pka:PQ456_05015	RtcB family protein
+pmah:PTQ21_13700	RtcB family protein
+pmah:PTQ21_29665	RtcB family protein
+cohn:KCTCHS21_47760	rtcB; RNA-splicing ligase RtcB
+cchl:FPL14_16865	RtcB family protein
+cheb:HH215_26485	RtcB family protein
+cheb:HH215_26940	RtcB family protein
+saca:FFV09_15685	RtcB family protein
+saca:FFV09_17300	RtcB family protein
+siv:SSIL_3674	uncharacterized conserved protein
+ssil:SOLI23_00010	RNA-splicing ligase RtcB
+sob:CSE16_01285	RNA-splicing ligase RtcB
+pana:BBH88_10590	RNA-splicing ligase RtcB
+pgq:FK545_19560	RtcB family protein
+jeo:JMA_38210	RTCB protein
+spae:E2C16_02435	hypothetical protein
+spoo:J3U78_03755	RtcB family protein
+surl:BI350_06225	RNA-splicing ligase RtcB
+vij:JNUCC6_16005	RtcB family protein
+lfb:C1X05_13705	RNA-splicing ligase RtcB
+kpul:GXN76_15540	RtcB family protein
+keb:GXN75_16895	RtcB family protein
+pabs:JIR001_07190	RNA-splicing ligase RtcB
+ess:ATZ33_16720	RNA-splicing ligase RtcB
+egv:EGCR1_06405	RNA-splicing ligase RtcB
+eraf:J9537_08660	RtcB family protein
+cml:BN424_737	rtcB; uncharacterized UPF0027 family protein
+jeh:EJN90_07655	RNA-splicing ligase RtcB
+jem:LZ578_11750	RtcB family protein
+jem:LZ578_11755	RtcB family protein
+cac:CA_C3382	hypothetical protein
+cae:SMB_G3419	hypothetical protein
+cae:SMB_G3420	rtcB; hypothetical protein
+cay:CEA_G3385	hypothetical protein
+cbe:Cbei_3556	protein of unknown function UPF0027
+cbz:Cbs_3556	hypothetical protein
+cbei:LF65_04004	RNA-splicing ligase RtcB
+ccb:Clocel_3404	protein of unknown function UPF0027
+csr:Cspa_c41190	hypothetical protein
+cpat:CLPA_c04020	rtcB; RNA-splicing ligase RtcB
+cpae:CPAST_c04020	rtcB; RNA-splicing ligase RtcB
+clt:CM240_3073	hypothetical protein
+cfm:BJL90_09050	RNA ligase RtcB family protein
+cfm:BJL90_14815	hypothetical protein
+cdrk:B9W14_08615	RtcB family protein
+cdy:F3K33_18055	RNA-splicing ligase RtcB
+crw:CROST_012300	hypothetical protein
+crw:CROST_043140	rtcB; RNA-splicing ligase RtcB
+cfb:CLFE_004860	rtcB; RNA-splicing ligase RtcB
+cfb:CLFE_036160	hypothetical protein
+caun:CLAUR_016670	hypothetical protein
+caun:CLAUR_031840	rtcB; RNA-splicing ligase RtcB
+cnn:CNEO_2241	Putative RtcB family protein
+aoe:Clos_1938	protein of unknown function UPF0027
+gfe:Gferi_22905	RNA-splicing ligase RtcB
+hhw:NCTC503_01772	rtcB; RNA-splicing ligase RtcB
+cale:FDN13_11870	RtcB family protein
+cprf:K7H06_13095	RNA ligase RtcB family protein
+hhj:NQ487_11090	RNA ligase RtcB family protein
+hhj:NQ487_14945	RtcB family protein
+hhj:NQ487_25030	RtcB family protein
+ocw:OW730_07665	RtcB family protein
+cth:Cthe_0250	protein of unknown function UPF0027
+ctx:Clo1313_1979	protein of unknown function UPF0027
+ccl:Clocl_0797	hypothetical protein
+hsc:HVS_05280	rtcB; RNA-splicing ligase RtcB
+rher:EHE19_003135	RNA ligase RtcB family protein
+rher:EHE19_004265	RtcB family protein
+rpay:P0092_16070	RNA ligase RtcB family protein
+css:Cst_c22780	rtcB; RNA-splicing ligase RtcB
+csd:Clst_2183	hypothetical protein
+eha:Ethha_1255	protein of unknown function UPF0027
+ral:Rumal_1015	protein of unknown function UPF0027
+ral:Rumal_2169	protein of unknown function UPF0027
+rus:RBI_I00657	conserved hypothetical protein
+ruj:E5Z56_07445	RtcB family protein
+ova:OBV_31920	protein RtcB homolog
+obj:EIO64_01815	RtcB family protein
+acol:K5I23_02580	RNA-splicing ligase RtcB
+acol:K5I23_13310	RNA-splicing ligase RtcB
+lasa:L9O85_09605	RtcB family protein
+bpb:bpr_III119	hypothetical protein
+rim:ROI_33100	Uncharacterized conserved protein
+lacy:A4V08_17640	RNA-splicing ligase RtcB
+cso:CLS_28730	Uncharacterized conserved protein
+hsd:SD1D_0548	hypothetical protein
+lua:D4A81_02325	RNA-splicing ligase RtcB
+lua:D4A81_05150	RNA-splicing ligase RtcB
+acel:acsn021_20310	RNA-splicing ligase RtcB
+acel:acsn021_30600	hypothetical protein
+acht:bsdcttw_01360	hypothetical protein
+rto:RTO_04160	Uncharacterized conserved protein
+cbol:CGC65_14910	RtcB family protein
+cbol:CGC65_27255	RNA ligase RtcB family protein
+cbol:CGC65_30485	RtcB family protein
+casp:NQ535_10295	RNA ligase RtcB family protein
+casp:NQ535_26340	RtcB family protein
+ssun:H9Q77_03000	RtcB family protein
+ahb:bsdtb5_11570	RNA-splicing ligase RtcB
+era:ERE_33150	Uncharacterized conserved protein
+lbw:C3V36_01905	RNA-splicing ligase RtcB
+cle:Clole_4183	protein of unknown function UPF0027
+cew:EKH84_02415	RtcB family protein
+cew:EKH84_05925	RNA ligase RtcB family protein
+pdc:CDIF630_02377	rtcB; putative RNA-splicing ligase
+eac:EAL2_c15240	hypothetical protein
+tem:JW646_00135	RtcB family protein
+tgc:L0P85_08220	RtcB family protein
+teb:T8CH_1447	tRNA-splicing ligase RtcB (3'-phosphate/5'-hydroxy nucleic acid ligase)
+ibr:NQ514_08220	RNA-splicing ligase RtcB
+sth:STH1327	conserved hypothetical protein
+cmic:caldi_06900	rtcB; RNA-splicing ligase RtcB
+slp:Slip_2150	protein of unknown function UPF0027
+salq:SYNTR_1006	RNA-2',3'-PO4:RNA-5'-OH ligase
+dsy:DSY1431	hypothetical protein
+dhd:Dhaf_2546	protein of unknown function UPF0027
+ddh:Desde_2033	hypothetical protein
+dmi:Desmer_2431	hypothetical protein
+pth:PTH_1582	RtcB; uncharacterized conserved protein
+dfg:B0537_00870	RNA-splicing ligase RtcB
+dae:Dtox_3800	protein of unknown function UPF0027
+dku:Desku_1497	protein of unknown function UPF0027
+dau:Daud_0477	protein of unknown function UPF0027
+tfr:BR63_15775	RtcB family protein
+fwa:DCMF_12090	RNA-splicing ligase RtcB
+fwa:DCMF_20015	RNA ligase RtcB family protein
+ehn:H9Q80_07205	RtcB family protein
+ehn:H9Q80_18695	RtcB family protein
+evn:NQ558_10220	RNA-splicing ligase RtcB
+vgu:HYG85_07480	RtcB family protein
+vpy:HZI73_24985	RtcB family protein
+tmr:Tmar_2086	protein of unknown function UPF0027
+thef:E1B22_01985	RtcB family protein
+sthr:BXT84_00010	RNA-splicing ligase RtcB
+amic:Ami3637_12395	RNA-splicing ligase RtcB
+bprm:CL3_11340	Uncharacterized conserved protein
+tte:TTE0709	RtcB; conserved hypothetical protein
+tpd:Teth39_1588	protein of unknown function UPF0027
+tit:Thit_0712	protein of unknown function UPF0027
+tmt:Tmath_0763	protein of unknown function UPF0027
+tbo:Thebr_1627	protein of unknown function UPF0027
+twi:Thewi_0832	protein of unknown function UPF0027
+tki:TKV_c06970	rtcB; tRNA-splicing ligase RtcB
+adg:Adeg_1757	protein of unknown function UPF0027
+tpz:Tph_c23770	hypothetical protein
+ccha:ELD05_03245	RtcB family protein
+cdia:CaldiYA01_04090	rtcB; RNA-splicing ligase RtcB
+cnag:OTJ99_000594	RtcB family protein
+cmor:OTK00_001964	RtcB family protein
+tto:Thethe_02918	hypothetical protein
+tsh:Tsac_2743	protein of unknown function UPF0027
+toc:Toce_1735	protein of unknown function UPF0027
+ncd:ACONDI_02984	rtcB; RNA-splicing ligase RtcB
+aft:BBF96_05205	RNA-splicing ligase RtcB
+kme:H0A61_02734	rtcB; RNA-splicing ligase RtcB
+mhap:JFY71_04905	RtcB family protein
+kpar:JL105_11225	RtcB family protein
+tis:P3962_11950	RtcB family protein
+sedz:JYG23_09905	RtcB family protein
+ssg:Selsp_2126	protein of unknown function UPF0027
+sele:ADJ74_00055	RtcB protein
+ain:Acin_1304	conserved hypothetical protein
+cmit:NQ499_02200	RNA-splicing ligase RtcB
+lpil:LIP_0340	metallophosphatase
+mtu:Rv2631	RNA-splicing ligase RtcB
+mtv:RVBD_2631	hypothetical protein
+mtc:MT2707	conserved hypothetical protein
+mra:MRA_2659	hypothetical protein
+mtf:TBFG_12650	conserved hypothetical protein
+mtb:TBMG_01340	conserved hypothetical protein
+mtk:TBSG_01350	conserved hypothetical protein
+mtz:TBXG_001329	hypothetical protein
+mtg:MRGA327_16190	hypothetical protein
+mti:MRGA423_16440	hypothetical protein
+mte:CCDC5079_2428	hypothetical protein
+mtur:CFBS_2784	hypothetical protein
+mtl:CCDC5180_2398	hypothetical protein
+mto:MTCTRI2_2681	hypothetical protein
+mtd:UDA_2631	unnamed protein product
+mtn:ERDMAN_2891	hypothetical protein
+mtj:J112_14115	hypothetical protein
+mtub:MT7199_2665	hypothetical protein
+mtuc:J113_18345	hypothetical protein
+mtue:J114_14075	hypothetical protein
+mtx:M943_13605	RNA-splicing ligase RtcB
+mtuh:I917_18570	hypothetical protein
+mtul:TBHG_02569	hypothetical protein
+mtut:HKBT1_2775	hypothetical protein
+mtuu:HKBT2_2778	hypothetical protein
+mtq:HKBS1_2782	hypothetical protein
+mbo:BQ2027_MB2664	hypothetical protein
+mbb:BCG_2658	Conserved hypothetical protein
+mbt:JTY_2652	hypothetical protein
+mbm:BCGMEX_2650	Hypothetical protein
+mbk:K60_027370	hypothetical protein
+mbx:BCGT_2477	Protein RtcB
+maf:MAF_26500	conserved hypothetical protein
+mmic:RN08_2913	RNA-splicing ligase RtcB
+mce:MCAN_26771	conserved hypothetical protein
+mcq:BN44_60098	Conserved protein of unknown function
+mcv:BN43_40311	Conserved protein of unknown function
+mcx:BN42_40618	Conserved protein of unknown function
+mcz:BN45_51025	Conserved protein of unknown function
+mman:MMAN_26850	rtcB; RNA-splicing ligase RtcB
+mkn:MKAN_19020	RNA-splicing ligase RtcB
+mkn:MKAN_21805	transferase
+myv:G155_25065	transferase
+mhad:B586_06115	RNA ligase
+mdx:BTO20_29285	RNA-splicing ligase RtcB
+mxe:MYXE_14460	rtcB; RNA-splicing ligase RtcB
+mnv:MNVI_05760	rtcB; RNA-splicing ligase RtcB
+mpag:C0J29_07695	RNA-splicing ligase RtcB
+mhek:JMUB5695_01375	rtcB; RNA-splicing ligase RtcB
+mlj:MLAC_10950	rtcB; RNA-splicing ligase RtcB
+mbrd:MBRA_47240	rtcB; RNA-splicing ligase RtcB
+mbrd:MBRA_50920	RNA-splicing ligase RtcB
+mshj:MSHI_28580	rtcB; RNA-splicing ligase RtcB
+mot:LTS72_21270	RtcB family protein
+mft:XA26_50760	rtcB; RtcB
+mphl:MPHLCCUG_01543	rtcB; RNA-splicing ligase RtcB
+mthn:4412656_01156	rtcB; putative PLP-dependent transferase
+mhas:MHAS_00467	rtcB; RNA-splicing ligase RtcB
+mbok:MBOE_01100	RNA-splicing ligase RtcB
+msen:K3U95_05395	RtcB family protein
+mabb:MASS_3426	putative PLP-dependent transferase
+cgl:Cgl3001	Cgl3001; Uncharacterized ACR
+cgb:cg3329	conserved hypothetical protein
+cgu:WA5_2899	hypothetical protein
+cgt:cgR_2890	hypothetical protein
+cgs:C624_14740	hypothetical protein
+cgg:C629_14750	hypothetical protein
+cgm:cgp_3329	hypothetical protein
+cgj:AR0_14540	transferase
+cgq:CGLAR1_14395	transferase
+cgx:SB89_14395	transferase
+cef:CE2835	conserved hypothetical protein
+cdi:DIP2025	Conserved hypothetical protein
+cdh:CDB402_1881	hypothetical protein
+cde:CDHC02_1912	hypothetical protein
+cdr:CDHC03_1897	hypothetical protein
+cda:CDHC04_1896	hypothetical protein
+cda:CDHC04_1937	hypothetical protein
+cdb:CDBH8_0457	hypothetical protein
+cds:CDC7B_0460	hypothetical protein
+cdw:CDPW8_0504	hypothetical protein
+cdv:CDVA01_1855	hypothetical protein
+cdip:ERS451417_00438	rtcB; RNA-splicing ligase RtcB
+car:cauri_0278	hypothetical protein
+ccg:CCASEI_05950	hypothetical protein
+cvt:B843_03730	hypothetical protein
+cgy:CGLY_12595	rtcB; RNA-splicing ligase RtcB
+chm:B842_04730	hypothetical protein
+csx:CSING_01605	hypothetical protein
+cmv:CMUST_06615	hypothetical protein
+cmv:CMUST_09065	hypothetical protein
+cted:CTEST_01870	hypothetical protein
+cut:CUTER_09050	hypothetical protein
+cdx:CDES_13590	hypothetical protein
+csp:WM42_1082	hypothetical protein
+csta:CSTAT_05255	transferase
+ccjz:ccrud_13560	RNA-splicing ligase RtcB
+cstr:CBE89_12315	RNA-splicing ligase RtcB
+caqu:CAQU_11930	transferase
+csph:CSPHI_08820	transferase
+camg:CAMM_05485	transferase
+cxe:FOB82_10505	RtcB family protein
+csan:E3227_09990	RtcB family protein
+crl:NCTC7448_01208	rtcB; RNA-splicing ligase RtcB
+csur:N24_3093	rtcB; RNA-splicing ligase RtcB
+ccys:SAMEA4530656_1805	rtcB_1; RNA-splicing ligase RtcB
+ccys:SAMEA4530656_1824	rtcB_2; RNA-splicing ligase RtcB
+cmat:HBA49_01335	RtcB family protein
+cmat:HBA49_12245	RtcB family protein
+cprp:I6I69_07455	RtcB family protein
+cok:COCCU_04585	rtcB; RNA-splicing ligase RtcB
+cpoy:GP475_03845	RtcB family protein
+chin:J5O04_10020	RtcB family protein
+cpsp:L9H27_01865	RtcB family protein
+bfv:C628_15140	hypothetical protein
+nfa:NFA_13690	hypothetical protein
+nfr:ERS450000_02738	rtcB; RNA-splicing ligase RtcB
+ncy:NOCYR_1438	conserved protein of unknown function
+nbr:O3I_009225	hypothetical protein
+nno:NONO_c59050	hypothetical protein
+nno:NONO_c60420	hypothetical protein
+nsl:BOX37_06775	RNA-splicing ligase RtcB
+nsr:NS506_06845	rtcB; RNA ligase (ATP)
+noz:DMB37_30005	RNA-splicing ligase RtcB
+nod:FOH10_22805	RtcB family protein
+nah:F5544_11775	RtcB family protein
+nad:NCTC11293_02355	rtcB; RNA-splicing ligase RtcB
+nie:KV110_09765	RtcB family protein
+ntc:KHQ06_35400	RtcB family protein
+nhu:H0264_34580	RtcB family protein
+nya:LTV02_38430	RtcB family protein
+ngp:LTT66_04345	RtcB family protein
+rha:RHA1_ro06876	conserved hypothetical protein
+rey:O5Y_11565	hypothetical protein
+reb:XU06_11765	transferase
+rqi:C1M55_12830	RtcB family protein
+rop:ROP_68550	hypothetical protein
+roa:Pd630_LPD03502	RNA-splicing ligase RtcB
+rav:AAT18_23235	RNA ligase
+rfa:A3L23_00586	rtcB; RNA-splicing ligase RtcB
+rhs:A3Q41_02769	rtcB; RNA-splicing ligase RtcB
+rhw:BFN03_17560	RNA-splicing ligase RtcB
+rrz:CS378_13010	RtcB family protein
+rhod:AOT96_23030	RNA-splicing ligase RtcB
+rko:JWS14_37055	RtcB family protein
+rgo:KYT97_00250	RtcB family protein
+roz:CBI38_16940	RNA-splicing ligase RtcB
+rpsk:JWS13_07140	RtcB family protein
+req:REQ_13440	conserved hypothetical protein
+gor:KTR9_3108	hypothetical protein
+gta:BCM27_15960	RNA-splicing ligase RtcB
+gru:GCWB2_17505	rtcB; RNA-splicing ligase RtcB
+gom:D7316_02205	rtcB; RNA-splicing ligase RtcB
+gam:GII34_05800	RtcB family protein
+gpd:GII33_05115	RtcB family protein
+gji:H1R19_15075	RtcB family protein
+ghn:MVF96_15455	RtcB family protein
+gami:IHQ52_20255	RtcB family protein
+tpr:Tpau_0543	protein of unknown function UPF0027
+tsm:ASU32_02855	RNA-splicing ligase RtcB
+tpul:TPB0596_05640	RNA-splicing ligase RtcB
+dlu:A6035_07590	RNA-splicing ligase RtcB
+sco:SCO3299	SCE15.16c; hypothetical protein
+salb:XNR_3545	RtcB protein
+sma:SAVERM_4753	hypothetical protein
+sgr:SGR_4185	conserved hypothetical protein
+sgb:WQO_14680	RNA-splicing ligase RtcB
+scb:SCAB_38881	conserved hypothetical protein
+ssx:SACTE_2751	protein of unknown function UPF0027
+svl:Strvi_0717	protein of unknown function UPF0027
+shy:SHJG_5623	hypothetical protein
+sho:SHJGH_5384	hypothetical protein
+src:M271_22380	RTCB protein
+smal:SMALA_4317	hypothetical protein
+ssoi:I1A49_25670	RtcB family protein
+sfa:Sfla_3574	protein of unknown function UPF0027
+sbh:SBI_06030	hypothetical protein
+sve:SVEN_3171	hypothetical protein
+sdv:BN159_3960	rtcB; RNA-splicing ligase RtcB
+sals:SLNWT_2798	hypothetical protein
+strp:F750_3148	rtcB; RtcB
+sfi:SFUL_2975	UPF0027 domain containing protein
+sci:B446_21115	hypothetical protein
+slv:SLIV_21295	rtcB; RNA-splicing ligase RtcB
+sgu:SGLAU_02850	rtcB1; RNA-splicing ligase
+sgu:SGLAU_19240	rtcB2; RNA-splicing ligase
+svt:SVTN_16505	Fis family transcriptional regulator
+stre:GZL_04947	protein of unknown function UPF0027
+scw:TU94_18750	Fis family transcriptional regulator
+scw:TU94_30525	RNA ligase
+sld:T261_4518	RNA-splicing ligase RtcB
+slc:SL103_01555	RNA-splicing ligase RtcB
+sxi:SXIM_50600	Fis family transcriptional regulator
+strm:M444_20030	Fis family transcriptional regulator
+samb:SAM23877_4256	rtcB; RNA-splicing ligase RtcB
+spri:SPRI_3335	RTCB protein
+scz:ABE83_21100	Fis family transcriptional regulator
+scx:AS200_21280	RNA-splicing ligase RtcB
+srw:TUE45_05006	rtcB; RNA-splicing ligase RtcB
+strf:ASR50_20445	Fis family transcriptional regulator
+sle:sle_06760	sle_06760; RNA-splicing ligase RtcB
+sle:sle_31340	sle_31340; RNA-splicing ligase RtcB
+srn:A4G23_02879	rtcB_1; RNA-splicing ligase RtcB
+srn:A4G23_03205	rtcB_2; RNA-splicing ligase RtcB
+spav:Spa2297_18660	RNA-splicing ligase RtcB
+strt:A8713_17845	RNA-splicing ligase RtcB
+sclf:BB341_11040	RNA-splicing ligase RtcB
+sgs:AVL59_03270	RNA-splicing ligase RtcB
+stsi:A4E84_23175	RNA-splicing ligase RtcB
+sky:D0C37_19345	RtcB family protein
+salw:CP975_20130	RtcB family protein
+sgm:GCM10017557_47380	RNA-splicing ligase RtcB
+scad:DN051_17725	RtcB family protein
+sphw:NFX46_02855	RtcB family protein
+sls:SLINC_4848	hypothetical protein
+snr:SNOUR_02490	RNA-splicing ligase RtcB
+snr:SNOUR_22650	RNA ligase
+salu:DC74_3951	hypothetical protein
+sall:SAZ_20890	RTCB protein
+splu:LK06_013290	RNA-splicing ligase RtcB
+strd:NI25_16645	Fis family transcriptional regulator
+snw:BBN63_13745	RNA-splicing ligase RtcB
+sauo:BV401_25430	RNA-splicing ligase RtcB
+ssia:A7J05_15860	RNA-splicing ligase RtcB
+svu:B1H20_13980	RNA-splicing ligase RtcB
+spun:BFF78_18645	RNA-splicing ligase RtcB
+spun:BFF78_38200	RNA-splicing ligase RtcB
+sgv:B1H19_19585	RNA-splicing ligase RtcB
+slau:SLA_0816	hypothetical protein
+slau:SLA_3231	rtcB protein
+salf:SMD44_04968	putative RNA-splicing ligase RtcB
+salj:SMD11_3719	Fis family transcriptional regulator
+slx:SLAV_21630	rtcB; RNA-splicing ligase RtcB
+stro:STRMOE7_18305	RNA-splicing ligase RtcB
+sfk:KY5_4574	Protein RtcB
+snz:DC008_19850	RNA-splicing ligase RtcB
+sge:DWG14_03680	rtcB; RNA-splicing ligase RtcB
+srj:SRO_3229	RtcB family protein
+slk:SLUN_22890	RNA-splicing ligase RtcB
+sdx:C4B68_12825	RtcB family protein
+sdx:C4B68_17300	RtcB family protein
+sgd:ELQ87_16830	RtcB family protein
+sqz:FQU76_19955	RtcB family protein
+scya:EJ357_04175	RtcB family protein
+scya:EJ357_26595	RtcB family protein
+sast:CD934_17440	RNA-splicing ligase RtcB
+snq:CP978_19335	RtcB family protein
+snq:CP978_21800	RtcB family protein
+stir:DDW44_17220	RNA-splicing ligase RtcB
+ska:CP970_18555	RtcB family protein
+sgz:C0216_02240	RtcB family protein
+svn:CP980_14725	RtcB family protein
+snk:CP967_19630	RtcB family protein
+shaw:CEB94_23440	RNA-splicing ligase RtcB
+srk:FGW37_14825	RtcB family protein
+sfic:EIZ62_00545	RtcB family protein
+sfic:EIZ62_13800	RtcB family protein
+sgal:CP966_20920	RtcB family protein
+sspo:DDQ41_18285	RNA-splicing ligase RtcB
+svr:CP971_10355	RtcB family protein
+svr:CP971_31555	RtcB family protein
+spad:DVK44_12880	RtcB family protein
+sfy:GFH48_18260	RtcB family protein
+saqu:EJC51_27865	RtcB family protein
+sgf:HEP81_03438	RtcB family protein
+scav:CVT27_13500	RNA-splicing ligase RtcB
+sseo:D0Z67_16560	RtcB family protein
+sby:H7H31_14015	RtcB family protein
+srim:CP984_21520	RtcB family protein
+ssub:CP968_14770	RtcB family protein
+sphv:F9278_29575	RtcB family protein
+scin:CP977_15250	RtcB family protein
+sfug:CNQ36_19970	RNA-splicing ligase RtcB
+spac:B1H29_16110	RNA-splicing ligase RtcB
+stsu:B7R87_19465	RNA-splicing ligase RtcB
+scha:CP983_18515	RtcB family protein
+sgx:H4W23_17860	RtcB family protein
+scoe:CP976_24880	RtcB family protein
+sbat:G4Z16_13090	RtcB family protein
+sspb:CP982_24145	RtcB family protein
+snf:JYK04_04940	rtcB; RNA-splicing ligase RtcB
+spla:CP981_18080	RtcB family protein
+sbro:GQF42_25215	RtcB family protein
+sbro:GQF42_41260	RtcB family protein
+stui:GCM10017668_39990	RNA-splicing ligase RtcB
+sata:C5746_18395	RNA-splicing ligase RtcB
+sata:C5746_41280	RNA-splicing ligase RtcB
+schf:IPT68_01360	RtcB family protein
+schf:IPT68_20730	RtcB family protein
+shun:DWB77_03390	rtcB; RNA-splicing ligase RtcB
+shar:HUT13_25560	RtcB family protein
+scyg:S1361_22535	rtcB; RNA-splicing ligase RtcB
+sfeu:IM697_19695	RtcB family protein
+sfeu:IM697_41690	RtcB family protein
+slia:HA039_14250	RtcB family protein
+sdw:K7C20_17255	RtcB family protein
+svd:CP969_22280	RtcB family protein
+scal:I6J39_14205	RtcB family protein
+sauh:SU9_015435	RtcB family protein
+sfb:CP974_15580	RtcB family protein
+sfb:CP974_17385	RtcB family protein
+smob:J7W19_14650	RtcB family protein
+spra:CP972_20530	RtcB family protein
+speu:CGZ69_20330	RNA-splicing ligase RtcB
+sroi:IAG44_16925	RtcB family protein
+sxn:IAG42_15100	RtcB family protein
+sgj:IAG43_18020	RtcB family protein
+shk:J2N69_21170	RtcB family protein
+sanu:K7396_19530	RtcB family protein
+sdd:D9753_15165	RtcB family protein
+sact:DMT42_22265	RNA-splicing ligase RtcB
+sact:DMT42_32835	RNA-splicing ligase RtcB
+smao:CAG99_19670	RNA-splicing ligase RtcB
+sgob:test1122_05995	RtcB family protein
+sgob:test1122_15195	RtcB family protein
+sine:KI385_06940	RtcB family protein
+sine:KI385_21250	RtcB family protein
+slf:JEQ17_26500	RtcB family protein
+sdec:L3078_27080	RtcB family protein
+saov:G3H79_15575	RtcB family protein
+sdur:M4V62_19480	RtcB family protein
+syan:NRK68_19270	RtcB family protein
+srug:F0345_11595	RtcB family protein
+sakb:K1J60_18285	RtcB family protein
+staa:LDH80_22730	RtcB family protein
+snig:HEK616_72690	RNA-splicing ligase RtcB
+svio:HWN34_18050	RtcB family protein
+scae:IHE65_18600	RtcB family protein
+stub:MMF93_09645	RtcB family protein
+sspn:LXH13_18465	RtcB family protein
+scir:STRCI_004635	RtcB family protein
+sxt:KPP03845_104332	rtcB; RNA-splicing ligase RtcB
+sct:SCAT_3437	rtcB; Protein rtcB
+sct:SCAT_5020	conserved protein of unknown function
+scy:SCATT_34230	protein of unknown function UPF0027
+scy:SCATT_50120	hypothetical protein
+ksk:KSE_54190	hypothetical protein
+kab:B7C62_14045	RNA-splicing ligase RtcB
+kau:B6264_05435	RNA-splicing ligase RtcB
+kau:B6264_29425	RNA-splicing ligase RtcB
+kit:CFP65_5277	Fis family transcriptional regulator
+kis:HUT16_25175	RtcB family protein
+stri:C7M71_002865	RtcB family protein
+stri:C7M71_022780	RtcB family protein
+yia:LO772_15015	RtcB family protein
+strh:GXP74_32055	RtcB family protein
+abry:NYE86_32315	RtcB family protein
+lxl:KDY119_01653	rtcB; 3'-phosphate/5'-hydroxy nucleic acid ligase
+mts:MTES_0446	uncharacterized conserved protein
+mip:AXH82_09900	RNA-splicing ligase RtcB
+mpal:BO218_01385	RNA-splicing ligase RtcB
+mih:BJP65_04150	RNA-splicing ligase RtcB
+moy:CVS54_00843	rtcB; RNA-splicing ligase RtcB
+msf:IT882_11530	RtcB family protein
+mics:C1N74_09820	RNA-splicing ligase RtcB
+mbin:LXM64_00540	RtcB family protein
+mpao:IZR02_03215	RtcB family protein
+rtx:TI83_03640	transferase
+rtc:APU90_02830	transferase
+ria:C7V51_00310	RtcB family protein
+rfs:C1I64_11050	RNA-splicing ligase RtcB
+rte:GSU10_04445	RtcB family protein
+cum:NI26_01615	transferase
+cub:BJK06_06395	RNA-splicing ligase RtcB
+cug:C1N91_01405	RNA-splicing ligase RtcB
+cqf:GBG65_08750	RtcB family protein
+agm:DCE93_12595	RNA-splicing ligase RtcB
+amau:DSM26151_25220	rtcB_1; RNA-splicing ligase RtcB
+amau:DSM26151_25260	rtcB_2; RNA-splicing ligase RtcB
+asoi:MTP13_08035	RtcB family protein
+cphy:B5808_14405	RNA-splicing ligase RtcB
+hum:DVJ78_06325	RtcB family protein
+lvi:G7068_11910	RtcB family protein
+hea:HL652_02305	RtcB family protein
+frn:F1C15_12535	RtcB family protein
+subt:KPL76_07285	RtcB family protein
+suba:LQ955_19380	RtcB family protein
+hom:OF852_01940	RtcB family protein
+art:Arth_3119	protein of unknown function UPF0027
+aru:ASPU41_01585	RNA-splicing ligase RtcB
+arq:BWQ92_15855	RNA-splicing ligase RtcB
+acry:AC20117_05155	RNA-splicing ligase RtcB
+arth:C3B78_14850	RNA-splicing ligase RtcB
+acit:HPK19_05350	RNA-splicing ligase RtcB
+acit:HPK19_12745	RtcB family protein
+arty:AHiyo4_38790	RNA-splicing ligase RtcB
+acao:NF551_17995	RtcB family protein
+azh:MUK71_10805	RtcB family protein
+ari:UM93_10445	transferase
+ach:Achl_4478	protein of unknown function UPF0027
+apn:Asphe3_29420	uncharacterized conserved protein
+psul:AU252_16040	RNA-splicing ligase RtcB
+psni:NIBR502771_10200	RtcB family protein
+gar:AOZ07_00845	Fis family transcriptional regulator
+gmi:NMP99_00900	RtcB family protein
+rsa:RSal33209_0887	rtcB; RtcB
+cig:E7744_03670	RtcB family protein
+paey:KUF55_13180	RtcB family protein
+bfa:Bfae_05440	uncharacterized conserved protein
+brha:NLU66_16600	RtcB family protein
+bhh:Bra3105_06635	RtcB family protein
+jde:Jden_1934	protein of unknown function UPF0027
+day:FV141_00625	RtcB family protein
+derm:H7F30_02265	RtcB family protein
+yim:J5M86_09485	RtcB family protein
+cet:B8281_11810	RNA-splicing ligase RtcB
+cceu:CBR64_19765	RNA-splicing ligase RtcB
+cprt:FIC82_010850	RtcB family protein
+sanw:G7063_07530	RtcB family protein
+cfl:Cfla_0012	protein of unknown function UPF0027
+cfi:Celf_0498	protein of unknown function UPF0027
+cga:Celgi_1311	protein of unknown function UPF0027
+celz:E5225_03005	RtcB family protein
+cej:GC089_03385	RtcB family protein
+celh:GXP71_18980	RtcB family protein
+cpal:F1D97_13480	RtcB family protein
+cdon:KKR89_00065	RtcB family protein
+oek:FFI11_012595	RtcB family protein
+ica:Intca_2066	protein of unknown function UPF0027
+phw:G7075_12345	RtcB family protein
+serj:SGUI_2324	Protein RtcB
+orn:DV701_04555	RtcB family protein
+orz:FNH13_08650	RtcB family protein
+blin:BLSMQ_2835	RNA-2',3'-PO4:RNA-5'-OH ligase
+bcau:I6G59_16125	RtcB family protein
+dem:LGT36_012850	RtcB family protein
+pfr:PFREUD_23600	Hypothetical protein
+pfre:RM25_2257	Protein RtcB
+ppc:HMPREF9154_1687	rtcB; protein RtcB
+arub:J5A65_07060	RtcB family protein
+pbo:PACID_01500	RtcB-like protein
+aaci:ASQ49_04330	Fis family transcriptional regulator
+acij:JS278_00105	rtcB; RNA-splicing ligase RtcB
+mph:MLP_03420	hypothetical protein
+tfa:BW733_16405	RNA-splicing ligase RtcB
+tes:BW730_06055	RNA-splicing ligase RtcB
+prv:G7070_04105	RtcB family protein
+brt:J4N02_15715	RtcB family protein
+nbe:Back2_27760	RNA-splicing ligase RtcB
+naqu:ENKNEFLB_00993	rtcB; RNA-splicing ligase RtcB
+nro:K8W59_04965	RtcB family protein
+psim:KR76_06090	Protein RtcB
+aer:AERYTH_06375	Fis family transcriptional regulator
+mgg:MPLG2_1348	rtcB; RNA-splicing ligase RtcB
+kfl:Kfla_6625	protein of unknown function UPF0027
+kqi:F1D05_17840	RtcB family protein
+tfu:Tfu_1357	conserved hypothetical protein
+thao:NI17_004485	RtcB family protein
+talx:FOF52_03945	RtcB family protein
+nda:Ndas_1411	protein of unknown function UPF0027
+nal:B005_4010	hypothetical protein
+ngv:CDO52_13375	RNA-splicing ligase RtcB
+nex:NE857_12930	RtcB family protein
+nec:KGD82_17275	RtcB family protein
+nake:KGD83_18770	RtcB family protein
+ncg:KGD84_21495	RtcB family protein
+snah:OUQ99_20470	RtcB family protein
+saiu:J4H86_04160	RtcB family protein
+tcu:Tcur_2027	protein of unknown function UPF0027
+tcu:Tcur_2265	protein of unknown function UPF0027
+actw:F7P10_00920	RtcB family protein
+actw:F7P10_01935	RtcB family protein
+actw:F7P10_41165	RtcB family protein
+agra:AGRA3207_000560	RtcB family protein
+amaz:LUW76_01275	RtcB family protein
+amaz:LUW76_03955	RtcB family protein
+sro:Sros_5339	conserved hypothetical protein
+sro:Sros_5947	conserved hypothetical protein
+noa:BKM31_49945	RNA ligase RtcB family protein
+noa:BKM31_51670	RNA-splicing ligase RtcB
+now:GBF35_46455	RNA ligase RtcB family protein
+ncx:Nocox_36705	rtcB1; RNA-splicing ligase RtcB
+ncx:Nocox_38140	rtcB2; RNA-splicing ligase RtcB
+ngn:LCN96_49690	RtcB family protein
+ngn:LCN96_51520	RNA ligase RtcB family protein
+tbi:Tbis_0835	protein of unknown function UPF0027
+fre:Franean1_3926	protein of unknown function UPF0027
+fal:FRAAL4283	conserved hypothetical protein
+fri:FraEuI1c_4903	protein of unknown function UPF0027
+nml:Namu_1716	protein of unknown function UPF0027
+nak:EH165_03215	RtcB family protein
+gob:Gobs_3677	protein of unknown function UPF0027
+bsd:BLASA_3986	conserved protein of unknown function
+blap:MVA48_00575	RtcB family protein
+mmar:MODMU_4048	conserved hypothetical protein
+kra:Krad_1410	protein of unknown function UPF0027
+sen:SACE_3596	hypothetical protein
+sacg:FDZ84_30650	RtcB family protein
+sacg:FDZ84_32760	RtcB family protein
+svi:Svir_23210	uncharacterized conserved protein
+sacc:EYD13_12925	rtcB; RNA-splicing ligase RtcB
+amd:AMED_8879	conserved hypothetical protein
+amn:RAM_45555	hypothetical protein
+amm:AMES_8744	hypothetical protein
+amz:B737_8745	hypothetical protein
+aoi:AORI_7651	hypothetical protein
+aja:AJAP_39890	rtcB; RNA-splicing ligase RtcB
+amq:AMETH_5233	hypothetical protein
+amyc:CU254_36955	RtcB family protein
+amyb:BKN51_31545	RNA-splicing ligase RtcB
+aab:A4R43_27325	RNA-splicing ligase RtcB
+amyy:YIM_02070	rtcB; RNA-splicing ligase RtcB
+aori:SD37_02335	RNA-splicing ligase RtcB
+aprt:MUY14_39320	RtcB family protein
+aroo:NQK81_23305	RtcB family protein
+athm:L1857_29080	RtcB family protein
+psee:FRP1_15925	Fis family transcriptional regulator
+pseq:AD006_23575	Fis family transcriptional regulator
+pecq:AD017_03165	Fis family transcriptional regulator
+apre:CNX65_07325	RNA-splicing ligase RtcB
+ami:Amir_1475	protein of unknown function UPF0027
+sesp:BN6_17540	rtcB; RNA-splicing ligase
+kal:KALB_6876	hypothetical protein
+kut:JJ691_97280	RtcB family protein
+kphy:AOZ06_00830	Fis family transcriptional regulator
+led:BBK82_01585	RNA-splicing ligase RtcB
+ahm:TL08_23515	hypothetical protein
+acti:UA75_27355	hypothetical protein
+acad:UA74_26765	hypothetical protein
+ahg:AHOG_24665	rtcB; RNA-splicing ligase RtcB
+alo:CRK60868	Protein RtcB
+pmad:BAY61_14880	RNA-splicing ligase RtcB
+actu:Actkin_00141	rtcB; RNA-splicing ligase RtcB
+stp:Strop_0639	protein of unknown function UPF0027
+stp:Strop_2399	protein of unknown function UPF0027
+saq:Sare_2548	protein of unknown function UPF0027
+mau:Micau_3386	protein of unknown function UPF0027
+mil:ML5_5008	protein of unknown function UPF0027
+micb:MicB006_2446	RNA-2'3'-PO4:RNA-5'-OH ligase
+mtua:CSH63_08120	RNA-splicing ligase RtcB
+mtua:CSH63_14655	RNA ligase RtcB family protein
+mich:FJK98_16880	RtcB family protein
+mtem:GCE86_11705	RtcB family protein
+mtem:GCE86_12865	RtcB family protein
+mcab:HXZ27_18700	RtcB family protein
+msag:GCM10017556_49580	RtcB family protein
+msag:GCM10017556_54610	RNA-splicing ligase RtcB
+msag:GCM10017556_55830	rtcB; RNA-splicing ligase RtcB
+vma:VAB18032_19995	hypothetical protein
+vma:VAB18032_21020	hypothetical protein
+ver:HUT12_17595	RtcB family protein
+meno:Jiend_56450	RtcB family protein
+meno:Jiend_59190	RNA-splicing ligase RtcB
+mchl:PVK74_01090	RNA ligase RtcB family protein
+mchl:PVK74_07175	RtcB family protein
+ase:ACPL_2722	rtcB; uncharacterized protein
+ase:ACPL_6316	rtcB; uncharacterized protein
+acts:ACWT_2824	transferase
+aih:Aiant_19680	RtcB family protein
+aih:Aiant_76580	RNA-splicing ligase RtcB
+actl:L3i22_033580	RNA-splicing ligase RtcB
+actl:L3i22_085780	RtcB family protein
+plk:CIK06_17310	RNA-splicing ligase RtcB
+plab:C6361_22025	RNA ligase RtcB family protein
+plat:C6W10_16985	RNA ligase RtcB family protein
+atl:Athai_40070	RNA-splicing ligase RtcB
+pry:Prubr_19620	hypothetical protein
+pry:Prubr_52250	RtcB family protein
+pry:Prubr_66550	RNA-splicing ligase RtcB
+cati:CS0771_43700	RNA-splicing ligase RtcB
+dvc:Dvina_16165	RNA ligase RtcB family protein
+dvc:Dvina_47245	RtcB family protein
+dfu:Dfulv_13275	RtcB family protein
+dfu:Dfulv_15150	RtcB family protein
+dfu:Dfulv_30435	RtcB family protein
+dfu:Dfulv_38215	RtcB family protein
+dros:Drose_12405	RtcB family protein
+daur:Daura_33000	RNA-splicing ligase RtcB
+daur:Daura_38235	RNA ligase RtcB family protein
+dmat:Dmats_15580	RNA ligase RtcB family protein
+dmat:Dmats_41590	RtcB family protein
+nhy:JQS43_17515	RNA ligase RtcB family protein
+nhy:JQS43_25215	RtcB family protein
+cai:Caci_2449	protein of unknown function UPF0027
+sna:Snas_4449	protein of unknown function UPF0027
+nav:JQS30_11400	RtcB family protein
+gly:K3N28_02955	RtcB family protein
+aey:CDG81_00415	RNA-splicing ligase RtcB
+nhi:B1s21160_05880	tRNA-splicing ligase RtcB
+rxy:Rxyl_0480	protein of unknown function UPF0027
+talu:JDY09_02770	RtcB family protein
+aqz:KSP35_07340	RtcB family protein
+ele:Elen_2615	protein of unknown function UPF0027
+eyy:EGYY_00460	RtcB; uncharacterized ACR
+olo:ADJ70_06260	RtcB protein
+erz:ER308_15955	RtcB family protein
+syp:SYNPCC7002_A2515	Uncharacterized protein family UPF0027
+cya:CYA_2537	conserved hypothetical protein
+synp:Syn7502_03203	hypothetical protein
+syv:AWQ23_12535	RNA-splicing ligase RtcB
+syl:AWQ21_11910	RNA-splicing ligase RtcB
+amr:AM1_4754	conserved hypothetical protein
+lep:Lepto7376_2563	protein of unknown function UPF0027
+len:LEP3755_37030	hypothetical protein
+lbo:LBWT_28130	hypothetical protein
+lsk:J5X98_14690	RtcB family protein
+pser:ABRG53_1080	rtcB; rtcB protein
+glp:Glo7428_3414	protein of unknown function UPF0027
+gen:GM3709_1172	RNA-2',3'-PO4:RNA-5'-OH ligase
+gee:GM3708_2888	RNA-2',3'-PO4:RNA-5'-OH ligase
+mar:MAE_13610	hypothetical protein
+mpk:VL20_1823	RNA-2'3'-PO4:RNA-5'-OH ligase
+miq:B5D77_09480	RNA-splicing ligase RtcB
+mvz:myaer102_47640	hypothetical protein
+can:Cyan10605_1114	protein of unknown function UPF0027
+cyl:AA637_02110	rtcB; tRNA-splicing ligase RtcB
+hao:PCC7418_0262	protein of unknown function UPF0027
+cyc:PCC7424_2770	protein of unknown function UPF0027
+cyc:PCC7424_4795	protein of unknown function UPF0027
+cyj:Cyan7822_1196	protein of unknown function UPF0027
+cyj:Cyan7822_3936	protein of unknown function UPF0027
+cyn:Cyan7425_0530	protein of unknown function UPF0027
+ppsu:NO713_02867	rtcB; RNA-splicing ligase RtcB
+oxy:HCG48_23490	RtcB family protein
+mvag:D0A34_10725	RtcB family protein
+mic:Mic7113_1604	hypothetical protein
+gei:GEI7407_3135	protein of unknown function UPF0027
+oac:Oscil6304_2475	hypothetical protein
+oni:Osc7112_4412	protein of unknown function UPF0027
+mpro:BJP34_05485	RNA-splicing ligase RtcB
+cep:Cri9333_4428	protein of unknown function UPF0027
+glj:GKIL_4162	rtcB; tRNA-splicing ligase RtcB
+ana:all3526	hypothetical protein
+nos:Nos7107_2055	protein of unknown function UPF0027
+nop:Nos7524_1341	hypothetical protein
+non:NOS3756_43600	hypothetical protein
+nfl:COO91_02837	RTCB, tRNA-splicing ligase RtcB
+nfl:COO91_03236	RNA-splicing ligase RtcB, repairs tRNA damage
+nsh:GXM_03770	RTCB, tRNA-splicing ligase RtcB (3'-phosphate/5'-hydroxy nucleic acid ligase)
+ned:HUN01_20250	RtcB family protein
+ned:HUN01_27975	RtcB family protein
+ava:Ava_3418	Protein of unknown function UPF0027
+acy:Anacy_0605	protein of unknown function UPF0027
+ann:EH233_11335	RtcB family protein
+csg:Cylst_4779	hypothetical protein
+rsin:B6N60_03858	hypothetical protein
+calt:Cal6303_3287	protein of unknown function UPF0027
+calh:IJ00_12925	Fis family transcriptional regulator
+caln:NIES2098_30960	hypothetical protein
+caln:NIES2098_47960	hypothetical protein
+fis:FIS3754_26020	hypothetical protein
+fis:FIS3754_31200	hypothetical protein
+nsp:BMF81_01032	rtcB; RNA-splicing ligase RtcB
+nsph:BDGGKGIB_03275	rtcB; RNA-splicing ligase RtcB
+toq:HCG51_15215	RtcB family protein
+toq:HCG51_25430	RtcB family protein
+ncn:BZZ01_30255	RNA-splicing ligase RtcB
+cthe:Chro_3580	protein of unknown function UPF0027
+plp:Ple7327_0388	hypothetical protein
+stan:STA3757_14750	hypothetical protein
+det:DET0823	conserved hypothetical protein
+deh:cbdbA801	conserved hypothetical protein
+deb:DehaBAV1_0742	protein of unknown function UPF0027
+dev:DhcVS_727	hypothetical protein
+deg:DehalGT_0703	protein of unknown function UPF0027
+dmc:btf_744	putative RtcB family protein
+dmd:dcmb_790	putative RtcB family protein
+dmg:GY50_0737	putative RtcB family protein
+dmx:X792_03830	tRNA-splicing ligase RtcB
+dmy:X793_03995	tRNA-splicing ligase RtcB
+dmz:X794_03630	tRNA-splicing ligase RtcB
+duc:UCH007_06890	hypothetical protein
+rrs:RoseRS_4508	protein of unknown function UPF0027
+rca:Rcas_0873	protein of unknown function UPF0027
+cau:Caur_0538	protein of unknown function UPF0027
+chl:Chy400_0576	protein of unknown function UPF0027
+cag:Cagg_1306	protein of unknown function UPF0027
+hau:Haur_0205	protein of unknown function UPF0027
+hau:Haur_0812	protein of unknown function UPF0027
+atm:ANT_11350	hypothetical protein
+abat:CFX1CAM_1516	rtcB; tRNA-splicing ligase RtcB
+psub:Pelsub_P1427	tRNA-splicing ligase RtcB
+lek:hrd7_34200	hypothetical protein
+cap:CLDAP_38680	hypothetical protein
+pbf:CFX0092_A2977	rtcB; tRNA-splicing ligase RtcB
+kbs:EPA93_19795	RtcB family protein
+thug:KNN16_12750	intein-containing RctB family protein
+ttr:Tter_0374	protein of unknown function UPF0027
+pmet:G4Y79_14400	RtcB family protein
+tro:trd_A0625	conserved hypothetical protein
+sti:Sthe_3251	protein of unknown function UPF0027
+dra:DR_0430	rtcB protein
+ddr:Deide_21600	putative RtcB family protein
+ddr:Deide_3p01893	putative RtcB family protein
+dmr:Deima_2898	protein of unknown function UPF0027
+dpt:Deipr_0150	protein of unknown function UPF0027
+dgo:DGo_CA2745	RtcB protein
+dpd:Deipe_0903	hypothetical protein
+dsw:QR90_01110	RNA 2',3'-cyclic phosphate--5'-hydroxyl ligase
+dch:SY84_07550	RNA 2',3'-cyclic phosphate--5'-hydroxyl ligase
+dab:AUC44_14525	RNA-splicing ligase RtcB
+dpu:SU48_00270	RNA 2',3'-cyclic phosphate--5'-hydroxyl ligase
+dez:DKM44_01110	RNA-splicing ligase RtcB
+dwu:DVJ83_13310	RtcB family protein
+dfc:DFI_01605	RNA-splicing ligase RtcB
+dfc:DFI_13075	RNA-splicing ligase RtcB
+dein:DAAJ005_16040	RtcB family protein
+dga:DEGR_29040	rtcB; RNA-splicing ligase RtcB
+dph:EHF33_09425	RtcB family protein
+drd:LMT64_10440	RtcB family protein
+drb:N0D28_02935	RtcB family protein
+dah:DAETH_02120	rtcB; RNA-splicing ligase RtcB
+daqu:M8445_04035	RtcB family protein
+tth:TT_C1426	rtcB; rtcB protein
+ttj:TTHA1785	TTHA1785; conserved hypothetical protein
+tts:Ththe16_1802	protein of unknown function UPF0027
+ttl:TtJL18_0257	hypothetical protein
+tsc:TSC_c00070	conserved hypothetical protein
+thc:TCCBUS3UF1_2960	hypothetical protein
+tos:Theos_1904	hypothetical protein
+taq:TO73_2168	RNA-2',3'-PO4:RNA-5'-OH ligase
+tbc:A0O31_01006	DNA polymerase III subunit alpha
+tant:KNN15_04155	RtcB family protein
+msv:Mesil_3081	protein of unknown function UPF0027
+opr:Ocepr_0289	protein of unknown function UPF0027
+mhd:Marky_0194	protein of unknown function UPF0027
+ccz:CCALI_02856	Uncharacterized conserved protein
+fgi:OP10G_3895	RtcB protein
+npy:NPRO_16140	RNA-splicing ligase RtcB
+ccot:CCAX7_37760	rtcB; RNA-splicing ligase RtcB
+pnl:PNK_2266	rtcB; tRNA-splicing ligase RtcB
+puv:PUV_02890	rtcB; protein rtcB
+ney:NCS13_1_1652	RNA-splicing ligase RtcB
+sng:SNE_A12060	rtcB; protein rtcB
+amu:Amuc_0909	protein of unknown function UPF0027
+abiw:Abiwalacus_08740	RNA-splicing ligase RtcB
+roo:G5S37_18255	RtcB family protein
+roo:G5S37_25595	RtcB family protein
+luo:HHL09_04075	RtcB family protein
+luo:HHL09_18140	RtcB family protein
+lamb:KBB96_14240	RtcB family protein
+lamb:KBB96_16880	RtcB family protein
+min:Minf_0304	rtcB; RtcB family protein
+mkc:kam1_1856	tRNA-splicing ligase RtcB
+meap:MTHMO_0265	rtcB; tRNA-splicing ligase RtcB
+rba:RB9360	rtcB; conserved hypothetical protein
+psl:Psta_0360	protein of unknown function UPF0027
+pir:VN12_02940	rtcB; RNA-splicing ligase RtcB
+rul:UC8_32090	rtcB; RNA-splicing ligase RtcB
+rml:FF011L_08330	rtcB; RNA-splicing ligase RtcB
+mff:MFFC18_05570	rtcB_1; RNA-splicing ligase RtcB
+mff:MFFC18_30210	rtcB_2; RNA-splicing ligase RtcB
+rol:CA51_31460	rtcB; RNA-splicing ligase RtcB
+ahel:Q31a_10340	rtcB; RNA-splicing ligase RtcB
+lcre:Pla8534_65130	rtcB; RNA-splicing ligase RtcB
+aagg:ETAA8_33370	rtcB; RNA-splicing ligase RtcB
+bvo:Pan97_36220	rtcB; RNA-splicing ligase RtcB
+rlc:K227x_52220	rtcB; RNA-splicing ligase RtcB
+ttf:THTE_4461	Protein RtcB
+lpav:PLANPX_3399	RNA-2',3'-PO4:RNA-5'-OH ligase
+lpav:PLANPX_3966	RNA-2',3'-PO4:RNA-5'-OH ligase
+lpav:PLANPX_5890	RNA-2',3'-PO4:RNA-5'-OH ligase
+amuc:Pan181_24420	rtcB_1; RNA-splicing ligase RtcB
+amuc:Pan181_28080	rtcB_2; RNA-splicing ligase RtcB
+pnd:Pla175_19100	rtcB_1; RNA-splicing ligase RtcB
+pnd:Pla175_37470	rtcB_2; RNA-splicing ligase RtcB
+amob:HG15A2_25060	rtcB_1; RNA-splicing ligase RtcB
+amob:HG15A2_25600	rtcB_2; RNA-splicing ligase RtcB
+plm:Plim_3385	protein of unknown function UPF0027
+peh:Spb1_41020	rtcB; RNA-splicing ligase RtcB
+pbs:Plabr_0027	protein of unknown function UPF0027
+pls:VT03_20620	rtcB_1; RNA-splicing ligase RtcB
+pls:VT03_28500	rtcB_2; RNA-splicing ligase RtcB
+plh:VT85_08960	rtcB; RNA-splicing ligase RtcB
+fmr:Fuma_00756	rtcB; RNA-splicing ligase RtcB
+gmr:GmarT_13400	rtcB; RNA-splicing ligase RtcB
+gim:F1728_08030	RtcB family protein
+gpn:Pan110_13280	rtcB; RNA-splicing ligase RtcB
+mri:Mal4_35750	rtcB; RNA-splicing ligase RtcB
+sdyn:Mal52_08900	rtcB_1; RNA-splicing ligase RtcB
+sdyn:Mal52_49330	rtcB_2; RNA-splicing ligase RtcB
+plon:Pla110_36940	rtcB; RNA-splicing ligase RtcB
+ges:VT84_20705	rtcB_1; RNA-splicing ligase RtcB
+ges:VT84_23780	rtcB_2; RNA-splicing ligase RtcB
+gog:C1280_10890	RtcB family protein
+gms:SOIL9_45580	trna-splicing ligase : RNA-splicing ligase RtcB OS=Planctomyces limnophilus (strain ATCC 43296 / DSM 3776 / IFAM 1008 / 290) GN=Plim_2495 PE=3 SV=1: RtcB
+gms:SOIL9_17510	rna terminal phosphate cyclase : RNA-splicing ligase RtcB (Fragment) OS=uncultured planctomycete GN=HGMM_F01A04C27 PE=3 SV=1: RtcB
+tim:GMBLW1_40190	trna-splicing ligase : RNA-splicing ligase RtcB (Fragment) OS=uncultured planctomycete GN=HGMM_F01A04C27 PE=3 SV=1: RtcB
+lrs:PX52LOC_05373	RtcB family protein
+lrs:PX52LOC_06096	RtcB family protein
+ftj:FTUN_8104	RNA-2',3'-PO4:RNA-5'-OH ligase
+uli:ETAA1_24700	rtcB; RNA-splicing ligase RtcB
+tsph:KIH39_02375	RNA ligase RtcB family protein
+ipa:Isop_1031	protein of unknown function UPF0027
+saci:Sinac_5138	hypothetical protein
+pbor:BSF38_04344	rtcB; RNA-splicing ligase RtcB
+agv:OJF2_50610	rtcB_1; RNA-splicing ligase RtcB
+agv:OJF2_57740	rtcB_2; RNA-splicing ligase RtcB
+kst:KSMBR1_1908	hypothetical protein
+broc:IPI25_12090	RtcB family protein
+bpit:BPIT_34180	tRNA-splicing ligase RtcB
+jet:L3J17_03055	RtcB family protein
+jet:L3J17_03060	RtcB family protein
+jet:L3J17_12680	RtcB family protein
+pbas:SMSP2_00402	rtcB; RNA-splicing ligase RtcB
+alus:STSP2_01744	rtcB; RNA-splicing ligase RtcB
+hbs:IPV69_14850	RtcB family protein
+hbs:IPV69_22555	RtcB family protein
+uam:UABAM_01869	RNA-splicing ligase RtcB
+uam:UABAM_05778	RNA-splicing ligase RtcB
+vbc:C5Q97_09355	RNA ligase RtcB family protein
+vbc:C5Q97_19060	RtcB family protein
+vai:BU251_06780	RNA-splicing ligase RtcB
+tde:TDE_0804	conserved hypothetical protein
+tped:TPE_0764	hypothetical protein
+tpk:JO40_08015	hypothetical protein
+tphg:FUT81_14500	RNA-splicing ligase RtcB
+tri:DYE50_05195	RNA-splicing ligase RtcB
+tri:DYE50_05295	hypothetical protein
+sta:STHERM_c16050	hypothetical protein
+stq:Spith_1665	protein of unknown function UPF0027
+taz:TREAZ_3571	conserved hypothetical protein
+scd:Spica_2226	protein of unknown function UPF0027
+bhc:JFL75_04210	RtcB family protein
+bhc:JFL75_04890	RtcB family protein
+bhy:BHWA1_02202	hypothetical protein
+bhd:BHYOB78_05145	RNA-splicing ligase RtcB
+brm:Bmur_2099	protein of unknown function UPF0027
+bip:Bint_2476	hypothetical protein
+bhp:BHAMNSH16_05090	RNA-splicing ligase RtcB
+taqu:KDW03_00710	RtcB family protein
+taqu:KDW03_11620	RtcB family protein
+aba:Acid345_1273	protein of unknown function UPF0027
+gma:AciX8_4596	protein of unknown function UPF0027
+talb:FTW19_06860	RtcB family protein
+orp:MOP44_00480	RtcB family protein
+pfer:IRI77_13530	RtcB family protein
+pfer:IRI77_15265	RNA ligase RtcB family protein
+pfer:IRI77_18525	RtcB family protein
+abac:LuPra_00138	rtcB; RNA-splicing ligase RtcB
+thyd:TTHT_0282	conserved hypothetical protein
+scor:J3U87_14930	RtcB family protein
+epo:Epro_1088	hypothetical protein
+fva:FV113G1_25930	rtcB; tRNA-splicing ligase RtcB
+ful:C4N20_10705	RNA-splicing ligase RtcB
+fmo:C4N19_10560	RNA-splicing ligase RtcB
+leo:AMK43_06325	hypothetical protein
+str:Sterm_1373	protein of unknown function UPF0027
+aco:Amico_1547	protein of unknown function UPF0027
+tli:Tlie_1383	protein of unknown function UPF0027
+amo:Anamo_1406	hypothetical protein
+gba:J421_5518	protein of unknown function UPF0027
+bth:BT_1455	protein rtcB
+btho:Btheta7330_01760	rtcB; RNA-splicing ligase RtcB
+bfr:BF2711	conserved hypothetical protein
+bfs:BF9343_2642	conserved hypothetical protein
+bfg:BF638R_2737	conserved hypothetical protein
+bfb:VU15_12170	RNA 2',3'-cyclic phosphate--5'-hydroxyl ligase
+bxy:BXY_02790	Uncharacterized conserved protein
+bxy:BXY_44620	Uncharacterized conserved protein
+boa:Bovatus_00921	rtcB_1; RNA-splicing ligase RtcB
+boa:Bovatus_01503	rtcB_2; RNA-splicing ligase RtcB
+bcel:BcellWH2_01238	rtcB_1; RNA-splicing ligase RtcB
+bcel:BcellWH2_04175	rtcB_2; RNA-splicing ligase RtcB
+bcae:A4V03_11335	RNA-splicing ligase RtcB
+bis:DXK01_010325	RtcB family protein
+bste:K6V31_07540	RtcB family protein
+bno:K8P02_07830	RtcB family protein
+bfc:BacF7301_19185	RtcB family protein
+bfc:BacF7301_22165	RtcB family protein
+bsal:K6V25_15235	RtcB family protein
+bsa:Bacsa_1261	protein of unknown function UPF0027
+dys:G7050_00075	RtcB family protein
+pary:A4V02_03400	RNA-splicing ligase RtcB
+pary:A4V02_03410	RtcB family protein
+copr:Cop2CBH44_10930	hypothetical protein
+bvir:I6J59_10335	RNA-splicing ligase RtcB
+pcoi:LK433_01120	RtcB family protein
+alq:C7Y71_002345	RtcB family protein
+ttz:FHG85_09065	RtcB family protein
+mcos:GM418_00540	RtcB family protein
+asx:CDL62_16255	RNA-splicing ligase RtcB
+cpi:Cpin_2291	protein of unknown function UPF0027
+cpi:Cpin_7273	protein of unknown function UPF0027
+cbae:COR50_03110	RNA-splicing ligase RtcB
+chit:FW415_02390	RtcB family protein
+chih:GWR21_15705	RtcB family protein
+chih:GWR21_26710	RtcB family protein
+coy:HF329_10520	RtcB family protein
+coy:HF329_18330	RtcB family protein
+coy:HF329_23665	RtcB family protein
+cfil:MYF79_27840	RtcB family protein
+cfil:MYF79_32215	RtcB family protein
+chf:KTO58_21805	RtcB family protein
+chf:KTO58_23885	RtcB family protein
+nko:Niako_6740	protein of unknown function UPF0027
+nso:NIASO_15555	protein rtcB
+nia:A8C56_20930	RNA-splicing ligase RtcB
+fla:SY85_20040	RNA 2',3'-cyclic phosphate--5'-hydroxyl ligase
+fgg:FSB75_18630	RtcB family protein
+arb:A9P82_10180	RNA-splicing ligase RtcB
+agi:FSB73_03250	RtcB family protein
+arac:E0W69_004425	RtcB family protein
+fln:FLA_5385	RNA-2',3'-PO4:RNA-5'-OH ligase
+fln:FLA_6082	hypothetical protein RtcB
+pseg:D3H65_25260	RtcB family protein
+pgin:FRZ67_06110	RtcB family protein
+pgo:FSB84_04875	RtcB family protein
+fls:GLV81_03365	RtcB family protein
+lacs:H4075_01850	RtcB family protein
+flp:LK994_03435	RtcB family protein
+hhy:Halhy_6076	protein of unknown function UPF0027
+sgn:SGRA_3976	hypothetical protein
+aup:AsAng_0039170	RtcB family protein
+aup:AsAng_0044230	RtcB family protein
+phe:Phep_0086	protein of unknown function UPF0027
+pep:AQ505_13395	RNA 2',3'-cyclic phosphate--5'-hydroxyl ligase
+psty:BFS30_05935	RNA-splicing ligase RtcB
+psty:BFS30_05955	RNA-splicing ligase RtcB
+pek:FFJ24_018920	RtcB family protein
+proe:H9L23_19690	RtcB family protein
+pex:IZT61_10875	RtcB family protein
+prk:H9N25_17850	RtcB family protein
+shg:Sph21_5037	protein of unknown function UPF0027
+sht:KO02_01970	RNA 2',3'-cyclic phosphate--5'-hydroxyl ligase
+sphn:BV902_15295	RNA-splicing ligase RtcB
+sphn:BV902_18300	RNA-splicing ligase RtcB
+smiz:4412673_01206	rtcB_1; RNA-splicing ligase RtcB
+smiz:4412673_01351	rtcB_2; RNA-splicing ligase RtcB
+sphz:E3D81_05995	RtcB family protein
+sphe:GFH32_06175	RtcB family protein
+sphe:GFH32_16525	RtcB family protein
+spdr:G6053_10955	RtcB family protein
+spdr:G6053_13065	RtcB family protein
+sdj:NCTC13534_02108	rtcB_1; RNA-splicing ligase RtcB
+sdj:NCTC13534_02131	rtcB_2; RNA-splicing ligase RtcB
+stha:NCTC11429_04181	rtcB; RNA-splicing ligase RtcB
+sspi:I6J01_10310	RtcB family protein
+sspi:I6J01_13585	RtcB family protein
+smui:I6J00_03930	RtcB family protein
+smui:I6J00_06715	RtcB family protein
+ssiy:JVX97_13270	RtcB family protein
+ssiy:JVX97_17355	RtcB family protein
+sfae:MUK51_06490	RtcB family protein
+sfae:MUK51_17060	RtcB family protein
+scn:Solca_0243	hypothetical protein
+scn:Solca_3875	hypothetical protein
+mup:A0256_14655	RNA-splicing ligase RtcB
+muc:MuYL_3576	tRNA-splicing ligase RtcB
+mgot:MgSA37_00547	rtcB_1; RNA-splicing ligase RtcB
+muh:HYN43_021725	RtcB family protein
+mgk:FSB76_11980	RtcB family protein
+mgk:FSB76_17660	RtcB family protein
+mrub:DEO27_014405	RtcB family protein
+mrub:DEO27_023750	RtcB family protein
+mgos:DIU38_014605	RtcB family protein
+mgos:DIU38_028175	RtcB family protein
+mmab:HQ865_20135	RtcB family protein
+mmab:HQ865_20925	RtcB family protein
+mdj:LLH06_19235	RtcB family protein
+mrob:HH214_02820	RtcB family protein
+mjj:PQO05_06125	RtcB family protein
+mjj:PQO05_06170	RtcB family protein
+oli:FKG96_22780	RtcB family protein
+sbx:CA265_18465	RNA-splicing ligase RtcB
+camu:CA2015_1436	RNA-splicing ligase RtcB
+chu:CHU_2904	conserved hypothetical protein
+sli:Slin_1492	hypothetical protein
+srd:SD10_13890	RNA 2',3'-cyclic phosphate--5'-hydroxyl ligase
+spik:EXU85_21585	RtcB family protein
+spib:G8759_17410	RtcB family protein
+soq:LQ777_15545	RtcB family protein
+rhoz:GXP67_14500	RtcB family protein
+dfe:Dfer_3725	protein of unknown function UPF0027
+dsn:HWI92_17095	RtcB family protein
+dcn:MUK70_23955	RtcB family protein
+rsi:Runsl_3734	protein of unknown function UPF0027
+rup:DTQ70_03195	RtcB family protein
+fae:FAES_3385	protein of unknown function UPF0027
+fib:A6C57_13655	RNA-splicing ligase RtcB
+als:DJ013_10285	RNA-splicing ligase RtcB
+maqa:LAG90_05005	RtcB family protein
+maqa:LAG90_09060	RtcB family protein
+hsw:Hsw_1616	hypothetical protein
+hym:N008_15670	hypothetical protein
+hyd:PK28_11720	RNA 2',3'-cyclic phosphate--5'-hydroxyl ligase
+hye:AM218_04715	RNA 2',3'-cyclic phosphate--5'-hydroxyl ligase
+hyg:AUC43_18940	RNA-splicing ligase RtcB
+hyp:A0257_00090	RNA-splicing ligase RtcB
+hyp:A0257_04320	RNA-splicing ligase RtcB
+hyz:AXW84_13285	RNA-splicing ligase RtcB
+hnv:DDQ68_07860	RNA-splicing ligase RtcB
+hyh:D3Y59_02840	RtcB family protein
+hyj:FHG12_15875	RtcB family protein
+hyj:FHG12_15885	RtcB family protein
+hqi:H9L05_14510	RtcB family protein
+hqi:H9L05_14515	RtcB family protein
+hrs:HER32_02860	RtcB family protein
+hrs:HER32_02870	RtcB family protein
+hbn:GUY19_01470	RtcB family protein
+hbn:GUY19_01475	RtcB family protein
+hbn:GUY19_02540	RNA-splicing ligase RtcB
+hts:HMJ29_19780	RtcB family protein
+hmt:MTP16_12890	RtcB family protein
+hmt:MTP16_12900	RtcB family protein
+hmt:MTP16_19225	RtcB family protein
+htb:MTX78_03440	RtcB family protein
+htb:MTX78_12410	RtcB family protein
+htb:MTX78_13660	RtcB family protein
+hyk:O9Z63_09755	RtcB family protein
+pko:PKOR_20620	RNA 2',3'-cyclic phosphate--5'-hydroxyl ligase
+ruf:TH63_14105	protein RtcB
+rti:DC20_04675	protein RtcB
+rud:TH61_03095	protein RtcB
+nib:GU926_08740	RtcB family protein
+add:HUW48_14815	RtcB family protein
+add:HUW48_25930	RtcB family protein
+aswu:HUW51_22835	RtcB family protein
+aswu:HUW51_23080	RtcB family protein
+fya:KMW28_17475	RtcB family protein
+fya:KMW28_22735	RtcB family protein
+fbt:D770_13270	hypothetical protein
+che:CAHE_0550	rtcB; RNA-splicing ligase RtcB
+chk:D4L85_07640	RtcB family protein
+chk:D4L85_07660	RtcB family protein
+fpsz:AMR72_14825	RNA 2',3'-cyclic phosphate--5'-hydroxyl ligase
+fjo:Fjoh_3458	protein of unknown function UPF0027
+fjo:Fjoh_4745	protein of unknown function UPF0027
+fjg:BB050_02854	rtcB_1; RNA-splicing ligase RtcB
+fjg:BB050_04279	rtcB_2; RNA-splicing ligase RtcB
+fbr:FBFL15_1051	rtcB; Protein of unknown function RtcB
+fco:FCOL_03070	hypothetical protein
+fco:FCOL_07605	hypothetical protein
+fin:KQS_11450	rtcB; Protein of unknown function RtcB
+fat:DVK85_06425	RtcB family protein
+fki:FK004_09785	RNA-splicing ligase RtcB
+fki:FK004_17380	RNA-splicing ligase RtcB
+falb:HYN59_00405	RNA-splicing ligase RtcB
+falb:HYN59_04120	RNA-splicing ligase RtcB
+fcr:HYN56_14765	RNA-splicing ligase RtcB
+fse:DI487_09885	RNA-splicing ligase RtcB
+fse:DI487_11035	RNA-splicing ligase RtcB
+fak:FUA48_18020	RtcB family protein
+ffl:HYN86_12730	RtcB family protein
+ffl:HYN86_19500	RtcB family protein
+fen:J0383_01485	RtcB family protein
+fcv:AWN65_01800	RNA-splicing ligase RtcB
+fcv:AWN65_02540	RNA-splicing ligase RtcB
+foe:JJC03_11890	RtcB family protein
+fsd:LXD69_17745	RtcB family protein
+flo:K1I41_05560	RtcB family protein
+fpb:NLJ00_15645	RtcB family protein
+fpb:NLJ00_23280	RtcB family protein
+faz:M0M57_13455	RtcB family protein
+fbi:L0669_14070	RtcB family protein
+fbi:L0669_21600	RtcB family protein
+fcs:TRV642_2938	Protein RtcB
+fplu:NLG42_14775	RtcB family protein
+fplu:NLG42_22745	RtcB family protein
+fhu:M0M44_15045	RtcB family protein
+fhu:M0M44_22075	RtcB family protein
+chg:AXF12_03720	RNA-splicing ligase RtcB
+capn:CBG49_02610	RNA-splicing ligase RtcB
+cgh:CGC50_08795	RNA-splicing ligase RtcB
+clk:CGC53_05250	RNA-splicing ligase RtcB
+cspu:CGC55_07145	RNA-splicing ligase RtcB
+ccyn:CGC48_02325	RNA-splicing ligase RtcB
+csto:CGC58_10805	RNA-splicing ligase RtcB
+capf:FOC45_11110	RtcB family protein
+mlt:VC82_600	hypothetical protein
+aev:EI546_13355	RtcB family protein
+prn:BW723_04770	RNA-splicing ligase RtcB
+ppec:H9W90_06235	RtcB family protein
+pcea:J3359_16990	RtcB family protein
+pcea:J3359_17030	RtcB family protein
+myr:MYRA21_0517	hypothetical protein
+myr:MYRA21_1968	hypothetical protein
+mpw:MPR_0760	tRNA-splicing ligase RtcB
+mpw:MPR_3048	tRNA-splicing ligase RtcB
+mod:AS202_02000	RNA-splicing ligase RtcB
+mod:AS202_09360	RNA-splicing ligase RtcB
+myz:BK054_02125	RNA-splicing ligase RtcB
+myz:BK054_09225	RNA-splicing ligase RtcB
+moa:I6I89_02060	RtcB family protein
+moa:I6I89_13490	RtcB family protein
+mals:NWE55_04330	RtcB family protein
+mals:NWE55_10725	RtcB family protein
+win:WPG_1501	protein RtcB
+win:WPG_1509	protein RtcB
+syi:SB49_03050	tRNA-splicing ligase
+ten:LPB136_04430	RNA-splicing ligase RtcB
+ten:LPB136_04440	RNA-splicing ligase RtcB
+tje:TJEJU_2154	RNA-splicing ligase RtcB
+tmp:F9Y86_00210	RtcB family protein
+tov:PG911_07305	RtcB family protein
+tpac:PG913_06010	RtcB family protein
+tpac:PG913_06020	RtcB family protein
+lul:LPB138_07195	RNA-splicing ligase RtcB
+lul:LPB138_07205	RNA-splicing ligase RtcB
+fop:FNB79_15405	RtcB family protein
+aalg:AREALGSMS7_03981	rtcB; RNA-splicing ligase RtcB
+oll:CW732_02525	RNA-splicing ligase RtcB
+oll:CW732_02560	RNA-splicing ligase RtcB
+oaq:DZC78_09720	RtcB family protein
+kos:KORDIASMS9_00510	rtcB; RNA-splicing ligase RtcB
+kos:KORDIASMS9_00982	rtcB; RNA-splicing ligase RtcB
+kan:IMCC3317_23970	rtcB_1; RNA-splicing ligase RtcB
+kan:IMCC3317_30260	rtcB_2; RNA-splicing ligase RtcB
+marf:CJ739_2765	RNA-splicing ligase RtcB
+aqb:D1818_18460	RtcB family protein
+aqb:D1818_18505	RtcB family protein
+aqa:D1815_12925	RtcB family protein
+aqa:D1815_12970	RtcB family protein
+aqd:D1816_14010	RtcB family protein
+aqd:D1816_14025	RtcB family protein
+psyn:E9099_07495	RtcB family protein
+psyn:E9099_07530	RtcB family protein
+afla:FHG64_05055	RtcB family protein
+anp:FK178_09000	RtcB family protein
+oci:FEZ18_11230	RtcB family protein
+mesq:C7H62_1147	RNA-2',3'-PO4:RNA-5'-OH ligase
+flg:LV716_05020	RtcB family protein
+flg:LV716_05030	RtcB family protein
+sabu:MBM09_09680	RtcB family protein
+fbm:MQE35_17380	RtcB family protein
+eao:BD94_0929	Protein RtcB
+eao:BD94_3903	RNA-2',3'-PO4:RNA-5'-OH ligase
+emn:M876_16360	protein rtcB
+een:BBD30_02645	RNA-splicing ligase RtcB
+een:BBD30_07450	RNA-splicing ligase RtcB
+elb:VO54_01725	rtcB_1; RNA-splicing ligase RtcB
+elb:VO54_02794	rtcB_2; RNA-splicing ligase RtcB
+emg:BBD33_04230	RNA-splicing ligase RtcB
+emg:BBD33_16660	RNA-splicing ligase RtcB
+ego:BBD34_08565	RNA-splicing ligase RtcB
+ego:BBD34_13485	RNA-splicing ligase RtcB
+egm:AYC65_12680	RNA-splicing ligase RtcB
+egm:AYC65_18385	RNA-splicing ligase RtcB
+elz:FCS00_06470	RtcB family protein
+elz:FCS00_11465	RtcB family protein
+chz:CHSO_4773	rtcB; RtcB protein
+cgn:OK18_06740	RNA 2',3'-cyclic phosphate--5'-hydroxyl ligase
+cih:ATE47_18075	RNA 2',3'-cyclic phosphate--5'-hydroxyl ligase
+chh:A0O34_02690	RNA-splicing ligase RtcB
+chh:A0O34_10305	RNA-splicing ligase RtcB
+cio:CEQ15_01290	RtcB family protein
+cio:CEQ15_17165	RtcB family protein
+chry:CEY12_13415	RNA-splicing ligase RtcB
+chry:CEY12_20895	RNA-splicing ligase RtcB
+cpip:CJF12_08335	RtcB family protein
+chrs:EAG08_12435	RtcB family protein
+chrs:EAG08_17780	RtcB family protein
+chrz:CO230_04065	RNA-splicing ligase RtcB
+carh:EGY05_04125	RtcB family protein
+carh:EGY05_20650	RtcB family protein
+csha:EG350_01000	RtcB family protein
+csha:EG350_13535	RtcB family protein
+cnk:EG343_12965	RtcB family protein
+cnk:EG343_22005	RtcB family protein
+cjt:EG359_13660	RtcB family protein
+cjt:EG359_21100	RtcB family protein
+cil:EG358_00665	RtcB family protein
+cil:EG358_07485	RtcB family protein
+ccau:EG346_07650	RtcB family protein
+ccau:EG346_23975	RtcB family protein
+cben:EG339_04590	RtcB family protein
+cben:EG339_13205	RtcB family protein
+cgle:NCTC11432_03082	rtcB_1; RNA-splicing ligase RtcB
+cgle:NCTC11432_05061	rtcB_2; RNA-splicing ligase RtcB
+ctai:NCTC12078_02564	rtcB_1; RNA-splicing ligase RtcB
+ctai:NCTC12078_03470	rtcB_2; RNA-splicing ligase RtcB
+clac:EG342_04140	RtcB family protein
+clac:EG342_13200	RtcB family protein
+cbp:EB354_13790	RtcB family protein
+cbp:EB354_20895	RtcB family protein
+cnp:M0D58_10280	RtcB family protein
+cnp:M0D58_17130	RtcB family protein
+ccao:H5J24_14960	RtcB family protein
+ccao:H5J24_23890	RtcB family protein
+cfae:LL667_07355	RtcB family protein
+crhi:KB553_14250	RtcB family protein
+crhi:KB553_22250	RtcB family protein
+cdae:MUU74_06015	RtcB family protein
+cdae:MUU74_17080	RtcB family protein
+ccab:PFY12_08610	RtcB family protein
+ccab:PFY12_14875	RtcB family protein
+ctur:LNP04_04720	RtcB family protein
+ctur:LNP04_10140	RtcB family protein
+chrj:CHRYMOREF3P_2670	Protein RtcB
+chrj:CHRYMOREF3P_4283	Protein RtcB
+cora:N0B40_09725	RtcB family protein
+cora:N0B40_16975	RtcB family protein
+cgam:PFY09_06465	RtcB family protein
+cgam:PFY09_11890	RtcB family protein
+cbau:H1R16_03760	RtcB family protein
+ccas:EIB73_05850	RtcB family protein
+eze:KI430_01725	RtcB family protein
+eze:KI430_13315	RtcB family protein
+ebv:F0358_06880	RtcB family protein
+ebv:F0358_16900	RtcB family protein
+efal:FH779_04390	RtcB family protein
+efal:FH779_14775	RtcB family protein
+crm:K6119_09365	RtcB family protein
+chyd:H4K34_05845	RtcB family protein
+rmr:Rmar_0504	protein of unknown function UPF0027
+rmg:Rhom172_0502	protein of unknown function UPF0027
+cte:CT0601	hypothetical protein
+cpc:Cpar_0618	protein of unknown function UPF0027
+clz:BIU88_08010	RNA-splicing ligase RtcB
+pros:CHL67_03195	RNA-splicing ligase RtcB
+cts:Ctha_1975	protein of unknown function UPF0027
+ial:IALB_1250	Hypothetical protein
+mro:MROS_0532	Hypothetical protein
+cprv:CYPRO_3003	tRNA-splicing ligase RtcB
+aae:aq_032	hypothetical protein
+hth:HTH_1018	conserved hypothetical protein
+hte:Hydth_1015	protein of unknown function UPF0027
+tal:Thal_0159	protein of unknown function UPF0027
+trd:THERU_07650	tRNA-splicing ligase RtcB
+pmx:PERMA_0847	gp160
+ttk:TST_1313	rtcB; tRNA-splicing ligase RtcB
+tam:Theam_1026	protein of unknown function UPF0027
+dte:Dester_1138	protein of unknown function UPF0027
+tma:TM1357	conserved hypothetical protein
+tmm:Tmari_1364	Protein RtcB
+tmi:THEMA_07555	tRNA-splicing ligase RtcB
+tmw:THMA_1382	tRNA-splicing ligase
+tmq:THMB_1382	tRNA-splicing ligase
+tmx:THMC_1382	tRNA-splicing ligase
+tpt:Tpet_1426	protein of unknown function UPF0027
+tnp:Tnap_1446	protein of unknown function UPF0027
+trq:TRQ2_1472	protein of unknown function UPF0027
+tna:CTN_1234	Putative uncharacterized protein
+thq:T2812B_07355	hypothetical protein
+thz:CELL2_07430	hypothetical protein
+thr:TRQ7_07675	tRNA-splicing ligase
+tle:Tlet_0926	protein of unknown function UPF0027
+tta:Theth_0400	protein of unknown function UPF0027
+phy:AJ81_02195	tRNA-splicing ligase RtcB
+tme:Tmel_0875	protein of unknown function UPF0027
+taf:THA_1132	RtcB protein
+thp:BG95_05115	tRNA-splicing ligase
+ther:Y592_05195	tRNA-splicing ligase RtcB
+tfe:JYK00_03825	RtcB family protein
+fno:Fnod_0681	protein of unknown function UPF0027
+fpe:Ferpe_0469	hypothetical protein
+fia:NA23_02645	RtcB family protein
+frr:IB67_04030	tRNA-splicing ligase
+mpz:Marpi_1304	hypothetical protein
+marn:LN42_07005	tRNA-splicing ligase
+dtn:DTL3_0361	hypothetical protein
+kol:Kole_1045	protein of unknown function UPF0027
+kpf:IX53_08385	hypothetical protein
+cpo:COPRO5265_0630	tRNA-splicing ligase
+cex:CSE_07090	hypothetical protein
+din:Selin_1287	protein of unknown function UPF0027
+ddf:DEFDS_P129	conserved hypothetical protein
+cni:Calni_1110	protein of unknown function UPF0027
+caby:Cabys_2003	rtcB; rtcB tRNA-splicing ligase RtcB
+dth:DICTH_1853	RtcB protein
+dtu:Dtur_0127	protein of unknown function UPF0027
+tye:THEYE_A1750	replication factor C subunit
+dtp:JZK55_18670	rtcB; RNA-splicing ligase RtcB
+nde:NIDE2519	conserved protein of unknown function UPF0027
+nmv:NITMOv2_3246	rtcB; tRNA-splicing ligase RtcB
+nio:NITINOP_0749	rtcB; tRNA-splicing ligase RtcB
+nja:NSJP_3890	rtcB; tRNA-splicing ligase RtcB
+nkf:Nkreftii_000241	tRNA-splicing ligase RtcB
+nif:W02_11500	rtcB; tRNA-splicing ligase RtcB
+nli:G3M70_02085	RtcB family protein
+nwt:NSPWAT_1641	rtcB; RNA-splicing ligase RtcB
+alam:RT761_01161	rtcB; RNA-splicing ligase RtcB
+bana:BARAN1_0885	rtcB; tRNA-splicing ligase RtcB
+bih:BIP78_1017	RNA-2',3'-PO4:RNA-5'-OH ligase
+mox:DAMO_1577	conserved protein of unknown function
+mja:MJ_0682	conserved hypothetical protein
+mfe:Mefer_0616	protein of unknown function UPF0027
+mvu:Metvu_1561	protein of unknown function UPF0027
+mfs:MFS40622_1498	protein of unknown function UPF0027
+mif:Metin_0800	protein of unknown function UPF0027
+mjh:JH146_1216	hypothetical protein
+mesg:MLAUSG7_1007	rtcB; tRNA-splicing ligase RtcB
+mesa:MLASG1_0768	rtcB; tRNA-splicing ligase RtcB
+mig:Metig_0681	protein of unknown function UPF0027
+mmp:MMP1392	Protein of unknown function UPF0027
+mmq:MmarC5_0186	protein of unknown function UPF0027
+mmx:MmarC6_1281	protein of unknown function UPF0027
+mmz:MmarC7_0637	protein of unknown function UPF0027
+mmd:GYY_07790	hypothetical protein
+mmak:MMKA1_16160	hypothetical protein
+mmao:MMOS7_14970	hypothetical protein
+mmad:MMJJ_14470	rtcB; RNA-splicing ligase RtcB
+mae:Maeo_0134	protein of unknown function UPF0027
+mvn:Mevan_0703	protein of unknown function UPF0027
+mvo:Mvol_0961	protein of unknown function UPF0027
+mok:Metok_1141	protein of unknown function UPF0027
+metf:CFE53_06310	RNA-splicing ligase RtcB
+mth:MTH_1597	conserved protein
+mmg:MTBMA_c01830	conserved hypothetical protein
+mwo:MWSIV6_0141	rtcB; RNA splicing ligase RtcB
+mtee:MTTB_12520	RNA-splicing ligase RtcB
+metc:MTCT_1456	conserved hypothetical protein
+mete:tca_01546	rtcB; RNA-splicing ligase RtcB
+metz:METMT2_0142	tRNA-splicing ligase RtcB
+metk:FVF72_03630	RtcB family protein
+mthm:FZP57_00610	RtcB family protein
+metj:FZP68_05625	RtcB family protein
+mst:Msp_0641	conserved hypothetical membrane-spanning protein
+metb:AW729_04565	RNA-splicing ligase RtcB
+mru:mru_0426	hypothetical protein
+mru:mru_1311	hypothetical protein
+msi:Msm_0666	conserved hypothetical protein Msm_0666
+meb:Abm4_0216	hypothetical protein
+mmil:sm9_0302	rtcB; tRNA-splicing ligase RtcB
+meye:TL18_01295	tRNA-splicing ligase
+mol:YLM1_0096	tRNA-splicing ligase RtcB family protein
+maro:MarbSA_09770	RNA-splicing ligase RtcB
+metv:K4897_03920	RtcB family protein
+mel:Metbo_0556	protein of unknown function UPF0027
+mew:MSWAN_1826	protein of unknown function UPF0027
+meth:MBMB1_1440	rtcB; tRNA-splicing ligase RtcB
+mfc:BRM9_0668	hypothetical protein
+mfi:DSM1535_0639	rtcB; tRNA-splicing ligase RtcB
+mcub:MCBB_1701	rtcB; tRNA-splicing ligase RtcB
+msub:BK009_06155	RNA-splicing ligase RtcB
+metn:BK008_01695	RNA-splicing ligase RtcB
+mett:CIT01_06620	RNA-splicing ligase RtcB
+meto:CIT02_10835	RNA-splicing ligase RtcB
+meme:HYG87_07380	RtcB family protein
+mfv:Mfer_0490	protein of unknown function UPF0027
+mka:MK1682	rtcB; Uncharacterized conserved protein
+afu:AF_0862	conserved hypothetical protein
+afg:AFULGI_00009450	hypothetical protein
+apo:Arcpr_0802	protein of unknown function UPF0027
+ave:Arcve_0987	protein of unknown function UPF0027
+ast:Asulf_02033	hypothetical protein
+fpl:Ferp_1294	protein of unknown function UPF0027
+gac:GACE_0692	tRNA-splicing ligase RtcB
+gah:GAH_02018	hypothetical protein
+pfu:PF1615	hypothetical protein
+pfi:PFC_10530	hypothetical protein
+pho:PH1602	PH1602; 871aa long hypothetical protein
+pab:PAB0383	rtcB homolog, intein containing
+pyn:PNA2_0188	hypothetical protein
+pya:PYCH_04230	hypothetical protein
+pys:Py04_1491	hypothetical protein
+pyc:TQ32_08845	tRNA-splicing ligase
+tko:TK0358	RNA terminal phosphate cyclase operon orfB homolog, UPF0027 family
+ton:TON_0714	RNA terminal phosphate cyclase
+tga:TGAM_1505	Conserved hypothetical protein
+tsi:TSIB_1552	hypothetical protein
+tba:TERMP_00599	Protein RtcB
+the:GQS_01315	hypothetical protein
+tha:TAM4_1534	Protein RtcB
+thm:CL1_1978	hypothetical protein
+tlt:OCC_11789	tRNA-splicing ligase RtcB
+ths:TES1_0931	RNA terminal phosphate cyclase
+tnu:BD01_1004	hypothetical protein
+teu:TEU_10910	Mja hyp2 intein
+tgy:X802_00405	tRNA-splicing ligase RtcB
+thv:ADU37_CDS15980	RNA-2',3'-PO4:RNA-5'-OH ligase, intein-containing
+tch:CHITON_1840	RNA-2',3'-PO4:RNA-5'-OH ligase @ intein-containing
+tpep:A0127_02520	RNA-splicing ligase RtcB
+tpie:A7C91_09700	RNA-splicing ligase RtcB
+tgg:A3K92_03830	RNA-splicing ligase RtcB
+tce:A3L02_03795	RNA-splicing ligase RtcB
+tbs:A3L01_04355	RNA-splicing ligase RtcB
+thh:CDI07_04270	RNA-splicing ligase RtcB
+tsl:A3L11_08380	RNA-splicing ligase RtcB
+ttd:A3L14_06280	RNA-splicing ligase RtcB
+tprf:A3L09_07300	RNA-splicing ligase RtcB
+trl:A3L10_02220	RNA-splicing ligase RtcB
+tpaf:A3L08_07550	RNA-splicing ligase RtcB
+thy:A3L12_07725	RNA-splicing ligase RtcB
+tic:FH039_08520	RNA-splicing ligase RtcB
+tcq:TIRI35C_1128	rtcB; tRNA-splicing ligase RtcB
+them:FPV09_01065	RNA-splicing ligase RtcB
+thei:K1720_00170	RtcB family protein
+ppac:PAP_02800	tRNA-splicing ligase RtcB
+mba:Mbar_A1252	conserved hypothetical protein
+mby:MSBRM_0351	RNA-2',3'-PO4:RNA-5'-OH ligase
+mbw:MSBRW_3473	RNA-2',3'-PO4:RNA-5'-OH ligase
+mbar:MSBR2_2031	RNA-2',3'-PO4:RNA-5'-OH ligase
+mbak:MSBR3_2141	RNA-2',3'-PO4:RNA-5'-OH ligase
+mac:MA_0266	conserved hypothetical protein
+mma:MM_1538	Replication factor C subunit
+mmaz:MmTuc01_1602	RNA-2',3'-PO4:RNA-5'-OH ligase
+mmj:MSMAS_3130	RNA-2',3'-PO4:RNA-5'-OH ligase
+mmac:MSMAC_3149	RNA-2',3'-PO4:RNA-5'-OH ligase
+mvc:MSVAZ_0294	RNA-2',3'-PO4:RNA-5'-OH ligase
+mek:MSKOL_0277	RNA-2',3'-PO4:RNA-5'-OH ligase
+mls:MSLAZ_0080	RNA-2',3'-PO4:RNA-5'-OH ligase
+metm:MSMTP_3027	RNA-2',3'-PO4:RNA-5'-OH ligase
+mef:MSWH1_0187	RNA-2',3'-PO4:RNA-5'-OH ligase
+meq:MSWHS_0198	RNA-2',3'-PO4:RNA-5'-OH ligase
+msj:MSSAC_0252	RNA-2',3'-PO4:RNA-5'-OH ligase
+msz:MSSIH_0215	RNA-2',3'-PO4:RNA-5'-OH ligase
+msw:MSSIT_0219	RNA-2',3'-PO4:RNA-5'-OH ligase
+mthr:MSTHT_2025	RNA-2',3'-PO4:RNA-5'-OH ligase
+mthe:MSTHC_1260	RNA-2',3'-PO4:RNA-5'-OH ligase
+mhor:MSHOH_3860	RNA-2',3'-PO4:RNA-5'-OH ligase
+mfz:AOB57_009440	RtcB family protein
+mbu:Mbur_2207	UPF0027-domain protein
+mmet:MCMEM_0383	RNA-2',3'-PO4:RNA-5'-OH ligase
+melo:J7W08_12045	RtcB family protein
+mmh:Mmah_0438	protein of unknown function UPF0027
+mhaz:BHR79_01315	RNA-splicing ligase RtcB
+mev:Metev_2065	protein of unknown function UPF0027
+mzh:Mzhil_1690	protein of unknown function UPF0027
+mpy:Mpsy_2320	hypothetical protein
+mzi:HWN40_10740	RtcB family protein
+mhz:Metho_0446	hypothetical protein
+mtp:Mthe_1374	protein of unknown function UPF0027
+mcj:MCON_2082	Uncharacterized protein family (UPF0027)
+mhi:Mhar_0588	hypothetical protein
+mhu:Mhun_3181	protein of unknown function UPF0027
+mrtj:KHC33_00820	RtcB family protein
+mla:Mlab_0129	protein of unknown function UPF0027
+mem:Memar_1651	protein of unknown function UPF0027
+mbg:BN140_1948	hypothetical protein
+mema:MMAB1_2517	rtcB; tRNA-splicing ligase RtcB
+mchk:MchiMG62_17500	RNA-splicing ligase RtcB
+msum:OH143_02475	RtcB family protein
+mpi:Mpet_1701	protein of unknown function UPF0027
+mend:L6E24_02145	RtcB family protein
+maqe:RJ40_00630	RtcB family protein
+mou:OU421_01300	RtcB family protein
+manq:L1994_04470	RtcB family protein
+mbn:Mboo_1792	protein of unknown function UPF0027
+mfo:Metfor_1326	hypothetical protein
+mpl:Mpal_1018	protein of unknown function UPF0027
+mpd:MCP_2028	conserved hypothetical protein
+mez:Mtc_2035	hypothetical protein
+rci:LRC484	conserved hypothetical protein
+hal:VNG_1454C	conserved hypothetical protein
+hsl:OE_3085R	rtcB; tRNA-splicing ligase RtcB
+hdl:HALDL1_12410	tRNA-splicing ligase RtcB
+hhb:Hhub_2827	rtcB; tRNA-splicing ligase RtcB
+hags:JT689_07230	RtcB family protein
+habo:JRZ79_05660	RtcB family protein
+hno:LT974_10515	RtcB family protein
+hlu:LT972_02040	RtcB family protein
+hlu:LT972_03925	RtcB family protein
+hanr:LJ422_05910	RtcB family protein
+hje:HacjB3_07335	hypothetical protein
+halh:HTSR_0561	hypothetical protein
+hhsr:HSR6_0548	hypothetical protein
+hsu:HLASF_1437	hypothetical protein
+hsf:HLASA_1424	hypothetical protein
+salr:FQU85_12110	RtcB family protein
+halr:EFA46_000460	RtcB family protein
+haad:MW046_00540	RtcB family protein
+haad:MW046_04435	RtcB family protein
+haad:MW046_10160	RtcB family protein
+halx:M0R89_01220	RtcB family protein
+haxz:M0R88_01170	RtcB family protein
+sali:L593_06610	hypothetical protein
+saim:K0C01_07665	RtcB family protein
+saim:K0C01_10740	RtcB family protein
+hara:AArcS_0849	rtcB; RNA 3'-P ligase, RtcB family protein
+hma:rrnAC0783	unknown
+hhi:HAH_1430	conserved hypothetical protein
+hhn:HISP_07305	2'-5' RNA ligase
+hab:SG26_15150	2'-5' RNA ligase
+hta:BVU17_06950	RNA-splicing ligase RtcB
+halj:G9465_08900	RtcB family protein
+halj:G9465_13090	RtcB family protein
+hsin:KDQ40_06340	RNA-splicing ligase RtcB
+nph:NP_1934A	rtcB2; homolog to tRNA-splicing ligase RtcB
+nph:NP_2178A	rtcB1; tRNA-splicing ligase RtcB
+nmo:Nmlp_1052	rtcB2; tRNA-splicing ligase RtcB
+nmo:Nmlp_2687	rtcB1; tRNA-splicing ligase RtcB
+nho:HWV23_01175	RtcB family protein
+nsal:HWV07_01520	RtcB family protein
+hut:Huta_1132	protein of unknown function UPF0027
+hut:Huta_2758	protein of unknown function UPF0027
+hti:HTIA_1009	conserved hypothetical protein (UPF0027)
+hti:HTIA_2505	RNA-2',3'-PO4:RNA-5'-OH ligase
+hala:Hrd1104_05960	RNA-splicing ligase RtcB
+hmu:Hmuk_3106	protein of unknown function UPF0027
+halz:E5139_02775	RNA-splicing ligase RtcB
+hall:LC1Hm_2443	rtcB; RNA 3'-P ligase, RtcB family protein
+hazp:GBQ70_02775	RNA-splicing ligase RtcB
+hali:BV210_01795	RNA-splicing ligase RtcB
+hsn:DV733_13805	RNA-splicing ligase RtcB
+hsn:DV733_14040	intein-containing tRNA-splicing ligase RtcB
+hds:HSR122_1982	rtcB; RNA 3'-P ligase, RtcB family protein
+hds:HSR122_2330	rtcB2; RNA 3'-P ligase, RtcB family protein
+hrr:HZS55_15420	RtcB family protein
+hpel:HZS54_07025	RtcB family protein
+hpel:HZS54_18455	RtcB family protein
+hlt:I7X12_17455	RtcB family protein
+hlt:I7X12_20180	RtcB family protein
+harc:HARCEL1_08755	RNA-splicing ligase RtcB
+hdo:MUK72_13215	RtcB family protein
+ssai:N0B31_07585	RtcB family protein
+hwa:HQ_1965A	rtcB; tRNA-splicing ligase RtcB
+hwc:Hqrw_2131	rtcB; tRNA-splicing ligase RtcB
+hvo:HVO_2712	rtcB; tRNA-splicing ligase RtcB
+hme:HFX_0513	rtcB_1; rtcB-like protein
+hme:HFX_2723	rtcB; rtcB-like protein
+hgi:ABY42_13585	tRNA-splicing ligase
+hale:G3A49_17250	RtcB family protein
+hls:KU306_07270	RtcB family protein
+hls:KU306_15020	RtcB family protein
+hln:SVXHx_1890	rtcB; RNA 3'-P ligase, RtcB family protein
+hbo:Hbor_11750	uncharacterized conserved protein
+haq:DU484_14135	RtcB family protein
+haj:DU500_14165	RtcB family protein
+haer:DU502_12280	RtcB family protein
+hra:EI982_01250	RNA-splicing ligase RtcB
+hlm:DV707_08155	RtcB family protein
+halm:FCF25_05400	RtcB family protein
+hla:Hlac_2024	protein of unknown function UPF0027
+halp:DOS48_10675	RNA-splicing ligase RtcB
+halb:EKH57_14610	RtcB family protein
+hezz:EO776_10100	RtcB family protein
+halq:Hrr1229_009835	RtcB family protein
+hss:J7656_05335	RtcB family protein
+hsai:HPS36_10550	RtcB family protein
+hazz:KI388_09415	RtcB family protein
+hae:halTADL_0189	tRNA-splicing ligase RtcB
+haln:B4589_005810	RtcB family protein
+halg:HUG10_03415	RtcB family protein
+halu:HUG12_05060	RtcB family protein
+halu:HUG12_13505	RtcB family protein
+hmp:K6T50_01630	RtcB family protein
+hre:K6T36_01445	RtcB family protein
+hrm:K6T25_14965	RtcB family protein
+hacb:Hbl1158_08545	RtcB family protein
+hdf:AArcSl_1732	rtcB; tRNA-splicing ligase RtcB
+hdf:AArcSl_2679	rtcB2; tRNA-splicing ligase RtcB
+hah:Halar_1815	protein of unknown function UPF0027
+htu:Htur_2560	protein of unknown function UPF0027
+hsal:JMJ58_16020	RtcB family protein
+hakz:J0X25_18615	RtcB family protein
+nmg:Nmag_0414	rtcB1; tRNA-splicing ligase RtcB
+nmg:Nmag_4093	rtcB2; tRNA-splicing ligase RtcB
+hxa:Halxa_0751	protein of unknown function UPF0027
+nat:NJ7G_1087	hypothetical protein
+npe:Natpe_1666	hypothetical protein
+nvr:FEJ81_08590	RtcB family protein
+npl:FGF80_03155	RtcB family protein
+nay:HYG81_01115	RtcB family protein
+haly:HYG82_04970	RtcB family protein
+hjt:DVR14_17815	intein-containing tRNA-splicing ligase RtcB
+hjt:DVR14_21945	intein-containing tRNA-splicing ligase RtcB
+hlo:J0X27_14550	RtcB family protein
+nge:Natgr_2668	hypothetical protein
+hru:Halru_1761	hypothetical protein
+halv:NGM15_00020	RtcB family protein
+nou:Natoc_1825	hypothetical protein
+hlr:HALLA_15025	tRNA-splicing ligase RtcB
+hlc:CHINAEXTREME11190	RNA-splicing ligase RtcB
+naj:B1756_16485	RNA-splicing ligase RtcB
+nag:AArcMg_2075	RNA-2',3'-PO4:RNA-5'-OH ligase
+nan:AArc1_1602	RNA 3'-P ligase, RtcB family protein
+nbg:DV706_12040	RtcB family protein
+nas:GCU68_00050	RNA-splicing ligase RtcB
+hda:BB347_07495	RNA-splicing ligase RtcB
+sawl:NGM29_07755	RtcB family protein
+sawl:NGM29_19330	RtcB family protein
+nac:AQV86_00410	tRNA-splicing ligase
+melu:MTLP_03710	RNA-splicing ligase RtcB
+meam:MU439_02205	RtcB family protein
+pto:PTO0605	RtcB protein
+fai:FAD_0098	RtcB protein
+tar:TALC_00461	hypothetical protein
+max:MMALV_03870	RNA-2',3'-PO4:RNA-5'-OH ligase
+mer:MMINT_03530	RNA-2',3'-PO4:RNA-5'-OH ligase
+mear:Mpt1_c01880	rtcB; tRNA-splicing ligase RtcB
+meuz:KRP56_02035	RtcB family protein
+marc:AR505_1406	RNA-splicing ligase RtcB
+abi:Aboo_0966	protein of unknown function UPF0027
+acf:AciM339_1019	hypothetical protein
+ape:APE_1758.1	conserved hypothetical protein
+acj:ACAM_1104	uncharacterized conserved protein
+smr:Smar_0985	protein of unknown function UPF0027
+shc:Shell_1476	protein of unknown function UPF0027
+iho:Igni_0393	protein of unknown function UPF0027
+iis:EYM_00515	tRNA-splicing ligase RtcB
+ipc:IPA_09305	tRNA-splicing ligase RtcB
+dka:DKAM_1210	protein of unknown function UPF0027
+dfd:Desfe_1313	protein of unknown function UPF0027
+dmu:Desmu_1201	protein of unknown function UPF0027
+tag:Tagg_0797	protein of unknown function UPF0027
+thg:TCELL_0298	hypothetical protein
+hbu:Hbut_0518	universally conserved protein
+pfm:Pyrfu_1301	protein of unknown function UPF0027
+pdl:Pyrde_0179	hypothetical protein
+sto:STK_12920	hypothetical protein
+soh:D1869_07485	RNA-splicing ligase RtcB
+sso:SSO0966	Conserved hypothetical protein
+sol:Ssol_1945	protein of unknown function UPF0027
+ssoa:SULA_1977	RtcB family protein
+ssol:SULB_1978	RtcB family protein
+ssof:SULC_1976	RtcB family protein
+sshi:J5U23_02510	RNA-2',3'-PO4:RNA-5'-OH ligase
+scas:SACC_08530	RNA-splicing ligase RtcB
+sai:Saci_1317	universally conserved protein
+sacn:SacN8_06420	hypothetical protein
+sacr:SacRon12I_06410	hypothetical protein
+sacs:SUSAZ_06290	tRNA-splicing ligase RtcB
+sis:LS215_1344	protein of unknown function UPF0027
+sia:M1425_1257	protein of unknown function UPF0027
+sim:M1627_1307	protein of unknown function UPF0027
+sid:M164_1241	protein of unknown function UPF0027
+siy:YG5714_1242	protein of unknown function UPF0027
+sin:YN1551_1606	protein of unknown function UPF0027
+sii:LD85_1369	protein of unknown function UPF0027
+sih:SiH_1202	archaeal RNA splicing ligase
+sir:SiRe_1120	archaeal RNA splicing ligase
+sic:SiL_1117	hypothetical protein
+sula:BFU36_01590	RNA-splicing ligase RtcB
+sule:GFS03_07065	RNA-splicing ligase RtcB
+sulo:GFS33_12475	RNA-splicing ligase RtcB
+sull:EWF20_08660	RtcB family protein
+mse:Msed_1752	protein of unknown function UPF0027
+memj:MJ1HA_1997	tRNA-splicing ligase RtcB
+mcn:Mcup_0477	conserved hypothetical protein
+mhk:DFR87_09900	RNA-splicing ligase RtcB
+mpru:DFR88_09475	RtcB family protein
+mten:GWK48_02370	RtcB family protein
+mjn:MjAS7_2880	tRNA-splicing ligase RtcB
+aho:Ahos_1417	archaeal RNA splicing ligase
+aman:B6F84_11545	RNA-splicing ligase RtcB
+abri:DFR85_10900	RNA-splicing ligase RtcB
+asul:DFR86_09860	RNA-splicing ligase RtcB
+aamb:D1866_02020	RNA-splicing ligase RtcB
+acih:HS5_28290	RNA-splicing ligase RtcB
+sacd:HS1genome_1036	RNA-splicing ligase RtcB
+sazo:D1868_04250	RNA-splicing ligase RtcB
+csty:KN1_24390	RNA-splicing ligase RtcB
+step:IC006_1178	tRNA-splicing ligase RtcB
+sahs:HS7_17940	RNA-splicing ligase RtcB
+pai:PAE0998	conserved hypothetical protein
+pis:Pisl_1219	protein of unknown function UPF0027
+pcl:Pcal_0141	protein of unknown function UPF0027
+pas:Pars_0172	protein of unknown function UPF0027
+pyr:P186_2427	hypothetical protein
+pog:Pogu_2307	hypothetical protein
+tne:Tneu_0157	protein of unknown function UPF0027
+pyw:PYWP30_00177	tRNA-splicing ligase RtcB
+cma:Cmaq_1864	protein of unknown function UPF0027
+ttn:TTX_1033	RtcB family protein, predicted to be implicated in RNA processing
+tuz:TUZN_0719	hypothetical protein
+vdi:Vdis_2242	protein of unknown function UPF0027
+vmo:VMUT_0652	hypothetical protein
+vso:Vsou_23190	RNA-splicing ligase RtcB
+tpe:Tpen_0269	protein of unknown function UPF0027
+thb:N186_02250	tRNA-splicing ligase RtcB
+tcb:TCARB_1526	RNA-2',3'-PO4:RNA-5'-OH ligase
+thf:MA03_00180	tRNA-splicing ligase
+thel:IG193_06265	RtcB family protein
+acia:SE86_05330	tRNA-splicing ligase
+clg:Calag_0669	hypothetical protein
+ffo:FFONT_0754	UPF0027 protein PF1615
+nmr:Nmar_1453	protein of unknown function UPF0027
+nir:NSED_07985	hypothetical protein
+nkr:NKOR_07955	hypothetical protein
+nid:NPIRD3C_2113	rtcB; tRNA-splicing ligase RtcB
+nin:NADRNF5_0431	rtcB; tRNA-splicing ligase RtcB
+niw:Nisw_06725	RtcB family protein
+ncl:C5F47_07660	RNA-splicing ligase RtcB
+nox:C5F49_07540	RNA-splicing ligase RtcB
+nue:C5F50_09960	RNA-splicing ligase RtcB
+nue:C5F50_10860	RNA-splicing ligase RtcB
+nip:NsoK4_01020	RtcB family protein
+nzt:NZOSNM25_000329	RtcB family protein
+nct:NMSP_0297	rtcB; tRNA-splicing ligase RtcB
+nic:DSQ20_08595	RNA-splicing ligase RtcB
+nga:Ngar_c04520	uncharacterized protein family UPF0027
+nvn:NVIE_015180	uncharacterized UPF0027 family protein
+nev:NTE_02933	hypothetical protein
+taa:NMY3_00808	rtcB; RNA-splicing ligase RtcB
+nfn:NFRAN_1800	rtcB; tRNA-splicing ligase RtcB
+ncv:NCAV_0536	rtcB; tRNA-splicing ligase RtcB
+csy:CENSYa_1073	conserved hypothetical protein
+csu:CSUB_C0047	conserved hypothetical protein
+nbv:T478_0330	tRNA-splicing ligase RtcB
+tah:SU86_008485	tRNA-splicing ligase
+niu:DSQ19_01105	RNA-splicing ligase RtcB
+niu:DSQ19_08145	RNA-splicing ligase RtcB
+ndv:NDEV_1737	rtcB; tRNA-splicing ligase RtcB
+ccai:NAS2_0232	RNA-2',3'-PO4:RNA-5'-OH ligase
+kcr:Kcr_1407	protein of unknown function UPF0027
+barc:AOA65_1209	rtcB; tRNA-splicing ligase RtcB
+barb:AOA66_0564	rtcB_1; tRNA-splicing ligase RtcB
+barb:AOA66_0996	rtcB_2; tRNA-splicing ligase RtcB
+neq:NEQ078	NEQ078
+naa:Nps_02110	tRNA-splicing ligase
+naer:MJ1_0503	tRNA-splicing ligase RtcB
+marh:Mia14_0602	RNA-3'-PO4:RNA-5'-OH ligase RtcB
+flt:Sv326_0284	RNA-2',3'-PO4:RNA-5'-OH ligase
+miy:Micr_00401	rtcB_2; tRNA-splicing ligase RtcB
+ncon:LC1Nh_1125	rtcB; tRNA-splicing ligase RtcB (3'-phosphate/5'-hydroxy nucleic acid ligase)
+loki:Lokiarch_12100	rtcB; tRNA-splicing ligase RtcB
+psyt:DSAG12_00509	rtcB; tRNA-splicing ligase RtcB
+agw:QT03_C0001G0851	hypothetical protein
+vg:40076652	rtcB, FDH44_gp189; Sphingobium phage Lacusarx; tRNA splicing ligase
+vg:20282869	LD12_gp060; Listeria phage LMTA-148; tRNA splicing ligase RtcB
+vg:55619507	56, HWC47_gp55; Corynebacterium phage Adelaide; tRNA splicing ligase RtcB
+vg:17825096	X916_gp53; Pseudomonas phage PPpW-3; tRNA splicing ligase RtcB

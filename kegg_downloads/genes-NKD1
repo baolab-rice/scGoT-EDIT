@@ -1,0 +1,587 @@
+hsa:25953	PNKD, BRP17, DYT8, FKSG19, FPD1, KIPP1184, MR-1, MR-1S, MR1, PDC, PKND1, PNKD1, R1, TAHCCP2; PNKD metallo-beta-lactamase domain containing
+hsa:85407	NKD1, Naked1; NKD inhibitor of WNT signaling pathway 1
+hsa:84080	ENKD1, C16orf48, DAKV6410, FBB11; enkurin domain containing 1
+ptr:454172	ENKD1; enkurin domain-containing protein 1 isoform X1
+ptr:465164	NKD1; protein naked cuticle homolog 1
+pps:100980942	ENKD1; enkurin domain-containing protein 1 isoform X1
+pps:100978387	NKD1; protein naked cuticle homolog 1
+ggo:101126625	ENKD1; enkurin domain-containing protein 1
+ggo:101127360	NKD1; protein naked cuticle homolog 1
+pon:100437598	NKD1; protein naked cuticle homolog 1
+pon:100446778	ENKD1; enkurin domain-containing protein 1 isoform X1
+nle:100589602	NKD1; protein naked cuticle homolog 1
+nle:100603640	ENKD1; enkurin domain-containing protein 1
+hmh:116471248	NKD1; protein naked cuticle homolog 1
+hmh:116471398	ENKD1; enkurin domain-containing protein 1
+mcc:699487	ENKD1; enkurin domain-containing protein 1
+mcc:698036	NKD1; protein naked cuticle homolog 1
+mcf:102128009	NKD1; protein naked cuticle homolog 1
+mcf:102116621	ENKD1; enkurin domain-containing protein 1
+mni:105491412	ENKD1; enkurin domain-containing protein 1 isoform X1
+mni:105492253	NKD1; protein naked cuticle homolog 1
+csab:103232692	NKD1; naked cuticle homolog 1
+csab:103233264	ENKD1; enkurin domain containing 1
+caty:105588813	NKD1; protein naked cuticle homolog 1
+caty:105589496	ENKD1; enkurin domain-containing protein 1
+panu:101001176	NKD1; protein naked cuticle homolog 1 isoform X2
+panu:101018802	ENKD1; enkurin domain-containing protein 1
+tge:112614089	ENKD1; enkurin domain-containing protein 1
+tge:112614243	NKD1; protein naked cuticle homolog 1
+mleu:105545642	NKD1; protein naked cuticle homolog 1
+mleu:105551473	ENKD1; enkurin domain-containing protein 1
+rro:104655624	ENKD1; enkurin domain-containing protein 1
+rro:104672570	NKD1; protein naked cuticle homolog 1
+rbb:108515383	ENKD1; enkurin domain-containing protein 1
+rbb:108536320	NKD1; protein naked cuticle homolog 1 isoform X1
+tfn:117087770	NKD1; protein naked cuticle homolog 1
+tfn:117088451	ENKD1; enkurin domain-containing protein 1
+pteh:111541242	NKD1; protein naked cuticle homolog 1
+pteh:111541358	ENKD1; enkurin domain-containing protein 1
+cang:105504537	ENKD1; enkurin domain-containing protein 1
+cang:105514966	NKD1; protein naked cuticle homolog 1
+cjc:100405821	NKD1; naked cuticle homolog 1
+cjc:100405700	ENKD1, C20H16orf48; enkurin domain containing 1
+sbq:101031815	ENKD1; enkurin domain-containing protein 1
+sbq:101033320	NKD1; protein naked cuticle homolog 1 isoform X1
+cimi:108305474	NKD1; protein naked cuticle homolog 1 isoform X1
+cimi:108311812	ENKD1; enkurin domain-containing protein 1
+csyr:103268217	ENKD1; enkurin domain-containing protein 1
+csyr:103259340	NKD1; protein naked cuticle homolog 1
+mmur:105859025	ENKD1; enkurin domain-containing protein 1
+mmur:105884742	NKD1; protein naked cuticle homolog 1 isoform X1
+lcat:123625050	NKD1; protein naked cuticle homolog 1 isoform X1
+lcat:123625217	ENKD1; enkurin domain-containing protein 1 isoform X1
+pcoq:105808856	NKD1; protein naked cuticle homolog 1
+pcoq:105823375	ENKD1; enkurin domain-containing protein 1
+oga:100961148	ENKD1; enkurin domain-containing protein 1
+oga:100957233	NKD1; protein naked cuticle homolog 1
+mmu:93960	Nkd1, 2810434J10Rik, 9030215G15Rik, Nkd; naked cuticle 1
+mmu:102124	Enkd1, E130303B06Rik; enkurin domain containing 1
+mcal:110300047	Nkd1; protein naked cuticle homolog 1
+mcal:110300075	Enkd1; enkurin domain-containing protein 1
+mpah:110337230	Enkd1; enkurin domain-containing protein 1
+mpah:110337316	Nkd1; protein naked cuticle homolog 1 isoform X1
+rno:291975	Enkd1; enkurin domain-containing protein 1
+rno:364952	Nkd1; protein naked cuticle homolog 1
+mcoc:116069820	Nkd1; protein naked cuticle homolog 1
+mcoc:116070065	Enkd1; enkurin domain-containing protein 1
+anu:117723089	Nkd1; protein naked cuticle homolog 1
+anu:117723269	Enkd1; enkurin domain-containing protein 1 isoform X1
+mun:110546277	Enkd1; enkurin domain-containing protein 1
+mun:110560776	Nkd1; protein naked cuticle homolog 1
+cge:100764090	Enkd1; enkurin domain-containing protein 1 isoform X1
+cge:100758544	Nkd1; protein naked cuticle homolog 1 isoform X2
+maua:101838599	Nkd1; protein naked cuticle homolog 1
+maua:101844574	Enkd1; enkurin domain-containing protein 1
+prob:127229983	Nkd1; protein naked cuticle homolog 1 isoform X1
+prob:127234532	Enkd1; enkurin domain-containing protein 1
+pleu:114681064	Enkd1; enkurin domain-containing protein 1 isoform X2
+pleu:114708499	Nkd1; protein naked cuticle homolog 1
+morg:121447123	Nkd1; protein naked cuticle homolog 1
+morg:121447385	Enkd1; enkurin domain-containing protein 1 isoform X1
+aamp:119802057	Enkd1; enkurin domain-containing protein 1
+aamp:119802333	Nkd1; protein naked cuticle homolog 1
+ngi:103738888	Enkd1; enkurin domain containing 1
+ngi:103730122	Nkd1; naked cuticle homolog 1
+hgl:101708044	Enkd1; enkurin domain containing 1
+hgl:101710791	Nkd1; naked cuticle homolog 1
+cpoc:100729925	Enkd1; enkurin domain-containing protein 1 isoform X1
+cpoc:100727264	Nkd1; protein naked cuticle homolog 1
+ccan:109691272	Enkd1; enkurin domain-containing protein 1
+ccan:109698370	Nkd1; protein naked cuticle homolog 1
+dord:105982897	Enkd1; enkurin domain-containing protein 1 isoform X1
+dord:105994403	Nkd1; protein naked cuticle homolog 1
+dsp:122119370	Nkd1; protein naked cuticle homolog 1 isoform X1
+dsp:122126268	Enkd1; enkurin domain-containing protein 1 isoform X1
+plop:125358345	Enkd1; enkurin domain-containing protein 1
+plop:125358476	Nkd1; protein naked cuticle homolog 1 isoform X1
+opi:101518460	NKD1; protein naked cuticle homolog 1
+opi:101534544	ENKD1; enkurin domain-containing protein 1
+tup:102497432	NKD1; naked cuticle homolog 1
+gvr:103586271	ENKD1; enkurin domain-containing protein 1 isoform X1
+gvr:103594950	NKD1; protein naked cuticle homolog 1
+cfa:100855812	ENKD1; enkurin domain-containing protein 1
+cfa:487288	NKD1; protein naked cuticle homolog 1 isoform X3
+clud:112646501	ENKD1; enkurin domain-containing protein 1
+clud:112659941	NKD1; protein naked cuticle homolog 1 isoform X1
+vvp:112929428	ENKD1; enkurin domain-containing protein 1
+vvp:112929566	NKD1; protein naked cuticle homolog 1
+vlg:121498070	NKD1; protein naked cuticle homolog 1
+vlg:121500038	ENKD1; enkurin domain-containing protein 1
+aml:100465903	ENKD1; enkurin domain-containing protein 1 isoform X1
+aml:100469227	NKD1; protein naked cuticle homolog 1 isoform X1
+umr:103673651	ENKD1; enkurin domain containing 1
+umr:103673914	NKD1; naked cuticle homolog 1
+uah:113252228	NKD1; protein naked cuticle homolog 1
+uah:113252373	ENKD1; enkurin domain-containing protein 1 isoform X1
+uar:123798395	NKD1; protein naked cuticle homolog 1
+uar:123803466	ENKD1; enkurin domain-containing protein 1 isoform X1
+mpuf:101683616	ENKD1; enkurin domain-containing protein 1
+mpuf:101671000	NKD1; protein naked cuticle homolog 1
+nvs:122911336	ENKD1; enkurin domain-containing protein 1 isoform X1
+nvs:122911462	NKD1; protein naked cuticle homolog 1 isoform X1
+oro:101385237	ENKD1; enkurin domain-containing protein 1
+oro:101375394	NKD1; protein naked cuticle homolog 1
+eju:114202528	NKD1; protein naked cuticle homolog 1
+eju:114203525	ENKD1; enkurin domain-containing protein 1
+zca:113935692	ENKD1; LOW QUALITY PROTEIN: enkurin domain-containing protein 1
+zca:113935437	NKD1; LOW QUALITY PROTEIN: protein naked cuticle homolog 1
+mlx:118023664	ENKD1; enkurin domain-containing protein 1 isoform X1
+mlx:118023798	NKD1; protein naked cuticle homolog 1
+nsu:110592583	ENKD1; enkurin domain-containing protein 1
+nsu:110594166	NKD1; protein naked cuticle homolog 1
+lww:102732143	NKD1; protein naked cuticle homolog 1
+lww:102738951	ENKD1; enkurin domain-containing protein 1 isoform X1
+fca:101090312	ENKD1; LOW QUALITY PROTEIN: enkurin domain-containing protein 1
+fca:101096624	NKD1; protein naked cuticle homolog 1 isoform X1
+pyu:121045273	NKD1; protein naked cuticle homolog 1 isoform X1
+pyu:121045464	ENKD1; enkurin domain-containing protein 1
+pcoo:112857269	ENKD1; enkurin domain-containing protein 1
+pcoo:112857306	NKD1; protein naked cuticle homolog 1
+pbg:122494188	NKD1; protein naked cuticle homolog 1
+pbg:122495111	ENKD1; enkurin domain-containing protein 1
+ptg:102966286	ENKD1; enkurin domain containing 1
+ptg:102972345	NKD1; naked cuticle homolog 1
+ppad:109270758	ENKD1; enkurin domain-containing protein 1
+ppad:109270951	NKD1; protein naked cuticle homolog 1 isoform X1
+hhv:120223457	ENKD1; enkurin domain-containing protein 1 isoform X1
+hhv:120238379	NKD1; protein naked cuticle homolog 1
+bta:524652	ENKD1; enkurin domain-containing protein 1
+bta:618586	NKD1; protein naked cuticle homolog 1
+bom:102267414	ENKD1; enkurin domain containing 1
+bom:102265919	NKD1; naked cuticle homolog 1
+biu:109572618	ENKD1; enkurin domain-containing protein 1 isoform X1
+biu:109572972	NKD1; protein naked cuticle homolog 1
+bbub:102393637	NKD1; protein naked cuticle homolog 1 isoform X1
+bbub:102402335	ENKD1; enkurin domain-containing protein 1 isoform X1
+bbis:104996691	ENKD1; enkurin domain-containing protein 1 isoform X1
+bbis:104999667	NKD1; protein naked cuticle homolog 1
+chx:102186041	ENKD1; enkurin domain-containing protein 1 isoform X1
+chx:102186146	NKD1; protein naked cuticle homolog 1
+oas:101115148	ENKD1; enkurin domain-containing protein 1 isoform X1
+oas:101116855	NKD1; protein naked cuticle homolog 1
+btax:128063763	ENKD1; enkurin domain-containing protein 1 isoform X1
+btax:128063764	NKD1; protein naked cuticle homolog 1
+oda:120872738	ENKD1; enkurin domain-containing protein 1 isoform X1
+oda:120872809	NKD1; protein naked cuticle homolog 1
+ccad:122420788	ENKD1; enkurin domain-containing protein 1
+ccad:122420337	NKD1; protein naked cuticle homolog 1
+ssc:100623472	ENKD1; enkurin domain-containing protein 1 isoform X1
+ssc:100626194	NKD1; protein naked cuticle homolog 1 isoform X1
+cfr:102507003	NKD1; protein naked cuticle homolog 1 isoform X1
+cbai:105074277	NKD1; protein naked cuticle homolog 1
+cbai:105074836	ENKD1; enkurin domain-containing protein 1
+cdk:105088481	ENKD1; enkurin domain-containing protein 1 isoform X1
+cdk:105097526	NKD1; LOW QUALITY PROTEIN: protein naked cuticle homolog 1
+vpc:102536183	NKD1; LOW QUALITY PROTEIN: protein naked cuticle homolog 1
+bacu:103011241	ENKD1; enkurin domain containing 1
+bacu:103017957	NKD1; naked cuticle homolog 1
+lve:103086460	ENKD1; enkurin domain-containing protein 1
+lve:103077920	NKD1; protein naked cuticle homolog 1
+oor:101271160	NKD1; protein naked cuticle homolog 1
+oor:101286227	ENKD1; enkurin domain-containing protein 1
+dle:111165011	NKD1; protein naked cuticle homolog 1
+dle:111179628	ENKD1; enkurin domain-containing protein 1 isoform X1
+pcad:102992042	NKD1; protein naked cuticle homolog 1 isoform X1
+pcad:102994976	ENKD1; enkurin domain-containing protein 1 isoform X1
+psiu:116744534	NKD1; protein naked cuticle homolog 1 isoform X1
+psiu:116744547	ENKD1; enkurin domain-containing protein 1 isoform X1
+nasi:112391762	ENKD1; enkurin domain-containing protein 1 isoform X1
+nasi:112401277	NKD1; protein naked cuticle homolog 1 isoform X1
+ecb:100066215	ENKD1; enkurin domain-containing protein 1 isoform X1
+ecb:100059048	NKD1; protein naked cuticle homolog 1
+epz:103556701	NKD1; naked cuticle homolog 1
+epz:103542530	ENKD1; enkurin domain containing 1
+eai:106822509	ENKD1; enkurin domain-containing protein 1
+eai:106822753	NKD1; protein naked cuticle homolog 1 isoform X1
+myb:102258054	ENKD1; enkurin domain containing 1
+myb:102252951	NKD1; naked cuticle homolog 1
+myd:102771658	ENKD1; enkurin domain containing 1
+myd:102764607	NKD1; naked cuticle homolog 1
+mmyo:118674363	ENKD1; enkurin domain-containing protein 1
+mmyo:118674803	NKD1; protein naked cuticle homolog 1
+mlf:102439210	NKD1; protein naked cuticle homolog 1
+mlf:102418073	ENKD1; enkurin domain-containing protein 1
+mna:107542893	ENKD1; LOW QUALITY PROTEIN: enkurin domain-containing protein 1
+pkl:118720738	NKD1; protein naked cuticle homolog 1
+pkl:118720967	ENKD1; enkurin domain-containing protein 1
+hai:109383306	NKD1; protein naked cuticle homolog 1
+dro:112296725	NKD1; protein naked cuticle homolog 1
+shon:118983854	ENKD1; enkurin domain-containing protein 1
+shon:119001136	NKD1; protein naked cuticle homolog 1 isoform X1
+ajm:119046388	NKD1; protein naked cuticle homolog 1
+ajm:119061899	ENKD1; enkurin domain-containing protein 1
+pdic:114488182	ENKD1; enkurin domain-containing protein 1 isoform X2
+pdic:118497817	NKD1; protein naked cuticle homolog 1 isoform X1
+phas:123805957	ENKD1; enkurin domain-containing protein 1
+phas:123806200	NKD1; protein naked cuticle homolog 1
+mmf:118638708	ENKD1; enkurin domain-containing protein 1
+mmf:118639470	NKD1; protein naked cuticle homolog 1
+rfq:117034261	ENKD1; enkurin domain-containing protein 1 isoform X1
+rfq:117035535	NKD1; protein naked cuticle homolog 1 isoform X1
+pale:102878479	ENKD1; enkurin domain-containing protein 1 isoform X2
+pale:102881791	NKD1; protein naked cuticle homolog 1
+pgig:120593950	ENKD1; enkurin domain-containing protein 1
+pgig:120617257	NKD1; protein naked cuticle homolog 1 isoform X1
+pvp:105292086	NKD1; protein naked cuticle homolog 1
+pvp:105305724	ENKD1; enkurin domain-containing protein 1
+ray:107512247	NKD1; protein naked cuticle homolog 1
+ray:107520304	ENKD1; enkurin domain-containing protein 1 isoform X1
+mjv:108389899	ENKD1; enkurin domain-containing protein 1
+tod:119248886	NKD1; LOW QUALITY PROTEIN: protein naked cuticle homolog 1
+tod:119248957	ENKD1; enkurin domain-containing protein 1 isoform X1
+sara:101547104	ENKD1; enkurin domain-containing protein 1
+sara:101543343	NKD1; protein naked cuticle homolog 1
+lav:100662032	ENKD1; enkurin domain-containing protein 1 isoform X3
+lav:100661172	NKD1; protein naked cuticle homolog 1
+etf:101661628	NKD1; protein naked cuticle homolog 1
+etf:101640362	ENKD1; enkurin domain-containing protein 1
+dnm:101446600	NKD1; protein naked cuticle homolog 1 isoform X1
+dnm:101444412	ENKD1; LOW QUALITY PROTEIN: enkurin domain-containing protein 1
+mdo:100021219	ENKD1; enkurin domain containing 1
+mdo:100013911	NKD1; naked cuticle homolog 1
+gas:123234640	ENKD1; enkurin domain-containing protein 1
+gas:123235303	NKD1; protein naked cuticle homolog 1
+shr:100913567	ENKD1; enkurin domain-containing protein 1 isoform X1
+shr:100929536	NKD1; protein naked cuticle homolog 1
+pcw:110207475	NKD1; protein naked cuticle homolog 1 isoform X1
+pcw:110210400	ENKD1; LOW QUALITY PROTEIN: enkurin domain-containing protein 1
+oaa:100086904	ENKD1; enkurin domain-containing protein 1
+oaa:100090897	NKD1; protein naked cuticle homolog 1
+gga:415643	ENKD1; enkurin domain-containing protein 1 isoform X1
+gga:415729	NKD1; protein naked cuticle homolog 1 isoform X2
+pcoc:116243809	ENKD1; enkurin domain-containing protein 1 isoform X1
+mgp:100541522	ENKD1; enkurin domain-containing protein 1
+mgp:100548151	NKD1; protein naked cuticle homolog 1
+cjo:107319024	NKD1; protein naked cuticle homolog 1
+cjo:107319108	ENKD1; enkurin domain-containing protein 1 isoform X4
+tpai:128082176	ENKD1; enkurin domain-containing protein 1 isoform X1
+tpai:128082228	NKD1; protein naked cuticle homolog 1
+nmel:110404115	ENKD1; enkurin domain-containing protein 1
+nmel:110404380	NKD1; protein naked cuticle homolog 1 isoform X1
+apla:101797302	ENKD1; enkurin domain-containing protein 1
+apla:101793483	NKD1; protein naked cuticle homolog 1 isoform X1
+acyg:106033198	ENKD1; enkurin domain-containing protein 1 isoform X1
+acyg:106039555	NKD1; protein naked cuticle homolog 1 isoform X1
+aful:116493861	NKD1; protein naked cuticle homolog 1 isoform X1
+aful:116493916	ENKD1; enkurin domain-containing protein 1
+tgu:100227978	ENKD1; enkurin domain-containing protein 1 isoform X2
+tgu:100223800	NKD1; protein naked cuticle homolog 1
+lsr:110476318	ENKD1; enkurin domain-containing protein 1 isoform X1
+lsr:110484413	NKD1; protein naked cuticle homolog 1
+scan:103816622	NKD1; protein naked cuticle homolog 1 isoform X2
+scan:103816710	ENKD1; enkurin domain-containing protein 1
+pmoa:120507913	ENKD1; enkurin domain-containing protein 1 isoform X1
+pmoa:120508141	NKD1; protein naked cuticle homolog 1 isoform X1
+otc:121333940	NKD1; protein naked cuticle homolog 1
+otc:121333971	ENKD1; enkurin domain-containing protein 1
+pruf:121348847	ENKD1; enkurin domain-containing protein 1
+pruf:121348852	NKD1; protein naked cuticle homolog 1
+gfr:102034345	ENKD1; enkurin domain containing 1
+gfr:102043536	NKD1; naked cuticle homolog 1
+fab:101820356	ENKD1; enkurin domain containing 1
+fab:101815801	NKD1; naked cuticle homolog 1
+phi:102108999	NKD1; protein naked cuticle homolog 1 isoform X1
+phi:102109438	ENKD1; enkurin domain-containing protein 1
+pmaj:107209697	ENKD1; enkurin domain-containing protein 1
+pmaj:107210011	NKD1; protein naked cuticle homolog 1 isoform X1
+ccae:111922458	ENKD1; enkurin domain-containing protein 1
+ccae:111934615	NKD1; protein naked cuticle homolog 1
+ccw:104687551	NKD1; protein naked cuticle homolog 1 isoform X1
+ccw:104691797	ENKD1; enkurin domain-containing protein 1
+cbrc:103620128	ENKD1; LOW QUALITY PROTEIN: enkurin domain-containing protein 1
+cbrc:103620314	NKD1; protein naked cuticle homolog 1
+etl:114055557	NKD1; protein naked cuticle homolog 1 isoform X1
+etl:114062504	ENKD1; enkurin domain-containing protein 1 isoform X1
+zab:102074353	NKD1; protein naked cuticle homolog 1 isoform X1
+zab:102075133	ENKD1; enkurin domain-containing protein 1
+achl:103805328	NKD1; protein naked cuticle homolog 1
+achl:103806395	ENKD1; enkurin domain-containing protein 1
+svg:106857005	NKD1; protein naked cuticle homolog 1
+svg:106860930	ENKD1; enkurin domain-containing protein 1
+fpg:101922281	ENKD1; enkurin domain containing 1
+fpg:101914973	NKD1; naked cuticle homolog 1
+fch:102057367	NKD1; protein naked cuticle homolog 1
+fch:102050374	ENKD1; enkurin domain-containing protein 1
+clv:102088463	ENKD1; enkurin domain-containing protein 1
+clv:102097522	NKD1; protein naked cuticle homolog 1
+egz:104125178	NKD1; protein naked cuticle homolog 1
+egz:104130260	ENKD1; LOW QUALITY PROTEIN: enkurin domain-containing protein 1
+nni:104011287	NKD1; protein naked cuticle homolog 1
+nni:104017418	ENKD1; enkurin domain-containing protein 1
+plet:104618785	NKD1; protein naked cuticle homolog 1
+plet:104621657	ENKD1; enkurin domain-containing protein 1
+pcri:104029429	NKD1; protein naked cuticle homolog 1
+pcao:104047803	ENKD1; enkurin domain-containing protein 1
+pcao:104052901	NKD1; protein naked cuticle homolog 1
+acun:113484406	ENKD1; enkurin domain-containing protein 1
+acun:113484539	NKD1; protein naked cuticle homolog 1
+tala:104368843	ENKD1; enkurin domain-containing protein 1
+tala:104369060	NKD1; protein naked cuticle homolog 1 isoform X1
+padl:103913369	ENKD1; enkurin domain-containing protein 1
+padl:103913803	NKD1; protein naked cuticle homolog 1
+afor:103896810	NKD1; protein naked cuticle homolog 1
+afor:103908381	ENKD1; enkurin domain-containing protein 1 isoform X1
+achc:115346299	ENKD1; enkurin domain-containing protein 1
+achc:115346405	NKD1; protein naked cuticle homolog 1
+hald:104313262	ENKD1; enkurin domain-containing protein 1
+hald:104320253	NKD1; protein naked cuticle homolog 1
+hle:104841500	ENKD1; enkurin domain-containing protein 1
+hle:104842583	NKD1; protein naked cuticle homolog 1
+ccri:104163695	NKD1; protein naked cuticle homolog 1
+ccri:104169603	ENKD1; enkurin domain-containing protein 1
+csti:104561858	ENKD1; enkurin domain-containing protein 1
+csti:104563489	NKD1; protein naked cuticle homolog 1
+ehs:104507657	NKD1; protein naked cuticle homolog 1
+ehs:104511227	ENKD1; LOW QUALITY PROTEIN: enkurin domain-containing protein 1
+cmac:104478983	NKD1; protein naked cuticle homolog 1
+cmac:104483290	ENKD1; enkurin domain-containing protein 1
+mui:104536698	NKD1; protein naked cuticle homolog 1
+mui:104541292	ENKD1; enkurin domain-containing protein 1
+fga:104074329	NKD1; protein naked cuticle homolog 1
+fga:104075233	ENKD1; LOW QUALITY PROTEIN: enkurin domain-containing protein 1
+gste:104255147	NKD1; protein naked cuticle homolog 1
+gste:104256754	ENKD1; enkurin domain-containing protein 1
+ldi:104342584	NKD1; protein naked cuticle homolog 1
+ldi:104353940	ENKD1; enkurin domain-containing protein 1
+mnb:103773247	NKD1; protein naked cuticle homolog 1
+mnb:103778317	ENKD1; enkurin domain-containing protein 1
+oha:104328576	ENKD1; enkurin domain-containing protein 1
+oha:104338980	NKD1; LOW QUALITY PROTEIN: protein naked cuticle homolog 1
+nnt:104409727	ENKD1; enkurin domain-containing protein 1
+nnt:104412268	NKD1; protein naked cuticle homolog 1
+shab:115601295	NKD1; protein naked cuticle homolog 1
+dpub:104301236	ENKD1; enkurin domain-containing protein 1
+dpub:104303156	NKD1; protein naked cuticle homolog 1
+pguu:104457493	NKD1; protein naked cuticle homolog 1
+pguu:104468628	ENKD1; enkurin domain-containing protein 1
+acar:104529117	NKD1; protein naked cuticle homolog 1
+acar:104522094	ENKD1; enkurin domain-containing protein 1
+cpea:104388568	NKD1; protein naked cuticle homolog 1
+cpea:104394736	ENKD1; enkurin domain-containing protein 1
+avit:104271303	ENKD1; enkurin domain-containing protein 1
+avit:104279952	NKD1; protein naked cuticle homolog 1
+cvf:104286472	NKD1; protein naked cuticle homolog 1
+cvf:104294810	ENKD1; enkurin domain-containing protein 1
+cuca:104068308	ENKD1; enkurin domain-containing protein 1
+cuca:104068344	NKD1; protein naked cuticle homolog 1
+teo:104382504	NKD1; protein naked cuticle homolog 1
+teo:104383422	ENKD1; enkurin domain-containing protein 1
+brhi:104491409	ENKD1; LOW QUALITY PROTEIN: enkurin domain-containing protein 1
+brhi:104500710	NKD1; protein naked cuticle homolog 1
+aam:106483287	NKD1; naked cuticle homolog 1
+aam:106489454	ENKD1; enkurin domain containing 1
+arow:112965337	ENKD1; enkurin domain-containing protein 1 isoform X1
+arow:112967554	NKD1; protein naked cuticle homolog 1
+npd:112943254	ENKD1; enkurin domain-containing protein 1
+npd:112944985	NKD1; protein naked cuticle homolog 1
+tgt:104568036	NKD1; protein naked cuticle homolog 1
+tgt:104574166	ENKD1; enkurin domain-containing protein 1
+dne:112984368	NKD1; protein naked cuticle homolog 1
+dne:112985457	ENKD1; enkurin domain-containing protein 1
+scam:104142476	ENKD1; LOW QUALITY PROTEIN: enkurin domain-containing protein 1
+scam:104146324	NKD1; LOW QUALITY PROTEIN: protein naked cuticle homolog 1
+asn:102387933	NKD1; protein naked cuticle homolog 1 isoform X1
+asn:102380462	ENKD1; enkurin domain-containing protein 1 isoform X1
+amj:102562041	ENKD1; enkurin domain containing 1
+amj:102564155	NKD1; naked cuticle homolog 1
+cpoo:109310424	ENKD1; enkurin domain-containing protein 1 isoform X1
+cpoo:109310531	NKD1; LOW QUALITY PROTEIN: protein naked cuticle homolog 1
+ggn:109289596	NKD1; LOW QUALITY PROTEIN: protein naked cuticle homolog 1
+pss:102448328	NKD1; protein naked cuticle homolog 1 isoform X1
+pss:102455333	ENKD1; enkurin domain-containing protein 1
+cmy:102946630	NKD1; protein naked cuticle homolog 1 isoform X1
+cmy:102937303	ENKD1; enkurin domain-containing protein 1
+cpic:101948946	NKD1; protein naked cuticle homolog 1 isoform X1
+cpic:101938885	ENKD1; enkurin domain-containing protein 1 isoform X2
+tst:117886596	NKD1; protein naked cuticle homolog 1 isoform X1
+tst:117886657	ENKD1; enkurin domain-containing protein 1 isoform X1
+cabi:116829164	NKD1; protein naked cuticle homolog 1 isoform X1
+cabi:116833723	ENKD1; enkurin domain-containing protein 1
+mrv:120384784	ENKD1; enkurin domain-containing protein 1 isoform X1
+mrv:120384796	NKD1; protein naked cuticle homolog 1 isoform X1
+acs:100560132	nkd1; naked cuticle homolog 1
+acs:100567154	enkd1; enkurin domain containing 1
+pvt:110086567	NKD1; protein naked cuticle homolog 1
+pvt:110088861	ENKD1; enkurin domain-containing protein 1
+sund:121914667	ENKD1; enkurin domain-containing protein 1 isoform X1
+sund:121914693	NKD1; protein naked cuticle homolog 1 isoform X1
+pbi:103060272	NKD1; protein naked cuticle homolog 1
+pbi:103061828	ENKD1; enkurin domain-containing protein 1
+pmur:107288906	ENKD1; enkurin domain-containing protein 1
+ctig:120300905	ENKD1; LOW QUALITY PROTEIN: enkurin domain-containing protein 1
+ctig:120312117	NKD1; protein naked cuticle homolog 1
+tsr:106540573	NKD1; protein naked cuticle homolog 1
+pgut:117670505	ENKD1; enkurin domain-containing protein 1
+pgut:117670937	NKD1; protein naked cuticle homolog 1 isoform X1
+vko:123018072	ENKD1; enkurin domain-containing protein 1
+vko:123022223	NKD1; protein naked cuticle homolog 1
+pmua:114602024	ENKD1; enkurin domain-containing protein 1
+pmua:114602229	NKD1; protein naked cuticle homolog 1 isoform X1
+zvi:118085935	NKD1; protein naked cuticle homolog 1 isoform X1
+zvi:118087492	ENKD1; enkurin domain-containing protein 1
+hcg:128334287	ENKD1; enkurin domain-containing protein 1
+hcg:128334604	NKD1; protein naked cuticle homolog 1 isoform X1
+gja:107116937	ENKD1; enkurin domain containing 1
+gja:107123382	NKD1; naked cuticle homolog 1
+stow:125443213	ENKD1; enkurin domain-containing protein 1
+stow:125443795	NKD1; protein naked cuticle homolog 1 isoform X1
+xla:779077	enkd1.L; enkurin domain-containing protein 1 isoform X1
+xla:108713992	nkd1.L; protein naked cuticle homolog 1 isoform X1
+xla:108714955	nkd1.S; protein naked cuticle homolog 1 isoform X1
+xtr:549552	nkd1; protein naked cuticle homolog 1
+xtr:496799	enkd1; enkurin domain-containing protein 1
+npr:108791890	ENKD1; enkurin domain-containing protein 1
+npr:108794933	NKD1; protein naked cuticle homolog 1
+rtem:120917426	NKD1; protein naked cuticle homolog 1
+rtem:120931728	ENKD1; enkurin domain-containing protein 1
+bbuf:120992574	ENKD1; enkurin domain-containing protein 1
+bgar:122935436	ENKD1; enkurin domain-containing protein 1
+dre:751108	nkd1; protein naked cuticle homolog 1
+dre:563309	enkd1; enkurin domain-containing protein 1
+sgh:107560037	enkd1; enkurin domain-containing protein 1
+ccar:109095154	enkd1; enkurin domain-containing protein 1
+caua:113052778	enkd1; enkurin domain-containing protein 1
+ptet:122349532	nkd1; protein naked cuticle homolog 1 isoform X1
+ptet:122350413	enkd1; enkurin domain-containing protein 1
+pprm:120468708	nkd1; protein naked cuticle homolog 1 isoform X1
+pprm:120489917	enkd1; enkurin domain-containing protein 1
+mamb:125265061	nkd1; protein naked cuticle homolog 1 isoform X1
+mamb:125279675	enkd1; enkurin domain-containing protein 1 isoform X1
+phyp:113533572	enkd1; enkurin domain-containing protein 1 isoform X1
+phyp:113541000	nkd1; protein naked cuticle homolog 1
+smeo:124380122	nkd1; protein naked cuticle homolog 1
+tfd:113648478	nkd1; protein naked cuticle homolog 1
+amex:103033941	enkd1; enkurin domain-containing protein 1
+eee:113584928	enkd1; enkurin domain-containing protein 1
+tru:101066502	nkd1; protein naked cuticle homolog 1
+tru:101062354	enkd1; enkurin domain-containing protein 1
+lco:104921659	enkd1; enkurin domain-containing protein 1 isoform X2
+lco:104940677	nkd1; protein naked cuticle homolog 1
+ncc:104956688	enkd1; enkurin domain-containing protein 1 isoform X1
+cgob:115006329	nkd1; protein naked cuticle homolog 1
+cgob:115013609	enkd1; enkurin domain-containing protein 1
+ely:117252339	enkd1; enkurin domain-containing protein 1
+ely:117259545	nkd1; protein naked cuticle homolog 1
+efo:125889930	enkd1; enkurin domain-containing protein 1
+efo:125904567	nkd1; protein naked cuticle homolog 1
+plep:121944607	nkd1; protein naked cuticle homolog 1
+plep:121944845	enkd1; enkurin domain-containing protein 1
+sluc:116037615	nkd1; protein naked cuticle homolog 1
+sluc:116054469	enkd1; enkurin domain-containing protein 1 isoform X1
+ecra:117945497	enkd1; enkurin domain-containing protein 1 isoform X1
+ecra:117946784	nkd1; protein naked cuticle homolog 1
+esp:116689742	enkd1; enkurin domain-containing protein 1 isoform X1
+esp:116690456	nkd1; protein naked cuticle homolog 1
+pflv:114555932	nkd1; protein naked cuticle homolog 1
+pflv:114556013	enkd1; enkurin domain-containing protein 1
+gat:120809699	nkd1; protein naked cuticle homolog 1 isoform X1
+gat:120831084	enkd1; enkurin domain-containing protein 1 isoform X1
+ppug:119196085	nkd1; protein naked cuticle homolog 1 isoform X1
+ppug:119224941	enkd1; enkurin domain-containing protein 1 isoform X1
+msam:119890444	nkd1; protein naked cuticle homolog 1
+msam:119891194	enkd1; enkurin domain-containing protein 1
+schu:122863777	nkd1; protein naked cuticle homolog 1 isoform X1
+schu:122875693	enkd1; enkurin domain-containing protein 1
+cud:121510232	enkd1; enkurin domain-containing protein 1 isoform X1
+cud:121514074	nkd1; protein naked cuticle homolog 1 isoform X1
+alat:119018617	nkd1; protein naked cuticle homolog 1 isoform X1
+alat:119019039	enkd1; enkurin domain-containing protein 1
+mze:101479654	nkd1; protein naked cuticle homolog 1
+mze:101473982	enkd1; enkurin domain-containing protein 1 isoform X1
+onl:100703219	nkd1; protein naked cuticle homolog 1
+onl:100691658	enkd1; enkurin domain-containing protein 1 isoform X1
+oau:116310973	enkd1; enkurin domain-containing protein 1 isoform X1
+oau:116325619	nkd1; protein naked cuticle homolog 1
+ola:101157204	nkd1; protein naked cuticle homolog 1 isoform X2
+ola:101155774	enkd1; enkurin domain-containing protein 1
+oml:112148075	enkd1; enkurin domain-containing protein 1 isoform X1
+oml:112161195	nkd1; protein naked cuticle homolog 1 isoform X1
+xma:102221785	enkd1; enkurin domain-containing protein 1
+xma:102229725	nkd1; protein naked cuticle homolog 1
+xco:114143166	nkd1; protein naked cuticle homolog 1
+xco:114155079	enkd1; enkurin domain-containing protein 1
+xhe:116718575	nkd1; protein naked cuticle homolog 1
+xhe:116730286	enkd1; enkurin domain-containing protein 1
+pret:103462647	nkd1; protein naked cuticle homolog 1
+pret:103470028	enkd1; enkurin domain-containing protein 1
+pfor:103138072	nkd1; protein naked cuticle homolog 1 isoform X1
+pfor:103145829	enkd1; enkurin domain-containing protein 1
+plai:106944705	nkd1; protein naked cuticle homolog 1 isoform X1
+plai:106956813	enkd1; enkurin domain-containing protein 1
+pmei:106914038	nkd1; protein naked cuticle homolog 1 isoform X1
+pmei:106921754	enkd1; enkurin domain-containing protein 1
+gaf:122820797	nkd1; protein naked cuticle homolog 1
+gaf:122826498	enkd1; enkurin domain-containing protein 1 isoform X1
+cvg:107088501	nkd1; protein naked cuticle homolog 1 isoform X1
+cvg:107089691	enkd1; enkurin domain-containing protein 1
+ctul:119778142	enkd1; enkurin domain-containing protein 1 isoform X1
+ctul:119781945	nkd1; LOW QUALITY PROTEIN: protein naked cuticle homolog 1
+gmu:124867216	nkd1; protein naked cuticle homolog 1 isoform X1
+gmu:124877220	enkd1; enkurin domain-containing protein 1
+nfu:107381239	nkd1; protein naked cuticle homolog 1
+nfu:107394255	enkd1; enkurin domain-containing protein 1
+kmr:108233708	enkd1; enkurin domain-containing protein 1
+kmr:108243352	nkd1; protein naked cuticle homolog 1
+alim:106517232	nkd1; protein naked cuticle homolog 1
+alim:106519924	enkd1; enkurin domain-containing protein 1
+nwh:119413235	enkd1; enkurin domain-containing protein 1
+nwh:119430140	nkd1; protein naked cuticle homolog 1
+aoce:111572248	nkd1; protein naked cuticle homolog 1
+aoce:111577287	enkd1; enkurin domain-containing protein 1
+mcep:125005449	nkd1; protein naked cuticle homolog 1 isoform X1
+mcep:125011707	enkd1; enkurin domain-containing protein 1
+csem:103397765	enkd1; enkurin domain-containing protein 1
+csem:103398554	nkd1; protein naked cuticle homolog 1
+pov:109625133	nkd1; protein naked cuticle homolog 1
+pov:109637040	enkd1; enkurin domain-containing protein 1
+ssen:122769764	enkd1; enkurin domain-containing protein 1
+ssen:122772725	nkd1; protein naked cuticle homolog 1
+hhip:117758637	nkd1; protein naked cuticle homolog 1
+hhip:117767718	enkd1; enkurin domain-containing protein 1
+hsp:118110456	nkd1; protein naked cuticle homolog 1
+hsp:118115432	enkd1; enkurin domain-containing protein 1
+sdu:111221434	nkd1; protein naked cuticle homolog 1
+sdu:111236498	enkd1; enkurin domain-containing protein 1
+slal:111665967	enkd1; enkurin domain-containing protein 1
+slal:111672302	nkd1; protein naked cuticle homolog 1
+xgl:120793312	nkd1; protein naked cuticle homolog 1
+xgl:120805087	enkd1; enkurin domain-containing protein 1
+hcq:109513998	nkd1; protein naked cuticle homolog 1
+hcq:109526617	enkd1; enkurin domain-containing protein 1 isoform X1
+bpec:110153908	enkd1; enkurin domain-containing protein 1
+bpec:110175480	nkd1; protein naked cuticle homolog 1
+malb:109955876	nkd1; protein naked cuticle homolog 1
+malb:109956560	enkd1; enkurin domain-containing protein 1 isoform X1
+bspl:114852287	nkd1; protein naked cuticle homolog 1
+bspl:114861865	enkd1; enkurin domain-containing protein 1
+sasa:106580427	enkd1; enkurin domain containing 1
+stru:115200288	enkd1; enkurin domain-containing protein 1 isoform X1
+otw:112262756	enkd1; enkurin domain-containing protein 1
+omy:110536188	enkd1; enkurin domain-containing protein 1 isoform X1
+ogo:124033585	nkd1; protein naked cuticle homolog 1
+ogo:124035237	enkd1; enkurin domain-containing protein 1
+salp:111958186	enkd1; enkurin domain-containing protein 1
+snh:120039015	enkd1; enkurin domain-containing protein 1
+els:105014300	enkd1; enkurin domain-containing protein 1 isoform X1
+els:105025698	nkd1; protein naked cuticle homolog 1 isoform X1
+sfm:108920170	enkd1; enkurin domain-containing protein 1 isoform X1
+pki:111848233	nkd1; protein naked cuticle homolog 1
+pki:111854374	enkd1; enkurin domain-containing protein 1
+aang:118215711	nkd1; protein naked cuticle homolog 1
+aang:118237364	enkd1; enkurin domain-containing protein 1 isoform X1
+loc:102698462	enkd1; enkurin domain-containing protein 1
+loc:102686499	nkd1; protein naked cuticle homolog 1
+pspa:121303216	enkd1; enkurin domain-containing protein 1 isoform X1
+pspa:121325840	nkd1; protein naked cuticle homolog 1 isoform X1
+arut:117397682	enkd1; LOW QUALITY PROTEIN: enkurin domain-containing protein 1
+psex:120535206	nkd1; protein naked cuticle homolog 1
+psex:120538744	enkd1; enkurin domain-containing protein 1 isoform X1
+lcm:102357174	ENKD1; enkurin domain containing 1
+lcm:102355683	NKD1; naked cuticle homolog 1
+cmk:103176172	nkd1; protein naked cuticle homolog 1 isoform X1
+cmk:103172946	enkd1; enkurin domain-containing protein 1
+rtp:109927976	enkd1; enkurin domain-containing protein 1
+cpla:122543168	enkd1; enkurin domain-containing protein 1 isoform X1
+cpla:122558414	nkd1; protein naked cuticle homolog 1 isoform X1
+shx:MS3_00008726	ENKD1; Enkurin domain-containing protein 1

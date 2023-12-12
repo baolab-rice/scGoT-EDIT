@@ -1,0 +1,64 @@
+ENTRY       6910              CDS       T01001
+SYMBOL      TBX5, HOS
+NAME        (RefSeq) T-box transcription factor 5
+ORTHOLOGY   K10179  T-box protein 5
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00433  Holt-Oram syndrome
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03000 Transcription factors [BR:hsa03000]
+                6910 (TBX5)
+            Transcription factors [BR:hsa03000]
+             Eukaryotic type
+              Other transcription factors
+               T-box
+                6910 (TBX5)
+POSITION    12:complement(114353911..114408442)
+MOTIF       Pfam: T-box
+DBLINKS     NCBI-GeneID: 6910
+            NCBI-ProteinID: NP_000183
+            OMIM: 601620
+            HGNC: 11604
+            Ensembl: ENSG00000089225
+            Pharos: Q99593(Tbio)
+            UniProt: Q99593
+STRUCTURE   PDB
+AASEQ       518
+            MADADEGFGLAHTPLEPDAKDLPCDSKPESALGAPSKSPSSPQAAFTQQGMEGIKVFLHE
+            RELWLKFHEVGTEMIITKAGRRMFPSYKVKVTGLNPKTKYILLMDIVPADDHRYKFADNK
+            WSVTGKAEPAMPGRLYVHPDSPATGAHWMRQLVSFQKLKLTNNHLDPFGHIILNSMHKYQ
+            PRLHIVKADENNGFGSKNTAFCTHVFPETAFIAVTSYQNHKITQLKIENNPFAKGFRGSD
+            DMELHRMSRMQSKEYPVVPRSTVRQKVASNHSPFSSESRALSTSSNLGSQYQCENGVSGP
+            SQDLLPPPNPYPLPQEHSQIYHCTKRKEEECSTTDHPYKKPYMETSPSEEDSFYRSSYPQ
+            QQGLGASYRTESAQRQACMYASSAPPSEPVPSLEDISCNTWPSMPSYSSCTVTTVQPMDR
+            LPYQHFSAHFTSGPLVPRLAGMANHGSPQLGEGMFQHQTSVAHQPVVRQCGPQTGLQSPG
+            TLQPPEFLYSHGVPRTLSPHQYHSVHGVGMVPEWSDNS
+NTSEQ       1557
+            atggccgacgcagacgagggctttggcctggcgcacacgcctctggagcctgacgcaaaa
+            gacctgccctgcgattcgaaacccgagagcgcgctcggggcccccagcaagtccccgtcg
+            tccccgcaggccgccttcacccagcagggcatggagggaatcaaagtgtttctccatgaa
+            agagaactgtggctaaaattccacgaagtgggcacggaaatgatcataaccaaggctgga
+            aggcggatgtttcccagttacaaagtgaaggtgacgggccttaatcccaaaacgaagtac
+            attcttctcatggacattgtacctgccgacgatcacagatacaaattcgcagataataaa
+            tggtctgtgacgggcaaagctgagcccgccatgcctggccgcctgtacgtgcacccagac
+            tcccccgccaccggggcgcattggatgaggcagctcgtctccttccagaaactcaagctc
+            accaacaaccacctggacccatttgggcatattattctaaattccatgcacaaataccag
+            cctagattacacatcgtgaaagcggatgaaaataatggatttggctcaaaaaatacagcg
+            ttctgcactcacgtctttcctgagactgcgtttatagcagtgacttcctaccagaaccac
+            aagatcacgcaattaaagattgagaataatccctttgccaaaggatttcggggcagtgat
+            gacatggagctgcacagaatgtcaagaatgcaaagtaaagaatatcccgtggtccccagg
+            agcaccgtgaggcaaaaagtggcctccaaccacagtcctttcagcagcgagtctcgagct
+            ctctccacctcatccaatttggggtcccaataccagtgtgagaatggtgtttccggcccc
+            tcccaggacctcctgcctccacccaacccatacccactgccccaggagcatagccaaatt
+            taccattgtaccaagaggaaagaggaagaatgttccaccacagaccatccctataagaag
+            ccctacatggagacatcacccagtgaagaagattccttctaccgctctagctatccacag
+            cagcagggcctgggtgcctcctacaggacagagtcggcacagcggcaagcttgcatgtat
+            gccagctctgcgccccccagcgagcctgtgcccagcctagaggacatcagctgcaacacg
+            tggccaagcatgccttcctacagcagctgcaccgtcaccaccgtgcagcccatggacagg
+            ctaccctaccagcacttctccgctcacttcacctcggggcccctggtccctcggctggct
+            ggcatggccaaccatggctccccacagctgggagagggaatgttccagcaccagacctcc
+            gtggcccaccagcctgtggtcaggcagtgtgggcctcagactggcctgcagtcccctggc
+            acccttcagccccctgagttcctctactctcatggcgtgccaaggactctatcccctcat
+            cagtaccactctgtgcacggagttggcatggtgccagagtggagcgacaatagctaa
+///

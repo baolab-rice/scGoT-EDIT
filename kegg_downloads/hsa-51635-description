@@ -1,0 +1,51 @@
+ENTRY       51635             CDS       T01001
+SYMBOL      DHRS7, CGI-86, SDR34C1, retDSR4, retSDR4
+NAME        (RefSeq) dehydrogenase/reductase 7
+ORTHOLOGY   K11165  dehydrogenase/reductase SDR family member 7 [EC:1.1.-.-]
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09190 Not Included in Pathway or Brite
+              09191 Unclassified: metabolism
+               99980 Enzymes with EC numbers
+                51635 (DHRS7)
+            Enzymes [BR:hsa01000]
+             1. Oxidoreductases
+              1.1  Acting on the CH-OH group of donors
+               1.1.-
+                1.1.-.-
+                 51635 (DHRS7)
+POSITION    14:complement(60144119..60169889)
+MOTIF       Pfam: adh_short adh_short_C2 KR 2-Hacid_dh_C
+DBLINKS     NCBI-GeneID: 51635
+            NCBI-ProteinID: NP_057113
+            OMIM: 612833
+            HGNC: 21524
+            Ensembl: ENSG00000100612
+            Pharos: Q9Y394(Tdark)
+            UniProt: Q9Y394
+AASEQ       339
+            MNWELLLWLLVLCALLLLLVQLLRFLRADGDLTLLWAEWQGRRPEWELTDMVVWVTGASS
+            GIGEELAYQLSKLGVSLVLSARRVHELERVKRRCLENGNLKEKDILVLPLDLTDTGSHEA
+            ATKAVLQEFGRIDILVNNGGMSQRSLCMDTSLDVYRKLIELNYLGTVSLTKCVLPHMIER
+            KQGKIVTVNSILGIISVPLSIGYCASKHALRGFFNGLRTELATYPGIIVSNICPGPVQSN
+            IVENSLAGEVTKTIGNNGDQSHKMTTSRCVRLMLISMANDLKEVWISEQPFLLVTYLWQY
+            MPTWAWWITNKMGKKRIENFKSGVDADSSYFKIFKTKHD
+NTSEQ       1020
+            atgaactgggagctgctgctgtggctgctggtgctgtgcgcgctgctcctgctcttggtg
+            cagctgctgcgcttcctgagggctgacggcgacctgacgctactatgggccgagtggcag
+            ggacgacgcccagaatgggagctgactgatatggtggtgtgggtgactggagcctcgagt
+            ggaattggtgaggagctggcttaccagttgtctaaactaggagtttctcttgtgctgtca
+            gccagaagagtgcatgagctggaaagggtgaaaagaagatgcctagagaatggcaattta
+            aaagaaaaagatatacttgttttgccccttgacctgaccgacactggttcccatgaagcg
+            gctaccaaagctgttctccaggagtttggtagaatcgacattctggtcaacaatggtgga
+            atgtcccagcgttctctgtgcatggataccagcttggatgtctacagaaagctaatagag
+            cttaactacttagggacggtgtccttgacaaaatgtgttctgcctcacatgatcgagagg
+            aagcaaggaaagattgttactgtgaatagcatcctgggtatcatatctgtacctctttcc
+            attggatactgtgctagcaagcatgctctccggggtttttttaatggccttcgaacagaa
+            cttgccacatacccaggtataatagtttctaacatttgcccaggacctgtgcaatcaaat
+            attgtggagaattccctagctggagaagtcacaaagactataggcaataatggagaccag
+            tcccacaagatgacaaccagtcgttgtgtgcggctgatgttaatcagcatggccaatgat
+            ttgaaagaagtttggatctcagaacaacctttcttgttagtaacatatttgtggcaatac
+            atgccaacctgggcctggtggataaccaacaagatggggaagaaaaggattgagaacttt
+            aagagtggtgtggatgcagactcttcttattttaaaatctttaagacaaaacatgactga
+///

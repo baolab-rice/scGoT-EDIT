@@ -1,0 +1,65 @@
+ENTRY       6242              CDS       T01001
+SYMBOL      RTKN
+NAME        (RefSeq) rhotekin
+ORTHOLOGY   K24024  rhotekin
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04990 Domain-containing proteins not elsewhere classified [BR:hsa04990]
+                6242 (RTKN)
+            Domain-containing proteins not elsewhere classified [BR:hsa04990]
+             Pleckstrin homology (PH) domain-containing proteins
+              Other PH domain-containing proteins
+               6242 (RTKN)
+POSITION    2:complement(74425835..74441937)
+MOTIF       Pfam: Anillin PH HR1
+DBLINKS     NCBI-GeneID: 6242
+            NCBI-ProteinID: NP_001015055
+            OMIM: 602288
+            HGNC: 10466
+            Ensembl: ENSG00000114993
+            Pharos: Q9BST9(Tbio)
+            UniProt: Q9BST9
+AASEQ       563
+            MFSRNHRSRVTVARGSALEMEFKRGRFRLSLFSDLPEDTELQRKLDHEIRMREGACKLLA
+            ACSQREQALEATKSLLVCNSRILSYMGELQRRKEAQVLGKTSRRPSDSGPPAERSPCRGR
+            VCISDLRIPLMWKDTEYFKNKGDLHRWAVFLLLQLGEHIQDTEMILVDRTLTDISFQSNV
+            LFAEAGPDFELRLELYGACVEEEGALTGGPKRLATKLSSSLGRSSGRRVRASLDSAGGSG
+            SSPILLPTPVVGGPRYHLLAHTTLTLAAVQDGFRTHDLTLASHEENPAWLPLYGSVCCRL
+            AAQPLCMTQPTASGTLRVQQAGEMQNWAQVHGVLKGTNLFCYRQPEDADTGEEPLLTIAV
+            NKETRVRAGELDQALGRPFTLSISNQYGDDEVTHTLQTESREALQSWMEALWQLFFDMSQ
+            WKQCCDEIMKIETPAPRKPPQALAKQGSLYHEMAIEPLDDIAAVTDILTQREGARLETPP
+            PWLAMFTDQPALPNPCSPASVAPAPDWTHPLPWGRPRTFSLDAVPPDHSPRARSVAPLPP
+            QRSPRTRGLCSKGQPRTWLQSPV
+NTSEQ       1692
+            atgttctcccgaaaccaccggagccgggtcaccgtggccaggggctccgccctggagatg
+            gagttcaaacgcggccgcttccgactcagcctcttcagcgacctgcccgaggacacggag
+            ttgcagaggaagctagaccatgagatccggatgagggaaggggcctgtaagctgctggca
+            gcctgctcccagcgagagcaggctctggaggccaccaagagcctgctagtgtgcaacagc
+            cgcatcctcagctacatgggcgagctgcagcggcgcaaggaggcgcaggtgctggggaag
+            acaagccggcggccttctgacagtggcccgcccgctgagcgctccccctgccgcggccgg
+            gtctgcatctctgacctccggattccactcatgtggaaggacacagaatatttcaagaac
+            aaaggtgacttgcaccgctgggctgtgttcctgctgctgcagctgggggaacacatccag
+            gacacagagatgatcctagtggacaggaccctcacagacatctcctttcagagcaatgtg
+            ctcttcgctgaggcggggccagactttgaactgcggttagagctgtatggggcctgtgtg
+            gaagaagagggggccctgactggcggccccaagaggcttgccaccaaactcagcagctcc
+            ctgggccgctcctcagggaggcgtgtccgggcatcgctggacagtgctgggggttcaggg
+            agcagtcccatcttgctccccaccccagttgttggtggtcctcgttaccacctcttggct
+            cacaccacactcaccctggcagcagtgcaagatggattccgcacacatgacctcaccctt
+            gccagtcatgaggagaaccctgcctggctgcccctttatggtagcgtgtgttgccgtctg
+            gcagctcagcctctctgcatgactcagcccactgcaagtggtaccctcagggtgcagcaa
+            gctggggagatgcagaactgggcacaagtgcatggagttctgaaaggcacaaacctcttc
+            tgttaccggcaacctgaggatgcagacactggggaagagccgctgcttactattgctgtc
+            aacaaggagactcgagtccgggcaggggagctggaccaggctctaggacggcccttcacc
+            ctaagcatcagtaaccagtatggggatgatgaggtgacacacacccttcagacagaaagt
+            cgggaagcactgcagagctggatggaggctctgtggcagcttttctttgacatgagccaa
+            tggaagcagtgctgtgatgaaatcatgaaaattgaaactcctgctccccggaaaccaccc
+            caagcactggcaaagcaggggtccttgtaccatgagatggctattgagccgctggatgac
+            atcgcagcggtgacagacatcctgacccagcgggagggcgcaaggctggagacaccccca
+            ccctggctggcaatgtttacagaccagcctgccctgcctaacccctgctcgcctgcctca
+            gtggccccagccccagactggacccaccccctgccctgggggagaccccgaaccttttcc
+            ctggatgctgtccccccagaccactcccctagggctcgctcggttgcccccctcccacct
+            cagcgatccccacggaccagaggcctctgcagcaaaggccaacctcgcacttggctccag
+            tcaccagtgtga
+///

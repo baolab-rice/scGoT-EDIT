@@ -1,0 +1,84 @@
+ENTRY       346389            CDS       T01001
+SYMBOL      MACC1, 7A5, SH3BP4L
+NAME        (RefSeq) MET transcriptional regulator MACC1
+ORTHOLOGY   K23702  metastasis-associated in colon cancer protein 1
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               04990 Domain-containing proteins not elsewhere classified [BR:hsa04990]
+                346389 (MACC1)
+            Domain-containing proteins not elsewhere classified [BR:hsa04990]
+             Src homology (SH) domain-containing proteins
+              Other SH2 and SH3-containing proteins
+               346389 (MACC1)
+POSITION    7:complement(20134655..20217384)
+MOTIF       Pfam: SH3_2 ZU5 TcpQ
+DBLINKS     NCBI-GeneID: 346389
+            NCBI-ProteinID: NP_877439
+            OMIM: 612646
+            HGNC: 30215
+            Ensembl: ENSG00000183742
+            Pharos: Q6ZN28(Tbio)
+            UniProt: Q6ZN28
+AASEQ       852
+            MLITERKHFRSGRIAQSMSEANLIDMEAGKLSKSCNITECQDPDLLHNWPDAFTLRGNNA
+            SKVANPFWNQLSASNPFLDDITQLRNNRKRNNISILKEDPFLFCREIENGNSFDSSGDEL
+            DVHQLLRQTSSRNSGRSKSVSELLDILDDTAHAHQSIHNSDQILLHDLEWLKNDREAYKM
+            AWLSQRQLARSCLDLNTISQSPGWAQTQLAEVTIACKVNHQGGSVQLPESDITVHVPQGH
+            VAVGEFQEVSLRAFLDPPHMLNHDLSCTVSPLLEIMLGNLNTMEALLLEMKIGAEVRKDP
+            FSQVMTEMVCLHSLGKEGPFKVLSNCYIYKDTIQVKLIDLSQVMYLVVAAQAKALPSPAA
+            TIWDYIHKTTSIGIYGPKYIHPSFTVVLTVCGHNYMPGQLTISDIKKGGKNISPVVFQLW
+            GKQSFLLDKPQDLSISIFSCDPDFEVKTEGERKEIKQKQLEAGEVVHQQFLFSLVEHREM
+            HLFDFCVQVEPPNGEPVAQFSITTPDPTPNLKRLSNLPGYLQKKEEIKSAPLSPKILVKY
+            PTFQDKTLNFSNYGVTLKAVLRQSKIDYFLEYFKGDTIALLGEGKVKAIGQSKVKEWYVG
+            VLRGKIGLVHCKNVKVISKEQVMFMSDSVFTTRNLLEQIVLPLKKLTYIYSVVLTLVSEK
+            VYDWKVLADVLGYSHLSLEDFDQIQADKESEKVSYVIKKLKEDCHTERNTRKFLYELIVA
+            LLKMDCQELVARLIQEAAVLTSAVKLGKGWRELAEKLVRLTKQQMEAYEIPHRGNTGDVA
+            VEMMWKPAYDFLYTWSAHYGNNYRDVLQDLQSALDRMKNPVTKHWRELTGVLILVNSLEV
+            LRVTAFSTSEEV
+NTSEQ       2559
+            atgctaatcactgaaagaaaacattttcggtcaggaagaattgcacaaagtatgtctgaa
+            gcaaatttgattgacatggaagctggaaaactctcaaaaagttgcaatattacagaatgc
+            caggacccagacttgcttcacaattggccggatgctttcacccttcgtggtaataatgct
+            tccaaagttgcaaatccattctggaatcaactgtctgcttctaacccatttttggatgac
+            ataactcaactaagaaataacaggaagagaaataatatttccatcttaaaggaagatcct
+            tttcttttctgtagagaaatagaaaatggaaattcttttgattcctccggtgatgaactt
+            gatgtgcatcagttacttaggcagacttcctcaagaaattctggaagatctaaaagtgtt
+            tcagaacttctggacattttagacgacacagcacatgcccatcagagtatacataactct
+            gaccagatcctactacacgacttagagtggcttaaaaatgatcgggaggcttataaaatg
+            gcttggttaagtcaacgccagctggcccgctcctgccttgatttgaatacaattagtcag
+            agccctggatgggcccagacacaacttgcggaggtcaccatagcttgcaaagtaaaccat
+            caaggagggtcagtacaattacctgaatcagacatcactgttcatgtgccccaaggtcat
+            gtggctgtgggagaattccaagaggtgtctctaagggctttccttgatccgccacacatg
+            cttaaccatgatctttcgtgcactgtgagcccgttgttggaaatcatgttaggcaacctc
+            aatacaatggaagcccttttgctggagatgaaaattggggctgaagtaagaaaggatcct
+            ttcagccaagtcatgacagaaatggtgtgtttacacagcttgggtaaagaaggccctttt
+            aaagttttaagcaactgctacatttataaagacaccatccaagtcaagctaatcgacttg
+            agtcaggtaatgtatctagtggttgctgcacaagctaaagctcttccgtcaccagctgcc
+            accatttgggattatatccacaaaaccacctcaattggaatttatggacccaaatatatc
+            catcccagttttactgttgttttaacagtttgtggacacaattatatgccaggacagctt
+            acaatttctgatattaagaagggtggaaaaaacatatctccagttgtgtttcagctctgg
+            gggaagcagtcatttttacttgacaagccacaagatttaagtatttctattttttcctgt
+            gatcctgattttgaagtaaagacagaaggagaaaggaaagaaattaaacaaaagcagttg
+            gaagcaggtgaagtagttcatcaacaatttttattttctttagttgagcacagagagatg
+            cacttgtttgatttttgtgttcaagtggagcctcccaatggtgaaccagttgcacagttc
+            tctatcactactcctgatccaaccccaaacctaaaaagactctcgaatctgccaggctat
+            ttgcagaagaaggaggaaatcaagtctgctcctttatcaccaaaaattcttgttaaatat
+            cctacatttcaagataaaacattgaactttagcaactatggggtaaccctgaaggcagtg
+            ctaagacaaagcaagattgattacttccttgaatatttcaaaggggacacaatagctctc
+            ctcggggaaggtaaggtaaaagctattggtcagtccaaagtgaaagaatggtatgtagga
+            gtcctcagaggtaagattggacttgtacactgcaaaaatgtcaaggtgatttcaaaggag
+            caagtaatgtttatgtcagatagtgtctttacaaccagaaatcttcttgaacagattgtc
+            ctgcctttaaaaaaattgacttatatctactcagttgtattaaccttggtgtcagaaaaa
+            gtttatgattggaaagttttagctgatgtcctgggttactcacatctgtccctggaagat
+            tttgatcaaattcaagcagacaaagaatcagagaaagtttcttatgttataaagaagtta
+            aaggaagattgccacacagagagaaatacaaggaagtttctgtatgaacttattgtggct
+            cttctgaaaatggattgccaagagttagtcgcacgtctcatccaagaagctgctgttctg
+            acttcagctgtcaagcttggaaaaggctggagggaactagctgaaaagttagtacgactc
+            acaaagcaacaaatggaggcatatgaaattcctcatcgaggaaacactggagatgttgct
+            gttgagatgatgtggaaacctgcctatgattttctgtatacctggagtgctcactatgga
+            aataactacagagatgtgttacaagaccttcagtcagctttggacagaatgaaaaaccct
+            gtgactaaacactggagagaattaactggagttttaatactagtaaattctttggaggtt
+            ttgagagtaactgcattctccacttctgaggaagtatag
+///

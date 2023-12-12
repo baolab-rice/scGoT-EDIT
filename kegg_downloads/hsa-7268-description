@@ -1,0 +1,54 @@
+ENTRY       7268              CDS       T01001
+SYMBOL      TTC4, CNS1
+NAME        (RefSeq) tetratricopeptide repeat domain 4
+ORTHOLOGY   K24927  tetratricopeptide repeat protein 4
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               03110 Chaperones and folding catalysts [BR:hsa03110]
+                7268 (TTC4)
+            Chaperones and folding catalysts [BR:hsa03110]
+             Other chaperones and cochaperones
+              Others
+               7268 (TTC4)
+POSITION    1:54715861..54742657
+MOTIF       Pfam: Wheel TPR_2 TPR_1 TPR_16 ANAPC3 TPR_19 DUF357
+DBLINKS     NCBI-GeneID: 7268
+            NCBI-ProteinID: NP_004614
+            OMIM: 606753
+            HGNC: 12394
+            Ensembl: ENSG00000243725
+            Pharos: O95801(Tdark)
+            UniProt: O95801
+STRUCTURE   PDB
+AASEQ       387
+            MEQPGQDPTSDDVMDSFLEKFQSQPYRGGFHEDQWEKEFEKVPLFMSRAPSEIDPRENPD
+            LACLQSIIFDEERSPEEQAKTYKDEGNDYFKEKDYKKAVISYTEGLKKKCADPDLNAVLY
+            TNRAAAQYYLGNFRSALNDVTAARKLKPCHLKAIIRGALCHLELKHFAEAVNWCDEGLQI
+            DAKEKKLLEMRAKADKLKRIEQRDVRKANLKEKKERNQNEALLQAIKARNIRLSEAACED
+            EDSASEGLGELFLDGLSTENPHGARLSLDGQGRLSWPVLFLYPEYAQSDFISAFHEDSRF
+            IDHLMVMFGETPSWDLEQKYCPDNLEVYFEDEDRAELYRVPAKSTLLQVLQHQRYFVKAL
+            TPAFLVCVGSSPFCKNFLRGRKVYQIR
+NTSEQ       1164
+            atggaacaacctgggcaggatcccacctcagacgacgtcatggactcgttcctggaaaag
+            ttccagagccagccttaccgtggcggctttcatgaggaccagtgggagaaggaatttgaa
+            aaggtccccctatttatgtcgagagcgccatcagaaattgatcccagggagaatcctgac
+            ttggcttgtctccagtcaattatttttgatgaggagcgttctccagaagaacaggccaag
+            acctataaagatgagggcaatgattactttaaagaaaaagactacaagaaagctgtaatt
+            tcatacactgaaggcttaaagaagaaatgtgcagatcctgatttgaatgctgtcctttat
+            accaaccgggcagcagcacagtactatctgggcaattttcgttctgctctcaatgatgtg
+            acagctgccagaaagctaaaaccctgccacctcaaagcaataataagaggtgccttatgc
+            catctggaactgaaacactttgccgaggccgtgaactggtgtgatgagggactgcaaata
+            gatgccaaagagaagaagcttctggaaatgagggctaaagcagacaagctgaagcgaatt
+            gaacagagggatgtgaggaaagccaacttgaaagaaaagaaggagaggaatcagaatgag
+            gctttactccaggccatcaaggctaggaatatcaggctctcagaagctgcctgtgaggat
+            gaagattcagcctcagaaggtctaggtgagcttttcctggatggactcagcactgagaac
+            ccccatggagccaggctgagtctagatggccagggcaggctgagctggcctgtgctcttt
+            ctgtacccagagtatgcccagtcggacttcatctctgcttttcatgaggactccaggttt
+            attgatcatctaatggtgatgtttggtgaaacaccctcttgggacctagagcaaaaatat
+            tgccctgataatttggaggtctactttgaggatgaggacagggcagaactataccgggtg
+            cctgccaagagcaccttgctacaggttctacagcaccagaggtactttgtaaaagccctg
+            acaccagcatttttggtctgtgtaggatcctctcctttttgcaagaattttctccggggg
+            agaaaggtgtaccagatacgatga
+///

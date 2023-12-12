@@ -1,0 +1,1 @@
+alias vsearch="/Users/mingmingcao/Desktop/Programs/vsearch/vsearch-2.22.1-macos-aarch64/bin/vsearch"

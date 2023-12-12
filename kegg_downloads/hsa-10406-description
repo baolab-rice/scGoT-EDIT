@@ -1,0 +1,36 @@
+ENTRY       10406             CDS       T01001
+SYMBOL      WFDC2, EDDM4, HE4, WAP5, dJ461P17.6
+NAME        (RefSeq) WAP four-disulfide core domain 2
+ORTHOLOGY   K23636  WAP four-disulfide core domain protein 2
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09181 Protein families: metabolism
+               01002 Peptidases and inhibitors [BR:hsa01002]
+                10406 (WFDC2)
+            Peptidases and inhibitors [BR:hsa01002]
+             Peptidase inhibitors
+              Family I17: WAP-type family
+               10406 (WFDC2)
+POSITION    20:45469753..45481532
+MOTIF       Pfam: WAP
+DBLINKS     NCBI-GeneID: 10406
+            NCBI-ProteinID: NP_006094
+            OMIM: 617548
+            HGNC: 15939
+            Ensembl: ENSG00000101443
+            Pharos: Q14508(Tbio)
+            UniProt: Q14508 A0A384MTN6
+AASEQ       124
+            MPACRLGPLAAALLLSLLLFGFTLVSGTGAEKTGVCPELQADQNCTQECVSDSECADNLK
+            CCSAGCATFCSLPNDKEGSCPQVNINFPQLGLCRDQCQVDSQCPGQMKCCRNGCGKVSCV
+            TPNF
+NTSEQ       375
+            atgcctgcttgtcgcctaggcccgctagccgccgccctcctcctcagcctgctgctgttc
+            ggcttcaccctagtctcaggcacaggagcagagaagactggcgtgtgccccgagctccag
+            gctgaccagaactgcacgcaagagtgcgtctcggacagcgaatgcgccgacaacctcaag
+            tgctgcagcgcgggctgtgccaccttctgctctctgcccaatgataaggagggttcctgc
+            ccccaggtgaacattaactttccccagctcggcctctgtcgggaccagtgccaggtggac
+            agccagtgtcctggccagatgaaatgctgccgcaatggctgtgggaaggtgtcctgtgtc
+            actcccaatttctga
+///

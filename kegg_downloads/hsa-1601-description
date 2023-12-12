@@ -1,0 +1,85 @@
+ENTRY       1601              CDS       T01001
+SYMBOL      DAB2, DOC-2, DOC2
+NAME        (RefSeq) DAB adaptor protein 2
+ORTHOLOGY   K12475  disabled homolog 2
+ORGANISM    hsa  Homo sapiens (human)
+PATHWAY     hsa04144  Endocytosis
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09140 Cellular Processes
+              09141 Transport and catabolism
+               04144 Endocytosis
+                1601 (DAB2)
+             09180 Brite Hierarchies
+              09182 Protein families: genetic information processing
+               04131 Membrane trafficking [BR:hsa04131]
+                1601 (DAB2)
+            Membrane trafficking [BR:hsa04131]
+             Endocytosis
+              Clathrin-mediated endocytosis
+               LDLR adaptor proteins
+                1601 (DAB2)
+POSITION    5:complement(39371677..39424980)
+MOTIF       Pfam: PID
+DBLINKS     NCBI-GeneID: 1601
+            NCBI-ProteinID: NP_001334
+            OMIM: 601236
+            HGNC: 2662
+            Ensembl: ENSG00000153071
+            Pharos: P98082(Tbio)
+            UniProt: P98082 A0A024R036 B2RAW0
+STRUCTURE   PDB
+AASEQ       770
+            MSNEVETSATNGQPDQQAAPKAPSKKEKKKGPEKTDEYLLARFKGDGVKYKAKLIGIDDV
+            PDARGDKMSQDSMMKLKGMAAAGRSQGQHKQRIWVNISLSGIKIIDEKTGVIEHEHPVNK
+            ISFIARDVTDNRAFGYVCGGEGQHQFFAIKTGQQAEPLVVDLKDLFQVIYNVKKKEEEKK
+            KIEEASKAVENGSEALMILDDQTNKLKSGVDQMDLFGDMSTPPDLNSPTESKDILLVDLN
+            SEIDTNQNSLRENPFLTNGITSCSLPRPTPQASFLPENAFSANLNFFPTPNPDPFRDDPF
+            TQPDQSTPSSFDSLKSPDQKKENSSSSSTPLSNGPLNGDVDYFGQQFDQISNRTGKQEAQ
+            AGPWPFSSSQTQPAVRTQNGVSEREQNGFSVKSSPNPFVGSPPKGLSIQNGVKQDLESSV
+            QSSPHDSIAIIPPPQSTKPGRGRRTAKSSANDLLASDIFAPPVSEPSGQASPTGQPTALQ
+            PNPLDLFKTSAPAPVGPLVGLGGVTVTLPQAGPWNTASLVFNQSPSMAPGAMMGGQPSGF
+            SQPVIFGTSPAVSGWNQPSPFAASTPPPVPVVWGPSASVAPNAWSTTSPLGNPFQSNIFP
+            APAVSTQPPSMHSSLLVTPPQPPPRAGPPKDISSDAFTALDPLGDKEIKDVKEMFKDFQL
+            RQPPAVPARKGEQTSSGTLSAFASYFNSKVGIPQENADHDDFDANQLLNKINEPPKPAPR
+            QVSLPVTKSTDNAFENPFFKDSFGSSQASVASSQPVSSEMYRDPFGNPFA
+NTSEQ       2313
+            atgtctaacgaagtagaaacaagtgcaaccaatggtcagcccgaccaacaggccgcacca
+            aaagcaccctcaaagaaggaaaaaaagaaaggccctgaaaagacagatgaatatctctta
+            gcaaggttcaaaggcgatggtgtaaaatataaggccaagctgattggcattgatgatgtg
+            ccagatgcaagaggggataaaatgagccaagactctatgatgaaactaaagggaatggcg
+            gcagctggtcggtctcagggacaacacaaacaaaggatctgggtcaacatttccctttct
+            gggataaaaataattgatgagaaaactggggtaatagagcatgaacatccagtaaataag
+            atttctttcattgcccgtgatgtgacagacaaccgggcatttggttacgtgtgtggagga
+            gaaggccagcatcagttttttgccataaaaaccgggcaacaggctgaaccattagttgtt
+            gatcttaaagacctttttcaagttatctataatgtaaagaaaaaggaagaagaaaagaaa
+            aagatagaggaagccagcaaagcagttgagaatgggagtgaggccctaatgattctagat
+            gaccaaactaacaaactgaaatcgggtgttgaccagatggatttgtttggggacatgtct
+            acacctcctgacctaaatagtccaacagaaagcaaagatatcctgttagtggatctaaac
+            tctgaaatcgacaccaatcagaattctttaagagaaaatccattcttaacaaacggcatc
+            acctcctgttctcttcctcgaccaacgcctcaggcatccttcttgcctgaaaatgccttt
+            tctgccaatctcaacttctttcccacccctaatcctgatcctttccgtgacgatcctttc
+            acacagccagaccaatcgacaccttcttcgtttgattctctcaaatctccagatcagaag
+            aaagagaattcgagtagctcgtctactccgctgagtaatgggcccctgaatggtgatgtt
+            gactactttggtcagcaatttgaccagatctctaaccggactggcaaacaggaagctcag
+            gcaggcccatggcccttttcaagttcgcaaacccagccagcagtgagaactcaaaatggg
+            gtatctgaaagagaacagaacggcttctctgtcaaatcctccccgaacccttttgtggga
+            agccctcccaaaggactgtccatacagaatggcgtaaagcaggacttggaaagctctgtc
+            cagtcctcaccacatgactccatagccattatcccacctccacaaagtaccaaaccagga
+            agaggcagaaggactgctaagtcttcagccaatgacttgcttgcatcagacatctttgct
+            cctcccgtctcagaaccttcaggccaggcgtcacccacaggacaacctacagccctgcag
+            cccaaccctctggatctcttcaaaacaagtgctcctgccccagtggggcccctggtgggt
+            ctaggtggtgtaactgtcacactccctcaggcaggaccatggaacacagcatctttggtc
+            ttcaatcagtccccttcaatggctccgggagccatgatgggtggtcaaccttcaggtttt
+            agtcagcccgtcatttttggtacaagtccagctgtttcaggttggaaccagccttcaccc
+            tttgcagcctcaactccccctccagtgcctgttgtctggggcccttctgcatctgtggca
+            cccaatgcttggtcaacaacaagccctttggggaatccttttcagagcaatatttttcca
+            gctcctgctgtgtccactcagcccccatccatgcactcctctctcctggtcactcctcct
+            cagccacctcccagagctggccctcccaaggacatctccagtgatgccttcactgcctta
+            gacccacttggggataaagagatcaaggatgtgaaagaaatgtttaaggatttccaactg
+            cggcagccacctgctgtgcccgcgcggaagggagagcagacttcttctgggactttgagt
+            gcctttgccagttatttcaacagcaaggttggcattcctcaggagaatgcagaccatgat
+            gactttgatgctaatcaactattgaacaagatcaatgaaccaccaaagccagctcccaga
+            caagtttccctgccagttaccaaatctactgacaatgcatttgagaaccctttctttaaa
+            gattcttttggttcatcacaagcctctgtggcttcttctcaacctgtatcttctgagatg
+            tatagggatccatttggaaatccttttgcctaa
+///

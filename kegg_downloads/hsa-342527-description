@@ -1,0 +1,47 @@
+ENTRY       342527            CDS       T01001
+SYMBOL      SMTNL2
+NAME        (RefSeq) smoothelin like 2
+ORGANISM    hsa  Homo sapiens (human)
+POSITION    17:4584007..4608319
+MOTIF       Pfam: CH CAMSAP_CH SlyX KASH_CCD HALZ TolA_bind_tri bZIP_2 DUF4164
+DBLINKS     NCBI-GeneID: 342527
+            NCBI-ProteinID: NP_001108446
+            HGNC: 24764
+            Ensembl: ENSG00000188176
+            Pharos: Q2TAL5(Tdark)
+            UniProt: Q2TAL5
+AASEQ       461
+            MEPAPDAQEARTVREALGRYEAALEGAVRALHEDMRGLQRGVERRVAEAMRLAGPLARTV
+            ADLQRDNQRLQAQLERLTRQVEALGLASGMSPVPGTPGTPSPPPAPGVPDRAPRLGSARF
+            ASHATFSLSGRGQSLDHDEASESEMRKTSNSCIMENGHQPGAGPGDGPPEIAQNFSAPDP
+            PRPRPVSLSLRLPHQPVTAITRVSDRFSGETSAAALSPMSAATLGGLNPSPSEVITPWTP
+            SPSEKNSSFTWSVPSSGYGAVTASKHSNSPPLVTPPQSPVSPQPPAITQVHRQGERRREL
+            VRSQTLPRTSEAQARKALFEKWEQETAAGKGKGEARARLKRSQSFGVASASSIKQILLEW
+            CRSKTLGYQHVDLQNFSSSWSDGMAFCALVHSFFPDAFDYNSLSPTQRQKNFELAFTMAE
+            NLANCERLIEVEDMMVMGRKPDPMCVFTYVQSLYNHLRRFE
+NTSEQ       1386
+            atggagccggcccccgacgcccaggaggcgcgcactgtgcgcgaggcgctgggccgctac
+            gaggcggcgctggagggtgcggtgcgcgcgctgcacgaggacatgcgggggctgcagcgc
+            ggcgtggagcggcgagtggcagaggcgatgcgcctggccggccccctggcgcgcacggtg
+            gccgacctgcagcgggacaaccagcggctgcaggcgcagctcgagcgcctgacgcgccag
+            gtggaggcgctgggcttggccagcgggatgtccccggtgcccggcactcccggcacgccc
+            agccccccgcccgcgcccggggttcccgaccgcgcgccccgcctgggcagcgcacgcttc
+            gccagccacgccaccttctcgctgtccggccgcggccagagtttggatcacgatgaggcc
+            agtgagtcggagatgagaaagacctcaaactcctgcatcatggaaaatgggcaccagccg
+            ggggcaggtccaggcgatggaccccctgagattgcccaaaacttctcagcaccagatccc
+            cccaggcctcgtcctgtgagcctctccttgcggctgccccaccagccagtcacggccatc
+            acccgagtctctgacaggttctctggggagacctcagctgcggctctatcacccatgtct
+            gctgccaccctggggggcctcaacccaagccccagcgaggtcatcacgccctggactccc
+            agtcctagcgagaagaattcctctttcacgtggtctgtgccaagctctggctatggggca
+            gtgacagcaagcaaacacagcaatagcccaccgctggtgacaccaccccagtcgcccgtg
+            tccccgcagccgccagccataactcaggtccatcggcagggggagcgtcgcagggagctg
+            gtgaggtcgcagacgctgccccgcacctcggaggcgcaggcccggaaagcattgtttgag
+            aagtgggagcaggaaacggcggccggcaaggggaaaggcgaggcccgggccaggctgaag
+            cggtcgcagagcttcggcgtggccagcgccagcagcatcaagcagatcctgctcgagtgg
+            tgccgcagcaagacgctgggctaccagcacgtggacctgcagaacttctcctccagctgg
+            agcgacggcatggccttctgcgccctggtacactccttcttccccgatgcctttgactac
+            aactccctgagccccacgcagaggcagaagaacttcgagctggctttcaccatggccgag
+            aatctggccaactgtgagcgcctcatcgaagtggaggacatgatggtgatgggccgcaag
+            ccggaccccatgtgtgtcttcacctacgtccagtcgctgtacaaccacctgcgtcgcttc
+            gagtaa
+///

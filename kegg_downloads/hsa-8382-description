@@ -1,0 +1,42 @@
+ENTRY       8382              CDS       T01001
+SYMBOL      NME5, CILD48, NM23-H5, NM23H5, RSPH23
+NAME        (RefSeq) NME/NM23 family member 5
+ORTHOLOGY   K20790  nucleoside diphosphate kinase homolog 5
+ORGANISM    hsa  Homo sapiens (human)
+DISEASE     H00564  Primary ciliary dyskinesia
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               03037 Cilium and associated proteins [BR:hsa03037]
+                8382 (NME5)
+            Cilium and associated proteins [BR:hsa03037]
+             Motile cilia and associated proteins
+              Radial spoke
+               8382 (NME5)
+POSITION    5:complement(138115175..138139428)
+MOTIF       Pfam: NDK Dpy-30 RIIa
+DBLINKS     NCBI-GeneID: 8382
+            NCBI-ProteinID: NP_003542
+            OMIM: 603575
+            HGNC: 7853
+            Ensembl: ENSG00000112981
+            Pharos: P56597(Tbio)
+            UniProt: P56597 A0A0S2Z4L9
+AASEQ       212
+            MEISMPPPQIYVEKTLAIIKPDIVDKEEEIQDIILRSGFTIVQRRKLRLSPEQCSNFYVE
+            KYGKMFFPNLTAYMSSGPLVAMILARHKAISYWLELLGPNNSLVAKETHPDSLRAIYGTD
+            DLRNALHGSNDFAAAEREIRFMFPEVIVEPIPIGQAAKDYLNLHIMPTLLEGLTELCKQK
+            PADPLIWLADWLLKNNPNKPKLCHHPIVEEPY
+NTSEQ       639
+            atggagatatcaatgcctccacctcagatatatgtagaaaaaactctggccattatcaaa
+            ccagatattgttgacaaagaggaggagatacaagatattattcttagatccggattcacc
+            attgttcagagaagaaaactacgcctcagccctgagcaatgtagtaacttttatgtggaa
+            aagtatggaaaaatgtttttccccaacttaacagcttacatgagttctggaccacttgtc
+            gccatgatattagctagacataaagccatctcttattggttagaacttttgggaccaaat
+            aatagcttagtagcgaaggagacacatccagacagtctgagggcaatttatggcacagat
+            gacctaaggaatgcacttcatgggagtaatgactttgctgctgcggaaagagaaatacgt
+            tttatgtttcctgaagtgattgttgagcccattccaattggacaagctgctaaggactat
+            ttaaatttacatataatgccaactctgcttgaaggactcacagagctttgtaagcaaaaa
+            ccagcagatcctttgatttggctagctgattggctgctgaaaaataatcctaacaaaccc
+            aaactttgtcaccatccaattgtagaagaaccttattaa
+///

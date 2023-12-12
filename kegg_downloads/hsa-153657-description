@@ -1,0 +1,52 @@
+ENTRY       153657            CDS       T01001
+SYMBOL      TTC23L, MC25-1
+NAME        (RefSeq) tetratricopeptide repeat domain 23 like
+ORTHOLOGY   K24934  tetratricopeptide repeat protein 23
+ORGANISM    hsa  Homo sapiens (human)
+BRITE       KEGG Orthology (KO) [BR:hsa00001]
+             09180 Brite Hierarchies
+              09183 Protein families: signaling and cellular processes
+               03037 Cilium and associated proteins [BR:hsa03037]
+                153657 (TTC23L)
+            Cilium and associated proteins [BR:hsa03037]
+             Other cilia and associated proteins
+              Other cilium assembly proteins
+               153657 (TTC23L)
+POSITION    5:34839164..34925682
+MOTIF       Pfam: TPR_12 Cep57_CLD_2 TPR_19
+DBLINKS     NCBI-GeneID: 153657
+            NCBI-ProteinID: NP_653326
+            OMIM: 616344
+            HGNC: 26355
+            Ensembl: ENSG00000205838
+            Pharos: Q6PF05(Tdark)
+            UniProt: Q6PF05
+AASEQ       361
+            MQASPIRIPTVSNDIDWDFCFHMSQQTEIPAHQQTDELYPTGGCGESEEETKAKEKEKAI
+            DCMSHPKEKLAQSQKKVAQLIKEKMNTQANKELIRCVILSRIIFGDHHWKCARALANLAY
+            GYLTLRGLPVQAKKHATSAKNTLLTWKANTTSNKEKEEILEALVKLYYTLGVAWLLQNRG
+            REAYFNLQKAERNMKELKELYKGGVCELQVSENDLTLALGRASLAIHRLNLALAYFEKAI
+            GDVIAAKGDRTSDLISLYEEAAQIEQLRRNHNQAIQYLQQAHSVCVSLFTEVSPKTAEMS
+            ALLAKAYAMSGEAQHRDAVEIYFIRSINAYRATLGSEDFETLSTTEEFCKWLVQNGEKQD
+            K
+NTSEQ       1086
+            atgcaagccagccccatccgtatcccaactgttagcaatgacatcgactgggatttctgc
+            ttccatatgtcacagcaaaccgagatcccagctcaccagcaaacagatgagttgtatccc
+            actggtgggtgtggagagagtgaagaggaaactaaagctaaagagaaggagaaggccata
+            gactgtatgtctcatcccaaagagaaattagcccaatcccagaagaaagtagctcagctg
+            attaaggaaaaaatgaatactcaagcaaacaaggagctgattcgatgtgtcatcctttct
+            cggattatttttggggaccatcactggaaatgtgcacgagctctggccaacctagcttat
+            ggctacttgacactgagaggcctcccagttcaggccaagaaacatgctacatcagccaag
+            aatacactgttgacctggaaggcaaatacgacctcaaataaggagaaagaggaaatcctg
+            gaagctctggtcaagctgtactacactctgggcgtggcctggctcctgcagaaccgtggc
+            agagaagcctatttcaacctgcagaaggcagagagaaacatgaaggagctgaaagaatta
+            tataaaggaggtgtttgtgaattacaagtctctgagaacgacctaacacttgctttgggc
+            agagcctccttggccatccacagactgaacctagctctggcatactttgaaaaggcaatt
+            ggcgatgttattgctgccaagggtgataggacgtcagatctgatcagcctgtacgaggaa
+            gctgctcagatagagcagctgaggaggaaccacaaccaggccatccagtacttgcagcag
+            gctcattctgtctgtgtttctttgttcactgaagtcagccccaaaactgcagaaatgagt
+            gcgttactggccaaagcttatgccatgtctggagaggcccagcacagggatgctgttgag
+            atatatttcataagaagtatcaatgcatatcgagcaacattgggctcagaggattttgaa
+            acactgagcaccactgaagaattttgcaaatggcttgtccaaaatggagaaaaacaggac
+            aagtag
+///
