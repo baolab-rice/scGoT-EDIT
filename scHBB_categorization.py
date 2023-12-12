@@ -73,10 +73,18 @@ def classify_Unmod_LD_LI_and_SI(sams, cutsite, types_dict, pattern_pos):
             mstart = int(read[0])
             cigar = read[1]
             seq = read[2]
+            UMI = read[3]
 
             ##! BUG need to be fixed: if sequence longer than reference 
-            seq_pattern = seq[(pattern_pos_start - mstart -10):(pattern_pos_end - mstart + 12)]
-            UMI = read[3]
+            if pattern_pos_start - mstart -10 < 0:
+                seq_start = 0
+            else:
+                seq_start = pattern_pos_start - mstart -10
+            if pattern_pos_end - mstart + 11 > len(seq):
+                seq_end = len(seq)
+            else: 
+                seq_end = pattern_pos_end - mstart + 11
+            seq_pattern = seq[seq_start:seq_end]   
 
             ## Perfect matching cigar but some INDEL may happen beyond the cutsite
             if re.search('[NDI]',cigar) == None:

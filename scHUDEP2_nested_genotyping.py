@@ -5,7 +5,7 @@ import json
 ## Usage: python3 scHUDEP2_nested_genotyping <output_alleles1> <output_alleles2>
 ## allele2 will be mapped to allele1 by linking shared UMIs
 
-selected_types = ("BFP", "GFP1", "GFP2")
+selected_types = ("BFP1", "BFP2", "GFP1", "GFP2")
 
 def read_alleles(allele_file):
 
@@ -63,7 +63,7 @@ def UMI_to_genotype(dict1, dict2):
                         if type_ == "GFP1" or type_ == "GFP2":
                             genotype = "GFP"
                             mapped_types.append((num, genotype))
-                        elif type_ == "BFP":
+                        elif type_ == "BFP1" or type_ == "BFP2":
                             genotype = "BFP"
                             BFP_type = (num, genotype)
                         elif type_ == "NULL":
