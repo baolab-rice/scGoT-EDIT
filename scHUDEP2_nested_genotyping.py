@@ -60,37 +60,23 @@ def UMI_to_genotype(dict1, dict2):
                     mapped_types = []
                     for type_ in types:
                         num = dict1[cell][i][2].count(type_)
-                        if type_ == "GFP1" or type_ == "GFP2":
-                            genotype = "GFP"
+                        if type_ in selected_types or type_ == "NULL":
+                            genotype = type_
                             mapped_types.append((num, genotype))
-                        elif type_ == "BFP1" or type_ == "BFP2":
-                            genotype = "BFP"
-                            BFP_type = (num, genotype)
-                        elif type_ == "NULL":
-                            genotype = "NULL"
-                            NULL_type = (0, genotype)
-                            # NULL_type = (num, genotype)
                         else:
                             genotype = "Other"
                             mapped_types.append((num, genotype))
 
                     # merge same genotype
-                    GFP_list = []
                     Other_list = []
                     types_to_remove = []
                     for mapped_type in mapped_types:
-                        if mapped_type[1] == "GFP":
-                            GFP_list.append(mapped_type[0])
-                            types_to_remove.append(mapped_type)
                         if mapped_type[1] == "Other":
                             Other_list.append(mapped_type[0])
                             types_to_remove.append(mapped_type)
                     for type_ in types_to_remove:
                         mapped_types.remove(type_)
-                    mapped_types.append((sum(GFP_list),"GFP"))
-                    mapped_types.append(BFP_type)
                     mapped_types.append((sum(Other_list),"Other"))
-                    mapped_types.append(NULL_type)
 
                     dict1[cell][i][2] = mapped_types
                 else:
@@ -157,12 +143,12 @@ def output_determined(dictname):
 
                 # If other types more than the GFP or BFP
                 ##! This definition needs more care 
-                if subtype_2 not in ("GFP", "BFP"):
-                    if subtype_1 == "GFP":
+                if subtype_2 not in selected_types:
+                    if subtype_1 == "GFP1" or subtype_1 == "GFP2":
                         ratio = 100
-                    elif subtype_1 == "BFP":
+                    elif subtype_1 == "BFP1" or subtype_1 == "BFP2":
                         ratio = 0     
-                elif subtype_1 == "GFP":
+                elif subtype_1 == "GFP1" or subtype_1 == "GFP2":
                     ratio = subcount_1/subcount_2
                 else:
                     ratio = subcount_2/subcount_1
@@ -208,11 +194,10 @@ def output_determined(dictname):
                     subcount_2 = "NULL"
 
                 grouped_subtypes = (subtype_1, subtype_2)
-                sorted(grouped_subtypes)
-                grouped_types = ("GFP", "BFP")
-                sorted(grouped_types)
+                grouped_types_1 = ("GFP1", "BFP1")
+                grouped_types_2 = ("GFP2", "BFP2")
             
-                if sorted(grouped_subtypes) == sorted(grouped_types):
+                if sorted(grouped_subtypes) == sorted(grouped_types_1) or sorted(grouped_subtypes) == sorted(grouped_types_2):
                     both_flag = "Yes"
                 else:
                     both_flag = "No"

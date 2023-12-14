@@ -52,7 +52,7 @@ def run_pipeline():
 
         # Allele type categorize
         print("[scHBB Genotyping][Genoyting...]")
-        samfile = "/Users/mingmingcao/Desktop/Cecile_col/scHUDEP2/Genotyping/Raw_data/GFP_RNP_M32_S3_L001_R1_001_clusteredRead2_aligned.sam"
+        samfile = "/Users/mingmingcao/Desktop/Cecile_col/scHUDEP2/Genotyping/Raw_data/GFP_UT_N33_S4_L001_R1_001_clusteredRead2_aligned.sam"
         run_class(samfile, args.barcode, args.project, args.types, args.cutsite, args.pattern_pos)
         print("[scHBB Genotyping][Genoyting done.]")
 

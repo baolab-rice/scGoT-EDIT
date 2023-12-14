@@ -317,18 +317,20 @@ def print_all_alleles(cells,barcodes,project_name,outputfile):
 
     f = open(outputfile,'w')
 
-    f.write("Cell_BC\tAlleles_all\n")
+    f.write("Cell_BC\tGenotype_group\tAlleles_all\n")
     for barcode in barcodes:
         if barcode not in cells.keys():
-            f.write("{}\t{}\n".format(project_name + barcode + "-1","NULL"))
+            f.write("{}\t{}\t{}\n".format(project_name + barcode + "-1","NULL","NULL"))
         elif cells[barcode]["total_valid_count"] < 10:  
-            f.write("{}\t{}\n".format(project_name + barcode + "-1","NULL"))
+            f.write("{}\t{}\t{}\n".format(project_name + barcode + "-1","NULL","NULL"))
         else:
             if cells[barcode]["allele"][0][0] != "*":
-                f.write("{}\t{}\n".format(project_name + barcode + "-1", \
+                f.write("{}\t{}\t{}\n".format(project_name + barcode + "-1", \
+                                            cells[barcode]["genotype_group"], \
                                             cells[barcode]["allele"]))
             else:
-                f.write("{}\t{}\n".format(project_name + barcode + "-1", \
+                f.write("{}\t{}\t{}\n".format(project_name + barcode + "-1", \
+                                            cells[barcode]["genotype_group"], \
                                             cells[barcode]["allele"][1:]))
     f.close()
 
