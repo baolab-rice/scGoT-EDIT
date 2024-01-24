@@ -60,9 +60,13 @@ def UMI_to_genotype(dict1, dict2):
                     mapped_types = []
                     for type_ in types:
                         num = dict1[cell][i][2].count(type_)
-                        if type_ in selected_types or type_ == "NULL":
+                        if type_ in selected_types:
                             genotype = type_
                             mapped_types.append((num, genotype))
+                        # currently we don;t record NULL because it causes trouble when ranking
+                        elif type_ == "NULL":
+                            genotype = type_
+                            mapped_types.append((-1, genotype))                            
                         else:
                             genotype = "Other"
                             mapped_types.append((num, genotype))
@@ -123,9 +127,10 @@ def output_top_two(dictname):
 
 def output_determined(dictname):
 
-    print("Cell_BC\tAllele_1\tCount_1\tDistribution_1\tSubtype_1\tSubcount_1\tAllele_2\tCount_2\tDistribution_2\tSubtype_2\tSubcount_2\tGenotype_group\tboth_GFP_BFP\tGFP_BFP_ratio")
+    print("Cell_BC\tAllele_1\tCount_1\tDistribution_1\tSubtype_1\tSubcount_1\tAllele_2\tCount_2\tDistribution_2\tSubtype_2\tSubcount_2\tGenotype_group\tboth_GFP_BFP\tGFP_BFP_ratio\tCell_type")
 
     for key, value in dictname.items():
+        # print(value)
         if value != []:
             if value[0][0] == "*":
                 genotype_group = "homo_" + re.split(r'[\+\-]',value[0][1])[0]
@@ -143,23 +148,46 @@ def output_determined(dictname):
 
                 # If other types more than the GFP or BFP
                 ##! This definition needs more care 
+                if key == "ATCACAGTCCAAGCTA-1":
+                    print(subtype_1,subcount_1,subtype_2,subcount_2)
                 if subtype_2 not in selected_types:
                     if subtype_1 == "GFP1" or subtype_1 == "GFP2":
-                        ratio = 100
+                        if subtype_2 == "Other":
+                            ratio = 100
+                        else:
+                            ratio = "NULL"
                     elif subtype_1 == "BFP1" or subtype_1 == "BFP2":
-                        ratio = 0     
+                        if subtype_2 == "Other":
+                            ratio = 0  
+                        else:
+                            ratio = "NULL"  
+                    else:
+                        ratio = "NULL" 
                 elif subtype_1 == "GFP1" or subtype_1 == "GFP2":
                     ratio = subcount_1/subcount_2
-                else:
+                elif subtype_1 == "BFP1" or subtype_1 == "BFP2":
                     ratio = subcount_2/subcount_1
+                else:
+                    ratio = "NULL"
+
+                if set([subtype_1,subtype_2]) == set(["BFP1","GFP1"]):
+                    cell_type = "GFP1/BFP1"
+                elif set([subtype_1,subtype_2]) == set(["BFP2","GFP2"]):
+                    cell_type = "GFP2/BFP2"
+                elif subtype_1 == "GFP1" or subtype_1 == "GFP2":
+                    cell_type = "homo_GFP"
+                elif subtype_1 == "BFP1" or subtype_1 == "BFP2":
+                    cell_type = "homo_BFP"               
+                else:
+                    cell_type = ""
 
                 both_flag = "homo"
 
-                print("{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}".format(key,value[0][1],value[0][0],distribution_1,
+                print("{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}".format(key,value[0][1],value[0][0],distribution_1,
                                                                         subtype_1,subcount_1,
                                                                         value[0][1],value[0][0],distribution_1,
                                                                         subtype_2,subcount_2,
-                                                                        genotype_group,both_flag,ratio) 
+                                                                        genotype_group,both_flag,ratio, cell_type) 
                 )  
                  
             else:
@@ -202,11 +230,23 @@ def output_determined(dictname):
                 else:
                     both_flag = "No"
 
-                print("{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t".format(key,value[0][1],value[0][0],distribution_1,
+                if set([subtype_1,subtype_2]) == set(["BFP1","GFP1"]):
+                    cell_type = "GFP1/BFP1"
+                elif set([subtype_1,subtype_2]) == set(["BFP2","GFP2"]):
+                    cell_type = "GFP2/BFP2"
+                elif subtype_1 == "GFP1" or subtype_1 == "GFP2":
+                    cell_type = "homo_GFP"
+                elif subtype_1 == "BFP1" or subtype_1 == "BFP2":
+                    cell_type = "homo_BFP"               
+                else:
+                    cell_type = ""
+
+
+                print("{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}".format(key,value[0][1],value[0][0],distribution_1,
                                                                         subtype_1,subcount_1,
                                                                         value[1][1],value[1][0],distribution_2,
                                                                         subtype_2,subcount_2,
-                                                                        genotype_group,both_flag,"Non_homo") 
+                                                                        genotype_group,both_flag,"Non_homo", cell_type) 
                 )  
 
 def main():

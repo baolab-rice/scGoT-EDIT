@@ -18,7 +18,7 @@ def trim_reads(read,adaptors,pars):
     if ".gz" in read:
         read.replace(".gz","")
     read_trimmed = "".join(read.split('.')[:-1]) + "_trimmed." + read.split('.')[-1]
-    print(read_trimmed)
+    # print(read_trimmed)
    
     # Becaouse of forcely merging, we need to keep as long as read1 & read2
     arguments = ['trimmomatic SE -threads {} {} {} {} {}'  
@@ -32,7 +32,7 @@ def trim_reads(read,adaptors,pars):
                     shell=True,
                     stdout=PIPE, stderr=PIPE)
     stdout, stderr = process.communicate()
-    print(stderr,stdout)
+    # print(stderr,stdout)
     del(stderr)   
 
     return read_trimmed

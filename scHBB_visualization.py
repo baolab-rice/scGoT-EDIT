@@ -6,7 +6,8 @@ def distribute_genotype_groups(data_dict, figname):
     data_list = sorted(data_dict.items(), key = lambda x: x[1], reverse=True)
 
     genotypes = [x[0] for x in data_list]
-    counts = [x[1] for x in data_list]
+    counts = [int(x[1]) for x in data_list]
+    total_counts = sum(counts)
 
     fig, ax = plt.subplots()
     fig.set_size_inches(10.5, 10.5)
@@ -24,4 +25,4 @@ def distribute_genotype_groups(data_dict, figname):
     genotypes_counts = figname.replace(".png",".txt")
     f = open(genotypes_counts,"w")
     for i in range(len(genotypes)):
-        f.write("{}\t{}\n".format(genotypes[i],counts[i]))
+        f.write("{}\t{}\t{}\n".format(genotypes[i],counts[i],round(counts[i]/total_counts, 4)))

@@ -165,30 +165,30 @@ def run_UMI_con(bc, read1_trimmed, read2_trimmed):
 
     return clusteredreadfile
 
-def run_UMI_con_long(bc, reads):
+# def run_UMI_con_long(bc, reads):
 
-    # HARD-CODED
-    index = "TCCGATCT"
+#     # HARD-CODED
+#     index = "TCCGATCT"
 
-    seq_records = SeqIO.parse(reads, "fastq")
+#     seq_records = SeqIO.parse(reads, "fastq")
 
-    for seq_record in seq_records:
-        res = re.search(index, str(seq_record.seq))
-        if res != None:
-            start = res.end()
-            BC = seq_record.seq[start:start+28]
-            UMI = seq_record.seq[start+16:start+28]
-            res = None
+#     for seq_record in seq_records:
+#         res = re.search(index, str(seq_record.seq))
+#         if res != None:
+#             start = res.end()
+#             BC = seq_record.seq[start:start+28]
+#             UMI = seq_record.seq[start+16:start+28]
+#             res = None
             
-            print(BC,UMI)
+#             print(BC,UMI)
 
-    return 0
+#     return 0
 
-    # read_UMI = 
+#     # read_UMI = 
 
-    # clusteredUMIfile = read1_trimmed.replace("_trimmed", "_clusteredUMI") 
+#     # clusteredUMIfile = read1_trimmed.replace("_trimmed", "_clusteredUMI") 
 
-    # return clusterreadfile
+#     # return clusterreadfile
 
 if __name__ == "__main__":
     run_UMI_con(sys.argv[1],sys.argv[2],sys.argv[3])

@@ -10,7 +10,7 @@ def read_csv(filename):
         with open(filename,'r') as f:
             next(f)
             for line in f:
-                barcodes.append(line.split(',')[0][0:-2])
+                barcodes.append(line.split(',')[0][0:16])
         f.close()
         
         return barcodes

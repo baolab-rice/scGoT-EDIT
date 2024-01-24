@@ -12,7 +12,7 @@ def main():
             allele2 = line_split[9]
             count2 = int(line_split[10])
 
-            if allele1 == "GFP":
+            if allele1 == "GFP1" or allele1 == "GFP2":
                 print(round(count1/count2, 6))
             else:
                 print(round(count2/count1, 6))

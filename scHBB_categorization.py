@@ -68,6 +68,7 @@ def classify_Unmod_LD_LI_and_SI(sams, cutsite, types_dict, pattern_pos):
     for key1,value in sams.items():
         sams[key1]["SI_type"] = {}
         sams[key1]["L_type"] = {}
+        N_types = {}
 
         for read in value["reads"]:    
             mstart = int(read[0])
@@ -76,15 +77,17 @@ def classify_Unmod_LD_LI_and_SI(sams, cutsite, types_dict, pattern_pos):
             UMI = read[3]
 
             ##! BUG need to be fixed: if sequence longer than reference 
-            if pattern_pos_start - mstart -10 < 0:
-                seq_start = 0
-            else:
-                seq_start = pattern_pos_start - mstart -10
-            if pattern_pos_end - mstart + 11 > len(seq):
-                seq_end = len(seq)
-            else: 
-                seq_end = pattern_pos_end - mstart + 11
-            seq_pattern = seq[seq_start:seq_end]   
+            try:
+                if pattern_pos_start - mstart -10 + int(cigar.split("S")[0]) < 0:
+                    seq_start = 0
+                else:
+                    seq_start = pattern_pos_start - mstart -10 + int(cigar.split("S")[0])
+                if pattern_pos_end - mstart + 11 + int(cigar.split("S")[0]) > len(seq):
+                    seq_end = len(seq)
+                else: 
+                    seq_end = pattern_pos_end - mstart + 11 + int(cigar.split("S")[0])
+                seq_pattern = seq[seq_start:seq_end] 
+            except: seq_pattern = ""
 
             ## Perfect matching cigar but some INDEL may happen beyond the cutsite
             if re.search('[NDI]',cigar) == None:
@@ -100,19 +103,38 @@ def classify_Unmod_LD_LI_and_SI(sams, cutsite, types_dict, pattern_pos):
                     pos = poses[i]
                     ## LD if N >= 50, small deletion if N < 50
                     if pos[1] == "N":
+                        # Define cutpos_pre as where to start a gene modification 
+                        # Define cutpos_post as where to end a gene modification
+                        cutpos_post = int(mstart)
+                        for j in range(i+1):
+                            if poses[j][1] != "S":
+                                cutpos_post += int(poses[j][0])
+                        cutpos_pre = cutpos_post - int(poses[i][0])
+
+                        # to correct base shifting from minimap2
+                        ## still have an issue that always have a preference to the first encounter
+                        N_pattern = "N" + "-" + str(pos[0])
+                        if N_pattern not in N_types:
+                            N_types[N_pattern]= [cutpos_pre, cutpos_post]
+                        else:
+                            if N_types[N_pattern][0] != cutpos_pre:
+                                if abs(N_types[N_pattern][0] - cutpos_pre) <= 10:
+                                    cutpos_pre = N_types[N_pattern][0]
+                                    cutpos_post = N_types[N_pattern][1]
+                                else: pass
+                            else: pass
+
                         if int(pos[0]) >= 50:
                             ## LD
-                            pattern = "LD" + "-" + str(pos[0])
+                            ## Pattern of a LD: LD-[bp]_Start:End
+                            pattern = "LD" + "-" + str(pos[0]) + "_" + str(cutpos_pre) + ":" + str(cutpos_post)
                             if pattern not in sams[key1]["L_type"]:
                                 sams[key1]["L_type"][pattern] = [1,[UMI]]
                             else:
                                 sams[key1]["L_type"][pattern][0] += 1
                                 sams[key1]["L_type"][pattern][1].append(UMI)
                         else:
-                            # For now, treat small deletions and insertion same as SI
-                            # Need more quantification between deletions and insertions
-                            # Do we also need to check the position?
-                            pattern = "-" + str(pos[0])
+                            pattern = "-" + str(pos[0]) + "_" + str(cutpos_pre) + ":" + str(cutpos_post)
                             if pattern not in sams[key1]["SI_type"]:
                                 sams[key1]["SI_type"][pattern] = [1,[UMI]]
                             else:
@@ -120,18 +142,18 @@ def classify_Unmod_LD_LI_and_SI(sams, cutsite, types_dict, pattern_pos):
                                 sams[key1]["SI_type"][pattern][1].append(UMI)
                         break
                     ## Small deletion or insertion
-                    ## We could also store the size of INDEL if needed
                     elif re.match('[DI]',pos[1]):
-                        cutpos = int(mstart)
-                        for j in range(i):
-                            cutpos += int(poses[j][0])
+                        cutpos_post = int(mstart)
+                        for j in range(i+1):
+                            if poses[j][1] != "S":
+                                cutpos_post += int(poses[j][0])
+                        cutpos_pre = cutpos_post - int(poses[i][0])
                         ## INDEL around the cutsite
-                        if cutsite - 5 <= cutpos <= cutsite + 5:
+                        ############## 3rd need more considerations here
+                        if cutpos_pre <= cutsite + 5 and cutpos_post >= cutsite - 5:
                             if re.match('[I]',pos[1]) and int(pos[0]) >= 50:
-                                ## For LI, only detect that around the cut-site
-                                # for what???
                                 # sams[key1]["allele"][1][0] += 1
-                                pattern = "LI" + "+" + str(pos[0])
+                                pattern = "LI" + "+" + str(pos[0]) + "_" + str(cutpos_pre) + ":" + str(cutpos_post)
                                 if pattern not in sams[key1]["L_type"]:
                                     sams[key1]["L_type"][pattern] = [1,[UMI]]
                                 else:
@@ -139,9 +161,9 @@ def classify_Unmod_LD_LI_and_SI(sams, cutsite, types_dict, pattern_pos):
                                     sams[key1]["L_type"][pattern][1].append(UMI)
                             else:
                                 if pos[1] == "D":
-                                    pattern = "-" + str(pos[0])
+                                    pattern = "-" + str(pos[0]) + "_" + str(cutpos_pre) + ":" + str(cutpos_post)
                                 elif pos[1] == "I":
-                                    pattern = "+" + str(pos[0])
+                                    pattern = "+" + str(pos[0]) + "_" + str(cutpos_pre) + ":" + str(cutpos_post)
 
                                 if pattern not in sams[key1]["SI_type"]:
                                     sams[key1]["SI_type"][pattern] = [1,[UMI]]
@@ -150,13 +172,11 @@ def classify_Unmod_LD_LI_and_SI(sams, cutsite, types_dict, pattern_pos):
                                     sams[key1]["SI_type"][pattern][1].append(UMI)
                             break
                     if i == len(poses) - 1:
-                        # or HDR_and_SCD?
                         HDR_and_SCD(seq_pattern)
-                        # classify_HDR_and_Unmod(seq, types_dict) 
 
         if sams[key1]["SI_type"] != {}:
             for pattern in sams[key1]["SI_type"]:
-                SI_type = In_and_Out(int(pattern.split("[+-]")[0])) + pattern
+                SI_type = In_and_Out(int(re.split("_", re.split("[+-]", pattern)[1])[0])) + pattern
                 SI_count = int(sams[key1]["SI_type"][pattern][0])
                 UMIs = sams[key1]["SI_type"][pattern][1]
                 sams[key1]["allele"].append([SI_count, SI_type, UMIs])
@@ -203,20 +223,21 @@ def rank_by_group(cells):
         #if extra_alleles > 0.1 * total_counts:
         #    cells[sc]["genotype"] = "multi"
             # SI_flag0 = True # Still need to check if multiple SIs
-        ## 231110 change the logic to count for every single other type
-        for i in range(2,len(alleles_and_counts)):
-            alleles_and_counts[i][0] > 0.05 * valid_alleles
-            cells[sc]["genotype"] = "multi"
-        ##?? If the second allele is less than 5% of the count of the fisrt one, then considered as the second one is misled
+        count_1st = alleles_and_counts[0][0]
+        count_2nd = alleles_and_counts[1][0]
+        # ADJUSTABLE 231110
+        if count_2nd < 0.1 * count_1st:
+            cells[sc]["genotype"] = "homo_" + alleles_and_counts[0][1]
         else:
-            count_1st = alleles_and_counts[0][0]
-            count_2nd = alleles_and_counts[1][0]
-            # ADJUSTABLE 231110
-            if count_2nd < 0.1 * count_1st:
-                cells[sc]["genotype"] = "homo_" + alleles_and_counts[0][1]
-            else:
-                names = sorted([alleles_and_counts[0][1],alleles_and_counts[1][1]])
-                cells[sc]["genotype"] = names[0] + "/" + names[1]
+            names = sorted([alleles_and_counts[0][1],alleles_and_counts[1][1]])
+            cells[sc]["genotype"] = names[0] + "/" + names[1]
+            for i in range(2,len(alleles_and_counts)):
+                # Will consider to be dynamics in the future
+                if alleles_and_counts[i][0] >= 0.8 * alleles_and_counts[1][0]:
+                    cells[sc]["genotype"] = "multi" 
+                    if valid_alleles < 10:
+                        cells[sc]["genotype"] = "NULL/NULL"     
+                    break
                          
         if re.search("homo",cells[sc]["genotype"]):
             ##!! Set the allele with inferred types as "NULL", already stored the total_count before
@@ -321,9 +342,10 @@ def print_all_alleles(cells,barcodes,project_name,outputfile):
     for barcode in barcodes:
         if barcode not in cells.keys():
             f.write("{}\t{}\t{}\n".format(project_name + barcode + "-1","NULL","NULL"))
-        elif cells[barcode]["total_valid_count"] < 10:  
+            # to keep tracking all cells
+        elif cells[barcode]["total_valid_count"] < 1:  
             f.write("{}\t{}\t{}\n".format(project_name + barcode + "-1","NULL","NULL"))
-        else:
+        else:             
             if cells[barcode]["allele"][0][0] != "*":
                 f.write("{}\t{}\t{}\n".format(project_name + barcode + "-1", \
                                             cells[barcode]["genotype_group"], \
