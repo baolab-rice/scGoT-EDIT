@@ -211,32 +211,26 @@ def rank_by_group(cells):
         cells[sc]["total_count"] = total_counts
         cells[sc]["total_valid_count"] = valid_alleles
 
+        count_1st = alleles_and_counts[0][0]
+        count_2nd = alleles_and_counts[1][0]
+
         # Remove blank cells
         if total_counts == 0:
             cells_to_remove.append(sc)
-         
-        # After UMI consolidation, we consider total count = 1 as homo type
-        if total_counts == 1:
+        # less than 10 will be considered as "NULL/NULL"
+        elif valid_alleles < 20:
+            cells[sc]["genotype"] = "NULL/NULL"
+        elif count_2nd < 10 and count_2nd < 0.2 * count_1st:
             cells[sc]["genotype"] = "homo_" + alleles_and_counts[0][1]
-
-        ##?? If coutns of other types more than 10% of the count of total types, then considered as multilets
-        #if extra_alleles > 0.1 * total_counts:
-        #    cells[sc]["genotype"] = "multi"
-            # SI_flag0 = True # Still need to check if multiple SIs
-        count_1st = alleles_and_counts[0][0]
-        count_2nd = alleles_and_counts[1][0]
-        # ADJUSTABLE 231110
-        if count_2nd < 0.1 * count_1st:
-            cells[sc]["genotype"] = "homo_" + alleles_and_counts[0][1]
+        elif count_2nd < 0.1 * count_1st:
+            cells[sc]["genotype"] = "homo_" + alleles_and_counts[0][1] 
         else:
             names = sorted([alleles_and_counts[0][1],alleles_and_counts[1][1]])
             cells[sc]["genotype"] = names[0] + "/" + names[1]
             for i in range(2,len(alleles_and_counts)):
                 # Will consider to be dynamics in the future
-                if alleles_and_counts[i][0] >= 0.8 * alleles_and_counts[1][0]:
-                    cells[sc]["genotype"] = "multi" 
-                    if valid_alleles < 10:
-                        cells[sc]["genotype"] = "NULL/NULL"     
+                if alleles_and_counts[i][0] >= 0.1 * total_counts and alleles_and_counts[i][0] >= 0.3 * alleles_and_counts[1][0]:
+                    cells[sc]["genotype"] = "multi"   
                     break
                          
         if re.search("homo",cells[sc]["genotype"]):
@@ -307,7 +301,7 @@ def print_output(cells,barcodes,project_name, outputfile):
     for barcode in barcodes:
         if barcode not in cells.keys():
             f.write("{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\n".format(project_name + barcode + "-1","NULL",0,"NULL",0,0,0,0,0,"NULL/NULL","NULL/NULL"))
-        elif cells[barcode]["total_valid_count"] < 10:  
+        elif cells[barcode]["total_valid_count"] < 20:  
             f.write("{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\n".format(project_name + barcode + "-1","NULL",0,"NULL",0,0,0,0,0,"Too_few_reads","NULL/NULL"))
         else:
             if cells[barcode]["genotype"] not in genotypes:
@@ -341,10 +335,10 @@ def print_all_alleles(cells,barcodes,project_name,outputfile):
     f.write("Cell_BC\tGenotype_group\tAlleles_all\n")
     for barcode in barcodes:
         if barcode not in cells.keys():
-            f.write("{}\t{}\t{}\n".format(project_name + barcode + "-1","NULL","NULL"))
+            f.write("{}\t{}\t{}\n".format(project_name + barcode + "-1","NULL/NULL","NULL"))
             # to keep tracking all cells
         elif cells[barcode]["total_valid_count"] < 1:  
-            f.write("{}\t{}\t{}\n".format(project_name + barcode + "-1","NULL","NULL"))
+            f.write("{}\t{}\t{}\n".format(project_name + barcode + "-1","NULL/NULL","NULL"))
         else:             
             if cells[barcode]["allele"][0][0] != "*":
                 f.write("{}\t{}\t{}\n".format(project_name + barcode + "-1", \
