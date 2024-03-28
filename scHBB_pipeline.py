@@ -30,26 +30,26 @@ def run_pipeline():
             print("[scHBB Genotyping][UMI consolidation done.]")
             exit()
         else:
-            read1 = args.read1
-            read2 = args.read2 
-            adaptor = "ILLUMINACLIP:" + args.adaptor + "/:2:30:10"
-            read1_pars = "MINLEN:28 CROP:28"
-            read2_pars = "SLIDINGWINDOW:4:20 MINLEN:50"
-            print("[scHBB Genotyping][Reads trimming..]")
-            read1_trimmed, read2_trimmed = run_QC(read1, read1_pars, read2, adaptor, read2_pars)
-            print("[scHBB Genotyping][Reads trimming done.]")
+        #     read1 = args.read1
+        #     read2 = args.read2 
+        #     adaptor = "ILLUMINACLIP:" + args.adaptor + "/:2:30:10"
+        #     read1_pars = "MINLEN:28 CROP:28"
+        #     read2_pars = "SLIDINGWINDOW:4:20 MINLEN:50"
+        #     print("[scHBB Genotyping][Reads trimming..]")
+        #     read1_trimmed, read2_trimmed = run_QC(read1, read1_pars, read2, adaptor, read2_pars)
+        #     print("[scHBB Genotyping][Reads trimming done.]")
 
-            # UMI consolidation 
-            ## UMI consolidation is for read1 only
-            print("[scHBB Genotyping][UMI consolidating for read 1...]")
-            clustered_reads = run_UMI_con(args.barcode, read1_trimmed, read2_trimmed)
+        #     # UMI consolidation 
+        #     ## UMI consolidation is for read1 only
+        #     print("[scHBB Genotyping][UMI consolidating for read 1...]")
+        #     clustered_reads = run_UMI_con(args.barcode, read1_trimmed, read2_trimmed)
             print("[scHBB Genotyping][UMI consolidation done.]")
 
-        # Reads alignment
-        print("[scHBB Genotyping][Aligning reads...]")
+        # # Reads alignment
+        # print("[scHBB Genotyping][Aligning reads...]")
         # samfile = "/Users/mingmingcao/Desktop/scRNAseq/scHBB/scHBB/3rd/Genotyping/Raw_data/D4_1_R66SRNP_S3_L001_R1_001_clusteredRead2_aligned.sam"
-        # samfile = args.sam
-        samfile = align_reads(clustered_reads, args.reference)
+        samfile = args.sam
+        # samfile = align_reads(clustered_reads, args.reference)
         print("[scHBB Genotyping][Aligning reads done.]")
 
         # Allele type categorize
