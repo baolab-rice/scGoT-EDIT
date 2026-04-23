@@ -1,4 +1,14 @@
-import pandas as pd 
+import pandas as pd
+import re
+
+_DNA_RE = re.compile(r'[ACGTacgt]+')
+
+def _extract_dna(s):
+    """Return the leading DNA-only characters from a barcode string.
+    e.g. 'AAACCAAAGGGTCTCG-1_2' → 'AAACCAAAGGGTCTCG'
+    """
+    m = _DNA_RE.match(s)
+    return m.group().upper() if m else ""
 
 ## For normal csv
 def read_csv(filename):
@@ -10,11 +20,13 @@ def read_csv(filename):
         with open(filename,'r') as f:
             next(f)
             for line in f:
-                barcodes.append(line.split(',')[0][0:16])
+                bc = _extract_dna(line.split(',')[0])
+                if bc:
+                    barcodes.append(bc)
         f.close()
-        
+
         return barcodes
-    
+
     else:
         return None
 
@@ -25,9 +37,11 @@ def read_txt(filename):
 
     with open(filename,'r') as f:
         for line in f:
-            barcodes.append(line.strip()[:-2])
+            bc = _extract_dna(line.strip())
+            if bc:
+                barcodes.append(bc)
     f.close()
-    
+
     return barcodes
 
 def read_fastq(filename):

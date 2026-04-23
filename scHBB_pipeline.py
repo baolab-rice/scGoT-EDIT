@@ -6,6 +6,7 @@ from scHBB_reads_QC import run_QC
 from scHBB_UMI_consolidation import run_UMI_con
 from scHBB_alignment import align_reads
 from scHBB_categorization import run_class
+from scHBB_base_editing import run_class_base_editing
 
 #### python3 scHBB_pipeline.py bc.csv read1.fq read2.fq
 
@@ -30,32 +31,38 @@ def run_pipeline():
             print("[scHBB Genotyping][UMI consolidation done.]")
             exit()
         else:
-        #     read1 = args.read1
-        #     read2 = args.read2 
-        #     adaptor = "ILLUMINACLIP:" + args.adaptor + "/:2:30:10"
-        #     read1_pars = "MINLEN:28 CROP:28"
-        #     read2_pars = "SLIDINGWINDOW:4:20 MINLEN:50"
-        #     print("[scHBB Genotyping][Reads trimming..]")
-        #     read1_trimmed, read2_trimmed = run_QC(read1, read1_pars, read2, adaptor, read2_pars)
-        #     print("[scHBB Genotyping][Reads trimming done.]")
+            read1 = args.read1
+            read2 = args.read2 
+            adaptor = "ILLUMINACLIP:" + args.adaptor + "/:2:30:10"
+            read1_pars = "MINLEN:28 CROP:28"
+            read2_pars = "SLIDINGWINDOW:4:20 MINLEN:50"
+            print("[scHBB Genotyping][Reads trimming..]")
+            read1_trimmed, read2_trimmed = run_QC(read1, read1_pars, read2, adaptor, read2_pars)
+            print("[scHBB Genotyping][Reads trimming done.]")
 
-        #     # UMI consolidation 
-        #     ## UMI consolidation is for read1 only
-        #     print("[scHBB Genotyping][UMI consolidating for read 1...]")
-        #     clustered_reads = run_UMI_con(args.barcode, read1_trimmed, read2_trimmed)
+             # UMI consolidation 
+            ## UMI consolidation is for read1 only
+            print("[scHBB Genotyping][UMI consolidating for read 1...]")
+            clustered_reads = run_UMI_con(args.barcode, read1_trimmed, read2_trimmed)
             print("[scHBB Genotyping][UMI consolidation done.]")
 
-        # # Reads alignment
-        # print("[scHBB Genotyping][Aligning reads...]")
-        # samfile = "/Users/mingmingcao/Desktop/scRNAseq/scHBB/scHBB/3rd/Genotyping/Raw_data/D4_1_R66SRNP_S3_L001_R1_001_clusteredRead2_aligned.sam"
-        samfile = args.sam
-        # samfile = align_reads(clustered_reads, args.reference)
+        # Reads alignment
+        print("[scHBB Genotyping][Aligning reads...]")
+        # samfile = args.sam
+        samfile = align_reads(clustered_reads, args.reference)
         print("[scHBB Genotyping][Aligning reads done.]")
 
         # Allele type categorize
-        print("[scHBB Genotyping][Genoyting...]")
-        run_class(samfile, args.barcode, args.project, args.types, args.cutsite, args.pattern_pos)
-        print("[scHBB Genotyping][Genoyting done.]")
+        if args.base_editing == "True":
+            pass
+            print("[scHBB Genotyping (Base Editing)][Genoyting...]")
+            run_class_base_editing(samfile, args.barcode, args.project, args.types, args.cutsite, args.pattern_pos, args.base_editing_on_target)
+            print("[scHBB Genotyping (Base Editing)][Genoyting done.]")
+        
+        else:
+            print("[scHBB Genotyping][Genoyting...]")
+            run_class(samfile, args.barcode, args.project, args.types, args.cutsite, args.pattern_pos)
+            print("[scHBB Genotyping][Genoyting done.]")
 
 def sampling_test(reads,reference,barcodes,types,cutsite):
         # Reads alignment
@@ -73,7 +80,7 @@ if __name__ == "__main__":
 
     desc = ""
 
-    parser = argparse.ArgumentParser(description=desc)
+    parser = argparse.ArgumentParser(description=desc) 
 
     ## Read files: Read1.fq.gz Read2.fq.gz 
     parser.add_argument('-r1','--read1',help="[Required] Read 1 sequence file, 28bp, including UMI and cell barcode, <.fastq or .fastq.gz>")
@@ -96,10 +103,12 @@ if __name__ == "__main__":
     parser.add_argument('-tp','--pattern_pos',required=True,help="[Required] The position of the modified regions (exact postion or with a few bp tolerance).")
     parser.add_argument('-c','--cutsite',required=True,default="137",help="[Required] Cutsite position in reference.")
 
-
     # Clonal genotyping mode
     parser.add_argument('-cg','--clonal', default=False, help="Mode for clonal genotyping. .fastq")
 
+    # Base editing mode 
+    parser.add_argument('-be', '--base_editing', default=False, help="Mode for base editing outcomes quantification. .fastq")
+    parser.add_argument('-on','--base_editing_on_target', default=False,help = "Base editing on-target site.")
 
     # Long-read mode
     parser.add_argument('-lr', '--long_read', default=False, help="Long reads as input (ONT/PacBio). <.fastq>")

@@ -291,7 +291,6 @@ def clonal_genotype(cells, outputfile):
     except:
         print(alleles_sorted)
 
-
 def print_output(cells,barcodes,project_name, outputfile):
 
     f = open(outputfile,'w')
@@ -327,7 +326,6 @@ def print_output(cells,barcodes,project_name, outputfile):
                                                     cells[barcode]["genotype"],cells[barcode]["genotype_group"]))
     f.close()
 
-
 def print_all_alleles(cells,barcodes,project_name,outputfile):
 
     f = open(outputfile,'w')
@@ -350,7 +348,6 @@ def print_all_alleles(cells,barcodes,project_name,outputfile):
                                             cells[barcode]["allele"][1:]))
     f.close()
 
-
 def genotype_group_stats(cells):
 
     genotypes = {}
@@ -362,7 +359,6 @@ def genotype_group_stats(cells):
             genotypes[cells[cell]["genotype_group"]] += 1
 
     return genotypes
-
 
 def run_class(sam, bc, project_name, types, cutsite, pattern_pos):
 
@@ -394,7 +390,6 @@ def run_class(sam, bc, project_name, types, cutsite, pattern_pos):
     # Visualize the distribution of genotype groups
     genotypes = genotype_group_stats(genotyped_cells)
     distribute_genotype_groups(genotypes, output_figurename)
-
 
 if __name__ == "__main__":
     run_class(sys.argv[1],sys.argv[2],sys.argv[3])

@@ -68,8 +68,7 @@ def cluster_read1(filename):
     centroidsfile = "".join(filename.split('.')[:-1]).replace("trimmed","_centroids.fasta")  
 
     id = 0.9
-
-    ###!!! HARDCODED
+    
     arguments = ["/Users/mingmingcao/Desktop/Programs/vsearch/vsearch-2.22.1-macos-aarch64/bin/vsearch \
                     --cluster_size {} \
                     --id {} \
@@ -131,6 +130,7 @@ def output_clusteredUMIs(IDs, reads, outputfile):
         f.write("\n")
         f.write("N"*len(reads[key])) 
         f.write("\n") 
+    f.close()
 
 def output_clusteredreads(bc, clusteredUMIs, read2, outputfile):
 
