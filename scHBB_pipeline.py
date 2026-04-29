@@ -17,10 +17,10 @@ def run_pipeline():
         print("[scHBB Genotyping][Alignment generating..]")
         samfile = align_reads(args.clonal, args.reference)
         print("[scHBB Genotyping][Alignment generation done.]")
-        print("[scHBB Genotyping][Genoyting...]")
+        print("[scHBB Genotyping][Genotyping...]")
         args.barcode = None
         run_class(samfile, args.barcode, args.project, args.types, args.cutsite)
-        print("[scHBB Genotyping][Genoyting done.]")
+        print("[scHBB Genotyping][Genotyping done.]")
     else:
         # Quality control
         ## parameters for reads QC
@@ -55,14 +55,14 @@ def run_pipeline():
         # Allele type categorize
         if args.base_editing == "True":
             pass
-            print("[scHBB Genotyping (Base Editing)][Genoyting...]")
+            print("[scHBB Genotyping (Base Editing)][Genotyping...]")
             run_class_base_editing(samfile, args.barcode, args.project, args.types, args.cutsite, args.pattern_pos, args.base_editing_on_target)
-            print("[scHBB Genotyping (Base Editing)][Genoyting done.]")
+            print("[scHBB Genotyping (Base Editing)][Genotyping done.]")
         
         else:
-            print("[scHBB Genotyping][Genoyting...]")
+            print("[scHBB Genotyping][Genotyping...]")
             run_class(samfile, args.barcode, args.project, args.types, args.cutsite, args.pattern_pos)
-            print("[scHBB Genotyping][Genoyting done.]")
+            print("[scHBB Genotyping][Genotyping done.]")
 
 def sampling_test(reads,reference,barcodes,types,cutsite):
         # Reads alignment
@@ -71,9 +71,9 @@ def sampling_test(reads,reference,barcodes,types,cutsite):
         print("[scHBB Genotyping][Aligning reads done.]")
 
         # Allele type categorize
-        print("[scHBB Genotyping][Genoyting...]")
+        print("[scHBB Genotyping][Genotyping...]")
         run_class(samfile, barcodes, "", types, cutsite)
-        print("[scHBB Genotyping][Genoyting done.]")    
+        print("[scHBB Genotyping][Genotyping done.]")    
 
 
 if __name__ == "__main__":
@@ -98,9 +98,9 @@ if __name__ == "__main__":
     parser.add_argument('-p','--project',default="",help="[Optional] Seurat project name (orig.ident) labeled in cell barcodes.")
 
     # Options for categorization
-    parser.add_argument('-t','--types',required=True,default="SCD_CCTGTGGAG,HBD_CCTGAGGAG,HDR_CCTGAAGAG",help="[Required] Umodefied region name and sequence and HDR or any other modified regions. \
+    parser.add_argument('-t','--types',required=True,default="SCD_CCTGTGGAG,HBD_CCTGAGGAG,HDR_CCTGAAGAG",help="[Required] Unmodified region name and sequence and HDR or any other modified regions. \
         Format:type1_sequence1,type2_sequence2....")
-    parser.add_argument('-tp','--pattern_pos',required=True,help="[Required] The position of the modified regions (exact postion or with a few bp tolerance).")
+    parser.add_argument('-tp','--pattern_pos',required=True,help="[Required] The position of the modified regions (exact position or with a few bp tolerance).")
     parser.add_argument('-c','--cutsite',required=True,default="137",help="[Required] Cutsite position in reference.")
 
     # Clonal genotyping mode
