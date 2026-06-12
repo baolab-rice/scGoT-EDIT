@@ -1,1 +1,5 @@
 # Testing for Ideal Identity
+Install VSEARCH and complete setup. Input the FASTA file obtained from ___ and select the lower value of the desired similarity using the VSEARCH argument “--id”. Use the “--minseqlength” argument and input 28 as the value. You should obtain a FASTA file afterward. Repeat this process but instead select the higher value of the desired similarity.
+Repeat the same arguments and the lower-end of the desired similarity value as previously done, but this time add a “--uc” argument. You should obtain a .uc file afterward.
+Before using scGoT-edit, you should have two files that contain the lower-end and higher end of your desired similarity range, respectively, in .fasta format. You should also have a .uc file that contains reads of the lower-end of your desired similarity range. These three files will be required for using scGoT-edit.
+For generating a list of unique read ids in R2 that contains the query identifier, query sequence, centroid identifier, and centroid sequence
