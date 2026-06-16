@@ -15,4 +15,5 @@ Using the generated file containing a list of query and centroid identifiers, ru
 To further determine the total aligned sequences with gaps and those without gaps, running the commands below will calculate a raw count for the lower threshold of 2-3 edits and higher threshold of 1-2 edits, respectively.
 
 ```R2_0.88_0.9_show_gaps.py```
+
 ```R2_0.9_0.95_show_gaps```
