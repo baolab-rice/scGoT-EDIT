@@ -19,4 +19,4 @@ To further determine the total aligned sequences with gaps and those without gap
 ```R2_0.9_0.95_show_gaps```
 
 ## Filters for Allelic Genotypes Detection
-To account for doublets, genotype counts are first sorted by abundance. Running the commands below will generate a genotyping matrix for mapping genotypes to their phenotypes.
+To account for doublets, genotype counts are first sorted by abundance. Running the commands below will generate a genotyping matrix for mapping the genotypes to their phenotypes.
