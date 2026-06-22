@@ -1,7 +1,13 @@
-# scGoT-EDIT
+# Introduction
 scGoT-EDIT combines targeted genotyping with single-cell transcriptomics and can additionally analyze base-editing outcomes. This platform quantifies the impact of genome editing and phenotypic outcomes at single-cell resolution.
 
 # Environment Setup and Installation
+
+# List of commands
+| Argument | Description |
+| --- | --- |
+| -r1 | Read 1 sequence file including cell barcode and UMI (28 bp) in .fastq or .fastq.gz format
+
 
 ## Determining ideal number of edits for read consolidation and alignment
 To determine the maximum number of edits that can be performed without compromising genetic information, we tested a low threshold of 2-3 edits and compared the results to a higher threshold of 1-2 edits using VSEARCH, a clustering tool. Running the command below will generate a file in .csv format containing a list of query and centroid identifiers for the desired threshold range.
