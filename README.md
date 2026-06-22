@@ -2,12 +2,13 @@
 scGoT-EDIT combines targeted genotyping with single-cell transcriptomics and can additionally analyze base-editing outcomes. This platform quantifies the impact of genome editing and phenotypic outcomes at single-cell resolution.
 
 # Environment Setup and Installation
+To download the required packages using conda...
 
 # List of arguments
 | Argument | Description |
 | --- | --- |
 | -r1 | Read 1 sequence file including cell barcode and UMI (28 bp) in .fastq or .fastq.gz format |
-| -r2 | Read 2 sequence file (transcript sequence usually at least 50 bp in .fastq or .fastq.gz format |
+| -r2 | Read 2 sequence file (transcript sequence usually at least 50 bp) in .fastq or .fastq.gz format |
 | -ap | Optional adaptor file for Read 2 trimming in .fasta format |
 
 
