@@ -1,5 +1,5 @@
 # Introduction
-scGoT-EDIT combines targeted genotyping with single-cell transcriptomics and can additionally analyze base-editing outcomes. This platform quantifies the impact of genome editing and phenotypic outcomes at single-cell resolution.
+scGoT-EDIT combines targeted genotyping with single-cell transcriptomics and additionally analyze base-editing outcomes. This platform quantifies the impact of genome editing and phenotypic outcomes at single-cell resolution.
 
 # Environment Setup and Installation
 To download the required packages using conda...
