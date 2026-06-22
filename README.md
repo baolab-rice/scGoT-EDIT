@@ -3,10 +3,12 @@ scGoT-EDIT combines targeted genotyping with single-cell transcriptomics and can
 
 # Environment Setup and Installation
 
-# List of commands
+# List of arguments
 | Argument | Description |
 | --- | --- |
-| -r1 | Read 1 sequence file including cell barcode and UMI (28 bp) in .fastq or .fastq.gz format
+| -r1 | Read 1 sequence file including cell barcode and UMI (28 bp) in .fastq or .fastq.gz format |
+| -r2 | Read 2 sequence file (transcript sequence usually at least 50 bp in .fastq or .fastq.gz format |
+| -ap | Optional adaptor file for Read 2 trimming in .fasta format |
 
 
 ## Determining ideal number of edits for read consolidation and alignment
