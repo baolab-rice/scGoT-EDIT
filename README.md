@@ -4,7 +4,7 @@ scGoT-EDIT combines targeted genotyping with single-cell transcriptomics and add
 # Environment Setup and Installation
 To download the required packages using conda...
 
-# List of arguments
+# Quick Start
 | Argument | Description |
 | --- | --- |
 | -r1 | Read 1 sequence file including cell barcode and UMI (28 bp) in .fastq or .fastq.gz format |
