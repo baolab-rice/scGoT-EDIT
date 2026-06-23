@@ -13,7 +13,7 @@ To download the required packages using conda...
 | -bc | Cell barcode (usually from filtered transcriptome data for single cell analysis) in .csv format or .txt format |
 | -g | Reference of expected PCR product of genotyping (pre-indexed) in .fasta format |
 | -p | Seurat project name labeled in cell barcodes |
-| -t | Unmodified region name, sequence, and HDR (or other modified regions) in the following format: type1_sequence1, type2_sequence2,... |
+| -t | Unmodified region name, sequence, and HDR (or other modified regions) in the following format: type1_sequence1, type2_sequence2, ... |
 | -tp | Position of modified regions (input either exact position or with tolerance of a few bp) |
 | -c | Cutsite position in the reference |
 | -cg | Mode for clonal genotyping in .fastq format |
