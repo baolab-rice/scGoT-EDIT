@@ -5,6 +5,26 @@ scGoT-EDIT combines targeted genotyping with single-cell transcriptomics and add
 To download the required packages using conda...
 
 # Quick Start
+For ***CRISPR editing mode***, open Python and enter the following:
+
+```python scGoT_edit_pipeline.py\ -r1 path/to/R1.fastq\ -r2 path/to/R2.fastq\ -bc path/to/barcodes.csv\ -g path/to/reference.fa\ -t type1_sequence1, type2_sequence2, ...\ -tp int:int\ -c int```
+
+**-r1** is the Read 1 sequence file in .fastq format that contains both the cell barcadoe and UMI (28 bp).
+
+**-r2** is the Read 2 sequence file in .fastq format that contains the transcript sequence (+50 bp). 
+
+**-bc** is the cell barcode file that can either be in .csv or .txt format. 
+
+**-g** is the reference file in .fa format of the expected PCR product of genotyping and must already be pre-indexed. 
+
+**-t** is the unmodified region's name, sequence, and HDR that must be typed out in the following format: type1_sequence1, type2_sequence2, etc.
+
+**-tp** is the position range of the modified regions, where _int_ is an integer value that must be entered. 
+
+**-c** is the position of the cutsite in the reference, where _int_ is an integer value that must be entered.
+
+
+## Full List of Arguments
 | Argument | Description |
 | --- | --- |
 | -r1 | Read 1 sequence file including cell barcode and UMI (28 bp) in .fastq or .fastq.gz format |
