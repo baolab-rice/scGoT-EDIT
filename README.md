@@ -7,7 +7,7 @@ To download the required packages using conda...
 # Quick Start
 For ***CRISPR editing mode***, open Python and enter the following:
 
-```python scGoT_edit_pipeline.py\ -r1 path/to/R1.fastq\ -r2 path/to/R2.fastq\ -bc path/to/barcodes.csv\ -g path/to/reference.fa\ -t type1_sequence1, type2_sequence2, ...\ -tp int:int\ -c int```
+```python scGoT_EDIT_pipeline.py\ -r1 path/to/R1.fastq\ -r2 path/to/R2.fastq\ -bc path/to/barcodes.csv\ -g path/to/reference.fa\ -t type1_sequence1, type2_sequence2, ...\ -tp int:int\ -c int```
 
 **-r1** is the Read 1 sequence file in .fastq format that contains both the cell barcadoe and UMI (28 bp).
 
