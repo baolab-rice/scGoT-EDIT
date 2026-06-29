@@ -15,8 +15,11 @@ Next, install minimap2. For quick and simple installation, we recommend having [
 Alternatively, minimap2 can be installed by following the instructions [here](https://github.com/lh3/minimap2).
 
 ***Packages requirement***\
-After installing Python and minimap2, download the packages below. These are the version we have used but it is not necessary to have the exact same versions.
+After installing Python and minimap2, download the packages below. These are the versions we have used but it is not necessary to have the exact same versions.
+- biopython (1.78)
+- matplotlib (3.10.0)
 - numpy (1.26.4)
+- pandas (2.3.2)
 
 # Quick Start
 For ***CRISPR editing mode***, open Python and enter the following:
