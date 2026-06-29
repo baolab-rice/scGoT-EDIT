@@ -6,7 +6,7 @@ scGoT-EDIT combines targeted genotyping with single-cell transcriptomics and add
 ***Downloads requirement***\
 To get started, install Python from the [official Python website](https://www.python.org/downloads/). We recommend downloading ``Python version 3.12`` or any later version. Follow the on-screen prompts and complete installation.
 
-Next, install minimap2. For quick and simple installation, we recommend having [Anaconda](https://www.anaconda.com/docs/getting-started/anaconda/install/overview) or [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/install/overview) previously installed. Then, run the following commands in this exact order in terminal:\
+Next, install minimap2. We used ``minimap2 version 2.26 (r1175)`` but any later version works as well. For quick and simple installation, we recommend having [Anaconda](https://www.anaconda.com/docs/getting-started/anaconda/install/overview) or [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/install/overview) previously installed. Then, run the following commands in this exact order in terminal:\
 ```conda config --add channels bioconda```\
 ```conda config --add channels conda-forge```\
 ```conda config --set channel_priority strict```\
