@@ -12,7 +12,7 @@ Next, install minimap2. For quick and simple installation, we recommend having [
 ```conda config --set channel_priority strict```\
 ```conda install bioconda::minimap2```
 
-Alternatively, you can install minimap2 by following the instructions [here](https://github.com/lh3/minimap2).
+Alternatively, minimap2 can be installed by following the instructions [here](https://github.com/lh3/minimap2).
 
 ***Packages requirement***\
 After installing Python and minimap2, download the packages below. These are the version we have used but it is not necessary to have the exact same versions.
