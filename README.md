@@ -2,7 +2,21 @@
 scGoT-EDIT combines targeted genotyping with single-cell transcriptomics and additionally analyzes base-editing outcomes. This platform quantifies the impact of genome editing and phenotypic outcomes at single-cell resolution.
 
 # Environment Setup and Installation
-To download the required packages using conda...
+
+***Downloads requirement***\
+To get started, install Python from the [official Python website](https://www.python.org/downloads/). We recommend downloading Python version 3.12 or any later version. Follow the on-screen prompts and complete installation.
+
+Next, install minimap2. For quick and simple installation, we recommend having [Anaconda](https://www.anaconda.com/docs/getting-started/anaconda/install/overview) or [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/install/overview) previously installed. Then, run the following commands in this exact order in terminal:\
+```conda config --add channels bioconda```\
+```conda config --add channels conda-forge```\
+```conda config --set channel_priority strict```\
+```conda install bioconda::minimap2```
+
+Alternatively, you can install minimap2 by following the instructions [here](https://github.com/lh3/minimap2).
+
+***Packages requirement***\
+After installing Python and minimap2, download the packages below. These are the version we have used but it is not necessary to have the exact same versions.
+- numpy (1.26.4)
 
 # Quick Start
 For ***CRISPR editing mode***, open Python and enter the following:
@@ -22,7 +36,18 @@ For ***CRISPR editing mode***, open Python and enter the following:
 **-tp** is the position range of the modified regions, where _int_ is an integer value that must be entered. 
 
 **-c** is the position of the cutsite in the reference, where _int_ is an integer value that must be entered.
+\
+\
+\
+For ***base editing mode***, open Python and enter the following:
 
+```python scGoT_EDIT_pipeline.py\ -r1 path/to/R1.fastq\ -r2 path/to/R2.fastq\ -bc path/to/barcodes.csv\ -g path/to/reference.fa\ -t type1_sequence1, type2_sequence2, ...\ -be True\ -tp int:int\ -c int\ -on int```
+
+**-r1**, **-r2**, **-bc**, **-g**, **-t**, **-tp**, and **-c** are the same arguments previously defined in ***CRISPR editing mode***.
+
+**-be** activates the mode for base editing, which must be followed by _True_.
+
+**-on** is the position of the on target site for base editing, where _int_ is an integer value that must be entered.
 
 ## Full List of Arguments
 | Argument | Description |
