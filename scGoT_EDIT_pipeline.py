@@ -7,6 +7,7 @@ from scHBB_UMI_consolidation import run_UMI_con
 from scHBB_alignment import align_reads
 from scHBB_categorization import run_class
 from scHBB_base_editing import run_class_base_editing
+import scGoT_edit_cutsite
 
 #### python3 scHBB_pipeline.py bc.csv read1.fq read2.fq
 
@@ -102,6 +103,7 @@ if __name__ == "__main__":
         Format:type1_sequence1,type2_sequence2....")
     parser.add_argument('-tp','--pattern_pos',required=True,help="[Required] The position of the modified regions (exact position or with a few bp tolerance).")
     parser.add_argument('-c','--cutsite',required=True,default="137",help="[Required] Cutsite position in reference.")
+    parser.add_argument('--target', required=False, type=str, help="gRNA (str) in reference.")
 
     # Clonal genotyping mode
     parser.add_argument('-cg','--clonal', default=False, help="Mode for clonal genotyping. .fastq")
@@ -120,6 +122,8 @@ if __name__ == "__main__":
     #     (DEFAULT = False)")
 
     args = parser.parse_args()
+    pos = scGoT_edit_cutsite.run(args)
+    print(f"Cleavage site: {pos}")
 
 
     run_pipeline()
