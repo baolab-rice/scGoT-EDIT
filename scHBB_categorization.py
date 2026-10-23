@@ -218,10 +218,12 @@ def rank_by_group(cells):
         if total_counts == 0:
             cells_to_remove.append(sc)
         # less than 10 will be considered as "NULL/NULL"
-        elif valid_alleles < 20:
+        elif valid_alleles <= 1:
             cells[sc]["genotype"] = "NULL/NULL"
+        # homo/hetero mark
         elif count_2nd < 10 and count_2nd < 0.2 * count_1st:
             cells[sc]["genotype"] = "homo_" + alleles_and_counts[0][1]
+        # homo/hetero mark
         elif count_2nd < 0.1 * count_1st:
             cells[sc]["genotype"] = "homo_" + alleles_and_counts[0][1] 
         else:
@@ -230,7 +232,7 @@ def rank_by_group(cells):
             for i in range(2,len(alleles_and_counts)):
                 # Will consider to be dynamics in the future
                 if alleles_and_counts[i][0] >= 0.1 * total_counts and alleles_and_counts[i][0] >= 0.3 * alleles_and_counts[1][0]:
-                    cells[sc]["genotype"] = "multi"   
+                    cells[sc]["genotype"] = "doublet"   
                     break
                          
         if re.search("homo",cells[sc]["genotype"]):
@@ -300,8 +302,8 @@ def print_output(cells,barcodes,project_name, outputfile):
     for barcode in barcodes:
         if barcode not in cells.keys():
             f.write("{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\n".format(project_name + barcode + "-1","NULL",0,"NULL",0,0,0,0,0,"NULL/NULL","NULL/NULL"))
-        elif cells[barcode]["total_valid_count"] < 20:  
-            f.write("{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\n".format(project_name + barcode + "-1","NULL",0,"NULL",0,0,0,0,0,"Too_few_reads","NULL/NULL"))
+        elif cells[barcode]["total_valid_count"] <= 1:  
+            f.write("{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\n".format(project_name + barcode + "-1","NULL",0,"NULL",0,0,0,0,0,"NULL/NULL","NULL/NULL"))
         else:
             if cells[barcode]["genotype"] not in genotypes:
                 genotypes[cells[barcode]["genotype"]] = 1
@@ -318,10 +320,10 @@ def print_output(cells,barcodes,project_name, outputfile):
                                                     cells[barcode]["genotype"],cells[barcode]["genotype_group"]))
             else:
                 f.write("{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\n".format(project_name + barcode + "-1", \
-                                                    cells[barcode]["allele"][0][1], cells[barcode]["allele"][0][0], \
-                                                    "*",\
-                                                    cells[barcode]["allele"][1][1], cells[barcode]["allele"][1][0], \
-                                                    "*",\
+                                                    cells[barcode]["allele"][0][1], cells[barcode]["total_valid_count"], \
+                                                    round(cells[barcode]["total_valid_count"]/cells[barcode]["total_count"],2),\
+                                                    "", "", \
+                                                    "",\
                                                     cells[barcode]["total_valid_count"],cells[barcode]["total_count"],\
                                                     cells[barcode]["genotype"],cells[barcode]["genotype_group"]))
     f.close()
@@ -392,4 +394,4 @@ def run_class(sam, bc, project_name, types, cutsite, pattern_pos):
     distribute_genotype_groups(genotypes, output_figurename)
 
 if __name__ == "__main__":
-    run_class(sys.argv[1],sys.argv[2],sys.argv[3])
+    run_class(sys.argv[1],sys.argv[2],sys.argv[3],sys.argv[4],sys.argv[5],sys.argv[6])

@@ -142,20 +142,43 @@ table_3rd <- read.csv(file = "/Users/mingmingcao/Desktop/scRNAseq/scHBB/scHBB/3r
 table_3rd <- table_3rd %>%
   mutate("HBB_HBD" = HBB + HBD) %>%
   mutate("HBB_HBG" = HBB + HBG1 + HBG2) %>%
-  mutate("beta" = HBB + HBD + HBG1 + HBG2) %>%
-  mutate("alpha" = HBA1 + HBA2) %>%
-  mutate("HBG" = HBG1 + HBG2) %>%
-  mutate("Normalized_HBG1" = log(HBG1/nCount_RNA*10000+1)) %>%
-  mutate("Normalized_HBG2" = log(HBG2/nCount_RNA*10000+1)) %>%
-  mutate("Normalized_HBG" = log(HBG/nCount_RNA*10000+1)) %>%
-  mutate("Normalized_HBB" = log(HBB/nCount_RNA*10000+1)) %>%
-  mutate("Normalized_HBD" = log(HBD/nCount_RNA*10000+1)) %>%
-  mutate("Normalized_alpha" = log(alpha/nCount_RNA*10000+1)) %>%
-  mutate("Normalized_beta" = log((HBB+HBD+HBG)/nCount_RNA*10000+1)) %>%
-  mutate("A2B_Ratio" = alpha/beta) %>%
-  mutate("A2HBB_Ratio" = alpha/HBB) %>%
+  mutate("beta"    = HBB + HBD + HBG1 + HBG2) %>%
+  mutate("alpha"   = HBA1 + HBA2) %>%
+  mutate("HBG"     = HBG1 + HBG2) %>%
+  mutate("nCount_noHBB" = nCount_RNA - HBB) %>%
+  
+  # --- standard CP10K-log normalization (full library size) ---
+  mutate("Normalized_HBG1"    = log(HBG1/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_HBG2"    = log(HBG2/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_HBG"     = log(HBG/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_HBB"     = log(HBB/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_HBD"     = log(HBD/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_HBA1"    = log(HBA1/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_HBA2"    = log(HBA2/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_alpha"   = log(alpha/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_beta"    = log(beta/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_HBB_HBD" = log(HBB_HBD/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_HBB_HBG" = log(HBB_HBG/nCount_RNA*10000+1)) %>%
+  
+  # --- HBB-excluded size factors ---
+  mutate("Normalized_HBG1_noHBB"    = log(HBG1/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_HBG2_noHBB"    = log(HBG2/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_HBG_noHBB"     = log(HBG/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_HBD_noHBB"     = log(HBD/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_HBA1_noHBB"    = log(HBA1/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_HBA2_noHBB"    = log(HBA2/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_alpha_noHBB"   = log(alpha/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_beta_noHBB"    = log(beta/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_HBB_HBD_noHBB" = log(HBB_HBD/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_HBB_HBG_noHBB" = log(HBB_HBG/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_HBB_noHBB"     = log(HBB/nCount_noHBB*10000+1)) %>%
+  
+  # --- ratios (denominator-free, unaffected by size factor) ---
+  mutate("A2B_Ratio"             = alpha/beta) %>%
+  mutate("A2bg_Ratio"            = alpha/HBB_HBG) %>%
+  mutate("A2HBB_Ratio"           = alpha/HBB) %>%
   mutate("Normalized_A2HBB_Ratio" = log10(alpha/HBB)) %>%
-  mutate("Normalized_A2B_Ratio" = log10(alpha/beta))
+  mutate("Normalized_A2B_Ratio"   = log10(alpha/beta))
 
 #!!! be careful to change later annotations
 table_3rd$Cell_type[table_3rd$Cell_type == "11"] <- "EI-IE"

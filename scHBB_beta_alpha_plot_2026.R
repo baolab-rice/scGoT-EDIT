@@ -142,24 +142,46 @@ graph
 ########################## scHBB 3rd #########################
 ########### Pre-process ################
 table_3rd <- read.csv(file = "/Users/mingmingcao/Desktop/scRNAseq/scHBB/scHBB/3rd/GoT/Tables/HBBs/20241107_HBB_raw_count_in_data_all.csv", header = TRUE)
-table_3rd <- table_3rd %>%
+table_3rd <- data_annotation %>%
   mutate("HBB_HBD" = HBB + HBD) %>%
   mutate("HBB_HBG" = HBB + HBG1 + HBG2) %>%
-  mutate("beta" = HBB + HBD + HBG1 + HBG2) %>%
-  mutate("alpha" = HBA1 + HBA2) %>%
-  mutate("HBG" = HBG1 + HBG2) %>%
-  mutate("Normalized_HBG1" = log(HBG1/nCount_RNA*10000+1)) %>%
-  mutate("Normalized_HBG2" = log(HBG2/nCount_RNA*10000+1)) %>%
-  mutate("Normalized_HBG" = log(HBG/nCount_RNA*10000+1)) %>%
-  mutate("Normalized_HBB" = log(HBB/nCount_RNA*10000+1)) %>%
-  mutate("Normalized_HBD" = log(HBD/nCount_RNA*10000+1)) %>%
-  mutate("Normalized_alpha" = log(alpha/nCount_RNA*10000+1)) %>%
-  mutate("Normalized_beta" = log((HBB+HBD+HBG)/nCount_RNA*10000+1)) %>%
-  mutate("A2B_Ratio" = alpha/beta) %>%
-  mutate("A2bg_Ratio" = alpha/HBB_HBG) %>%
-  mutate("A2HBB_Ratio" = alpha/HBB) %>%
+  mutate("beta"    = HBB + HBD + HBG1 + HBG2) %>%
+  mutate("alpha"   = HBA1 + HBA2) %>%
+  mutate("HBG"     = HBG1 + HBG2) %>%
+  mutate("nCount_noHBB" = nCount_RNA - HBB) %>%
+  
+  # --- standard CP10K-log normalization (full library size) ---
+  mutate("Normalized_HBG1"    = log(HBG1/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_HBG2"    = log(HBG2/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_HBG"     = log(HBG/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_HBB"     = log(HBB/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_HBD"     = log(HBD/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_HBA1"    = log(HBA1/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_HBA2"    = log(HBA2/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_alpha"   = log(alpha/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_beta"    = log(beta/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_HBB_HBD" = log(HBB_HBD/nCount_RNA*10000+1)) %>%
+  mutate("Normalized_HBB_HBG" = log(HBB_HBG/nCount_RNA*10000+1)) %>%
+  
+  # --- HBB-excluded size factors ---
+  mutate("Normalized_HBG1_noHBB"    = log(HBG1/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_HBG2_noHBB"    = log(HBG2/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_HBG_noHBB"     = log(HBG/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_HBD_noHBB"     = log(HBD/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_HBA1_noHBB"    = log(HBA1/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_HBA2_noHBB"    = log(HBA2/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_alpha_noHBB"   = log(alpha/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_beta_noHBB"    = log(beta/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_HBB_HBD_noHBB" = log(HBB_HBD/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_HBB_HBG_noHBB" = log(HBB_HBG/nCount_noHBB*10000+1)) %>%
+  mutate("Normalized_HBB_noHBB"     = log(HBB/nCount_noHBB*10000+1)) %>%
+  
+  # --- ratios (denominator-free, unaffected by size factor) ---
+  mutate("A2B_Ratio"             = alpha/beta) %>%
+  mutate("A2bg_Ratio"            = alpha/HBB_HBG) %>%
+  mutate("A2HBB_Ratio"           = alpha/HBB) %>%
   mutate("Normalized_A2HBB_Ratio" = log10(alpha/HBB)) %>%
-  mutate("Normalized_A2B_Ratio" = log10(alpha/beta))
+  mutate("Normalized_A2B_Ratio"   = log10(alpha/beta))
 
 #!!! be careful to change later annotations
 table_3rd$Cell_type[table_3rd$Cell_type == "11"] <- "EI-IE"
@@ -8511,6 +8533,25 @@ table_all_genotype_by_celltype_HBG_high$Cell_type <- factor(
   levels = cell_type
 )
 
+## High to Low ratio 
+table_HBG_ratio_by_celltype <- table_MF6 %>%
+  mutate("HBG_status" = ifelse(Normalized_HBG_noHBB > 3.5, "HBG_high", "HBG_low")) %>%
+  group_by(Cell_type, HBG_status) %>%
+  summarise("n" = n(), .groups = "drop") %>%
+  tidyr::pivot_wider(names_from = HBG_status, values_from = n, values_fill = 0) %>%
+  mutate("Total" = HBG_high + HBG_low) %>%
+  mutate("Pct_HBG_high" = HBG_high / Total * 100) %>%
+  mutate("H2L_Ratio" = HBG_high / HBG_low) %>%
+  mutate("Normalized_H2L_Ratio" = log2(HBG_high / HBG_low))
+table_HBG_ratio_by_celltype$Cell_type <- factor(
+  table_HBG_ratio_by_celltype$Cell_type,
+  levels = cell_type
+)
+table_HBG_ratio_by_celltype <- table_HBG_ratio_by_celltype %>%
+  arrange(Cell_type)
+## 
+
+
 table_all_genotype_by_celltype_HBG_low_labeled <- table_all_genotype_by_celltype_HBG_low %>%
   mutate(HBG_status = "HBG low")
 
@@ -8555,7 +8596,7 @@ genotype_all <- c(
   "SI_Out/SI_Out"
 )
 
-genotype_all <- c(genotype_wt, genotype_pp, genotype_ppindel, genotype_pm, genotype_mm) 
+#genotype_all <- c(genotype_wt, genotype_pp, genotype_ppindel, genotype_pm, genotype_mm) 
 
 filtered_table <- table_3rd %>%
   filter(Cell_type %in% cell_type) %>%
@@ -8565,14 +8606,16 @@ filtered_table <- table_3rd %>%
 filtered_table$Genotype_group[filtered_table$Genotype_group == "homo_SCD" & filtered_table$treatment == "UT"] <- "homo_SCD_UT"
 filtered_table$Genotype_group[filtered_table$Genotype_group == "homo_SCD_UT" & filtered_table$treatment != "UT"] <- "homo_SCD"
 
+
+# update: 20260805 - no HBB version
 ggplot(filtered_table %>%
-         filter(!is.na(Normalized_HBG),
+         filter(!is.na(Normalized_HBG_noHBB),
                 !is.na(Cell_type),
                 !is.na(Genotype_group),
                 Genotype_group != "NA",          # ← catch string "NA" too
                 Genotype_group %in% genotype_all),
        aes(x = factor(Cell_type, levels = cell_type),
-           y = Normalized_HBG,
+           y = Normalized_HBG_noHBB,
            fill = Cell_type)) +
   geom_violin(scale = "width", trim = FALSE) +
   #geom_point() +
@@ -8597,7 +8640,7 @@ ggplot(filtered_table %>%
     legend.position  = "none"
   ) +
   labs(x     = NULL,
-       y     = "Normalized HBG",
+       y     = "Normalized HBG (HBB excluded)",
        title = "Normalized HBG Expression by Cell Type and Genotype")
 
 
@@ -9264,6 +9307,320 @@ table_each_sample3 <- table_3rd %>%
   group_by(treatment, Cell_type) %>%
   count()
 
+################## T Single-cell Base Editing #########
+#table_TBE <- read.csv(file = "/Users/mingmingcao/Desktop/scRNAseq/scT/Transcriptome/scT/scT_data_all_meta_data_annotated_genotyped.csv")
+table_TBE <- read.csv(file = "/Users/mingmingcao/Desktop/scRNAseq/scT/Transcriptome/scT/scT_data_all_meta_data_annotated_updated260512.csv")
+
+genotype_colors <- c(
+  "homo_NS1"        = "#F8766D",   # coral/salmon
+  "NS1/NS3"         = "#F5A623",   # orange
+  "B2M-null"        = "#B0B0B0",   # dark grey
+  "NS1/WT"          = "#d3cd5e",   # yellow
+  "BE_BS/NS1"       = "#C8E050",   # yellow-green
+  "NS1/Non-specific"= "#7DD3E0",  # light blue
+  "BE_OT/NS1"       = "#5B5EA6",  # purple
+  "NS1/NS2"         = "#9B59B6",  # violet
+  "homo_NS3"        = "#E88EBF",  # pink
+  "homo_WT (Mock)"  = "#4A90D9", 
+  "homo_WT"         = "#4A90D9"  # blue
+)
+
+plot_data <- table_TBE %>%
+  filter(!is.na(Genotype_group)) %>%
+  filter(Genotype_group %in% names(genotype_colors)) %>%
+  filter(celltype != "Unhealthy") %>%
+  filter(orig.ident == "Edited") %>%
+  count(celltype, Genotype_group) %>%
+  group_by(celltype) %>%
+  mutate(freq = n / sum(n) * 100)
+
+
+# Keep only colors for genotypes present in your data
+present_genotypes <- unique(plot_data$Genotype_group)
+genotype_colors <- genotype_colors[names(genotype_colors) %in% present_genotypes]
+
+# Order genotype groups: homo_NS1 at bottom, homo_WT at top (like your figure)
+genotype_order <- c("homo_NS1", "NS1/NS3", "B2M-null", "NS1/WT",
+                    "BE_BS/NS1", "doublet", "NS1/Non-specific",
+                    "BE_OT/NS1", "NS1/NS2", "homo_NS3", "homo_WT", "Others")
+genotype_order <- genotype_order[genotype_order %in% present_genotypes]
+
+plot_data$Genotype_group <- factor(plot_data$Genotype_group, levels = rev(genotype_order))
+
+# Plot
+ggplot(plot_data, aes(x = celltype, y = freq, fill = Genotype_group)) +
+  geom_bar(stat = "identity", width = 0.7, color = "white", linewidth = 0.2) +
+  scale_fill_manual(values = genotype_colors) +
+  scale_y_continuous(expand = c(0, 0), limits = c(0, 101)) +
+  theme_classic(base_size = 14) +
+  theme(
+    axis.text.x = element_text(angle = 45, hjust = 1, face = "bold", size = 11),
+    axis.title = element_text(face = "bold", size = 14),
+    legend.title = element_blank(),
+    legend.text = element_text(size = 10),
+    axis.line = element_line(linewidth = 0.6),
+    plot.margin = margin(10, 10, 10, 20)
+  ) +
+  labs(x = "Cell Type", y = "Frequency%")
+
+ggsave("genotype_by_celltype_stacked.pdf", width = 10, height = 6)
+
+
+
+## Cell type vs frequency 
+celltype_colors <- c(
+  "CD4 Activated 1"   = "#F8766D",   # coral/salmon
+  "CD4 Activated 2"   = "#F5A623",   # orange
+  "CD4 Resting 1"     = "#FFE040",   # yellow
+  "CD4 Resting 2"     = "#C8E050",   # yellow-green
+  "CD8 Activated 1"   = "#4A90D9",   # blue
+  "CD8 Activated 2"   = "#7DD3E0",   # light blue
+  "CD8 Activated 3"   = "#5B5EA6",   # purple
+  "CD8 Proliferating" = "#9B59B6",   # violet
+  "GD T cells"        = "#E88EBF",   # pink
+  "NK cells"          = "#B0B0B0",   # grey
+  "Proliferating"     = "#A8D5A2",   # light green
+  "Treg"              = "#D4A843"    # golden
+)
+
+# Edited cells - excluding homo_WT
+# Edited cells - only homo_NS1 and NS1/NS3
+edited_data <- table_TBE %>%
+  filter(!is.na(Genotype_group)) %>%
+  filter(Genotype_group %in% names(genotype_colors)) %>%
+  filter(!Genotype_group %in% c("B2M-null", "NS1/WT", "BE_BS/NS1", "homo_WT",
+                                "NS1/Non-specific", "BE_MS/NS1", "NS1/NS2",
+                                "homo_NS3", "BE_OT/NS1")) %>%
+  filter(celltype != "Unhealthy") %>%
+  filter(orig.ident == "Edited")
+
+# Update downstream accordingly
+
+# Unedited cells - homo_WT only
+unedited_data <- table_TBE %>%
+  filter(!is.na(Genotype_group)) %>%
+  filter(Genotype_group != "B2M-null") %>%
+  filter(celltype != "Unhealthy") %>%
+  filter(orig.ident == "UT")  # change to your actual unedited label
+
+unedited_data$Genotype_group <- "homo_WT (Mock)"
+
+
+genotype_order <- c(
+  "homo_WT (Mock)",
+  "homo_WT",
+  "BE_OT/NS1",
+  "NS1/WT",
+  "NS1/NS3",
+  "BE_BS/NS1",
+  "NS1/Non-specific",
+  "NS1/NS2",
+  "homo_NS1",
+  "homo_Non-specific",
+  "homo_NS3",
+  "homo_BE_BS",
+  "B2M-null"
+)
+
+# Combine and calculate frequency
+plot_data <- bind_rows(edited_data, unedited_data) %>%
+  count(celltype, Genotype_group) %>%
+  group_by(Genotype_group) %>%
+  mutate(freq = n / sum(n) * 100)
+
+plot_data$Genotype_group <- factor(plot_data$Genotype_group, levels = genotype_order)
+
+
+plot_data$Genotype_group <- factor(plot_data$Genotype_group, levels = genotype_order)
+
+# Plot
+ggplot(plot_data, aes(x = Genotype_group, y = freq, fill = celltype)) +  # swapped fill
+  geom_bar(stat = "identity", width = 0.7, color = "white", linewidth = 0.2) +
+  scale_fill_manual(values = celltype_colors) +  # use your celltype color palette
+  scale_y_continuous(expand = c(0, 0), limits = c(0, 101)) +
+  theme_classic(base_size = 14) +
+  theme(
+    axis.text.x = element_text(angle = 45, hjust = 1, face = "bold", size = 11),
+    axis.title = element_text(face = "bold", size = 14),
+    legend.title = element_blank(),
+    legend.text = element_text(size = 10),
+    axis.line = element_line(linewidth = 0.6),
+    plot.margin = margin(10, 10, 10, 20)
+  ) +
+  labs(x = "Genotype", y = "Frequency%")
+
+
+
+### 
+# Filter only CD4 and CD8 cell types
+plot_data_filtered <- plot_data %>%
+  filter(grepl("CD4|CD8", celltype))
+
+# Order cell types
+celltype_order <- c(
+  "CD4 Activated 1", "CD4 Activated 2", "CD4 Resting 1", "CD4 Resting 2",
+  "CD8 Activated 1", "CD8 Activated 2", "CD8 Activated 3", "CD8 Proliferating"
+)
+plot_data_filtered$celltype <- factor(plot_data_filtered$celltype, levels = celltype_order)
+
+# Plot
+ggplot(plot_data_filtered, aes(x = celltype, y = freq, fill = Genotype_group)) +
+  geom_bar(stat = "identity", position = "dodge", width = 0.7, color = "white", linewidth = 0.2) +
+  scale_fill_manual(values = genotype_colors) +
+  scale_y_continuous(expand = c(0, 0)) +
+  theme_classic(base_size = 14) +
+  theme(
+    axis.text.x = element_text(angle = 45, hjust = 1, face = "bold", size = 11),
+    axis.title = element_text(face = "bold", size = 14),
+    legend.title = element_blank(),
+    legend.text = element_text(size = 10),
+    axis.line = element_line(linewidth = 0.6),
+    plot.margin = margin(10, 10, 10, 20)
+  ) +
+  labs(x = "Cell Type", y = "Frequency%")
+
+
+
+
+# FOR PLOTTING — filter CD4/CD8 only (keep as is)
+plot_data_filtered <- plot_data %>%
+  filter(grepl("CD4|CD8", celltype)) %>%
+  mutate(celltype_combined = case_when(
+    grepl("CD4 Activated", celltype)     ~ "CD4 Activated",
+    grepl("CD4 Resting", celltype)       ~ "CD4 Resting",
+    grepl("CD8 Activated", celltype)     ~ "CD8 Activated",
+    #grepl("CD8 Proliferating", celltype) ~ "CD8 Proliferating",
+    TRUE ~ celltype
+  )) %>%
+  group_by(Genotype_group, celltype_combined) %>%
+  summarise(freq = sum(freq), .groups = "drop")
+
+
+
+# Order combined cell types
+celltype_order <- c("CD4 Activated", "CD4 Resting", "CD8 Activated", "CD8 Proliferating")
+plot_data_filtered$celltype_combined <- factor(plot_data_filtered$celltype_combined, levels = celltype_order)
+
+# Plot
+ggplot(plot_data_filtered, aes(x = celltype_combined, y = freq, fill = Genotype_group)) +
+  geom_bar(stat = "identity", position = "dodge", width = 0.7, color = "white", linewidth = 0.2) +
+  scale_fill_manual(values = genotype_colors) +
+  scale_y_continuous(expand = c(0, 0)) +
+  theme_classic(base_size = 14) +
+  theme(
+    axis.text.x = element_text(angle = 45, hjust = 1, face = "bold", size = 11),
+    axis.title = element_text(face = "bold", size = 14),
+    legend.title = element_blank(),
+    legend.text = element_text(size = 10),
+    axis.line = element_line(linewidth = 0.6),
+    plot.margin = margin(10, 10, 10, 20)
+  ) +
+  labs(x = "Cell Type", y = "Frequency%")
+
+
+
+## With stats test
+
+celltypes_to_test <- c("CD4 Activated", "CD4 Resting", "CD8 Activated")
+genotypes_to_test <- c("homo_NS1", "NS1/NS3")
+genotype_order    <- c("homo_WT (Mock)", "homo_NS1", "NS1/NS3")
+
+# FIX 1: relabel unedited BEFORE bind_rows
+unedited_data$Genotype_group <- "homo_WT (Mock)"
+
+# FIX 2: calculate frequency out of ALL celltypes first, then filter
+plot_data_filtered <- bind_rows(edited_data, unedited_data) %>%
+  filter(Genotype_group %in% genotype_order) %>%
+  count(celltype, Genotype_group) %>%
+  group_by(Genotype_group) %>%
+  mutate(freq = n / sum(n) * 100) %>%  # denominator = total cells per genotype
+  filter(grepl("CD4|CD8", celltype)) %>%
+  mutate(celltype_combined = case_when(
+    grepl("CD4 Activated", celltype)     ~ "CD4 Activated",
+    grepl("CD4 Resting", celltype)       ~ "CD4 Resting",
+    grepl("CD8 Activated", celltype)     ~ "CD8 Activated",
+    TRUE ~ "Other"
+  )) %>%
+  filter(celltype_combined != "Other") %>%
+  group_by(Genotype_group, celltype_combined) %>%
+  summarise(freq = sum(freq), .groups = "drop")
+
+# FIX 3: raw_counts also from same bind_rows with correct label
+raw_counts <- bind_rows(edited_data, unedited_data) %>%
+  filter(Genotype_group %in% genotype_order) %>%
+  mutate(celltype_combined = case_when(
+    grepl("CD4 Activated", celltype)     ~ "CD4 Activated",
+    grepl("CD4 Resting", celltype)       ~ "CD4 Resting",
+    grepl("CD8 Activated", celltype)     ~ "CD8 Activated",
+    TRUE ~ "Other"
+  )) %>%
+  count(Genotype_group, celltype_combined)
+
+# Verify mock is present
+print(unique(raw_counts$Genotype_group))
+
+mock_counts <- raw_counts %>%
+  filter(Genotype_group == "homo_WT (Mock)")
+
+results <- expand.grid(
+  Genotype = genotypes_to_test,
+  Celltype = celltypes_to_test,
+  stringsAsFactors = FALSE
+) %>%
+  rowwise() %>%
+  mutate(
+    p_value = {
+      geno_counts <- raw_counts %>%
+        filter(Genotype_group == Genotype)
+      
+      mock_in  <- mock_counts$n[mock_counts$celltype_combined == Celltype]
+      mock_out <- sum(mock_counts$n[mock_counts$celltype_combined != Celltype])
+      geno_in  <- geno_counts$n[geno_counts$celltype_combined == Celltype]
+      geno_out <- sum(geno_counts$n[geno_counts$celltype_combined != Celltype])
+      
+      if (length(mock_in) == 0) mock_in <- 0
+      if (length(geno_in) == 0) geno_in <- 0
+      
+      mat <- matrix(c(mock_in, mock_out, geno_in, geno_out), nrow = 2)
+      fisher.test(mat)$p.value
+    }
+  ) %>%
+  ungroup() %>%
+  mutate(
+    p_adj = p.adjust(p_value, method = "BH"),
+    significance = case_when(
+      p_adj < 0.001 ~ "***",
+      p_adj < 0.01  ~ "**",
+      p_adj < 0.05  ~ "*",
+      TRUE          ~ "ns"
+    )
+  )
+
+# Join significance and set factor order
+plot_data_filtered <- plot_data_filtered %>%
+  left_join(results, by = c("Genotype_group" = "Genotype", "celltype_combined" = "Celltype")) %>%
+  mutate(significance = ifelse(is.na(significance), "", significance))
+
+plot_data_filtered$Genotype_group    <- factor(plot_data_filtered$Genotype_group, levels = genotype_order)
+plot_data_filtered$celltype_combined <- factor(plot_data_filtered$celltype_combined, levels = celltypes_to_test)
+
+ggplot(plot_data_filtered, aes(x = Genotype_group, y = freq, fill = Genotype_group)) +
+  geom_bar(stat = "identity", width = 0.7, color = "white", linewidth = 0.2) +
+  geom_text(aes(label = significance, y = freq + 1), size = 5) +
+  scale_fill_manual(values = genotype_colors) +
+  facet_wrap(~ celltype_combined, scales = "free_y", nrow = 1) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.1))) +
+  theme_classic(base_size = 14) +
+  theme(
+    axis.text.x = element_text(angle = 45, hjust = 1, face = "bold", size = 11),
+    axis.title = element_text(face = "bold", size = 14),
+    legend.title = element_blank(),
+    legend.text = element_text(size = 10),
+    axis.line = element_line(linewidth = 0.6),
+    strip.text = element_text(face = "bold", size = 11),
+    plot.margin = margin(10, 10, 10, 20)
+  ) +
+  labs(x = "Genotype", y = "Frequency%")
 ############ FUNCTIONS ##############
 nmean <- function(x) {
   -1*mean(x) 
@@ -9287,3 +9644,30 @@ composition_orthoE <- table_3rd %>%
   filter(Cell_type %in% c("Early-OrthoE","Mid-OrthoE","Late-OrthoE","EI-IE")) %>%
   group_by(treatment, Cell_type) %>%
   count()
+
+
+########## REVISION ##########
+########## 1.HBB fraction to total transcript #########
+
+## Fraction of library remaining after HBB exclusion
+table_3rd <- table_3rd %>%
+  mutate("Frac_noHBB" = nCount_noHBB / nCount_RNA)
+
+## Mean +/- SD by cell type
+summary_Frac_noHBB_by_celltype <- table_3rd %>%
+  group_by(Cell_type) %>%
+  summarise("n" = sum(!is.na(Frac_noHBB)),
+            "Mean" = mean(Frac_noHBB, na.rm = TRUE),
+            "SD" = sd(Frac_noHBB, na.rm = TRUE),
+            "Median" = median(Frac_noHBB, na.rm = TRUE),
+            "Min" = min(Frac_noHBB, na.rm = TRUE),
+            "Max" = max(Frac_noHBB, na.rm = TRUE),
+            .groups = "drop") %>%
+  mutate("Mean_SD" = paste0(round(Mean, 3), " ± ", round(SD, 3)))
+summary_Frac_noHBB_by_celltype$Cell_type <- factor(
+  summary_Frac_noHBB_by_celltype$Cell_type,
+  levels = cell_type
+)
+summary_Frac_noHBB_by_celltype <- summary_Frac_noHBB_by_celltype %>%
+  arrange(Cell_type)
+summary_Frac_noHBB_by_celltype

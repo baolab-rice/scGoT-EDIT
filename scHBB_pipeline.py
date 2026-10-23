@@ -4,9 +4,11 @@ import pandas as pd
 
 from scHBB_reads_QC import run_QC
 from scHBB_UMI_consolidation import run_UMI_con
+from scHBB_read_consensus import run_consensus
 from scHBB_alignment import align_reads
 from scHBB_categorization import run_class
 from scHBB_base_editing import run_class_base_editing
+from scHBB_denoise import run_denoise_class
 
 #### python3 scHBB_pipeline.py bc.csv read1.fq read2.fq
 
@@ -27,30 +29,42 @@ def run_pipeline():
         ### The adaptor setting and pars for read2 could be changed based on needs
         if args.long_read != False:
             print("[scHBB Genotyping][UMI consolidating for the reads...]")
-            # clustered_reads = run_UMI_con_long(args.barcode, args.long_read)
+            #clustered_reads = run_UMI_con_long(args.barcode, args.long_read)
             print("[scHBB Genotyping][UMI consolidation done.]")
             exit()
         else:
-            read1 = args.read1
-            read2 = args.read2 
-            adaptor = "ILLUMINACLIP:" + args.adaptor + "/:2:30:10"
-            read1_pars = "MINLEN:28 CROP:28"
-            read2_pars = "SLIDINGWINDOW:4:20 MINLEN:50"
-            print("[scHBB Genotyping][Reads trimming..]")
-            read1_trimmed, read2_trimmed = run_QC(read1, read1_pars, read2, adaptor, read2_pars)
-            print("[scHBB Genotyping][Reads trimming done.]")
+            if args.sam == False:
+                read1 = args.read1
+                read2 = args.read2 
+                adaptor = "ILLUMINACLIP:" + args.adaptor + "/:2:30:10"
+                read1_pars = "CROP:28 SLIDINGWINDOW:3:30 MINLEN:28"
+                #read1_pars = "CROP:28 MINLEN:28"
+                #read2_pars = "MINLEN:50 PROTECTEDWINDOW:4:20:60"
+                read2_pars = "CROP:300 MINLEN:50 PROTECTEDWINDOW:4:20:60"
+                print("[scHBB Genotyping][Reads trimming..]")
+                read1_trimmed, read2_trimmed = run_QC(read1, read1_pars, read2, adaptor, read2_pars)
+                print("[scHBB Genotyping][Reads trimming done.]")
 
-             # UMI consolidation 
-            ## UMI consolidation is for read1 only
-            print("[scHBB Genotyping][UMI consolidating for read 1...]")
-            clustered_reads = run_UMI_con(args.barcode, read1_trimmed, read2_trimmed)
-            print("[scHBB Genotyping][UMI consolidation done.]")
+                # UMI consolidation 
+                ## UMI consolidation is for read1 only
+                print("[scHBB Genotyping][UMI consolidating for read 1...]")
+                clustered_reads, bc = run_UMI_con(args.barcode, read1_trimmed, read2_trimmed,
+                                                uc=args.consensus, centroid_read2=not args.consensus)
+                args.barcode = bc
+                print("[scHBB Genotyping][UMI consolidation done.]")
 
-        # Reads alignment
-        print("[scHBB Genotyping][Aligning reads...]")
-        # samfile = args.sam
-        samfile = align_reads(clustered_reads, args.reference)
-        print("[scHBB Genotyping][Aligning reads done.]")
+                # Read 2 consensus per read 1 (cell barcode + UMI) cluster
+                if args.consensus:
+                    print("[scHBB Genotyping][Generating read 2 consensus (>= {} reads per cluster)...]".format(args.consensus_min_reads))
+                    clustered_reads = run_consensus(args.barcode, read1_trimmed, read2_trimmed, min_reads=args.consensus_min_reads)
+                    print("[scHBB Genotyping][Read 2 consensus done.]")
+
+                # Reads alignment
+                print("[scHBB Genotyping][Aligning reads...]")
+                samfile = align_reads(clustered_reads, args.reference)
+                print("[scHBB Genotyping][Aligning reads done.]")
+            else:
+                samfile = args.sam
 
         # Allele type categorize
         if args.base_editing == "True":
@@ -63,6 +77,13 @@ def run_pipeline():
             print("[scHBB Genotyping][Genoyting...]")
             run_class(samfile, args.barcode, args.project, args.types, args.cutsite, args.pattern_pos)
             print("[scHBB Genotyping][Genoyting done.]")
+
+        mode_suffix = "_BE" if args.base_editing == "True" else ""
+        print("[scHBB Genotyping][Denoising...]")
+        run_denoise_class(samfile.replace("_aligned.sam", mode_suffix + "_alleles.txt"),
+                          samfile.replace("_aligned.sam", mode_suffix + "_genotype.txt"),
+                          known_homo_file=args.known_homo)
+        print("[scHBB Genotyping][Denoising done.]")
 
 def sampling_test(reads,reference,barcodes,types,cutsite):
         # Reads alignment
@@ -89,7 +110,7 @@ if __name__ == "__main__":
     parser.add_argument('-ap','--adaptor',default="",help="[Optional] Adaptor file for Read 2 trimming, <.fasta>")
 
     ## Cell barcodes for filtered cells
-    parser.add_argument('-bc','--barcode',required=True,help="[Required] Cell barcodes. Typically from filtered transcriptome data for single cell analysis. <.csv or .txt>")
+    parser.add_argument('-bc','--barcode',default="auto",required=False,help="[Required] Cell barcodes. Typically from filtered transcriptome data for single cell analysis. <.csv or .txt>")
 
     ## Reference of expected PCR product of genotyping
     parser.add_argument('-g','--reference',required=True,help="[Required] Reference of expected PCR product of genotyping. Pre-indexed .fasta")
@@ -114,6 +135,14 @@ if __name__ == "__main__":
     parser.add_argument('-lr', '--long_read', default=False, help="Long reads as input (ONT/PacBio). <.fastq>")
 
     parser.add_argument('-s', '--sam', default=False, help="Could provide SAM file for testing")
+
+    # Read 2 consensus from read 1 (cell barcode + UMI) clusters
+    parser.add_argument('-cs', '--consensus', default=False, action='store_true', help="[Optional] Build one read 2 consensus per read 1 cluster instead of using only the centroid's read 2.")
+    parser.add_argument('-cm', '--consensus_min_reads', type=int, default=3, help="[Optional] Minimum reads per read 1 cluster to build a consensus (DEFAULT = 3).")
+
+    # Cross-cell contamination denoising
+    parser.add_argument('-kh', '--known_homo', default=None, help="[Optional] Known homozygous cells for calibrating the contamination rate, one Cell_BC and/or Genotype label per line. \
+        (DEFAULT = estimate from the valid/total read ratio in _genotype.txt)")
     
     # ## Verbal mode 
     # parser.add_argument('-v','--verbal',default=False,action='store_true',help="[Optional] Run pipeline in verbal mode.\

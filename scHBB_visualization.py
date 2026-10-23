@@ -1,9 +1,12 @@
 import numpy as np
+import sys
 import matplotlib.pyplot as plt
 
 def distribute_genotype_groups(data_dict, figname):
 
     data_list = sorted(data_dict.items(), key = lambda x: x[1], reverse=True)
+    # 
+    #data_list = [x for x in data_list if x[0] != "NULL/NULL"]
 
     genotypes = [x[0] for x in data_list]
     counts = [int(x[1]) for x in data_list]

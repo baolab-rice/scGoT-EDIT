@@ -5,6 +5,7 @@ import collections
 from subprocess import Popen, PIPE, check_output
 from scHBB_sc_mapping import read_fastq
 from scHBB_sc_mapping import run_sc_mapping
+from scHBB_autoassign import extract_bc
 
 def extract_UMI(readfile):
 
@@ -63,13 +64,17 @@ def cluster_UMI(UMIfile):
 
     return centroidsidfile
 
-def cluster_read1(filename):
+def read1_uc_file(filename):
+    # vsearch cluster membership table (--uc) for read 1 clustering
+    return "".join(filename.split('.')[:-1]).replace("trimmed","_clusters.uc")
 
-    centroidsfile = "".join(filename.split('.')[:-1]).replace("trimmed","_centroids.fasta")  
+def cluster_read1(filename, uc=False):
+
+    centroidsfile = "".join(filename.split('.')[:-1]).replace("trimmed","_centroids.fasta")
 
     id = 0.9
-    
-    arguments = ["/Users/mingmingcao/Desktop/Programs/vsearch/vsearch-2.22.1-macos-aarch64/bin/vsearch \
+
+    arguments = ["/Users/mingmingcao/Desktop/Desktop_Ming/Programs/vsearch/vsearch-2.30.0-macos-universal/bin/vsearch \
                     --cluster_size {} \
                     --id {} \
                     --centroids {} \
@@ -77,6 +82,10 @@ def cluster_read1(filename):
                 .format(filename,
                         id,
                         centroidsfile)]
+
+    ## Optionally record which reads fall into which cluster (needed for read 2 consensus)
+    if uc:
+        arguments[0] += " --uc {}".format(read1_uc_file(filename))
     
     process = Popen(args = arguments,
                     shell=True,
@@ -145,14 +154,15 @@ def output_clusteredreads(bc, clusteredUMIs, read2, outputfile):
             f.write(read.split("_")[0])
             f.write("\n")
 
-def run_UMI_con(bc, read1_trimmed, read2_trimmed):
+def run_UMI_con(bc, read1_trimmed, read2_trimmed, uc=False, centroid_read2=True):
 
     ## Cluster w/UMI only
     # read1_UMI = extract_UMI(read1_trimmed)
     # centroids = cluster_UMI(read1_UMI)
 
     ## Cluster w/cellBC + UMI
-    centroids = cluster_read1(read1_trimmed)
+
+    centroids = cluster_read1(read1_trimmed, uc=uc)
 
     IDs = read_IDs(centroids)
     reads = read_fastq(read1_trimmed)
@@ -160,10 +170,18 @@ def run_UMI_con(bc, read1_trimmed, read2_trimmed):
     clusteredUMIfile = read1_trimmed.replace("_trimmed", "_clusteredRead1") 
     output_clusteredUMIs(IDs, reads, clusteredUMIfile)
 
+    if bc == "auto":
+        bc = extract_bc(clusteredUMIfile)
+
+    ## Read 2 of each cluster's centroid only; skip when the caller builds its own read 2
+    ## (e.g. scHBB_read_consensus), since this loads the whole read 2 file
+    if not centroid_read2:
+        return None, bc
+
     clusteredreadfile = "".join(read1_trimmed.split('.')[:-1]).replace("_trimmed", "_clusteredRead2.fasta")
     output_clusteredreads(bc, clusteredUMIfile, read2_trimmed, clusteredreadfile)
 
-    return clusteredreadfile
+    return clusteredreadfile, bc
 
 # def run_UMI_con_long(bc, reads):
 
