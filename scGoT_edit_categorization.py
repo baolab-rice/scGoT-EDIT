@@ -2,8 +2,8 @@ from pickle import TRUE
 import sys
 import re
 from collections import Counter
-from scHBB_sc_mapping import read_csv
-from scHBB_visualization import distribute_genotype_groups
+from scGoT_edit_sc_mapping import read_csv
+from scGoT_edit_visualization import distribute_genotype_groups
 from Bio import SeqIO
 
 ### Usage: python3 scHBB_class.py SAM scBC
