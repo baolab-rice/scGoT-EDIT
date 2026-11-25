@@ -3,9 +3,9 @@ import sys
 import re 
 import collections 
 from subprocess import Popen, PIPE, check_output
-from scHBB_sc_mapping import read_fastq
-from scHBB_sc_mapping import run_sc_mapping
-from scHBB_autoassign import extract_bc
+from scGoT_edit_sc_mapping import read_fastq
+from scGoT_edit_sc_mapping import run_sc_mapping
+from scGoT_edit_autoassign import extract_bc
 
 def extract_UMI(readfile):
 
