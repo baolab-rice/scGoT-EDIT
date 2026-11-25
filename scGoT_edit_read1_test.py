@@ -1,5 +1,5 @@
 import sys
-from scHBB_sc_mapping import read_read1, read_csv
+from scGoT_edit_sc_mapping import read_read1, read_csv
 
 def main():
 
