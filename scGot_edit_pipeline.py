@@ -10,6 +10,7 @@ from scHBB_categorization import run_class
 from scHBB_base_editing import run_class_base_editing, run_class_base_editing_combined, run_conversion_frequency
 from scHBB_denoise import run_denoise_class
 from scHBB_visualization import plot_fraction_before_after
+import scGoT_edit_cutsite
 
 #### python3 scHBB_pipeline.py bc.csv read1.fq read2.fq
 
@@ -20,10 +21,10 @@ def run_pipeline():
         print("[scHBB Genotyping][Alignment generating..]")
         samfile = align_reads(args.clonal, args.reference)
         print("[scHBB Genotyping][Alignment generation done.]")
-        print("[scHBB Genotyping][Genoyting...]")
+        print("[scHBB Genotyping][Genotyping...]")
         args.barcode = None
         run_class(samfile, args.barcode, args.project, args.types, args.cutsite, args.pattern_pos, reference=args.reference)
-        print("[scHBB Genotyping][Genoyting done.]")
+        print("[scHBB Genotyping][Genotyping done.]")
     else:
         # Quality control
         ## parameters for reads QC
@@ -73,21 +74,21 @@ def run_pipeline():
             print("[scHBB Genotyping][Note: -bet is only used with -becom; ignored.]")
 
         if args.base_editing_combined:
-            print("[scHBB Genotyping (Base Editing, combined)][Genoyting...]")
+            print("[scHBB Genotyping (Base Editing, combined)][Genotyping...]")
             run_class_base_editing_combined(samfile, args.barcode, args.project, args.types, args.cutsite, args.pattern_pos, args.base_editing_on_target, args.base_editing_combined,
                                             be_tool=be_tool, reference=args.reference)
-            print("[scHBB Genotyping (Base Editing, combined)][Genoyting done.]")
+            print("[scHBB Genotyping (Base Editing, combined)][Genotyping done.]")
 
         elif args.base_editing == "True":
             pass
-            print("[scHBB Genotyping (Base Editing)][Genoyting...]")
+            print("[scHBB Genotyping (Base Editing)][Genotyping...]")
             run_class_base_editing(samfile, args.barcode, args.project, args.types, args.cutsite, args.pattern_pos, args.base_editing_on_target, reference=args.reference)
-            print("[scHBB Genotyping (Base Editing)][Genoyting done.]")
+            print("[scHBB Genotyping (Base Editing)][Genotyping done.]")
         
         else:
-            print("[scHBB Genotyping][Genoyting...]")
+            print("[scHBB Genotyping][Genotyping...]")
             run_class(samfile, args.barcode, args.project, args.types, args.cutsite, args.pattern_pos, reference=args.reference)
-            print("[scHBB Genotyping][Genoyting done.]")
+            print("[scHBB Genotyping][Genotyping done.]")
 
         if args.base_editing_combined:
             mode_suffix = "_BEcom"
@@ -117,9 +118,9 @@ def sampling_test(reads,reference,barcodes,types,cutsite,pattern_pos):
         print("[scHBB Genotyping][Aligning reads done.]")
 
         # Allele type categorize
-        print("[scHBB Genotyping][Genoyting...]")
+        print("[scHBB Genotyping][Genotyping...]")
         run_class(samfile, barcodes, "", types, cutsite, pattern_pos, reference=reference)
-        print("[scHBB Genotyping][Genoyting done.]")    
+        print("[scHBB Genotyping][Genotyping done.]")    
 
 
 if __name__ == "__main__":
@@ -148,6 +149,9 @@ if __name__ == "__main__":
         Format:type1_sequence1,type2_sequence2....")
     parser.add_argument('-tp','--pattern_pos',required=True,help="[Required] The position of the modified regions (exact postion or with a few bp tolerance).")
     parser.add_argument('-c','--cutsite',required=True,default="137",help="[Required] Cutsite position in reference.")
+
+    # Option for finding cutsite position
+    parser.add_argument('--target', required=False, type=str, help="gRNA (str) in reference.")
 
     # Clonal genotyping mode
     parser.add_argument('-cg','--clonal', default=False, help="Mode for clonal genotyping. .fastq")
@@ -180,5 +184,8 @@ if __name__ == "__main__":
 
     args = parser.parse_args()
 
+    # Cutsite position detection
+    pos = scGoT_edit_cutsite.run(args)
+    print(f"Cleavage site: {pos}")
 
     run_pipeline()
