@@ -2,14 +2,14 @@ import sys
 import argparse
 import pandas as pd
 
-from scHBB_reads_QC import run_QC
-from scHBB_UMI_consolidation import run_UMI_con
-from scHBB_read_consensus import run_consensus
-from scHBB_alignment import align_reads
-from scHBB_categorization import run_class
-from scHBB_base_editing import run_class_base_editing, run_class_base_editing_combined, run_conversion_frequency
-from scHBB_denoise import run_denoise_class
-from scHBB_visualization import plot_fraction_before_after
+from scGoT_edit_reads_QC import run_QC
+from scGoT_edit_UMI_consolidation import run_UMI_con
+from scGoT_edit_read_consensus import run_consensus
+from scGoT_edit_alignment import align_reads
+from scGoT_edit_categorization import run_class
+from scGoT_edit_base_editing import run_class_base_editing, run_class_base_editing_combined, run_conversion_frequency
+from scGoT_edit_denoise import run_denoise_class
+from scGoT_edit_visualization import plot_fraction_before_after
 import scGoT_edit_cutsite
 
 #### python3 scHBB_pipeline.py bc.csv read1.fq read2.fq
