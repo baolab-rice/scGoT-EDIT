@@ -1,5 +1,5 @@
 from Bio import SeqIO
-from scHBB_pipeline import sampling_test
+from scGoT_edit_pipeline import sampling_test
 from subprocess import Popen, PIPE
 from itertools import count
 import random
