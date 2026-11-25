@@ -28,8 +28,8 @@ import tempfile
 import mappy
 from Bio import SeqIO
 
-from scHBB_UMI_consolidation import read1_uc_file
-from scHBB_sc_mapping import read_csv, read_txt
+from scGoT_edit_UMI_consolidation import read1_uc_file
+from scGoT_edit_sc_mapping import read_csv, read_txt
 
 RACON = "racon"
 
