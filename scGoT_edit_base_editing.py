@@ -3,9 +3,9 @@ import sys
 import re
 from collections import Counter
 import matplotlib.pyplot as plt
-from scHBB_sc_mapping import read_csv
-from scHBB_categorization import read_sam, print_all_alleles, read_reference
-from scHBB_visualization import distribute_genotype_groups
+from scGoT_edit_sc_mapping import read_csv
+from scGoT_edit_categorization import read_sam, print_all_alleles, read_reference
+from scGoT_edit_visualization import distribute_genotype_groups
 
 ### Usage: python3 scHBB_base_editing.py SAM scBC PROJECT TYPES CUTSITE GUIDE_RANGE ON_TARGET_SITE [MIN_READS] [REFERENCE]
 
