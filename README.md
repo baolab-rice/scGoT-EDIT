@@ -10,10 +10,10 @@ Next, install minimap2. We used ``minimap2 version 2.26 (r1175)`` but any later 
 ```conda config --add channels bioconda```\
 ```conda config --add channels conda-forge```\
 ```conda config --set channel_priority strict```\
-```conda install -c bioconda::mappy```
+```conda install -c bioconda mappy```
 
 Alternatively, minimap2 can be installed using pip:
-```pip install mappy```\
+```pip install mappy```
 
 Or by following the instructions [here](https://github.com/lh3/minimap2).
 
