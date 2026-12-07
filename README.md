@@ -17,6 +17,11 @@ Alternatively, minimap2 can be installed using pip:
 
 Or by following the instructions [here](https://github.com/lh3/minimap2).
 
+Then, install VSEARCH. We used ``VSEARCH version v2.27.0`` but any later version works as as well. We suggest installing the latest version such as v2.32.0, for processing efficiency purposes. This can be installed through conda using the following command:\
+```conda install bioconda::vsearch```
+
+Alternatively, VSEARCH can be installed by following the instructions [here](https://github.com/torognes/vsearch).
+
 ***Packages requirement***\
 After installing Python and minimap2, download the packages below. These are the versions we have used but it is not necessary to have the exact same versions.
 - biopython (1.78)
