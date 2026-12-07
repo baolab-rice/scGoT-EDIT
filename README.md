@@ -64,11 +64,17 @@ For ***base editing mode***, open Python and enter the following:
 | -t | Unmodified region name, sequence, and HDR (or other modified regions) in the following format: type1_sequence1, type2_sequence2, ... |
 | -tp | Position of modified regions (input either exact position or with tolerance of a few bp) |
 | -c | Cutsite position in the reference |
+| -target | gRNA (string format) in the reference |
 | -cg | Mode for clonal genotyping in .fastq format |
 | -be | Mode for base editing outcomes quantification in .fastq format |
 | -on | On target site for base editing |
+| -becom | Combined base editing mode: label alleles by the combination of converted sites within modified regions position named with this prefix, e.g. 'G15' -> G15_C7, G15_C11, G15_C7C11... Also writes per-site conversion frequency (cell %%). Requires -bet and/or -on |
+| -bet | Base editor for -becom: CBE (C>T) or ABE (A>G), e.g. '-bet CBE'. Add 'reverse' when the guide is on the opposite strand of the reference (e.g. '-bet CBE reverse'): reads are scored as G>A (CBE) / T>C (ABE) but still labeled C>T / A>G with sites numbered from the end of -tp |
 | -lr | Using long reads as input (ONT/PacBio) in .fastq format |
 | -s | SAM file for testing |
+| -cs | Build one Read 2 Consensus for each Read 1 cluster instead of using only the centroid's Read 2 |
+| -cm | Minimum reads for each Read 1 cluster to build a consensus (DEFAULT = 3) |
+| -kh | Known homozygous cells for calibrating the contamination rate, one Cell_BC and/or Genotype label per line |
 
 ## Determining ideal number of edits for read consolidation and alignment
 To determine the maximum number of edits that can be performed without compromising genetic information, we tested a low threshold of 2-3 edits and compared the results to a higher threshold of 1-2 edits using VSEARCH, a clustering tool. Running the command below will generate a file in .csv format containing a list of query and centroid identifiers for the desired threshold range.
