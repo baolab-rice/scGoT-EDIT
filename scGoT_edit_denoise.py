@@ -8,7 +8,7 @@ from math import exp, lgamma, log
 import matplotlib.pyplot as plt
 from scGoT_edit_categorization import rank_by_group, print_output, genotype_group_stats
 from scGoT_edit_base_editing import rank_by_group_BE, print_output_BE, _genotype_stats_from_barcodes
-from scGoT_visualization import distribute_genotype_groups
+from scGoT_edit_visualization import distribute_genotype_groups
 
 def read_alleles(alleles_file, genotype_file):
 
