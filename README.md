@@ -4,11 +4,11 @@ scGoT-EDIT combines targeted genotyping with single-cell transcriptomics and add
 # Environment Setup and Installation
 
 ***Downloads requirement***\
-_Python_
+_Python_\
 To get started, install Python from the [official Python website](https://www.python.org/downloads/). We recommend downloading ``Python version 3.12`` or any later version. Follow the on-screen prompts and complete installation.
 
-_minimap2_
-Next, install minimap2 through Python binding, a package known as mappy. We used ``mappy version 2.31`` but any later version works as well. For quick and simple installation, we recommend having [Anaconda](https://www.anaconda.com/docs/getting-started/anaconda/install/overview) or [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/install/overview) previously installed. Then, run the following command into an existing and activated environment.
+_minimap2_\
+Next, install minimap2 through Python binding, a package known as mappy. We used ``mappy version 2.31`` but any later version works as well. For quick and simple installation, we recommend having [Anaconda](https://www.anaconda.com/docs/getting-started/anaconda/install/overview) or [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/install/overview) previously installed. Then, run the following command into an existing and activated environment.\
 ```conda install mappy```
 
 Alternatively, minimap2 can be installed using pip:
@@ -16,13 +16,13 @@ Alternatively, minimap2 can be installed using pip:
 
 Or by following the instructions [here](https://bioconda.github.io/recipes/mappy/README.html).
 
-_VSEARCH_
+_VSEARCH_\
 Then, install VSEARCH. We used ``VSEARCH version v2.27.0`` but any later version works as as well. We suggest installing the latest version such as v2.32.0, for processing efficiency purposes. This can be installed through conda using the following command:\
 ```conda install bioconda::vsearch```
 
 Alternatively, VSEARCH can be installed by following the instructions [here](https://github.com/torognes/vsearch).
 
-_Racon_
+_Racon_\
 Lastly, install Racon. We used ``Racon version 1.5.0`` but any later version works as well. We suggest installing the latest version for processing efficiency purposes. This can be installed through conda using the following command:\
 ```conda install racon```
 
