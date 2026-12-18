@@ -45,7 +45,7 @@ def trim_reads(read,adaptors,pars):
     read_trimmed = "".join(read.split('.')[:-1]) + "_trimmed." + read.split('.')[-1]
     # print(read_trimmed)
    
-    # Becaouse of forcely merging, we need to keep as long as read1 & read2
+    # Because of forcely merging, we need to keep as long as read1 & read2
     arguments = ['trimmomatic SE -threads {} {} {} {} {}'  
                 .format(threads,
                         read,
