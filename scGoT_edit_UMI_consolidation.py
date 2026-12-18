@@ -31,7 +31,7 @@ def cluster_UMI(UMIfile):
     id = 0.8
 
     ###!!! HARDCODED
-    arguments = ["/Users/mingmingcao/Desktop/Programs/vsearch/vsearch-2.22.1-macos-aarch64/bin/vsearch \
+    arguments = ["vsearch \
                     --cluster_size {} \
                     --id {} \
                     --centroids {} \
@@ -74,7 +74,7 @@ def cluster_read1(filename, uc=False):
 
     id = 0.9
 
-    arguments = ["/Users/mingmingcao/Desktop/Desktop_Ming/Programs/vsearch/vsearch-2.30.0-macos-universal/bin/vsearch \
+    arguments = ["vsearch \
                     --cluster_size {} \
                     --id {} \
                     --centroids {} \
