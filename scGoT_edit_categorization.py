@@ -67,7 +67,7 @@ def next_to_large_deletion(poses, i, max_gap=10):
 
 def classify_Unmod_LD_LI_and_SI(sams, cutsite, types_dict, pattern_pos, reference=None):
 
-    from scHBB_base_editing import _extract_target_region
+    from scGoT_edit_base_editing import _extract_target_region
 
     pattern_pos_start = int(pattern_pos.split(":")[0])
     pattern_pos_end = int(pattern_pos.split(":")[1])
