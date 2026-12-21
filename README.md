@@ -22,6 +22,12 @@ Then, install VSEARCH. We used ``VSEARCH version v2.27.0`` but any later version
 
 Alternatively, VSEARCH can be installed by following the instructions [here](https://github.com/torognes/vsearch).
 
+_trimmomatic_\
+Afterward, install trimmomatic. We used ``trimmomatic version 0.40`` but any later version works as well. We suggest installing the latest version for processing efficiency purposes. This can be installed through conda using the following command:\
+```conda install trimmomatic```
+
+Alternatively, trimmomatic can be installed by following the instructions [here](https://bioconda.github.io/recipes/trimmomatic/README.html).
+
 _Racon_\
 Lastly, install Racon. We used ``Racon version 1.5.0`` but any later version works as well. We suggest installing the latest version for processing efficiency purposes. This can be installed through conda using the following command:\
 ```conda install racon```
