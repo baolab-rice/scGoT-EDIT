@@ -12,27 +12,27 @@ from scGoT_edit_denoise import run_denoise_class
 from scGoT_edit_visualization import plot_fraction_before_after
 import scGoT_edit_cutsite
 
-#### python3 scHBB_pipeline.py bc.csv read1.fq read2.fq
+#### python3 scGoT_edit_pipeline.py bc.csv read1.fq read2.fq
 
 def run_pipeline():
 
     # Run on clonal genotyping mode
     if args.clonal != False:
-        print("[scHBB Genotyping][Alignment generating..]")
+        print("[scGoT-edit Genotyping][Alignment generating..]")
         samfile = align_reads(args.clonal, args.reference)
-        print("[scHBB Genotyping][Alignment generation done.]")
-        print("[scHBB Genotyping][Genotyping...]")
+        print("[scGoT-edit Genotyping][Alignment generation done.]")
+        print("[scGoT-edit Genotyping][Genotyping...]")
         args.barcode = None
         run_class(samfile, args.barcode, args.project, args.types, args.cutsite, args.pattern_pos, reference=args.reference)
-        print("[scHBB Genotyping][Genotyping done.]")
+        print("[scGoT-edit Genotyping][Genotyping done.]")
     else:
         # Quality control
         ## parameters for reads QC
         ### The adaptor setting and pars for read2 could be changed based on needs
         if args.long_read != False:
-            print("[scHBB Genotyping][UMI consolidating for the reads...]")
+            print("[scGoT-edit Genotyping][UMI consolidating for the reads...]")
             #clustered_reads = run_UMI_con_long(args.barcode, args.long_read)
-            print("[scHBB Genotyping][UMI consolidation done.]")
+            print("[scGoT-edit Genotyping][UMI consolidation done.]")
             exit()
         else:
             if args.sam == False:
@@ -43,62 +43,62 @@ def run_pipeline():
                 #read1_pars = "CROP:28 MINLEN:28"
                 #read2_pars = "MINLEN:50 PROTECTEDWINDOW:4:20:60"
                 read2_pars = "CROP:300 MINLEN:50 PROTECTEDWINDOW:4:20:60"
-                print("[scHBB Genotyping][Reads trimming..]")
+                print("[scGoT-edit Genotyping][Reads trimming..]")
                 read1_trimmed, read2_trimmed = run_QC(read1, read1_pars, read2, adaptor, read2_pars)
-                print("[scHBB Genotyping][Reads trimming done.]")
+                print("[scGoT-edit Genotyping][Reads trimming done.]")
 
                 # UMI consolidation 
                 ## UMI consolidation is for read1 only
-                print("[scHBB Genotyping][UMI consolidating for read 1...]")
+                print("[scGoT-edit Genotyping][UMI consolidating for read 1...]")
                 clustered_reads, bc = run_UMI_con(args.barcode, read1_trimmed, read2_trimmed,
                                                 uc=args.consensus, centroid_read2=not args.consensus)
                 args.barcode = bc
-                print("[scHBB Genotyping][UMI consolidation done.]")
+                print("[scGoT-edit Genotyping][UMI consolidation done.]")
 
                 # Read 2 consensus per read 1 (cell barcode + UMI) cluster
                 if args.consensus:
-                    print("[scHBB Genotyping][Generating read 2 consensus (>= {} reads per cluster)...]".format(args.consensus_min_reads))
+                    print("[scGoT-edit Genotyping][Generating read 2 consensus (>= {} reads per cluster)...]".format(args.consensus_min_reads))
                     clustered_reads = run_consensus(args.barcode, read1_trimmed, read2_trimmed, min_reads=args.consensus_min_reads)
-                    print("[scHBB Genotyping][Read 2 consensus done.]")
+                    print("[scGoT-edit Genotyping][Read 2 consensus done.]")
 
                 # Reads alignment
-                print("[scHBB Genotyping][Aligning reads...]")
+                print("[scGoT-edit Genotyping][Aligning reads...]")
                 samfile = align_reads(clustered_reads, args.reference)
-                print("[scHBB Genotyping][Aligning reads done.]")
+                print("[scGoT-edit Genotyping][Aligning reads done.]")
             else:
                 samfile = args.sam
 
         # Allele type categorize
         be_tool = " ".join(args.base_editing_tool) if args.base_editing_tool else None
         if be_tool and not args.base_editing_combined:
-            print("[scHBB Genotyping][Note: -bet is only used with -becom; ignored.]")
+            print("[scGoT-edit Genotyping][Note: -bet is only used with -becom; ignored.]")
 
         if args.base_editing_combined:
-            print("[scHBB Genotyping (Base Editing, combined)][Genotyping...]")
+            print("[scGoT-edit Genotyping (Base Editing, combined)][Genotyping...]")
             run_class_base_editing_combined(samfile, args.barcode, args.project, args.types, args.cutsite, args.pattern_pos, args.base_editing_on_target, args.base_editing_combined,
                                             be_tool=be_tool, reference=args.reference)
-            print("[scHBB Genotyping (Base Editing, combined)][Genotyping done.]")
+            print("[scGoT-edit Genotyping (Base Editing, combined)][Genotyping done.]")
 
         elif args.base_editing == "True":
             pass
-            print("[scHBB Genotyping (Base Editing)][Genotyping...]")
+            print("[scGoT-edit Genotyping (Base Editing)][Genotyping...]")
             run_class_base_editing(samfile, args.barcode, args.project, args.types, args.cutsite, args.pattern_pos, args.base_editing_on_target, reference=args.reference)
-            print("[scHBB Genotyping (Base Editing)][Genotyping done.]")
+            print("[scGoT-edit Genotyping (Base Editing)][Genotyping done.]")
         
         else:
-            print("[scHBB Genotyping][Genotyping...]")
+            print("[scGoT-edit Genotyping][Genotyping...]")
             run_class(samfile, args.barcode, args.project, args.types, args.cutsite, args.pattern_pos, reference=args.reference)
-            print("[scHBB Genotyping][Genotyping done.]")
+            print("[scGoT-edit Genotyping][Genotyping done.]")
 
         if args.base_editing_combined:
             mode_suffix = "_BEcom"
         else:
             mode_suffix = "_BE" if args.base_editing == "True" else ""
-        print("[scHBB Genotyping][Denoising...]")
+        print("[scGoT-edit Genotyping][Denoising...]")
         run_denoise_class(samfile.replace("_aligned.sam", mode_suffix + "_alleles.txt"),
                           samfile.replace("_aligned.sam", mode_suffix + "_genotype.txt"),
                           known_homo_file=args.known_homo)
-        print("[scHBB Genotyping][Denoising done.]")
+        print("[scGoT-edit Genotyping][Denoising done.]")
 
         if args.base_editing_combined:
             run_conversion_frequency(samfile.replace("_aligned.sam", "_BEcom_genotype_denoised.txt"),
@@ -106,21 +106,21 @@ def run_pipeline():
                                      be_tool=be_tool)
 
         # Total_valid_count fraction distribution, before and after denoising
-        print("[scHBB Genotyping][Plotting fraction distributions...]")
+        print("[scGoT-edit Genotyping][Plotting fraction distributions...]")
         figures = plot_fraction_before_after(samfile.replace("_aligned.sam", mode_suffix + "_genotype.txt"),
                                              samfile.replace("_aligned.sam", mode_suffix + "_genotype_denoised.txt"))
-        print("[scHBB Genotyping][Fraction distributions done: {}]".format(", ".join(figures)))
+        print("[scGoT-edit Genotyping][Fraction distributions done: {}]".format(", ".join(figures)))
 
 def sampling_test(reads,reference,barcodes,types,cutsite,pattern_pos):
         # Reads alignment
-        print("[scHBB Genotyping][Aligning reads...]")
+        print("[scGoT-edit Genotyping][Aligning reads...]")
         samfile = align_reads(reads, reference)
-        print("[scHBB Genotyping][Aligning reads done.]")
+        print("[scGoT-edit Genotyping][Aligning reads done.]")
 
         # Allele type categorize
-        print("[scHBB Genotyping][Genotyping...]")
+        print("[scGoT-edit Genotyping][Genotyping...]")
         run_class(samfile, barcodes, "", types, cutsite, pattern_pos, reference=reference)
-        print("[scHBB Genotyping][Genotyping done.]")    
+        print("[scGoT-edit Genotyping][Genotyping done.]")    
 
 
 if __name__ == "__main__":
@@ -175,7 +175,7 @@ if __name__ == "__main__":
     parser.add_argument('-cm', '--consensus_min_reads', type=int, default=3, help="[Optional] Minimum reads per read 1 cluster to build a consensus (DEFAULT = 3).")
 
     # Cross-cell contamination denoising
-    parser.add_argument('-kh', '--known_homo', default=None, help="[Optional] Known homozygous cells for calibrating the contamination rate, one Cell_BC and/or Genotype label per line. \
+    parser.add_argument('-km', '--known_mono', default=None, help="[Optional] Known monoallelic cells for calibrating the contamination rate, one Cell_BC and/or Genotype label per line. \
         (DEFAULT = estimate from the valid/total read ratio in _genotype.txt)")
     
     # ## Verbal mode 
