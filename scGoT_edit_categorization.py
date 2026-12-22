@@ -6,7 +6,7 @@ from scGoT_edit_sc_mapping import read_csv
 from scGoT_edit_visualization import distribute_genotype_groups
 from Bio import SeqIO
 
-### Usage: python3 scHBB_class.py SAM scBC
+### Usage: python3 scGoT_edit_categorization.py SAM scBC
 ## Known bugs
 ## -pre-defined LD/LD -> 0 -> should be not in the figure
 
@@ -77,7 +77,7 @@ def classify_Unmod_LD_LI_and_SI(sams, cutsite, types_dict, pattern_pos, referenc
     ## -tp sequence of the reads not in -t -> SNP_<pos><ref>><alt> (SNP_138G>A), shared by all cells
     SNP_types = {}
     if reference == None:
-        print("[scHBB Genotyping][Note: no reference given; reads not matching -t are dropped, not called SNP.]")
+        print("[scGoT-edit Genotyping][Note: no reference given; reads not matching -t are dropped, not called SNP.]")
     else:
         ref_pattern = reference[pattern_pos_start - 1:pattern_pos_end]
 
@@ -285,12 +285,12 @@ def rank_by_group(cells):
         # less than 10 will be considered as "NULL/NULL"
         elif valid_alleles <= 1:
             cells[sc]["genotype"] = "NULL/NULL"
-        # homo/hetero mark
+        # mono/biallelic mark
         # elif count_2nd < 10 and count_2nd < 0.2 * count_1st:
-        #     cells[sc]["genotype"] = "homo_" + alleles_and_counts[0][1]
-        # homo/hetero mark
+        #     cells[sc]["genotype"] = "mono_" + alleles_and_counts[0][1]
+        # mono/biallelic mark
         elif count_2nd < 0.05 * count_1st:
-            cells[sc]["genotype"] = "homo_" + alleles_and_counts[0][1] 
+            cells[sc]["genotype"] = "mono_" + alleles_and_counts[0][1] 
         else:
             names = sorted([alleles_and_counts[0][1],alleles_and_counts[1][1]])
             cells[sc]["genotype"] = names[0] + "/" + names[1]
@@ -300,7 +300,7 @@ def rank_by_group(cells):
                     cells[sc]["genotype"] = "doublet"   
                     break
                          
-        if re.search("homo",cells[sc]["genotype"]):
+        if re.search("mono",cells[sc]["genotype"]):
             ##!! Set the allele with inferred types as "NULL", already stored the total_count before
             cells[sc]["allele"].insert(1,cells[sc]["allele"][0]) 
             cells[sc]["allele"][0][0] = "*"
@@ -308,7 +308,7 @@ def rank_by_group(cells):
 
         if re.search("SI", cells[sc]["genotype"]) or re.search("L", cells[sc]["genotype"]):
 
-            if re.search("homo", cells[sc]["genotype"]):
+            if re.search("mono", cells[sc]["genotype"]):
                 cells[sc]["genotype_group"] = re.split(r'[\+\-]',cells[sc]["genotype"])[0]
             else:
                 cells[sc]["genotype_group"] = re.split(r'[\+\-]',cells[sc]["genotype"].split("/")[0])[0] + "/" + re.split(r'[\+\-]',cells[sc]["genotype"].split("/")[1])[0]
@@ -458,7 +458,7 @@ def indel_outcome(seq, mstart, cigar, op_index, reference, flank=5):
 
 def allele_outcome(cell, label, pattern_pos, reference):
 
-    from scHBB_base_editing import _extract_target_region
+    from scGoT_edit_base_editing import _extract_target_region
 
     if not label:
         return ""
@@ -546,7 +546,6 @@ def run_class(sam, bc, project_name, types, cutsite, pattern_pos, reference=None
     sams = read_sam(sam, types_dict)
 
     # Import the barcodes generated from filtered transcriptome to maintain the same list of cells
-    # Is this very necessary?
     BCs = read_csv(bc)
 
     ungenotyped_cells = classify_Unmod_LD_LI_and_SI(sams, cutsite, types_dict, pattern_pos, reference=reference)
