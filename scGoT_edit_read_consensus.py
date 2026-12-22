@@ -111,7 +111,7 @@ def run_consensus(bc, read1_trimmed, read2_trimmed, min_reads=3, threads=4):
     """
     if shutil.which(RACON) is None:
         raise RuntimeError("racon not found ({}); install it or set RACON in "
-                           "scHBB_read_consensus.py".format(RACON))
+                           "scGoT_edit_read_consensus.py".format(RACON))
 
     barcodes = set(read_txt(bc) if ".txt" in bc else read_csv(bc))
     clusters = parse_uc(read1_uc_file(read1_trimmed))
@@ -169,7 +169,7 @@ def run_consensus(bc, read1_trimmed, read2_trimmed, min_reads=3, threads=4):
                 cell_bc, umi, c, n_reads, n_aligned, template_len, len(record.seq),
                 tags.get("RC", "i:NA").split(":")[-1]))
 
-    print("[scHBB Genotyping][Consensus] {} read 1 clusters; {} with >= {} reads in listed cells; "
+    print("[scGoT-edit Genotyping][Consensus] {} read 1 clusters; {} with >= {} reads in listed cells; "
           "{} consensus reads written to {}".format(
               len(clusters), len(cluster_info), min_reads, len(polished), consensusfile))
 
