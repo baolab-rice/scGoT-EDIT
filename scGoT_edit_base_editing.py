@@ -7,7 +7,7 @@ from scGoT_edit_sc_mapping import read_csv
 from scGoT_edit_categorization import read_sam, print_all_alleles, read_reference
 from scGoT_edit_visualization import distribute_genotype_groups
 
-### Usage: python3 scHBB_base_editing.py SAM scBC PROJECT TYPES CUTSITE GUIDE_RANGE ON_TARGET_SITE [MIN_READS] [REFERENCE]
+### Usage: python3 scGoT_edit_base_editing.py SAM scBC PROJECT TYPES CUTSITE GUIDE_RANGE ON_TARGET_SITE [MIN_READS] [REFERENCE]
 
 complement = {"A":"T", "C":"G", "G":"C", "T":"A", "N":"N"}
 edit_nucs = {"A":"G", "C":"T", "T":"C", "G":"A"}
@@ -281,9 +281,9 @@ def rank_by_group_BE(cells, min_reads=20):
         if valid_alleles < min_reads:
             cells[sc]["genotype"] = "NULL/NULL"
         elif count_2nd < 10 and count_2nd < 0.2 * count_1st:  # default = 10
-            cells[sc]["genotype"] = "homo_" + alleles_and_counts[0][1]
+            cells[sc]["genotype"] = "mono_" + alleles_and_counts[0][1]
         elif count_2nd < 0.1 * count_1st:
-            cells[sc]["genotype"] = "homo_" + alleles_and_counts[0][1]
+            cells[sc]["genotype"] = "mono_" + alleles_and_counts[0][1]
         else:
             names = sorted([alleles_and_counts[0][1],alleles_and_counts[1][1]])
             cells[sc]["genotype"] = names[0] + "/" + names[1]
@@ -294,7 +294,7 @@ def rank_by_group_BE(cells, min_reads=20):
 
         if re.search("SI|LD|LI", cells[sc]["genotype"]):
 
-            if re.search("homo", cells[sc]["genotype"]):
+            if re.search("mono", cells[sc]["genotype"]):
                 cells[sc]["genotype_group"] = re.split(r'[\+\-]',cells[sc]["genotype"])[0]
             else:
                 cells[sc]["genotype_group"] = re.split(r'[\+\-]',cells[sc]["genotype"].split("/")[0])[0] + "/" + re.split(r'[\+\-]',cells[sc]["genotype"].split("/")[1])[0]
@@ -382,7 +382,7 @@ def conversion_frequency(genotype_file, prefix, sites):
             cell_num += 1
 
             converted = []
-            for allele in re.sub("^homo_", "", genotype).split("/"):
+            for allele in re.sub("^mono_", "", genotype).split("/"):
                 if allele.startswith(prefix + "_"):
                     converted += re.findall(r'[ACGT]\d+', allele[len(prefix) + 1:])
             for site in set(converted):
