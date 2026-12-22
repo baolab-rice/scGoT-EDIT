@@ -7,6 +7,7 @@ def _extract_dna(s):
     """Return the leading DNA-only characters from a barcode string.
     e.g. 'AAACCAAAGGGTCTCG-1_2' → 'AAACCAAAGGGTCTCG'
     """
+    s = s.strip().strip('"')
     m = _DNA_RE.match(s)
     return m.group().upper() if m else ""
 
