@@ -354,7 +354,7 @@ def clonal_genotype(cells, outputfile):
         else:
             f.write("{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\t{}\n".format(alleles_sorted[0][0], "*",  "*", \
                                                                         alleles_sorted[0][0], "*",  "*", \
-                                                                        valid_count, total_count, "homo_" + alleles_sorted[0][0], alleles_sorted,clonal_ID))       
+                                                                        valid_count, total_count, "mono_" + alleles_sorted[0][0], alleles_sorted,clonal_ID))       
 
         f.close()
     
@@ -363,7 +363,7 @@ def clonal_genotype(cells, outputfile):
 
 def second_allele(cell):
 
-    ## Homozygous cells: allele[0] and [1] are the "*"-masked top allele, the real 2nd allele follows
+    ## Monoallelic cells: allele[0] and [1] are the "*"-masked top allele, the real 2nd allele follows
     if len(cell["allele"]) < 3 or not cell["allele"][2][0]:
         return "NULL", 0
     return cell["allele"][2][1], cell["allele"][2][0]
@@ -394,7 +394,7 @@ def print_output(cells,barcodes,project_name, outputfile):
                                                     cells[barcode]["total_valid_count"],cells[barcode]["total_count"],\
                                                     cells[barcode]["genotype"],cells[barcode]["genotype_group"]))
             else:
-                # Homozygous: same columns as heterozygous, with the 2nd allele below the cutoff
+                # Monoallelic: same columns as biallelic, with the 2nd allele below the cutoff
                 # and only Allele_1's reads in Total_valid_count
                 allele_2, count_2 = second_allele(cells[barcode])
                 count_1 = cells[barcode]["total_valid_count"] - count_2
@@ -495,7 +495,7 @@ def add_outcome_columns(cells, barcodes, pattern_pos, reference, outputfile):
                 f.write("{}\tNA\tNA\n".format(line))
             else:
                 if labels[1] == "":
-                    # Homozygous: Outcome_2 follows the Allele_2 that print_output shows
+                    # Monoallelic: Outcome_2 follows the Allele_2 that print_output shows
                     labels = [labels[0], second_allele(cells[barcode])[0]]
                 outcomes = [allele_outcome(cells[barcode], label, pattern_pos, reference) for label in labels]
                 f.write("{}\t{}\t{}\n".format(line, outcomes[0], outcomes[1]))
