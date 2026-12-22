@@ -117,7 +117,7 @@ def classify_base_editing(sams, cutsite, ref_seq, guide_start, guide_end, on_tar
 
     SNP_types = {}
     if reference == None:
-        print("[scHBB Genotyping][Note: no reference given; reads not matching -t stay Other, not called SNP.]")
+        print("[scGoT-edit Genotyping][Note: no reference given; reads not matching -t stay Other, not called SNP.]")
     else:
         ref_pattern = reference[guide_start - 1:guide_end]
 
