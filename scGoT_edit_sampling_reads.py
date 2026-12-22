@@ -12,8 +12,10 @@ def main():
 
     types = "SCD_CCTGTGGAG,HBD_CCTGAGGAG,HDR_CCTGAAGAG"
     cutsite = "137"
-    reference = "/Users/mingmingcao/Desktop/scRNAseq/scHBB/data/reference/HBB_sc_cDNA_final_cell_bc_202301.fa"
-    barcodes = "/Users/mingmingcao/Desktop/scRNAseq/scHBB/scHBB/7_samples_transcriptome/BCs/scHBB_RNP3_BCs.csv"
+
+    # User hardcoded reference and barcode files
+    # reference = 
+    # barcodes = 
 
     seeds = [0,1,2,3,4]
     groups = [500000, 1000000, 2000000, 3000000, 4000000]
