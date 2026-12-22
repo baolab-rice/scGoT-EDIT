@@ -1,5 +1,5 @@
 ## Usage:
-## python3 scHBB_denoise.py ALLELES_TXT GENOTYPE_TXT [KNOWN_HOMO_FILE]
+## python3 scGoT_edit_denoise.py ALLELES_TXT GENOTYPE_TXT [KNOWN_HOMO_FILE]
 
 import sys
 import re
@@ -312,7 +312,7 @@ def run_denoise_class(alleles_file, genotype_file, known_homo_file=None, min_rea
     notes.append("50MidValid: {:.2f}; NULL/NULL if Total_valid_count < {:.2f}".format(mid_valid, null_cutoff))
 
     for note in notes:
-        print("[scHBB Genotyping][{}]".format(note))
+        print("[scGoT-edit Genotyping][{}]".format(note))
 
     prefix = alleles_file.replace("_alleles.txt", "")
     output_filename = prefix + "_genotype_denoised.txt"
