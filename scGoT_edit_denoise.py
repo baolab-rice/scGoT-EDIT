@@ -1,5 +1,5 @@
 ## Usage:
-## python3 scGoT_edit_denoise.py ALLELES_TXT GENOTYPE_TXT [KNOWN_HOMO_FILE]
+## python3 scGoT_edit_denoise.py ALLELES_TXT GENOTYPE_TXT [KNOWN_MONO_FILE]
 
 import sys
 import re
@@ -154,10 +154,10 @@ def estimate_rho(cells, background, real_alleles, min_reads):
 
     return rho
 
-def estimate_rho_known_homo(cells, background, real_alleles, known_homo_file, min_reads):
+def estimate_rho_known_mono(cells, background, real_alleles, known_mono_file, min_reads):
 
     known = set()
-    with open(known_homo_file,'r') as f:
+    with open(known_mono_file,'r') as f:
         for line in f:
             known.add(line.strip())
 
@@ -283,14 +283,14 @@ def plot_background(background, figname):
     plt.savefig(figname, dpi=300, bbox_inches='tight')
     plt.close(fig)
 
-def run_denoise_class(alleles_file, genotype_file, known_homo_file=None, min_reads=20, alpha=0.05, null_fraction=0.02):
+def run_denoise_class(alleles_file, genotype_file, known_mono_file=None, min_reads=20, alpha=0.05, null_fraction=0.02):
 
     cells, BCs = read_alleles(alleles_file, genotype_file)
 
     background, pool_counts = pool_background(cells)
     real_alleles = find_real_alleles(cells, min_reads)
-    if known_homo_file != None:
-        rho = estimate_rho_known_homo(cells, background, real_alleles, known_homo_file, min_reads)
+    if known_mono_file != None:
+        rho = estimate_rho_known_mono(cells, background, real_alleles, known_mono_file, min_reads)
     else:
         rho = estimate_rho(cells, background, real_alleles, min_reads)
 
