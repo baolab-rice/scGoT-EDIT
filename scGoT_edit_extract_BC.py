@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 ## Use this script if the cell barcodes have not been collected from transcriptome
-## Usage: python3 scHBB_extract_BC.py <BARCODES> <FASTQ> > <BC>
+## Usage: python3 scGoT_edit_extract_BC.py <BARCODES> <FASTQ> > <BC>
 
 import sys
 from Bio import SeqIO
